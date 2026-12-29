@@ -1,0 +1,614 @@
+[
+  {
+    "id": "TWK-BIN-001",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Majas Perbandingan: Simile",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-BIN-01",
+    "pair_variable": "Kehadiran adjektiva atau penjelas kesamaan eksplisit sebelum kata pembanding",
+    "difficulty": "hard",
+    "stem": "Dalam buletin kinerja instansi, seorang redaktur mengutip kalimat evaluasi berikut: \"Sistem pengarsipan digital unit layanan itu bekerja tangkas sekali seperti mesin penyortir otomatis.\" Penulis menyertakan sifat pembanding secara terang sebelum kata penghubung \"seperti\". Berdasarkan klasifikasi gaya bahasa korpus kebahasaan, majas apakah yang dipakai dalam kalimat tersebut?",
+    "options": {
+      "A": "Majas metafora karena menyamakan perangkat lunak instansi secara langsung tanpa kata penghubung.",
+      "B": "Majas simile karena membandingkan dua hal memakai kata penghubung dan penjelas kesamaan.",
+      "C": "Majas asosiasi karena membandingkan dua hal memakai kata penghubung tanpa menyebut sifat kesamaan.",
+      "D": "Majas hiperbola karena melebih-lebihkan kecepatan kerja sistem secara tidak masuk akal.",
+      "E": "Majas metonimia karena memakai merek dagang perangkat kantor sebagai pengganti jenis barang."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 8 Q5: Simile vs Asosiasi",
+    "decision_tree_node": "Klaster 8 Q5",
+    "trap_tags": [
+      "tertukar_simile_asosiasi",
+      "salah_definisi_majas"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #24 | 18:47]",
+        "[Part #24 | 21:34]"
+      ],
+      "primary_ref": "Kaidah Majas Perbandingan; 06_BAHASA_INDONESIA.md"
+    },
+    "rationale": {
+      "key_reason": "Kalimat memuat penjelas kesamaan \"tangkas sekali\" sebelum kata penghubung \"seperti\". Kehadiran penjelas kesamaan yang eksplisit menjadi pembeda utama majas simile.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena kalimat jelas memakai kata penghubung \"seperti\". Metafora membandingkan dua hal secara langsung tanpa kata penghubung.",
+        "B": "Opsi ini tepat karena perbandingan menggunakan kata \"seperti\" sekaligus menyebut sifat \"tangkas sekali\" secara terang. Ciri eksplisit itu mendefinisikan majas simile.",
+        "C": "Opsi ini salah karena penjelas kesamaan justru tertulis jelas pada frasa \"tangkas sekali\". Asosiasi menyembunyikan sifat kesamaannya.",
+        "D": "Opsi ini meleset karena penyamaan kecepatan sistem digital dengan mesin penyortir masih masuk akal. Kalimat tidak melebih-lebihkan secara mustahil.",
+        "E": "Opsi ini tidak tepat karena \"mesin penyortir otomatis\" bukan merek dagang tertentu. Kalimat membandingkan kinerja sistem, bukan mengganti nama barang."
+      },
+      "mnemonic": "Kata \"seperti\" dengan sifat kesamaan tertulis jelas berarti simile; tanpa penjelas sifat berarti asosiasi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-17"
+  },
+  {
+    "id": "TWK-BIN-002",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Majas Perbandingan: Asosiasi",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-BIN-01",
+    "pair_variable": "Kehadiran adjektiva atau penjelas kesamaan eksplisit sebelum kata pembanding",
+    "difficulty": "hard",
+    "stem": "Dalam liputan lapangan buletin dinas yang sama, seorang penulis menulis kalimat: \"Tim reaksi cepat dinas sosial itu melaju seperti anak panah menuju lokasi bencana.\" Pembaca harus menyimpulkan sendiri sifat kesamaan yang dimaksud karena penulis tidak mencantumkan kata sifat sebelum kata \"seperti\". Berdasarkan kerangka pembeda korpus kebahasaan, majas apakah yang digunakan kalimat tersebut?",
+    "options": {
+      "A": "Majas simile karena menyertakan penjelasan sifat kecepatan secara eksplisit sebelum kata pembanding.",
+      "B": "Majas personifikasi karena memberikan sifat perilaku manusia kepada objek mati anak panah.",
+      "C": "Majas metafora karena membandingkan kecepatan tim lapangan tanpa bantuan kata penghubung.",
+      "D": "Majas asosiasi karena membandingkan dua hal memakai kata penghubung tanpa penjelas kesamaan.",
+      "E": "Majas alegori karena membangun rangkaian kiasan panjang yang sarat nasihat filosofis."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 8 Q5: Simile vs Asosiasi",
+    "decision_tree_node": "Klaster 8 Q5",
+    "trap_tags": [
+      "tertukar_simile_asosiasi",
+      "salah_definisi_majas"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #24 | 19:21]",
+        "[Part #24 | 21:34]"
+      ],
+      "primary_ref": "Kaidah Majas Perbandingan; 06_BAHASA_INDONESIA.md"
+    },
+    "rationale": {
+      "key_reason": "Kalimat memakai kata penghubung \"seperti\", tetapi tidak menulis sifat pembanding seperti cepat atau lurus. Perbandingan implisit dengan penghubung itu merupakan majas asosiasi.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena tidak ada adjektiva penjelas kesamaan sebelum kata \"seperti\". Pembaca menafsirkan sendiri makna ketepatan dan kecepatannya.",
+        "B": "Opsi ini tidak tepat karena \"melaju\" bukan sifat khusus manusia yang diberikan ke benda mati. Subjek kalimat adalah tim petugas manusia.",
+        "C": "Opsi ini salah karena kalimat menggunakan kata penghubung eksplisit \"seperti\". Metafora tidak boleh memakai kata penghubung perbandingan.",
+        "D": "Opsi ini tepat karena perbandingan tetap memakai kata \"seperti\" namun sifat kesamaannya dibiarkan implisit. Pola itu memisahkan asosiasi dari simile.",
+        "E": "Opsi ini gugur karena kalimat hanya berupa satu frasa perbandingan singkat. Alegori berupa untaian kiasan panjang yang memuat ajaran filosofis."
+      },
+      "mnemonic": "Ada kata \"seperti\" tanpa kata sifat penjelas kesamaan berarti asosiasi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-17"
+  },
+  {
+    "id": "TWK-BIN-003",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Keparalelan Kalimat Efektif",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dalam rancangan siaran pers pekan layanan publik, terdapat kalimat berbunyi: \"Pemerintah daerah akan menyelenggarakan lokakarya literasi digital, pameran arsip bersejarah, dan membuka gerai konsultasi warga.\" Penyunting menilai susunan kalimat tersebut belum memenuhi kaidah keparalelan bahasa Indonesia. Langkah perbaikan manakah yang paling tepat dilakukan penyunting?",
+    "options": {
+      "A": "Mengubah frasa \"pameran arsip bersejarah\" menjadi \"menggelar pameran arsip bersejarah\" agar setara berverba.",
+      "B": "Mengubah kata \"membuka\" menjadi \"pembukaan\" sementara frasa \"menyelenggarakan\" dibiarkan tetap berbentuk verba aktif.",
+      "C": "Menghapus kata penghubung \"dan\" sebelum frasa terakhir agar seluruh rincian kegiatan berdiri sebagai satu nomina.",
+      "D": "Mengganti kata \"akan\" dengan frasa \"untuk supaya\" guna mempertegas tujuan pelaksanaan seluruh kegiatan.",
+      "E": "Memecah kalimat menjadi tiga kata kerja pasif tanpa menyebutkan subjek penyelenggara kegiatan daerah."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 8 B: Kesejajaran Bentuk Verba vs Nomina",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "rangkaian_tidak_setara",
+      "konjungsi_ganda"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #1 | 12:51]",
+        "[Part #1 | 14:53]"
+      ],
+      "primary_ref": "Kaidah Keparalelan Kalimat Efektif; 06_BAHASA_INDONESIA.md"
+    },
+    "rationale": {
+      "key_reason": "Rangkaian rincian setelah \"akan\" diawali verba \"menyelenggarakan\" dan diakhiri verba \"membuka\". Unsur tengahnya berupa nomina \"pameran\" sehingga perlu diubah menjadi verba \"menggelar pameran\".",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menjadikan ketiga unsur rincian seragam sebagai frasa verba aktif berimbuhan me-. Kesejajaran fungsi membuat kalimat efektif dan jernih.",
+        "B": "Opsi ini keliru karena tetap menyisakan ketidaksamaan bentuk antara \"menyelenggarakan\" dan nomina \"pembukaan\". Ketimpangan struktur justru masih bertahan.",
+        "C": "Opsi ini salah karena menghapus kata \"dan\" melanggar kaidah perincian lebih dari dua unsur. Penghapusan konjungsi juga tidak menyamakan jenis kata.",
+        "D": "Opsi ini gugur karena \"untuk supaya\" adalah konjungsi ganda yang mubazir dalam kalimat efektif. Pilihan ini justru menambah pemborosan kata.",
+        "E": "Opsi ini tidak tepat karena menghilangkan subjek aktif pemerintah daerah tidak memperbaiki ketidaksetaraan rincian. Kalimat menjadi kehilangan kejelasan pelaku."
+      },
+      "mnemonic": "Cek kata setelah koma atau \"dan\": verba harus bertemu verba, nomina bertemu nomina.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-120"
+  },
+  {
+    "id": "TWK-BIN-004",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Makna Kata Kontekstual",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Perhatikan penggalan laporan kesehatan berikut: \"Jantung dan paru-paru termasuk organ vital manusia, begitu pula jaringan rujukan gawat darurat menjadi unsur vital bagi keselamatan pasien di wilayah kepulauan.\" Berdasarkan petunjuk konteks kalimat tersebut, makna yang paling tepat untuk kata \"vital\" adalah apa?",
+    "options": {
+      "A": "Berukuran besar sehingga mudah dipantau secara langsung oleh petugas lapangan.",
+      "B": "Bersifat abadi sehingga tidak pernah mengalami penurunan fungsi sepanjang waktu.",
+      "C": "Sangat penting karena menentukan keselamatan pasien serta layanan medis.",
+      "D": "Berbiaya mahal sehingga hanya mampu dikelola oleh rumah sakit rujukan pusat.",
+      "E": "Bersifat sementara karena berfungsi hanya saat terjadi keadaan darurat medis."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 6 (Petunjuk Konteks & Kalimat Paralel)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "sinonim_meleset_konteks"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[Part #4 | 16:41]",
+        "[Part #4 | 17:06]"
+      ],
+      "primary_ref": "Penalaran Teks dan Makna Kata; 06_BAHASA_INDONESIA.md"
+    },
+    "rationale": {
+      "key_reason": "Konteks jantung, paru-paru, dan keselamatan pasien menandakan peran yang menentukan kelangsungan hidup. Oleh sebab itu, makna leksikal kata \"vital\" yang tepat adalah sangat penting.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena ukuran fisik organ atau jaringan tidak menjadi inti kalimat. Kata \"vital\" merujuk pada nilai kepentingannya bagi nyawa manusia.",
+        "B": "Opsi ini salah karena organ tubuh maupun sistem layanan tidak bersifat abadi. Kalimat menekankan urgensi fungsi, bukan keabadian.",
+        "C": "Opsi ini tepat karena sesuai makna baku kamus dan selaras dengan frasa penjelas \"bagi keselamatan pasien\". Tanpa unsur vital, keselamatan akan terancam.",
+        "D": "Opsi ini meleset karena narasi tidak menyinggung biaya anggaran ataupun kelas rumah sakit. Fokus kalimat hanya berada pada fungsi penyelamatan nyawa.",
+        "E": "Opsi ini bertolak belakang dengan konteks jantung dan paru-paru yang bekerja terus-menerus. Fungsi vital tidak bersifat sementara."
+      },
+      "mnemonic": "Uji makna kata lewat petunjuk paralel di sekitarnya: organ vital artinya sangat penting.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-121"
+  },
+  {
+    "id": "TWK-BIN-005",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Makna Kata Lewat Frasa Paralel",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dalam dokumen perencanaan daerah tercantum kalimat: \"Pemerintah daerah memprioritaskan konservasi dan pengelolaan daerah tangkapan air agar ketersediaan air bersih tetap terjaga.\" Dengan memanfaatkan petunjuk pasangan kata sejajar \"konservasi dan pengelolaan\", makna paling tepat dari kata \"konservasi\" dalam kalimat tersebut adalah apa?",
+    "options": {
+      "A": "Perbaikan menyeluruh terhadap bangunan bendungan yang sudah rusak berat.",
+      "B": "Pengalihan fungsi kawasan hutan lindung menjadi lahan pemukiman terpadu.",
+      "C": "Penggalian sumber mata air baru untuk mengejar target pendapatan daerah.",
+      "D": "Penutupan total akses masyarakat lokal ke seluruh wilayah sungai utama.",
+      "E": "Pemeliharaan serta perlindungan kawasan untuk mencegah kerusakan."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Sumbu 6 (Petunjuk Frasa Paralel)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "sinonim_konservasi_vs_perbaikan",
+      "absolutisme_bermoral"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[Part #4 | 17:14]",
+        "[Part #4 | 18:40]"
+      ],
+      "primary_ref": "Penalaran Teks dan Makna Kata; 06_BAHASA_INDONESIA.md"
+    },
+    "rationale": {
+      "key_reason": "Frasa \"konservasi dan pengelolaan\" serta tujuan \"agar tetap terjaga\" menunjuk pada upaya menjaga kelestarian. Konservasi berarti pemeliharaan dan perlindungan agar sumber daya tidak rusak.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena kata perbaikan mengasumsikan objek sudah rusak terlebih dahulu. Konservasi berfokus pada penjagaan dan perlindungan sebelum terjadi kerusakan.",
+        "B": "Opsi ini bertentangan karena mengalihfungsikan hutan lindung justru merusak daerah tangkapan air. Tindakan tersebut menggagalkan tujuan menjaga pasokan air bersih.",
+        "C": "Opsi ini meleset karena menekankan eksploitasi ekonomi demi pendapatan daerah. Konteks kalimat berorientasi pada penjagaan daya dukung lingkungan.",
+        "D": "Opsi ini jatuh ke sikap ekstrem dengan menutup total akses warga. Pengelolaan daerah tangkapan air tetap mengizinkan pemanfaatan berkelanjutan.",
+        "E": "Opsi ini tepat karena sesuai dengan arti kamus konservasi dan selaras dengan kata sejajarnya, yaitu pengelolaan. Pemeliharaan teratur menjaga ketersediaan air bersih."
+      },
+      "mnemonic": "Konservasi berarti pemeliharaan dan perlindungan, bukan perbaikan karena rusak.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-122"
+  },
+  {
+    "id": "TWK-BIN-006",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Kalimat Fakta vs Kalimat Opini",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Tim penyusun profil daerah meninjau lima kalimat untuk dimasukkan ke dalam laporan data objektif pemerintah provinsi. Redaktur meminta satu kalimat yang bersifat opini dikeluarkan karena tidak dapat dibuktikan secara ilmiah. Kalimat manakah yang harus dikeluarkan sebagai opini?",
+    "options": {
+      "A": "Gletser tropis di Puncak Jaya Wijaya terus mengalami penyusutan luas berdasarkan pantauan citra satelit tahunan.",
+      "B": "Pegunungan Jaya Wijaya di Papua merupakan kawasan wisata alam paling indah yang pernah dimiliki bangsa Indonesia.",
+      "C": "Pemerintah kabupaten bersama warga menanam sedikitnya lima ribu bibit pohon endemik di lereng pegunungan tersebut.",
+      "D": "Kenaikan suhu rata-rata permukaan bumi memengaruhi percepatan pencairan lapisan es di wilayah puncak tinggi.",
+      "E": "Stasiun pengamatan cuaca mencatat suhu udara malam hari di pos pendakian dapat turun hingga di bawah nol derajat."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 8 B: Penilaian Subjektif vs Data Terukur",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "tertukar_fakta_dan_opini"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #5 | 13:06]",
+        "[Part #5 | 14:26]",
+        "[Part #5 | 15:17]"
+      ],
+      "primary_ref": "Kaidah Fakta dan Opini; 06_BAHASA_INDONESIA.md"
+    },
+    "rationale": {
+      "key_reason": "Kalimat opini memuat penilaian subjektif yang bergantung pada selera pribadi dan tidak bisa diukur secara ilmiah. Kata \"paling indah\" menjadi penanda opini yang jelas.",
+      "option_analysis": {
+        "A": "Opsi ini merupakan fakta karena penyusutan luas gletser dapat diukur dan diverifikasi melalui data citra satelit.",
+        "B": "Opsi ini tepat sebagai opini karena penilaian \"paling indah\" bersifat relatif dan subjektif. Standar keindahan berbeda bagi setiap orang dan tidak terukur ilmiah.",
+        "C": "Opsi ini merupakan fakta karena jumlah lima ribu bibit pohon dan kegiatan penanamannya dapat dibuktikan di lapangan.",
+        "D": "Opsi ini merupakan fakta ilmiah karena hubungan kenaikan suhu bumi dan pencairan es dapat diuji melalui data klimatologi.",
+        "E": "Opsi ini merupakan fakta karena catatan suhu di bawah nol derajat berasal dari hasil pengukuran alat stasiun cuaca."
+      },
+      "mnemonic": "Cari kata penilaian relatif seperti \"terindah\" atau \"kadang-kadang\" untuk mengenali kalimat opini.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-123"
+  },
+  {
+    "id": "TWK-BIN-007",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Penalaran Simpulan Narasi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Bacalah paragraf berikut: \"Masyarakat di kota pelabuhan itu hidup berdampingan meski berasal dari beragam suku dan tradisi. Ketika muncul kesalahpahaman antarkelompok pedagang, para tokoh lokal memilih duduk bersama dalam forum terbuka hingga tercapai jalan tengah. Kebiasaan menjaga toleransi tersebut menumbuhkan wawasan kebangsaan yang berjiwa kerakyatan dan menjunjung nilai persatuan.\" Simpulan manakah yang paling tepat ditarik hanya berdasarkan teks di atas?",
+    "options": {
+      "A": "Masyarakat kota pelabuhan wajib menunaikan kewajiban pajak daerah tepat waktu demi memajukan ekonomi.",
+      "B": "Penghargaan atas kekayaan alam serta keanekaragaman hayati menjadi sumber utama pendapatan pedagang pelabuhan.",
+      "C": "Praktik toleransi dan dialog terbuka menumbuhkan wawasan kebangsaan yang berjiwa kerakyatan serta persatuan.",
+      "D": "Cara terbaik menghindari konflik antarsuku di pelabuhan adalah memisahkan zona pasar menurut daerah asal.",
+      "E": "Kepedulian terhadap pembangunan infrastruktur pelabuhan selalu didahulukan sebelum menjaga kerukunan sosial."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 6 & Pola 10 (Simpulan Setia pada Teks)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "pengetahuan_di_luar_teks",
+      "bertentangan_dengan_teks"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #12 | 16:44]",
+        "[Part #12 | 17:46]",
+        "[Part #12 | 18:23]"
+      ],
+      "primary_ref": "Penalaran Simpulan Paragraf; 06_BAHASA_INDONESIA.md"
+    },
+    "rationale": {
+      "key_reason": "Simpulan harus bersumber langsung dari narasi soal dan selaras dengan kalimat penutupnya. Teks menyatakan bahwa toleransi dan dialog menumbuhkan wawasan kebangsaan berjiwa kerakyatan dan persatuan.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena teks tidak pernah membahas kewajiban pajak ataupun penerimaan daerah. Pernyataan tersebut keluar dari batas isi paragraf.",
+        "B": "Opsi ini keliru karena penghormatan kekayaan alam tidak disebut di dalam narasi. Penjelasan itu merupakan asumsi luar yang tidak berdasar teks.",
+        "C": "Opsi ini tepat karena merangkum inti seluruh kalimat dan sesuai langsung dengan kalimat penutup paragraf. Tidak ada penambahan informasi luar teks.",
+        "D": "Opsi ini bertolak belakang dengan isi teks yang menggambarkan warga duduk bersama dalam forum terbuka. Pemisahan zona justru mengingkari semangat hidup berdampingan.",
+        "E": "Opsi ini salah karena pembangunan infrastruktur pelabuhan tidak dibahas sama sekali dalam bacaan. Bacaan fokus pada penyelesaian masalah lewat dialog."
+      },
+      "mnemonic": "Simpulan TWK harus patuh pada kalimat penutup teks, buang klaim yang absen dari bacaan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-124"
+  },
+  {
+    "id": "TWK-BIN-008",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Tanda Koma dan Makna Klausa Kebijakan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Bagian Hukum menyusun nota dinas penertiban arsip digital. Pimpinan menghendaki sanksi penundaan tunjangan kinerja hanya berlaku bagi pegawai yang belum mengunggah berita acara hingga Jumat, bukan seluruh pegawai kantor. Manakah rancangan kalimat yang paling tepat menjaga maksud hukum tersebut sekaligus mematuhi kaidah tanda koma EYD V?",
+    "options": {
+      "A": "Pegawai, yang belum mengunggah berita acara hingga Jumat, dikenai penundaan tunjangan kinerja, oleh karena itu unit kepegawaian perlu melakukan verifikasi.",
+      "B": "Pegawai yang belum mengunggah berita acara hingga Jumat dikenai penundaan tunjangan kinerja, sedangkan pegawai yang sudah patuh tetap menerima hak penuh, karena tertib arsip sangat penting bagi citra instansi.",
+      "C": "Oleh karena itu pegawai yang belum mengunggah berita acara hingga Jumat dikenai penundaan tunjangan kinerja; namun pengawas tetap memberi pendampingan teknis.",
+      "D": "Pegawai yang belum mengunggah berita acara hingga Jumat dikenai penundaan tunjangan kinerja, sedangkan yang patuh menerima hak penuh. Oleh karena itu, kepala unit mengawasi karena hal itu mendesak.",
+      "E": "Pegawai yang belum mengunggah berita acara hingga Jumat, dikenai penundaan tunjangan kinerja agar tertib administrasi; dengan demikian, kepala unit tidak perlu meninjau alasan keterlambatan."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "EYD-V: Klausa Restriktif, Penghubung Antarkalimat & Intrakalimat",
+    "decision_tree_node": "EYD-V: Tanda Baca",
+    "trap_tags": [
+      "klausa_nonrestriktif_mengubah_makna",
+      "koma_salah_konjungsi",
+      "koma_pemisah_subjek_predikat"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [],
+      "primary_ref": "EYD-V/KBBI-VI: Pemakaian Tanda Koma pada Klausa Restriktif, Konjungsi Pertentangan, dan Ungkapan Penghubung Antarkalimat"
+    },
+    "rationale": {
+      "key_reason": "Klausa pembatas tanpa koma menyempitkan sanksi hanya bagi pegawai yang lalai. Koma dipakai sebelum kata \"sedangkan\" dan sesudah \"Oleh karena itu\", tetapi tidak sebelum \"karena\".",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena mengapit klausa dengan koma mengubah makna menjadi seluruh pegawai terkena sanksi. Selain itu, \"oleh karena itu\" tidak boleh disambung koma langsung.",
+        "B": "Opsi ini salah karena menyisipkan tanda koma sebelum kata \"karena\" saat induk kalimat mendahului anak kalimat. Kaidah EYD V melarang koma pada posisi tersebut.",
+        "C": "Opsi ini gugur karena tidak memakai tanda koma setelah \"Oleh karena itu\" di awal kalimat. Penggunaan \"namun\" setelah titik koma juga menyalahi perannya sebagai penghubung antarkalimat.",
+        "D": "Opsi ini tepat karena menjaga makna pembatas tanpa koma, menempatkan koma sebelum \"sedangkan\", dan mengiringi penghubung antarkalimat dengan koma. Kalimat kedua juga bebas koma sebelum \"karena\".",
+        "E": "Opsi ini tidak tepat karena menyisipkan tanda koma antara subjek panjang dan predikat \"dikenai\". Pemisahan subjek dan predikat oleh satu koma melanggar kaidah struktur kalimat."
+      },
+      "mnemonic": "Klausa pembatas hukum tanpa koma; koma setelah penghubung antarkalimat, koma sebelum sedangkan, dan nol koma sebelum karena di belakang.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "EYD-V-NEW-01"
+  },
+  {
+    "id": "TWK-BIN-009",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Huruf Kapital dalam Naskah Kebijakan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Seorang analis kebijakan menyunting ringkasan berita acara rapat koordinasi kepegawaian lintas daerah sebelum diajukan untuk pengesahan. Kalimat manakah yang menerapkan kaidah pemakaian huruf kapital sesuai EYD V secara konsisten tanpa kekeliruan pada nama jabatan, dokumen resmi, maupun istilah geografi?",
+    "options": {
+      "A": "Rapat dipimpin Sekretaris Jenderal Kementerian Dalam Negeri itu membahas pelaksanaan Undang-Undang Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara di Provinsi Maluku serta pengadaan gula jawa.",
+      "B": "Setiap Gubernur di berbagai daerah wajib menindaklanjuti Peraturan Pemerintah yang mengatur kesejahteraan pegawai negeri agar kualitas pelayanan publik di tingkat Kecamatan tetap berjalan sangat merata.",
+      "C": "Dalam pertemuan bersama para Kepala Dinas, perwakilan dari kementerian pendayagunaan aparatur negara dan reformasi birokrasi menegaskan pentingnya laporan keuangan berbahasa Indonesia.",
+      "D": "Delegasi asal kabupaten Malang meninjau pelabuhan logistik di sekitar teluk yang strategis sebelum menyerahkan naskah kerja sama kepada seorang Gubernur.",
+      "E": "Seluruh peserta bimbingan teknis mempelajari Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 serta cara menulis Bahasa Indonesia baku dalam naskah Dinas."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "EYD-V: Kapitalisasi Jabatan, Lembaga, Dokumen Resmi, dan Geografi",
+    "decision_tree_node": "EYD-V: Huruf Kapital",
+    "trap_tags": [
+      "kapitalisasi_jabatan_umum",
+      "kapitalisasi_lembaga_dan_bahasa",
+      "geografi_nama_jenis"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [],
+      "primary_ref": "EYD-V/KBBI-VI: Pemakaian Huruf Kapital pada Nama Jabatan, Lembaga, Dokumen Resmi, dan Nama Jenis Geografi"
+    },
+    "rationale": {
+      "key_reason": "EYD V mewajibkan huruf kapital untuk jabatan beriring nama instansi, nama resmi undang-undang kecuali kata tugas, dan nama diri geografi. Istilah jenis \"gula jawa\" memakai huruf kecil.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena jabatan diikuti nama lembaga memakai kapital dan kata tugas \"tentang\" pada judul undang-undang tetap kecil. Penulisan \"Provinsi Maluku\" dan \"gula jawa\" juga benar.",
+        "B": "Opsi ini keliru karena kata \"Gubernur\", \"Peraturan Pemerintah\", dan \"Kecamatan\" tidak diikuti nama orang, nomor resmi, atau nama daerah. Ketiganya wajib ditulis dengan huruf kecil.",
+        "C": "Opsi ini salah karena \"Kepala Dinas\" tanpa nama daerah ditulis kecil, sedangkan nama resmi \"Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi\" justru ditulis kecil.",
+        "D": "Opsi ini gugur karena \"Kabupaten\" dalam \"Kabupaten Malang\" harus diawali huruf kapital. Sebaliknya, kata \"Gubernur\" sesudah kata \"seorang\" harus memakai huruf kecil.",
+        "E": "Opsi ini tidak tepat karena kata \"bahasa\" pada \"bahasa Indonesia\" harus huruf kecil. Selain itu, kata \"dinas\" pada \"naskah dinas\" bukan nama lembaga resmi."
+      },
+      "mnemonic": "Jabatan tanpa pengikut ditulis kecil; dokumen resmi lengkap kapital kecuali kata tugas; nama jenis seperti gula jawa tetap kecil.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "EYD-V-NEW-02"
+  },
+  {
+    "id": "TWK-BIN-010",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V & KBBI VI: Huruf Miring vs Kata Serapan dan Lembaga Asing",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Tim Sistem Pemerintahan Berbasis Elektronik memeriksa draf pedoman keamanan informasi instansi. Pada opsi berikut, bagian yang dicetak miring ditandai dengan apitan tanda bintang (*...*). Manakah kalimat yang menerapkan kaidah huruf miring EYD V serta ejaan kata serapan baku KBBI VI dengan tepat?",
+    "options": {
+      "A": "Instansi wajib menerapkan *sistem* *autentikasi* ganda guna menekan *risiko* kebocoran data pada portal layanan publik.",
+      "B": "Audit keamanan teknologi mengacu pada standar *International Organization for Standardization* agar pelacakan log tetap akurat.",
+      "C": "Pengelola portal dinas harus menyiapkan mekanisme single sign-on yang *efektif* sebelum pemutakhiran data dilakukan.",
+      "D": "Setiap perubahan dokumen pada aplikasi *digital* wajib dicatat di dalam *audit trail* serta dilaporkan secara berkala ke *World Health Organization*.",
+      "E": "Pengelola menerapkan *single sign-on* dan *audit trail* untuk menekan risiko sesuai standar International Organization for Standardization."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "EYD-V & KBBI-VI: Unsur Asing Belum Diserap vs Serapan Baku & Nama Lembaga",
+    "decision_tree_node": "EYD-V: Huruf Miring",
+    "trap_tags": [
+      "memiringkan_serapan_baku",
+      "memiringkan_nama_lembaga_asing",
+      "lupa_memiringkan_istilah_asing"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [],
+      "primary_ref": "EYD-V/KBBI-VI: Pemakaian Huruf Miring untuk Ungkapan Asing Belum Diserap dan Pengecualian Nama Diri Lembaga Asing"
+    },
+    "rationale": {
+      "key_reason": "EYD V memiringkan ungkapan asing yang belum diserap, tetapi menulis tegak kata serapan baku KBBI VI serta nama diri organisasi asing. Kaidah ini mencegah pencampuradukan tipografi dokumen resmi.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena memiringkan kata \"sistem\", \"autentikasi\", dan \"risiko\". Ketiga kata tersebut sudah diserap resmi ke dalam bahasa Indonesia dan dibakukan di KBBI VI.",
+        "B": "Opsi ini salah karena memiringkan nama diri organisasi internasional \"International Organization for Standardization\". EYD V menegaskan nama lembaga asing tetap ditulis tegak.",
+        "C": "Opsi ini gugur karena membiarkan ungkapan asing \"single sign-on\" ditulis tegak, padahal belum diserap. Sebaliknya, kata baku \"efektif\" malah dimiringkan.",
+        "D": "Opsi ini tidak tepat karena kata serapan baku \"digital\" dicetak miring. Selain itu, nama organisasi \"World Health Organization\" ikut dimiringkan secara keliru.",
+        "E": "Opsi ini tepat karena ungkapan asing \"single sign-on\" dan \"audit trail\" dicetak miring, sedangkan kata serapan \"risiko\" dan nama lembaga asing ditulis tegak."
+      },
+      "mnemonic": "Istilah asing mentah dicetak miring; kata serapan baku KBBI dan nama lembaga asing tetap tegak.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "EYD-V-NEW-03"
+  },
+  {
+    "id": "TWK-BIN-011",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Kata Depan, Bentuk Terikat, Gabungan Kata, dan Partikel Pun",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Sekretariat dinas menyunting kalimat penutup pada memo pertanggungjawaban anggaran kegiatan bersama lintas lembaga. Manakah pilihan kalimat yang seluruh kata depan, bentuk terikat, gabungan kata berimbuhan, dan partikel \"pun\" di dalamnya telah ditulis sesuai kaidah EYD V?",
+    "options": {
+      "A": "Laporan pertanggung jawaban kegiatan antar instansi tersebut harus di tandatangani pejabat pembuat komitmen sebelum diserahkan di ruang arsip.",
+      "B": "Laporan pertanggungjawaban antarinstansi itu wajib ditandatangani pejabat, sedangkan kendala apa pun bagi pegawai non-ASN dicatat di lampiran.",
+      "C": "Laporan pertanggungjawaban kegiatan antar-instansi itu harus ditanda tangani pejabat berwenang agar kendala apapun bagi tenaga non ASN segera teratasi.",
+      "D": "Selain berkoordinasi antarinstansi, tim penyusun harus bertanggungjawab atas berkas yang diarsipkan disamping meninjau ulang honorarium bagi pegawai non-ASN.",
+      "E": "Meskipun seluruh mitra telah bekerja sama, tim audit tetap memintakan tanda tangan basah dan mencatat kendala apapun yang terjadi dilapangan."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "EYD-V: Penulisan Gabungan Kata, Bentuk Terikat, Kata Depan, dan Partikel",
+    "decision_tree_node": "EYD-V: Penulisan Kata",
+    "trap_tags": [
+      "gabungan_kata_berkonfiks_dipisah",
+      "bentuk_terikat_keliru_hubung",
+      "kata_depan_diserangkai"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [],
+      "primary_ref": "EYD-V/KBBI-VI: Penulisan Kata Depan, Bentuk Terikat, Gabungan Kata Berimbuhan, dan Partikel Pun"
+    },
+    "rationale": {
+      "key_reason": "Gabungan kata yang sekaligus berawalan dan berakhiran ditulis serangkai, sedangkan bentuk terikat dirangkai sebelum huruf kecil. Kata depan \"di\" dan partikel \"apa pun\" tetap ditulis terpisah.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena memisahkan \"pertanggungjawaban\" dan \"ditandatangani\" yang sudah mendapat konfiks lengkap. Frasa \"antarinstansi\" juga seharusnya ditulis serangkai tanpa spasi.",
+        "B": "Opsi ini tepat karena \"pertanggungjawaban\", \"ditandatangani\", dan \"antarinstansi\" ditulis serangkai sesuai kaidah. Penulisan \"apa pun\", \"non-ASN\", dan \"di lampiran\" juga sepenuhnya akurat.",
+        "C": "Opsi ini salah karena menyelipkan tanda hubung pada \"antarinstansi\", memisahkan \"ditandatangani\", serta menggabung \"apapun\". Penulisan \"non ASN\" juga wajib memakai tanda hubung menjadi \"non-ASN\".",
+        "D": "Opsi ini gugur karena menggabung \"bertanggung jawab\" padahal hanya mendapat awalan tanpa akhiran. Kata depan \"di samping\" juga ditulis serangkai secara keliru menjadi \"disamping\".",
+        "E": "Opsi ini tidak tepat karena menggabung kata \"apa pun\" menjadi \"apapun\" di luar kelompok konjungsi baku. Kata depan \"di lapangan\" juga keliru ditulis serangkai menjadi \"dilapangan\"."
+      },
+      "mnemonic": "Awalan plus akhiran serangkai; antar- kecil serangkai; non- kapital pakai tanda hubung; di tempat dan apa pun dipisah.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "EYD-V-NEW-04"
+  },
+  {
+    "id": "TWK-BIN-012",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "KBBI VI & EYD V: Kata Baku dan Peluluhan Fonem Awal",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Dalam naskah akademik reformasi birokrasi pelayanan publik, perancang kebijakan harus memilih kalimat yang seluruh kosakatanya sesuai dengan bentuk baku KBBI VI dan kaidah peluluhan bunyi awal kata dasar pada imbuhan me-. Kalimat manakah yang sepenuhnya baku dan bebas kesalahan ejaan?",
+    "options": {
+      "A": "Pemerintah daerah melakukan standarisasi prosedur pelayanan agar praktek perizinan berjalan cepat tanpa menimbulkan resiko maladministrasi.",
+      "B": "Perubahan struktur kerja yang efektif dipercaya dapat merubah budaya birokrasi sekaligus mempengaruhi kwalitas layanan publik daerah.",
+      "C": "Tim melakukan analisis hierarki layanan guna mengubah praktik birokrasi dan menekan risiko maladministrasi.",
+      "D": "Hasil analisa tim pengawas menunjukkan bahwa hirarki keputusan yang terlalu panjang turut mempengaruhi kecepatan penerbitan izin usaha.",
+      "E": "Pimpinan instansi memprioritaskan standardisasi mutu layanan agar kualitas kerja pegawai meningkat dan tidak lagi mengandalkan nasehat lisan."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "KBBI-VI: Kata Serapan Baku dan Peluluhan Morfologi KPST",
+    "decision_tree_node": "EYD-V: Kata Baku",
+    "trap_tags": [
+      "serapan_tidak_baku",
+      "peluluhan_kpst_gagal",
+      "imbuhan_merubah_keliru"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [],
+      "primary_ref": "EYD-V/KBBI-VI: Pembakuan Unsur Serapan dan Kaidah Peluluhan Fonem /k, p, s, t/ dalam KBBI VI"
+    },
+    "rationale": {
+      "key_reason": "Kalimat kebijakan resmi menuntut kata serapan baku menurut KBBI VI dan pengimbuhan tepat pada kata dasar berawal vokal atau konsonan tunggal. Bentuk \"mengubah\", \"analisis\", \"hierarki\", \"praktik\", dan \"risiko\" adalah baku.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena memuat tiga kata tidak baku, yaitu \"standarisasi\", \"praktek\", dan \"resiko\". Bentuk bakunya dalam KBBI VI adalah \"standardisasi\", \"praktik\", dan \"risiko\".",
+        "B": "Opsi ini salah karena menggunakan bentuk tidak baku \"merubah\", \"mempengaruhi\", dan \"kwalitas\". Kata dasar \"ubah\" menjadi \"mengubah\", huruf p pada \"pengaruh\" luluh menjadi \"memengaruhi\", dan bakunya \"kualitas\".",
+        "C": "Opsi ini tepat karena seluruh kata serapan serta bentuk berimbuhannya mengikuti kaidah resmi KBBI VI. Pilihan kata \"analisis\", \"hierarki\", \"mengubah\", \"praktik\", dan \"risiko\" semuanya akurat.",
+        "D": "Opsi ini gugur karena memakai tiga bentuk tidak baku sekaligus, yaitu \"analisa\", \"hirarki\", dan \"mempengaruhi\". Bentuk bakunya masing-masing adalah \"analisis\", \"hierarki\", dan \"memengaruhi\".",
+        "E": "Opsi ini tidak tepat karena menyelipkan kata tidak baku \"nasehat\" pada akhir kalimat. Kata serapan yang dibakukan dalam KBBI VI adalah \"nasihat\"."
+      },
+      "mnemonic": "Baku KBBI: standardisasi, analisis, hierarki, praktik, risiko, nasihat, mengubah, dan memengaruhi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "EYD-V-NEW-05"
+  }
+]

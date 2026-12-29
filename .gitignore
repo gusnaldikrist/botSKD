@@ -1,0 +1,30 @@
+# Environment & Secrets
+.env
+.env.local
+*.env
+
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+env/
+
+# Build outputs & caches
+dist/
+build/
+.cache/
+*.log
+data/
+artifacts/
+.scratch/
+
+# Sessions (sensitif)
+*.session
+*.session-journal
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

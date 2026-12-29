@@ -1,0 +1,794 @@
+[
+  {
+    "id": "TKP-AR-001",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Pendekatan Dialogis Sejajar atas Pandangan Ekstrem Awal",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-AR-01",
+    "pair_variable": "Kewenangan peran (rekan sejajar/diskusi internal vs satpam/auditor pelaporan)",
+    "difficulty": "hard",
+    "stem": "Anda adalah staf pelaksana di sebuah unit kerja. Belakangan ini Anda memperhatikan seorang rekan kerja sejajar mulai sering melontarkan pandangan eksklusif dan intoleran dalam obrolan santai sehingga beberapa pegawai lain tampak terpengaruh. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Melaporkan perilaku rekan kerja tersebut langsung kepada atasan atau bagian kepegawaian agar segera mendapat pembinaan resmi.",
+      "B": "Mengingatkan seluruh pegawai di forum rapat mingguan tentang pentingnya menjaga toleransi tanpa menyinggung rekan tersebut secara langsung.",
+      "C": "Mengajak rekan tersebut berdiskusi secara pribadi untuk memahami pandangannya sambil memberikan sudut pandang yang lebih moderat.",
+      "D": "Menjaga jarak dari rekan kerja tersebut dan memilih tidak ikut campur selama pekerjaannya di kantor masih terselesaikan dengan baik.",
+      "E": "Menegur rekan tersebut secara terbuka dan keras di ruang kerja agar pegawai lain segera menjauhi pengaruh pemikirannya."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "lapor_prematur_tanpa_dialog_internal",
+        "B": "imbauan_umum_kurang_sasaran",
+        "C": "dialog_pribadi_perspektif_moderat",
+        "D": "pasif_biarkan_pengaruh_intoleran",
+        "E": "nilai_mati_tegur_keras_permalukan"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 6 Q3",
+    "trap_tags": [
+      "lapor_prematur",
+      "kurang_tepat_skala",
+      "menghakimi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V008 | 2024 | 17:56]",
+        "[V068 | 2021 | 38:52]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Ketika masalah masih berupa pandangan awal rekan sejajar dan belum berbentuk ancaman kekerasan nyata, ASN perlu mengutamakan pendekatan internal dialogis. Diskusi empat mata menjaga martabat sekaligus membendung paham intoleran.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena peduli mencegah penyebaran intoleransi. Namun, pelaporan langsung kepada atasan sebelum upaya dialog pribadi terlalu dini dilakukan.",
+        "B": "Opsi B meraih poin 3 karena hanya memberi imbauan umum di rapat tanpa menyentuh sumber pandangan. Rekan bersangkutan belum diajak berdialog secara khusus.",
+        "C": "Opsi C meraih poin 5 karena memakai cara dialogis dan edukatif sesuai peran sejajar. Pembicaraan pribadi memberi ruang moderasi sebelum melakukan eskalasi.",
+        "D": "Opsi D meraih poin 2 karena bersikap apatis membiarkan pengaruh intoleran tumbuh di unit kerja. Kinerja teknis tidak cukup menutupi risiko perpecahan.",
+        "E": "Opsi E meraih poin 1 karena menghakimi rekan dengan nada keras di depan forum. Sikap reaktif ini justru memicu permusuhan baru."
+      },
+      "mnemonic": "Pandangan ekstrem awal rekan sejajar dihadapi lewat dialog pribadi yang moderat dulu.",
+      "point_5_vs_4_diff": "Opsi C meraih Poin 5 sesuai Klaster 6 Q3 karena menyelesaikan pandangan ekstrem awal secara internal lewat diskusi pribadi. Opsi A turun ke Poin 4 karena langsung melapor kepada atasan tanpa dialog terlebih dahulu."
+    },
+    "seed_id": "TKP-MP-05"
+  },
+  {
+    "id": "TKP-AR-002",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Pelaporan Berjenjang Temuan Pengawas Internal",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-AR-01",
+    "pair_variable": "Kewenangan peran (rekan sejajar/diskusi internal vs satpam/auditor pelaporan)",
+    "difficulty": "hard",
+    "stem": "Anda bertugas sebagai auditor kepatuhan internal yang sedang memeriksa keamanan jaringan dan dokumen dinas. Dalam pemeriksaan tugas tersebut, Anda menemukan bukti terstruktur bahwa seorang oknum mencetak dan menyebarkan materi ajakan organisasi terlarang memakai fasilitas kantor. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Memanggil oknum pegawai tersebut secara pribadi untuk menasihatinya agar menghentikan kegiatannya sebelum diketahui pimpinan unit.",
+      "B": "Mencabut akses mesin cetak dan jaringan kantor terlebih dahulu lalu mengamati apakah oknum tersebut mengulangi perbuatannya.",
+      "C": "Menyampaikan temuan tersebut secara informal kepada rekan sejawat di tim pengawas agar mereka ikut mewaspadai oknum tersebut.",
+      "D": "Membiarkan bukti temuan tersebut tersimpan di arsip pribadi karena khawatir pelaporan resmi dapat memicu konflik di lingkungan kantor.",
+      "E": "Mendokumentasikan bukti temuan secara objektif lalu melaporkannya secara berjenjang kepada atasan dan unit berwenang sesuai tupoksi."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "nasihat_pribadi_lewati_tupoksi_audit",
+        "B": "tindakan_teknis_tanpa_lapor_resmi",
+        "C": "informal_tanpa_tindak_lanjut_resmi",
+        "D": "nilai_mati_sembunyikan_temuan_radikal",
+        "E": "lapor_berjenjang_sesuai_peran_pengawas"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 6 Q1",
+    "trap_tags": [
+      "salah_peran_internal",
+      "menunda_tindakan",
+      "nilai_mati_diam"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V010 | 2024 | 07:07]",
+        "[V084 | 2021 | 10:26]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Penyebaran materi organisasi terlarang dengan fasilitas negara merupakan pelanggaran nyata yang mengancam keamanan instansi. Sebagai auditor kepatuhan, pegawai wajib melapor berjenjang sesuai tupoksi pengawasan.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena berupaya menghentikan penyebaran materi terlarang. Namun, panggilan pribadi tanpa laporan resmi menyalahi peran auditor yang menemukan pelanggaran berat.",
+        "B": "Opsi B meraih poin 3 karena melakukan langkah teknis sepihak tanpa memproses temuan melalui jalur resmi pimpinan. Bukti organisasi terlarang tidak tertangani tuntas.",
+        "C": "Opsi C meraih poin 2 karena hanya membagi temuan secara informal kepada sesama staf. Masalah serius tersebut tidak masuk ke mekanisme penindakan resmi.",
+        "D": "Opsi D meraih poin 1 karena menyembunyikan bukti aksi radikal nyata demi menghindari konflik. Pembiaran ini membahayakan keamanan negara dan instansi.",
+        "E": "Opsi E meraih poin 5 karena menjalankan mandat tugas pengawas secara tepat dan berjenjang. Dokumentasi bukti mendukung tindak lanjut hukum yang akuntabel."
+      },
+      "mnemonic": "Pengawas wajib melaporkan temuan nyata organisasi terlarang secara berjenjang.",
+      "point_5_vs_4_diff": "Opsi E meraih Poin 5 sesuai Klaster 6 Q1 karena melaporkan temuan nyata secara berjenjang sesuai peran auditor. Opsi A turun ke Poin 4 karena memilih pembinaan pribadi alih-alih jalur pelaporan resmi."
+    },
+    "seed_id": "TKP-MP-05"
+  },
+  {
+    "id": "TKP-AR-003",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Pendekatan Merangkul atas Dugaan Tanpa Bukti",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-AR-02",
+    "pair_variable": "Tingkat bukti ancaman radikalisme (dugaan tertutup vs paparan nyata ruang resmi)",
+    "difficulty": "medium",
+    "stem": "Di lingkungan tempat tinggal Anda baru saja datang satu keluarga tetangga baru yang bersikap sangat tertutup dan jarang bersosialisasi dengan warga sekitar. Karena sedang ramai pemberitaan isu terorisme, sejumlah warga mulai mencurigai keluarga tersebut meski belum ada bukti pelanggaran apa pun. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Mengakrabkan diri secara santun dengan keluarga baru tersebut untuk membangun silaturahmi sekaligus mengetahui kondisinya secara objektif.",
+      "B": "Menyarankan pengurus RT untuk memantau aktivitas rumah tangga baru tersebut secara diam-diam guna memastikan keamanan lingkungan tetap terjaga.",
+      "C": "Mengajak warga sekitar mengalihkan kecurigaan sambil menunggu keluarga baru tersebut berinisiatif memperkenalkan diri kepada tetangga.",
+      "D": "Melaporkan kecurigaan warga terhadap tetangga baru tersebut ke aparat keamanan terdekat agar segera dilakukan pemeriksaan mendadak.",
+      "E": "Mengucilkan keluarga baru tersebut dari kegiatan gotong royong warga sebagai langkah pencegahan dini agar lingkungan tidak terpengaruh."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "akrabkan_diri_merangkul_objektif",
+        "B": "pantau_diam_diam_lewat_rt",
+        "C": "pasif_tunggu_warga_baru",
+        "D": "lapor_aparat_tanpa_bukti",
+        "E": "nilai_mati_kucilkan_tanpa_bukti"
+      }
+    },
+    "discriminator_axis": "Sumbu 4 (Kalibrasi Skala & Urgensi)",
+    "decision_tree_node": "Klaster 6 Q3",
+    "trap_tags": [
+      "lapor_prematur",
+      "pasif_menunggu",
+      "nilai_mati_eksklusif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V075 | 2021 | 23:07]",
+        "[V075 | 2021 | 24:55]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Sikap tertutup tetangga baru tanpa bukti ancaman belum tentu menandakan paham radikal. Pendekatan sosial yang merangkul membuka komunikasi sehat sekaligus menjernihkan prasangka warga.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 5 karena membangun keakraban secara santun untuk mengenal kondisi keluarga tersebut. Pendekatan ini meredam prasangka sekaligus memantau lingkungan secara alami.",
+        "B": "Opsi B meraih poin 4 karena berupaya menjaga kewaspadaan melalui pengurus lingkungan. Namun, pemantauan diam-diam tanpa menyapa tetap memelihara jarak kecurigaan.",
+        "C": "Opsi C meraih poin 3 karena hanya menunggu inisiatif warga baru secara pasif. Kerenggangan sosial di lingkungan tetap berlanjut.",
+        "D": "Opsi D meraih poin 2 karena melapor ke aparat berwajib tanpa bukti fakta yang jelas. Tuduhan prematur dapat mencederai hak privasi warga.",
+        "E": "Opsi E meraih poin 1 karena mengucilkan keluarga baru tanpa dasar nyata. Sikap eksklusif justru memperburuk keharmonisan bermasyarakat."
+      },
+      "mnemonic": "Belum ada bukti bahaya, akrabkan diri dulu agar tahu kondisi sebenarnya.",
+      "point_5_vs_4_diff": "Opsi A meraih Poin 5 sesuai Klaster 6 Q3 karena menyapa dan mengakrabkan diri secara langsung. Opsi B turun ke Poin 4 karena masih memilih pengawasan sepihak lewat pengurus RT tanpa berinteraksi."
+    },
+    "seed_id": "TKP-MP-07"
+  },
+  {
+    "id": "TKP-AR-004",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Penolakan Tegas Paparan Nyata Tokoh Radikal di Ruang Resmi",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-AR-02",
+    "pair_variable": "Tingkat bukti ancaman radikalisme (dugaan tertutup vs paparan nyata ruang resmi)",
+    "difficulty": "hard",
+    "stem": "Anda adalah pembina kegiatan kemahasiswaan di sebuah perguruan tinggi kedinasan. Panitia seminar mahasiswa mengajukan proposal izin untuk mengundang seorang narasumber yang terbukti aktif menyuarakan paham radikal dan penolakan terhadap ideologi negara. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Menyetujui kegiatan tetap berlangsung dengan syarat panitia memindahkan lokasi seminar ke gedung luar kampus dan memperketat pengawasan.",
+      "B": "Meminta panitia menyusun aturan tata tertib acara yang lebih ketat tanpa mengganti daftar narasumber yang tercantum di proposal.",
+      "C": "Menyampaikan kekhawatiran pribadi terhadap profil narasumber tersebut namun tetap menyerahkan keputusan izin sepenuhnya kepada panitia.",
+      "D": "Menolak izin pengundangan narasumber beraliran radikal tersebut sesuai aturan sekaligus meminta panitia menggantinya dengan tokoh moderat.",
+      "E": "Mengizinkan narasumber tersebut hadir di ruang resmi kampus atas nama kebebasan berpendapat tanpa memedulikan rekam jejak ideologinya."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "pindah_luar_kampus_masih_beri_ruang",
+        "B": "perketat_aturan_biarkan_pembicara_radikal",
+        "C": "ragu_lepas_kendali_ke_panitia",
+        "D": "tolak_izin_ganti_narasumber_moderat",
+        "E": "nilai_mati_fasilitasi_paham_radikal"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 6 Q1",
+    "trap_tags": [
+      "membuka_ruang_radikal",
+      "pasif_lepas_tangan",
+      "nilai_mati_biarkan_radikal"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V002 | 2026 | 27:22]",
+        "[V002 | 2026 | 28:30]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal & Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Pembina wajib menutup ruang resmi bagi penyebaran paham anti-Pancasila yang sudah terbukti nyata. Penolakan izin harus disertai solusi penggantian narasumber agar kegiatan edukasi mahasiswa tetap berjalan.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena menjaga ruang dalam kampus dari paparan langsung. Namun, memindahkan acara ke luar kampus tetap membuka ruang penyebaran paham radikal bagi mahasiswa.",
+        "B": "Opsi B meraih poin 3 karena hanya memperketat tata tertib tanpa mencegah kehadiran pembicara radikal. Risiko paparan ideologi ekstrem tetap terjadi.",
+        "C": "Opsi C meraih poin 2 karena pembina melepaskan wewenang pengawasan izin kepada panitia. Sikap ragu ini gagal mencegah ancaman ideologis.",
+        "D": "Opsi D meraih poin 5 karena tegas menolak narasumber radikal sekaligus memberi solusi pengganti. Ketahanan ideologi dan keberlangsungan seminar terjaga bersamaan.",
+        "E": "Opsi E meraih poin 1 karena memfasilitasi tokoh penentang ideologi negara di kampus kedinasan. Keputusan ini melanggar kesetiaan pada Pancasila."
+      },
+      "mnemonic": "Tokoh radikal nyata ditolak izinnya sambil arahkan ganti narasumber moderat.",
+      "point_5_vs_4_diff": "Opsi D meraih Poin 5 sesuai Klaster 6 Q1 karena menolak izin sekaligus mengganti narasumber radikal. Opsi A turun ke Poin 4 karena memindahkan acara ke luar kampus tetap memberi panggung penyebaran paham."
+    },
+    "seed_id": "TKP-MP-07"
+  },
+  {
+    "id": "TKP-AR-005",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Penegakan Hukum dan Pencegahan Konflik Massa",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Seorang tokoh masyarakat setempat ditangkap oleh aparat penegak hukum atas dugaan keterlibatan dalam jaringan paham ekstrem. Sebelum dibawa petugas, tokoh tersebut sempat menyerukan agar massa pendukungnya turun berdemonstrasi menekan aparat. Sebagai aparatur pemerintah wilayah, sikap dan tindakan apa yang paling tepat Anda dukung?",
+    "options": {
+      "A": "Memberi ruang pembelaan seluas-luasnya bagi tokoh tersebut melalui forum warga agar massa pendukung merasa aspirasinya tetap didengar.",
+      "B": "Memastikan penanganan perkara berjalan sesuai ketentuan hukum dan mengutamakan jalur pengadilan agar konflik sosial tidak meluas.",
+      "C": "Mengimbau seluruh warga agar tetap tinggal di rumah masing-masing tanpa menjelaskan mekanisme proses hukum yang sedang berlangsung.",
+      "D": "Menunda seluruh agenda pelayanan masyarakat di wilayah tersebut sampai situasi ketegangan dengan kelompok pendukung mereda sepenuhnya.",
+      "E": "Mendukung rencana aksi demonstrasi massa pendukung sebagai wujud penghormatan terhadap kebebasan menyuarakan aspirasi tokoh lokal."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "ruang_pembelaan_tanpa_tegaskan_hukum",
+        "B": "taat_norma_hukum_jalur_pengadilan",
+        "C": "imbauan_singkat_kurang_edukasi_hukum",
+        "D": "hentikan_layanan_warga_akibat_tekanan",
+        "E": "nilai_mati_dukung_demonstrasi_tekan_aparat"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 6 Q3",
+    "trap_tags": [
+      "kompromi_norma_hukum",
+      "kalimat_kosong",
+      "nilai_mati_dukung_provokasi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V075 | 2021 | 16:37]",
+        "[V075 | 2021 | 18:11]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Negara hukum menuntut penyelesaian perkara pidana ekstremisme melalui proses peradilan resmi, bukan tekanan massa. Penegakan norma hukum mencegah konflik horizontal semakin meluas.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena berniat memberi ruang pembelaan yang sah. Namun, forum di luar pengadilan tanpa penegasan aturan hukum berisiko memanaskan situasi massa.",
+        "B": "Opsi B meraih poin 5 karena mengutamakan supremasi hukum dan jalur peradilan. Langkah ini memberi keadilan prosedural sambil meredam konflik sosial.",
+        "C": "Opsi C meraih poin 3 karena hanya mengimbau warga diam tanpa mengedukasi jalur hukum. Ketidakjelasan informasi dapat memicu rumor di masyarakat.",
+        "D": "Opsi D meraih poin 2 karena menghentikan pelayanan publik akibat kekhawatiran tekanan massa. Kepentingan masyarakat umum ikut dirugikan.",
+        "E": "Opsi E meraih poin 1 karena mendukung pengerahan massa untuk menekan penegak hukum. Sikap tersebut merongrong kewibawaan hukum negara."
+      },
+      "mnemonic": "Perkara penangkapan diselesaikan lewat jalur hukum dan pengadilan, bukan tekanan massa.",
+      "point_5_vs_4_diff": "Opsi B meraih Poin 5 sesuai Klaster 6 Q3 karena mengutamakan proses hukum dan jalur pengadilan. Opsi A turun ke Poin 4 karena menonjolkan ruang pembelaan warga tanpa mendahulukan norma hukum."
+    },
+    "seed_id": "TKP-MAT-100"
+  },
+  {
+    "id": "TKP-AR-006",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Penanganan Ujaran Kebencian Rekan ASN di Media Sosial",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Saat mengakses media sosial, Anda mendapati unggahan seorang rekan sesama ASN yang berisi dugaan ujaran kebencian bernuansa suku dan agama serta berpotensi memicu perpecahan di masyarakat. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Mengingatkan rekan tersebut mengenai hak dan kewajiban netralitas ASN secara umum tanpa mendesaknya menghapus unggahan bermasalah itu.",
+      "B": "Mengambil tangkapan layar unggahan tersebut lalu langsung melaporkannya kepada atasan tanpa berkomunikasi dengan rekan bersangkutan.",
+      "C": "Menulis komentar peringatan yang menantang di kolom publik unggahan tersebut agar warganet tahu Anda tidak sependapat dengannya.",
+      "D": "Membiarkan unggahan tersebut berlalu karena menilai aktivitas akun media sosial pribadi di luar jam kerja merupakan urusan masing-masing.",
+      "E": "Mengingatkan rekan tersebut secara baik dan meminta ia segera menghapus unggahan itu sebelum memicu perpecahan yang lebih luas."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "ingatkan_kewajiban_tanpa_minta_hapus",
+        "B": "lapor_atasan_lewati_teguran_rekan",
+        "C": "debat_publik_kolom_komentar",
+        "D": "nilai_mati_biarkan_ujaran_kebencian",
+        "E": "ingatkan_minta_hapus_cegah_pecah"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 6 Q2",
+    "trap_tags": [
+      "kurang_tuntas",
+      "lapor_prematur",
+      "nilai_mati_biarkan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V075 | 2021 | 18:28]",
+        "[V075 | 2021 | 20:53]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Dugaan ujaran kebencian di media sosial menyebar cepat sehingga tindakan paling mendesak adalah meminta rekan menurunkan unggahan. Langkah langsung ini menghentikan potensi perpecahan sebelum meluas.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena sudah mengingatkan norma kewajiban ASN. Namun, tanpa permintaan tegas menghapus konten, unggahan kebencian tetap beredar di publik.",
+        "B": "Opsi B meraih poin 3 karena langsung melapor kepada atasan tanpa menegur rekan terlebih dahulu. Proses pelaporan bisa memakan waktu saat konten terus menyebar.",
+        "C": "Opsi C meraih poin 2 karena memicu perdebatan di kolom komentar terbuka. Interaksi publik justru memperluas jangkauan unggahan tersebut.",
+        "D": "Opsi D meraih poin 1 karena membiarkan ASN menyebarkan ujaran kebencian. Etika ASN tetap mengikat pegawai di ruang digital pribadi.",
+        "E": "Opsi E meraih poin 5 karena langsung menyasar sumber masalah dengan meminta unggahan dihapus. Cara ini cepat, persuasif, dan mencegah konflik meluas."
+      },
+      "mnemonic": "Rekan unggah ujaran kebencian, segera ingatkan dan minta hapus kontennya.",
+      "point_5_vs_4_diff": "Opsi E meraih Poin 5 sesuai Klaster 6 Q2 karena meminta rekan langsung menghapus unggahan bermasalah. Opsi A turun ke Poin 4 karena sekadar mengingatkan hak dan kewajiban ASN tanpa mendesak penghapusan konten."
+    },
+    "seed_id": "TKP-MAT-101"
+  },
+  {
+    "id": "TKP-AR-007",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Pendampingan Rutin Rekan Mantan Terpapar",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Seorang rekan kerja tepercaya bercerita bahwa ia pernah terlibat dalam organisasi terlarang sebelum bergabung di instansi Anda, namun kini benar-benar menyesal dan sudah keluar sepenuhnya. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Mendengarkan ceritanya dengan penuh empati dan memberi masukan positif satu kali agar ia tetap bersemangat menjalani pekerjaan barunya.",
+      "B": "Mengamati seluruh gerak-geriknya di kantor secara diam-diam tanpa membangun komunikasi lebih dekat agar tidak memancing kecurigaan.",
+      "C": "Menjalin komunikasi rutin dengan rekan tersebut guna memastikan ia terhindar dari paham berbahaya sambil memantau perubahan sikapnya.",
+      "D": "Langsung melaporkan pengakuan masa lalu rekan tersebut kepada atasan dan aparat meskipun ia sudah sadar dan tidak lagi terlibat.",
+      "E": "Menjauhi rekan tersebut secara perlahan dalam pergaulan kantor karena khawatir riwayat masa lalunya akan mencemarkan reputasi Anda."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "empati_sekali_tanpa_tindak_lanjut",
+        "B": "awasi_diam_diam_tanpa_rangkul",
+        "C": "komunikasi_rutin_rangkul_pantau",
+        "D": "lapor_prematur_rekan_sudah_sadar",
+        "E": "nilai_mati_jauhi_stigma_rekan"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 6 Q3",
+    "trap_tags": [
+      "simpati_sesaat",
+      "lapor_prematur",
+      "nilai_mati_eksklusif"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V008 | 2024 | 06:53]",
+        "[V008 | 2024 | 08:52]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Rekan mantan terpapar yang sudah menyesal membutuhkan pendampingan sosial berkelanjutan agar tidak kembali ke jaringan lama. Komunikasi rutin menggabungkan rangkulan hangat sekaligus pemantauan wajar.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena mendengarkan dan memberi masukan yang baik. Namun, dukungan satu kali saja belum menjamin pemantauan keberlanjutan sikap rekan tersebut.",
+        "B": "Opsi B meraih poin 3 karena hanya mengawasi secara diam-diam tanpa merangkul. Keterasingan justru berisiko membuat mantan terpapar rentan didekati kelompok lama.",
+        "C": "Opsi C meraih poin 5 karena merawat komunikasi rutin sekaligus mengamati perkembangan positifnya. Cara ini mencegah kekambuhan paham secara tuntas.",
+        "D": "Opsi D meraih poin 2 karena melaporkan orang yang sudah sadar dan tidak lagi terlibat. Pelaporan tergesa merusak kepercayaan yang sedang dibangun.",
+        "E": "Opsi E meraih poin 1 karena menjauhi rekan yang sedang berproses memperbaiki diri. Pengucilan melemahkan peran ASN sebagai perekat bangsa."
+      },
+      "mnemonic": "Mantan terpapar yang sadar dirangkul lewat komunikasi rutin sambil diamati.",
+      "point_5_vs_4_diff": "Opsi C meraih Poin 5 sesuai Klaster 6 Q3 karena menjalin komunikasi rutin dan memantau perubahan secara berkelanjutan. Opsi A turun ke Poin 4 karena hanya memberi dukungan empati sesaat."
+    },
+    "seed_id": "TKP-MAT-104"
+  },
+  {
+    "id": "TKP-AR-008",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Peran Perekat Bangsa Pascakasus Hukum",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Seorang anggota tim Anda terbukti menyebarkan konten yang bertentangan dengan ideologi negara. Meski sudah berkali-kali diperingatkan, ia tetap mengulanginya hingga akhirnya harus menjalani proses hukum resmi. Sebagai sesama ASN yang berperan sebagai perekat bangsa, tindakan apa yang paling tepat dilakukan?",
+    "options": {
+      "A": "Mengajak rekan kerja lain menyampaikan dukungan moral dan keprihatinan yang membangun agar ia menyadari kekeliruannya serta mampu bangkit.",
+      "B": "Menjaga jarak sepenuhnya dari yang bersangkutan dan membiarkan proses hukum berjalan sendiri tanpa bentuk kepedulian dari rekan unit.",
+      "C": "Mengingatkan kembali seluruh anggota tim mengenai aturan disiplin pegawai agar tidak ada lagi yang terjerat kasus serupa di kemudian hari.",
+      "D": "Menunjukkan rasa prihatin secara pribadi dalam hati saja tanpa berinisiatif mengajak rekan satu unit kerja menyampaikan dukungan moral.",
+      "E": "Menggalang penolakan terhadap proses hukum yang menjerat rekan tersebut karena merasa ia hanya menyampaikan pendapat pribadinya di internet."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "perekat_bangsa_dukung_moral_bangkit",
+        "B": "jaga_jarak_biarkan_hukum_berjalan",
+        "C": "imbauan_disiplin_tim_umum",
+        "D": "prihatin_pasif_tanpa_aksi",
+        "E": "nilai_mati_tolak_proses_hukum"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 6 Q3",
+    "trap_tags": [
+      "pasif_jaga_jarak",
+      "kalimat_kosong",
+      "nilai_mati_bela_pelanggaran"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V008 | 2024 | 10:34]",
+        "[V008 | 2024 | 12:50]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Proses hukum tetap berjalan bagi pelanggar ideologi negara, namun rekan kerja tetap menjalankan fungsi perekat kemanusiaan. Keprihatinan dan dukungan moral membantu pelaku berbenah setelah menjalani sanksi.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 5 karena mengajak tim memberi dukungan moral agar pelaku mampu bangkit menjadi warga negara yang baik. Peran perekat bangsa tampil nyata tanpa menghalangi hukum.",
+        "B": "Opsi B meraih poin 4 karena menghormati proses hukum yang berjalan. Namun, sikap menjaga jarak sepenuhnya menghilangkan sentuhan solidaritas pembinaan kemanusiaan.",
+        "C": "Opsi C meraih poin 3 karena sekadar mengingatkan aturan ke tim tanpa menyentuh nasib rekan yang sedang menjalani proses hukum.",
+        "D": "Opsi D meraih poin 2 karena hanya merasa prihatin dalam hati tanpa tindakan nyata kepada rekan maupun tim.",
+        "E": "Opsi E meraih poin 1 karena menentang penegakan hukum atas pelanggaran ideologi Pancasila. Tindakan itu melanggar kesetiaan ASN pada negara."
+      },
+      "mnemonic": "Hukum tetap berjalan, rekan kerja tetap merangkul dengan dukungan moral agar bangkit.",
+      "point_5_vs_4_diff": "Opsi A meraih Poin 5 sesuai Sumbu 6 karena menggerakkan rekan memberi dukungan moral agar ia bangkit. Opsi B turun ke Poin 4 karena sekadar menjaga jarak dan membiarkan hukum berjalan tanpa kepedulian."
+    },
+    "seed_id": "TKP-MAT-105"
+  },
+  {
+    "id": "TKP-AR-009",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Pengendalian Diri terhadap Ajakan Organisasi Anti-Pemerintah",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Ketika sedang makan siang bersama, seorang kenalan di lingkungan kerja tiba-tiba mengajak Dodi bergabung dengan sebuah organisasi yang aktif menentang pemerintahan sah dengan dalih memperjuangkan perubahan cepat. Jika Anda adalah Dodi, sikap dan tindakan apa yang paling tepat dilakukan?",
+    "options": {
+      "A": "Menolak ajakan tersebut secara halus dengan alasan tidak sejalan dengan prinsip pribadi, namun membenarkan adanya pro dan kontra yang wajar.",
+      "B": "Mendengarkan pemaparan kenalan tersebut dengan sikap netral lalu mengatakan akan mempertimbangkannya jika organisasi tersebut sudah populer.",
+      "C": "Menegaskan bahwa diri sendiri sudah berada pada posisi paling benar dan melarang kenalan tersebut berbicara lagi mengenai isu pemerintahan.",
+      "D": "Tetap mengendalikan diri dengan tenang, tidak terpengaruh, dan menolak tegas bergabung dalam organisasi yang mengarah pada radikalisme.",
+      "E": "Menyetujui ajakan untuk menghadiri pertemuan perdana organisasi tersebut guna membuktikan solidaritas pertemanan di lingkungan tempat kerja."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "tolak_tetapi_maklumi_gerakan_anti_sah",
+        "B": "ragu_bersyarat_ikut_popularitas",
+        "C": "merasa_benar_sendiri_reaktif",
+        "D": "kendali_diri_tegas_tolak_radikalisme",
+        "E": "nilai_mati_hadiri_organisasi_radikal"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 6 Q3",
+    "trap_tags": [
+      "kompromi_semu",
+      "bahasa_bersyarat",
+      "nilai_mati_ikut_radikal"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V028 | 2023 | 09:09]",
+        "[V028 | 2023 | 10:45]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "ASN wajib setia pada pemerintahan sah dan menolak segala ajakan organisasi yang mendorong perubahan drastis di luar konstitusi. Pengendalian diri mencegah provokasi sekaligus menjaga ketenangan.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena menolak ajakan bergabung. Namun, memaklumi gerakan penentangan pemerintah sah sebagai pro-kontra biasa menunjukkan sikap kebangsaan kurang tegas.",
+        "B": "Opsi B meraih poin 3 karena membuka peluang mempertimbangkan ajakan organisasi anti-pemerintah. Ketegasan prinsip loyalitas belum tampak.",
+        "C": "Opsi C meraih poin 2 karena bersikap merasa paling benar sendiri dan menutup komunikasi secara kaku.",
+        "D": "Opsi D meraih poin 5 karena mengendalikan emosi dengan tenang serta menolak tegas pengaruh radikalisme. Kesetiaan pada negara terjaga utuh.",
+        "E": "Opsi E meraih poin 1 karena bersedia menghadiri pertemuan kelompok penentang pemerintah. Kesetiaannya kepada NKRI diragukan."
+      },
+      "mnemonic": "Kawal diri dengan tenang dan tolak tegas ajakan organisasi anti-pemerintah.",
+      "point_5_vs_4_diff": "Opsi D meraih Poin 5 sesuai Klaster 6 Q3 karena mengendalikan diri dan tegas menolak organisasi radikal. Opsi A turun ke Poin 4 karena masih mewajarkan gerakan menentang pemerintah sah sebagai pro-kontra biasa."
+    },
+    "seed_id": "TKP-MAT-108"
+  },
+  {
+    "id": "TKP-AR-010",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Edukasi Pancasila dan Rangkulan Rekan Sadar",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Danu baru saja akrab dengan seorang rekan kerja yang ternyata pernah terlibat dalam kelompok terlarang beberapa tahun lalu, namun kini telah sadar dan aktif bekerja dengan baik. Rekan tersebut tampak masih canggung berbaur. Tindakan apa yang paling tepat dilakukan Danu?",
+    "options": {
+      "A": "Mendengarkan cerita masa lalu rekan tersebut dengan saksama dan menjaga kerahasiaannya agar ia tidak merasa dihakimi di lingkungan kantor.",
+      "B": "Mengajak rekan tersebut berdiskusi hangat tentang nilai Pancasila serta merangkulnya dalam kegiatan unit agar tidak terjerumus kembali.",
+      "C": "Memperkuat pemahaman kebangsaan untuk diri sendiri terlebih dahulu tanpa melibatkan rekan tersebut dalam obrolan mengenai nilai Pancasila.",
+      "D": "Segera melaporkan pengakuan masa lalu rekan tersebut kepada atasan langsung meskipun ia sudah menyatakan sadar dan meninggalkan kelompok itu.",
+      "E": "Menghindari interaksi kerja sama tim dengan rekan tersebut secara terus-menerus karena khawatir mendapat stigma negatif dari pegawai lain."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "dengarkan_simpati_kurang_arahan_positif",
+        "B": "diskusi_pancasila_rangkul_kegiatan_unit",
+        "C": "bentengi_diri_tanpa_rangkul_rekan",
+        "D": "lapor_prematur_rekan_sadar",
+        "E": "nilai_mati_stigma_jauhi_rekan"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 6 Q3",
+    "trap_tags": [
+      "simpati_pasif",
+      "fokus_diri_sendiri",
+      "lapor_prematur"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V028 | 2023 | 21:14]",
+        "[V028 | 2023 | 22:11]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Rekan yang sudah sadar dan canggung berbaur memerlukan rangkulan nyata serta penguatan nilai kebangsaan. Arah positif mencegahnya terisolasi dari lingkungan kerja sehat.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena mendengarkan dengan empati tanpa menghakimi. Namun, langkah pasif menjaga rahasia belum memberikan arah penguatan ideologi kebangsaan.",
+        "B": "Opsi B meraih poin 5 karena mengajak berdiskusi tentang Pancasila dan merangkulnya di kegiatan unit. Rekan merasa diterima sekaligus dibentengi nilai positif.",
+        "C": "Opsi C meraih poin 3 karena hanya memperkuat diri sendiri tanpa membantu rekan yang membutuhkan dukungan sosial.",
+        "D": "Opsi D meraih poin 2 karena melaporkan riwayat masa lalu rekan yang sudah sadar. Tindakan itu dapat mematahkan proses reintegrasi sosialnya.",
+        "E": "Opsi E meraih poin 1 karena menjauhi rekan kerja atas dasar stigma. Pengucilan mendorongnya kembali ke lingkungan eksklusif."
+      },
+      "mnemonic": "Ajak diskusi Pancasila dan rangkul rekan sadar agar mantap di jalan moderat.",
+      "point_5_vs_4_diff": "Opsi B meraih Poin 5 sesuai Klaster 6 Q3 karena memberi arah positif lewat diskusi Pancasila dan merangkulnya. Opsi A turun ke Poin 4 karena hanya mendengarkan tanpa tindak lanjut penguatan nilai."
+    },
+    "seed_id": "TKP-MAT-109"
+  },
+  {
+    "id": "TKP-AR-011",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Penyaluran Aspirasi Tanpa Tindakan Anarkis atau Mogok",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Anda adalah guru baru di sebuah sekolah. Menjelang ujian semester, sebagian besar rekan guru berencana melakukan aksi mogok mengajar massal untuk menuntut kenaikan gaji dari pihak yayasan. Anda memahami keresahan mereka, tetapi khawatir hak belajar siswa terkorbankan. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Memberi pengertian kepada rekan guru bahwa kebijakan yayasan saat ini sudah tepat dan meminta mereka bersabar tanpa membahas solusi.",
+      "B": "Menghubungi pengurus yayasan secara empat mata tanpa melibatkan perwakilan rekan guru meskipun pimpinan yayasan sudah mengetahui tuntutan itu.",
+      "C": "Mengusulkan kepada rekan guru agar menyampaikan aspirasi melalui musyawarah yang bijak tanpa aksi mogok mengajar supaya siswa tidak dirugikan.",
+      "D": "Menolak ikut mogok mengajar secara diam-diam karena takut mendapat sanksi kepegawaian, tanpa memberi usulan penyaluran aspirasi yang tepat.",
+      "E": "Turut bergabung dalam aksi mogok mengajar massal bersama rekan guru lainnya sebagai bukti solidaritas penuh terhadap perjuangan kesejahteraan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "bela_kebijakan_tanpa_salur_aspirasi",
+        "B": "temui_yayasan_sendiri_tanpa_tim",
+        "C": "salurkan_aspirasi_bijak_lindungi_siswa",
+        "D": "motif_keliru_takut_sanksi",
+        "E": "nilai_mati_ikut_mogok_korbankan_siswa"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 6 Q3",
+    "trap_tags": [
+      "kurang_solutif",
+      "motif_keliru",
+      "nilai_mati_aksi_destruktif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V056 | 2022 | 28:18]",
+        "[V056 | 2022 | 30:12]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis & Berorientasi Pelayanan)"
+    },
+    "rationale": {
+      "key_reason": "Penyampaian aspirasi harus menggunakan cara damai dan musyawarah yang tidak merugikan pihak tak bersalah. Pengajaran kepada siswa menjelang ujian tetap berjalan sementara tuntutan disampaikan secara bermartabat.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena berupaya menenangkan suasana rekan guru. Namun, membela kebijakan yayasan secara sepihak tanpa memberi jalur penyaluran aspirasi membuat keresahan tetap terpendam.",
+        "B": "Opsi B meraih poin 3 karena hanya menemui yayasan secara pribadi padahal pihak yayasan sudah mengetahui tuntutan tersebut. Rekan guru tidak dilibatkan dalam solusi.",
+        "C": "Opsi C meraih poin 5 karena menghadirkan jalan tengah bagi kedua kepentingan. Aspirasi kesejahteraan guru tetap tersampaikan lewat musyawarah dan siswa tidak menjadi korban.",
+        "D": "Opsi D meraih poin 2 karena bersikap pasif hanya karena takut terkena sanksi kepegawaian. Motif tersebut tidak menawarkan jalan keluar bagi ketegangan di sekolah.",
+        "E": "Opsi E meraih poin 1 karena ikut melakukan mogok mengajar menjelang ujian. Siswa kehilangan hak pendidikan akibat aksi tersebut."
+      },
+      "mnemonic": "Salurkan aspirasi lewat musyawarah bijak agar hak siswa tidak jadi korban.",
+      "point_5_vs_4_diff": "Opsi C meraih Poin 5 sesuai Sumbu 5 karena menyalurkan aspirasi secara bijak tanpa mogok sehingga siswa terlindungi. Opsi A turun ke Poin 4 karena sekadar membenarkan kebijakan sekolah tanpa memberi jalur dialog."
+    },
+    "seed_id": "TKP-MAT-110"
+  },
+  {
+    "id": "TKP-AR-012",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Mediasi Damai dan Win-Win Penanganan Unjuk Rasa",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Sebagai Kepala Satpol PP daerah, Anda diperintahkan mengamankan aksi unjuk rasa para pedagang kaki lima yang berjualan di zona terlarang karena terdesak kebutuhan ekonomi. Situasi mulai memanas dan berpotensi memicu bentrokan fisik. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Mengutamakan pendekatan persuasif agar tidak terjadi bentrokan fisik di lapangan tanpa menawarkan solusi lokasi berjualan yang layak bagi pedagang.",
+      "B": "Mengajak perwakilan pedagang mematuhi peraturan daerah yang berlaku lalu mengimbau massa untuk membubarkan diri secara tertib sebelum sore.",
+      "C": "Melakukan penertiban dan pengangkutan lapak pedagang secara langsung di lokasi karena mereka terbukti melanggar zona larangan peraturan daerah.",
+      "D": "Memerintahkan anggota di lapangan mengambil tindakan tegas secara paksa guna membubarkan massa pedagang agar ketertiban umum lekas pulih.",
+      "E": "Melakukan mediasi dengan perwakilan pedagang untuk menyepakati relokasi ke tempat resmi sekaligus menertibkan kawasan secara damai."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "persuasif_tanpa_solusi_relokasi",
+        "B": "robot_sop_imbau_patuh_perda",
+        "C": "penertiban_langsung_picu_gesekan",
+        "D": "nilai_mati_kekerasan_paksa",
+        "E": "mediasi_relokasi_penengah_win_win"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 6 Q3",
+    "trap_tags": [
+      "simpati_tanpa_win_win",
+      "robot_sop",
+      "nilai_mati_kekerasan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V026 | 2023 | 14:47]",
+        "[V026 | 2023 | 16:17]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Konflik penertiban ruang publik membutuhkan mediasi sebagai penengah agar aturan berjalan tanpa merampas mata pencaharian warga. Relokasi resmi menjadi solusi tuntas yang meredam bentrokan.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena mengutamakan cara persuasif demi mencegah bentrokan. Namun, pedagang tidak memperoleh kepastian lokasi berjualan pengganti.",
+        "B": "Opsi B meraih poin 3 karena sekadar mengimbau kepatuhan peraturan daerah secara kaku. Akar persoalan ekonomi para pedagang tetap buntu.",
+        "C": "Opsi C meraih poin 2 karena melakukan pengangkutan lapak di tengah suasana panas. Langkah sepihak ini rentan memicu kericuhan fisik.",
+        "D": "Opsi D meraih poin 1 karena memakai cara paksa dan kekerasan terhadap warga. Pendekatan represif melanggar prinsip pengamanan humanis.",
+        "E": "Opsi E meraih poin 5 karena bermusyawarah mencari solusi relokasi sambil menertibkan kawasan. Ketertiban kota dan nafkah pedagang sama-sama terjaga."
+      },
+      "mnemonic": "Mediasi damai untuk relokasi resmi memenangkan ketertiban sekaligus ekonomi warga.",
+      "point_5_vs_4_diff": "Opsi E meraih Poin 5 sesuai Klaster 6 Q3 dan Sumbu 5 karena memediasi relokasi resmi sekaligus menertibkan kawasan. Opsi A turun ke Poin 4 karena hanya bersikap persuasif tanpa solusi tempat berjualan."
+    },
+    "seed_id": "TKP-MAT-111"
+  }
+]

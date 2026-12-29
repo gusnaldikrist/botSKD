@@ -1,0 +1,19 @@
+# Search hygiene proyek (spesifik; tanpa wildcard data/ global)
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/node_modules/
+**/.git/
+data/
+artifacts/
+.scratch/
+downloads/
+**/*.duckdb
+**/*.pyc
+**/*.pdf
+**/*.webp
+**/*.xlsx
+**/*.jsonl
+**/*.session
+**/*.log

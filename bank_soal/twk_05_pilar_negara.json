@@ -1,0 +1,1098 @@
+[
+  {
+    "id": "TWK-PIL-001",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Pancasila",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-PIL-01",
+    "pair_variable": "Tujuan dan cakupan perlindungan vaksinasi (privat vs nasional)",
+    "difficulty": "hard",
+    "stem": "Sesuai ketentuan vaksinasi dalam Peraturan Presiden Nomor 14 Tahun 2021, seorang ASN bernama Raka segera mendaftar vaksinasi di puskesmas terdekat. Ia melakukan langkah tersebut dengan tujuan utama melindungi keselamatan dirinya dan anggota keluarganya yang rentan dari risiko penularan penyakit. Sikap Raka tersebut paling mencerminkan pengamalan Pancasila sila keberapa?",
+    "options": {
+      "A": "Sila pertama karena menjaga kebugaran tubuh merupakan wujud rasa syukur atas karunia Tuhan Yang Maha Esa.",
+      "B": "Sila kedua karena tindakan itu berfokus pada penghargaan martabat kemanusiaan dan perlindungan keluarga.",
+      "C": "Sila ketiga karena vaksinasi menumbuhkan kesadaran rela berkorban untuk membangun kekebalan kelompok nasional.",
+      "D": "Sila keempat karena kepesertaan vaksinasi warga mengikuti keputusan musyawarah nasional pemerintah dan masyarakat.",
+      "E": "Sila kelima karena warga menyeimbangkan hak memperoleh layanan kesehatan dengan kewajiban publik secara merata."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 5 (Telos & Skala Objek: Privat/Keluarga vs Nasional)",
+    "decision_tree_node": "Klaster 4 Q4",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "salah_skala_tujuan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #41 | 05:47]",
+        "[Part #41 | 06:51]"
+      ],
+      "primary_ref": "Perpres No. 14 Tahun 2021; Tap MPR No. I/MPR/2003 tentang Butir-Butir Pengamalan Pancasila Sila ke-2"
+    },
+    "rationale": {
+      "key_reason": "Narasi menekankan tujuan perlindungan jiwa individu dan keluarga terdekat. Fokus keselamatan antarmanusia dalam lingkup privat merujuk langsung pada nilai kemanusiaan sila kedua.",
+      "option_analysis": {
+        "A": "Opsi ini melenceng karena narasi tidak membahas ibadah atau ketuhanan. Syukur atas kesehatan bersifat umum dan tidak menyentuh fokus perlindungan nyawa keluarga.",
+        "B": "Opsi ini tepat karena kepedulian menyelamatkan nyawa diri dan keluarga merupakan inti kemanusiaan. Skala tujuannya masih berada pada ranah antarmanusia.",
+        "C": "Opsi ini keliru karena soal belum mengarahkan tujuan pada kekebalan kelompok nasional. Tanpa target persatuan seluruh bangsa, unsur sila ketiga belum dominan.",
+        "D": "Opsi ini salah karena Raka mendaftar atas kesadaran melindungi keluarga, bukan hasil perdebatan musyawarah. Sila keempat menuntut proses mufakat atau aspirasi.",
+        "E": "Opsi ini kurang tepat karena narasi tidak menyoroti kewajiban negara meratakan akses publik. Fokus utama Raka hanya keselamatan diri dan keluarganya."
+      },
+      "mnemonic": "Lindungi diri dan keluarga masuk Sila 2; kejar kekebalan kelompok nasional pindah ke Sila 3.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-01"
+  },
+  {
+    "id": "TWK-PIL-002",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Pancasila",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-PIL-01",
+    "pair_variable": "Tujuan dan cakupan perlindungan vaksinasi (privat vs nasional)",
+    "difficulty": "hard",
+    "stem": "Sesuai ketentuan vaksinasi dalam Peraturan Presiden Nomor 14 Tahun 2021, seorang ASN bernama Raka segera mendaftar vaksinasi dan aktif mengedukasi warga lingkungannya. Ia bergerak dengan tujuan utama membantu negara mencapai target kekebalan kelompok bagi 182 juta penduduk agar bangsa Indonesia lekas pulih bersama. Sikap Raka tersebut paling mencerminkan pengamalan Pancasila sila keberapa?",
+    "options": {
+      "A": "Sila pertama karena menjaga keselamatan bersama merupakan amanah moral yang diajarkan seluruh keyakinan beragama.",
+      "B": "Sila kedua karena tindakan tersebut berfokus pada keselamatan diri sendiri dan perlindungan anggota keluarga terdekat.",
+      "C": "Sila ketiga karena tujuan utamanya menumbuhkan kebersamaan untuk mewujudkan kekebalan kelompok skala nasional.",
+      "D": "Sila keempat karena program vaksinasi massal lahir dari musyawarah lembaga negara dan perwakilan rakyat di parlemen.",
+      "E": "Sila kelima karena warga memperoleh pembagian dosis vaksin gratis secara adil dari anggaran kesehatan pemerintah."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 5 (Telos & Skala Objek: Privat/Keluarga vs Nasional)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "salah_skala_tujuan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #41 | 05:47]",
+        "[Part #41 | 06:51]"
+      ],
+      "primary_ref": "Perpres No. 14 Tahun 2021; Tap MPR No. I/MPR/2003 tentang Butir-Butir Pengamalan Pancasila Sila ke-3"
+    },
+    "rationale": {
+      "key_reason": "Variabel tujuan bergeser dari perlindungan keluarga menjadi kekebalan kelompok 182 juta penduduk. Sasaran persatuan dan pemulihan bangsa secara kolektif mencerminkan sila ketiga.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena soal tidak mengangkat aspek ibadah atau hubungan antarumat beragama. Rujukan ajaran agama terlalu melebar dari konteks persatuan nasional.",
+        "B": "Opsi ini meleset karena sasaran narasi bukan lagi perlindungan diri dan keluarga semata. Skala tindakan Raka sudah menyasar keselamatan kolektif seluruh bangsa.",
+        "C": "Opsi ini tepat karena target kekebalan kelompok nasional menuntut solidaritas dan persatuan warga. Sila ketiga menempatkan kepentingan keselamatan bangsa di atas kepentingan pribadi.",
+        "D": "Opsi ini keliru karena soal menekankan tujuan kekebalan kolektif, bukan mekanisme pengambilan keputusan. Tidak ada peristiwa musyawarah mufakat pada perilaku Raka.",
+        "E": "Opsi ini kurang tepat karena soal menyoroti partisipasi mencapai kekebalan nasional, bukan distribusi logistik pemerintah. Fokus aksi terletak pada kesatuan gerak warga."
+      },
+      "mnemonic": "Konteks vaksinasi sama, tujuan bergeser: keluarga ke Sila 2, kekebalan nasional ke Sila 3.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-01"
+  },
+  {
+    "id": "TWK-PIL-003",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Pancasila",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-PIL-02",
+    "pair_variable": "Ruang lingkup kedudukan Pancasila (ketatanegaraan vs perilaku harian)",
+    "difficulty": "medium",
+    "stem": "Dalam pembekalan wawasan kebangsaan bagi aparatur sipil negara, narasumber membahas peran Pancasila sesuai ruang lingkup penerapannya. Pada konteks penyusunan peraturan daerah dan tata kelola birokrasi ketatanegaraan yang bersih serta berwibawa, setiap kebijakan wajib sejalan dengan nilai kelima sila. Kedudukan Pancasila yang paling tepat menggambarkan peran tersebut adalah sebagai apa?",
+    "options": {
+      "A": "Dasar negara yang menopang penyelenggaraan ketatanegaraan serta tata kelola pemerintahan yang bersih dan berwibawa.",
+      "B": "Pandangan hidup bangsa yang menuntun kebiasaan sehari-hari anggota keluarga dan kerukunan antarwarga kampung.",
+      "C": "Jiwa bangsa yang telah tumbuh mengakar dalam tradisi masyarakat Nusantara sejak zaman Kerajaan Sriwijaya dan Majapahit.",
+      "D": "Perjanjian luhur para pendiri bangsa ketika menyepakati berdirinya negara kesatuan pada sidang kemerdekaan.",
+      "E": "Kepribadian bangsa yang membedakan corak budaya toleransi masyarakat Indonesia dari karakter bangsa lain di dunia."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 2 & Klaster 5 (Ketatanegaraan vs Keseharian)",
+    "decision_tree_node": "Klaster 5 A",
+    "trap_tags": [
+      "salah_tingkat_konsep",
+      "konteks_konsep_tertukar"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #37 | 05:01]",
+        "[Part #37 | 14:16]"
+      ],
+      "primary_ref": "Pembukaan UUD NRI Tahun 1945 Alinea IV; UU No. 12 Tahun 2011 Pasal 2"
+    },
+    "rationale": {
+      "key_reason": "Soal menanyakan kedudukan Pancasila dalam penyusunan peraturan dan penyelenggaraan ketatanegaraan. Fungsi pengatur tata pemerintahan negara yang bersih dan berwibawa adalah dasar negara.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena dasar negara berfungsi langsung sebagai landasan formal penyelenggaraan ketatanegaraan. Setiap aturan daerah dan kebijakan pejabat wajib merujuk padanya.",
+        "B": "Opsi ini keliru karena pandangan hidup mengatur tata laku harian warga dan keluarga. Lingkup soal ini membahas regulasi formal serta tata kelola pejabat negara.",
+        "C": "Opsi ini melenceng karena jiwa bangsa merujuk asal historis nilai sejak era kerajaan kuno. Soal tidak membahas penelusuran sejarah sebelum kemerdekaan.",
+        "D": "Opsi ini kurang tepat karena perjanjian luhur menyoroti ikrar historis pendiri negara saat proklamasi. Soal menuntut peran operasional Pancasila dalam pemerintahan.",
+        "E": "Opsi ini salah karena kepribadian bangsa menekankan ciri khas budaya Indonesia dibandingkan bangsa asing. Penyelenggaraan birokrasi negara berada pada fungsi dasar negara."
+      },
+      "mnemonic": "Aturan dan ketatanegaraan adalah Dasar Negara; kebiasaan keluarga sehari-hari adalah Pandangan Hidup.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-15"
+  },
+  {
+    "id": "TWK-PIL-004",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Pancasila",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-PIL-02",
+    "pair_variable": "Ruang lingkup kedudukan Pancasila (ketatanegaraan vs perilaku harian)",
+    "difficulty": "medium",
+    "stem": "Dalam pembekalan wawasan kebangsaan bagi aparatur sipil negara, narasumber membahas peran Pancasila sesuai ruang lingkup penerapannya. Pada konteks kebiasaan sehari-hari anggota keluarga Pak Darmo yang bermusyawarah dan menjaga kerukunan antarwarga tanpa menunggu aturan tertulis, nilai kelima sila menjadi penuntun sikap. Kedudukan Pancasila yang paling tepat menggambarkan peran tersebut adalah sebagai apa?",
+    "options": {
+      "A": "Dasar negara yang mengikat sistem ketatanegaraan dan kewenangan lembaga tinggi pemerintahan secara konstitusional.",
+      "B": "Sumber dari segala sumber hukum yang melarang peraturan perundang-undangan bertentangan dengan nilai konstitusi.",
+      "C": "Perjanjian luhur bangsa yang lahir dari kesepakatan politik para tokoh kemerdekaan saat mendirikan negara merdeka.",
+      "D": "Pandangan hidup bangsa yang menjadi petunjuk moral perilaku sehari-hari dalam keluarga serta kerukunan warga.",
+      "E": "Paradigma pembangunan nasional yang mengarahkan strategi kebijakan ekonomi, hukum, dan pertahanan lintas kementerian."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 2 & Klaster 5 (Ketatanegaraan vs Keseharian)",
+    "decision_tree_node": "Klaster 5 A",
+    "trap_tags": [
+      "salah_tingkat_konsep",
+      "konteks_konsep_tertukar"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #37 | 05:01]",
+        "[Part #37 | 14:16]"
+      ],
+      "primary_ref": "Kedudukan Pancasila sebagai Pandangan Hidup Bangsa (Way of Life)"
+    },
+    "rationale": {
+      "key_reason": "Lingkup soal bergeser dari tata pemerintahan ke kebiasaan keluarga dan kerukunan warga. Fungsi Pancasila sebagai kompas moral perilaku sehari-hari disebut pandangan hidup bangsa.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena dasar negara berfokus pada pengaturan lembaga negara dan pemerintahan. Skenario Pak Darmo berlangsung pada ranah keluarga dan tetangga.",
+        "B": "Opsi ini melenceng karena sumber hukum menguji kesesuaian norma perundang-undangan tertulis. Keluarga Pak Darmo bertindak berdasarkan kesadaran moral harian.",
+        "C": "Opsi ini salah karena perjanjian luhur menunjuk momentum historis ikrar pendiri negara. Narasi tidak mengulas kesepakatan pembentukan negara tahun 1945.",
+        "D": "Opsi ini tepat karena pandangan hidup berfungsi sebagai pedoman praktis warga dalam bersikap setiap hari. Nilai toleransi dan musyawarah keluarga membuktikan peran tersebut.",
+        "E": "Opsi ini kurang tepat karena paradigma pembangunan membahas kerangka kebijakan jangka panjang lintas sektor negara. Skala perilaku Pak Darmo bersifat keseharian warga."
+      },
+      "mnemonic": "Tata kelola pejabat memakai Dasar Negara; kerukunan keluarga harian memakai Pandangan Hidup.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-15"
+  },
+  {
+    "id": "TWK-PIL-005",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Pancasila",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Menjelang pemilihan kepala daerah di wilayah yang majemuk, seorang calon bertekad menjadikan nilai sila ketiga Pancasila sebagai landasan utama kampanye dan program kerjanya. Dari pernyataan sikap berikut, manakah yang paling tepat mencerminkan pengamalan sila ketiga dalam konteks tersebut?",
+    "options": {
+      "A": "Memfasilitasi pembangunan rumah ibadah secara proporsional serta menjaga kekhusyukan kegiatan keagamaan warga.",
+      "B": "Memberikan bantuan hukum tanpa membeda-bedakan latar belakang suku, ras, gender, maupun status sosial pemohon.",
+      "C": "Menghormati perbedaan visi pesaing politik tanpa memaksakan kehendak sepihak selama debat terbuka berlangsung.",
+      "D": "Menyalurkan bantuan modal usaha secara merata kepada seluruh pelaku UMKM tanpa memihak kelompok donatur tertentu.",
+      "E": "Merangkul seluruh elemen masyarakat lintas golongan untuk berkolaborasi menjaga keutuhan dan kebersamaan daerah."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 4 Q3 (Persatuan & Kebersamaan vs Sila Tetangga)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "konteks_sila_melenceng"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #3 | 00:52]",
+        "[Part #3 | 01:44]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 tentang Butir-Butir Pengamalan Pancasila Sila ke-3"
+    },
+    "rationale": {
+      "key_reason": "Sila ketiga berinti pada persatuan, kebersamaan, dan keutuhan bangsa. Merangkul semua elemen lintas golongan untuk berkolaborasi mencerminkan nilai persatuan secara langsung.",
+      "option_analysis": {
+        "A": "Opsi ini mencerminkan sila pertama karena objek utamanya adalah fasilitas rumah ibadah dan kegiatan keagamaan. Kebebasan beribadah tidak menjawab fokus persatuan politik.",
+        "B": "Opsi ini masuk ranah sila kedua karena menekankan persamaan derajat dan perlakuan tanpa diskriminasi antarmanusia. Fokusnya adalah perlindungan hak individu.",
+        "C": "Opsi ini menggambarkan sila keempat karena menonjolkan sikap menghargai pendapat dan tidak memaksakan kehendak. Konteksnya berada pada proses demokrasi deliberatif.",
+        "D": "Opsi ini merujuk sila kelima karena berorientasi pada pemerataan kesejahteraan ekonomi publik tanpa pilih kasih. Kebijakan distribusi bantuan menyasar keadilan sosial.",
+        "E": "Opsi ini tepat karena kolaborasi merangkul semua komponen warga menumbuhkan rasa kebersamaan dan persatuan. Langkah tersebut selaras dengan semangat sila ketiga."
+      },
+      "mnemonic": "Ibadah Sila 1, kesetaraan HAM Sila 2, rangkul bersama Sila 3, tak paksa pendapat Sila 4, pemerataan Sila 5.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-073"
+  },
+  {
+    "id": "TWK-PIL-006",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Pancasila",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dalam sebuah forum kajian tata negara, peserta diminta mengidentifikasi kasus penyimpangan yang secara langsung melanggar sila Pancasila berlambang rantai emas. Kasus manakah yang paling tepat dikategorikan sebagai pelanggaran terhadap sila tersebut?",
+    "options": {
+      "A": "Perlakuan sewenang-wenang berupa perundungan dan perampasan hak asasi manusia terhadap pekerja rentan.",
+      "B": "Pemaksaan paham sekularisme ekstrem yang melarang warga menjalankan ibadah menurut keyakinannya masing-masing.",
+      "C": "Pengambilan keputusan proyek strategis pimpinan daerah tanpa membuka ruang musyawarah bersama perwakilan warga.",
+      "D": "Eksploitasi sumber daya alam secara serakah demi keuntungan korporasi hingga merusak keseimbangan hak publik.",
+      "E": "Penyebaran narasi kebencian untuk memudarkan kecintaan generasi muda terhadap keutuhan tanah air Indonesia."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 4 Q4 (Lambang Rantai / Sila 2 vs Sila Tetangga)",
+    "decision_tree_node": "Klaster 4 Q4",
+    "trap_tags": [
+      "konteks_sila_melenceng"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #3 | 03:48]",
+        "[Part #3 | 05:10]"
+      ],
+      "primary_ref": "Lambang Negara Garuda Pancasila; Pengamalan Pancasila Sila ke-2"
+    },
+    "rationale": {
+      "key_reason": "Rantai emas melambangkan sila kedua, yaitu Kemanusiaan yang Adil dan Beradab. Perundungan serta perampasan hak asasi manusia langsung mencederai martabat sila kedua.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena sikap semena-mena dan perampasan hak asasi melanggar nilai kemanusiaan. Lambang rantai mengikat kesetaraan martabat antarmanusia.",
+        "B": "Opsi ini melanggar sila pertama berlambang bintang karena membatasi kebebasan memeluk agama dan beribadah. Konteksnya berfokus pada hak beragama sesuai Pasal 28E ayat (1).",
+        "C": "Opsi ini melanggar sila keempat berlambang kepala banteng karena mengabaikan prinsip musyawarah mufakat. Pelanggaran terletak pada proses pengambilan keputusan publik.",
+        "D": "Opsi ini melanggar sila kelima berlambang padi dan kapas karena merusak keadilan ekonomi publik. Eksploitasi sumber daya mengabaikan kemakmuran bersama.",
+        "E": "Opsi ini melanggar sila ketiga berlambang pohon beringin karena mengancam persatuan dan cinta tanah air. Dampaknya menggerus kesatuan bangsa."
+      },
+      "mnemonic": "Rantai adalah Sila 2; fokus utamanya martabat manusia, anti-perundungan, dan hak asasi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-074"
+  },
+  {
+    "id": "TWK-PIL-007",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Pancasila",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Sejarah mencatat kemunculan organisasi berhaluan Marxis seperti ISDV yang didirikan Henk Sneevliet dan berlanjut menjadi PKI sempat mengancam eksistensi ideologi Pancasila yang telah ditetapkan PPKI bersama UUD NRI Tahun 1945. Sebagai ideologi terbuka dengan dimensi idealitas, realitas, normatif, dan fleksibilitas, bagaimana sikap negara yang paling tepat dalam menangkal ideologi anti-Pancasila masa kini?",
+    "options": {
+      "A": "Membatasi seluruh kebebasan berorganisasi dan melarang warga membentuk perkumpulan sosial apa pun agar negara aman.",
+      "B": "Mengawasi gerakan penyebar paham bertentangan dengan Pancasila sambil menunda jaminan hak berpendapat warga negara.",
+      "C": "Mendukung penuh seluruh organisasi kemasyarakatan tanpa menyaring asasnya sebagai bukti keterbukaan demokrasi modern.",
+      "D": "Menolak seluruh gagasan pemikiran global dari luar negeri secara mutlak demi menjaga kemurnian tradisi bangsa.",
+      "E": "Mengawasi tegas penyebaran ideologi anti-Pancasila sambil tetap menjamin kebebasan berpendapat yang konstitusional."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Sumbu 4 (Moderasi & Keutuhan Klausa) & Klaster 5 B (Ideologi Terbuka)",
+    "decision_tree_node": "Klaster 5 B",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "tail_clause_poison"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #3 | 13:50]",
+        "[Part #3 | 14:21]",
+        "[Part #41 | 12:59]"
+      ],
+      "primary_ref": "TAP MPRS No. XXV/MPRS/1966; UU Ormas; Ideologi Terbuka Pancasila"
+    },
+    "rationale": {
+      "key_reason": "Ideologi terbuka menyaring paham yang bertentangan dengan Pancasila tanpa mematikan kebebasan warga. Negara mengawasi ideologi anti-Pancasila sambil tetap melindungi kebebasan berpendapat yang sah.",
+      "option_analysis": {
+        "A": "Opsi ini jatuh ke jebakan absolutisme karena melarang seluruh perkumpulan tanpa kecuali. Sikap itu melanggar jaminan kebebasan berserikat dalam konstitusi.",
+        "B": "Opsi ini gugur karena klausa akhirnya menunda hak berpendapat warga. Pengawasan ideologi tidak boleh mengorbankan kebebasan ekspresi yang demokratis.",
+        "C": "Opsi ini keliru karena membiarkan organisasi berasas anti-Pancasila berkembang bebas. Ideologi terbuka tetap memiliki batas normatif demi keutuhan negara.",
+        "D": "Opsi ini salah karena menolak gagasan global secara mutlak menjadikan Pancasila bersifat tertutup. Dimensi fleksibilitas membolehkan serapan nilai positif yang selaras.",
+        "E": "Opsi ini tepat karena memadukan ketegasan menjaga dasar negara dengan penghormatan hak konstitusional. Langkah tersebut mencerminkan keseimbangan ideologi terbuka."
+      },
+      "mnemonic": "Tolak paham anti-Pancasila dengan tegas, tetapi jangan padamkan kebebasan berpendapat warga.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-078"
+  },
+  {
+    "id": "TWK-PIL-008",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "UUD-1945",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-PIL-03",
+    "pair_variable": "Subjek pasal kesehatan (hak warga negara vs kewajiban negara)",
+    "difficulty": "hard",
+    "stem": "Di sebuah kawasan padat industri yang menghadapi persoalan sanitasi dan keterbatasan akses klinik, seorang warga lansia mengajukan permohonan pemenuhan layanan medis. Ia menekankan kedudukan dirinya sebagai subjek yang memiliki hak asasi untuk hidup sehat dan memperoleh pelayanan kesehatan. Ketentuan UUD NRI Tahun 1945 manakah yang paling tepat menjadi landasan hak tersebut?",
+    "options": {
+      "A": "Pasal 27 ayat (2) tentang hak setiap warga negara atas pekerjaan dan penghidupan yang layak bagi kemanusiaan.",
+      "B": "Pasal 34 ayat (3) tentang tanggung jawab negara menyediakan fasilitas pelayanan kesehatan dan fasilitas umum layak.",
+      "C": "Pasal 34 ayat (1) tentang kewajiban negara memelihara fakir miskin dan anak-anak terlantar di seluruh wilayah.",
+      "D": "Pasal 31 ayat (1) tentang hak setiap warga negara untuk mendapat pendidikan.",
+      "E": "Pasal 28H ayat (1) tentang hak setiap orang hidup sejahtera serta memperoleh pelayanan kesehatan."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 6 (Subjek Hak Individu vs Kewajiban Negara)",
+    "decision_tree_node": "Klaster 6",
+    "trap_tags": [
+      "konteks_pasal_melenceng",
+      "salah_subjek_hukum"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #36 | 06:33]",
+        "[Part #36 | 06:44]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Amandemen II Pasal 28H ayat (1)"
+    },
+    "rationale": {
+      "key_reason": "Soal menyoroti subjek individu yang menuntut hak asasi hidup sehat dan pelayanan kesehatan. Norma hak asasi setiap orang tersebut termuat tepat dalam Pasal 28H ayat (1).",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena Pasal 27 ayat (2) mengatur hak atas pekerjaan dan penghidupan layak. Pasal tersebut tidak menyebut pelayanan kesehatan secara eksplisit.",
+        "B": "Opsi ini tertukar subjek karena Pasal 34 ayat (3) menekankan tanggung jawab negara menyediakan fasilitas. Narasi ini memfokuskan hak individu warga sebagai pemohon.",
+        "C": "Opsi ini melenceng karena Pasal 34 ayat (1) khusus mengatur pemeliharaan fakir miskin dan anak terlantar. Lansia pada soal menuntut hak kesehatan umum.",
+        "D": "Opsi ini salah karena Pasal 31 ayat (1) membahas hak mendapat pendidikan, bukan layanan kesehatan. Kedua sektor memiliki bab pasal terpisah dalam konstitusi.",
+        "E": "Opsi ini tepat karena Pasal 28H ayat (1) menegaskan hak setiap orang atas lingkungan sehat serta pelayanan kesehatan. Subjek dan substansinya cocok dengan soal."
+      },
+      "mnemonic": "Hak setiap orang sehat = Pasal 28H ayat (1); tanggung jawab negara bangun faskes = Pasal 34 ayat (3).",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-13"
+  },
+  {
+    "id": "TWK-PIL-009",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "UUD-1945",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-PIL-03",
+    "pair_variable": "Subjek pasal kesehatan (hak warga negara vs kewajiban negara)",
+    "difficulty": "hard",
+    "stem": "Di sebuah kawasan padat industri yang menghadapi persoalan sanitasi dan keterbatasan akses klinik, pemerintah daerah menyusun anggaran pembangunan puskesmas dan air bersih. Langkah itu memenuhi tanggung jawab negara dalam menyediakan fasilitas pelayanan kesehatan dan fasilitas pelayanan umum yang layak. Ketentuan UUD NRI Tahun 1945 Amandemen IV manakah yang paling tepat menjadi landasan kewajiban tersebut?",
+    "options": {
+      "A": "Pasal 27 ayat (2) tentang hak setiap warga negara atas pekerjaan dan penghidupan yang layak bagi kemanusiaan.",
+      "B": "Pasal 34 ayat (3) tentang tanggung jawab negara menyediakan fasilitas pelayanan kesehatan dan fasilitas umum layak.",
+      "C": "Pasal 34 ayat (1) tentang kewajiban negara memelihara fakir miskin dan anak-anak terlantar di seluruh wilayah.",
+      "D": "Pasal 31 ayat (4) tentang kewajiban negara memprioritaskan anggaran pendidikan minimal dua puluh persen dari belanja.",
+      "E": "Pasal 28H ayat (1) tentang hak setiap orang hidup sejahtera, bertempat tinggal, dan memperoleh pelayanan kesehatan."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 6 (Subjek Hak Individu vs Kewajiban Negara)",
+    "decision_tree_node": "Klaster 6",
+    "trap_tags": [
+      "konteks_pasal_melenceng",
+      "salah_subjek_hukum"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #36 | 06:33]",
+        "[Part #36 | 06:44]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Amandemen IV Pasal 34 ayat (3)"
+    },
+    "rationale": {
+      "key_reason": "Subjek soal bergeser menjadi pemerintah yang mengemban tanggung jawab penyediaan fasilitas kesehatan dan umum. Kewajiban negara tersebut diatur tepat dalam Pasal 34 ayat (3).",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena Pasal 27 ayat (2) berfokus pada pekerjaan dan penghidupan layak. Pembangunan fasilitas kesehatan tidak menjadi objek utama pasal tersebut.",
+        "B": "Opsi ini tepat karena Pasal 34 ayat (3) mewajibkan negara menyediakan fasilitas kesehatan dan fasilitas umum layak. Frasa tanggung jawab negara menjawab tepat soal ini.",
+        "C": "Opsi ini terlalu sempit karena Pasal 34 ayat (1) hanya membahas pemeliharaan fakir miskin dan anak terlantar. Soal membahas penyediaan puskesmas dan sarana publik.",
+        "D": "Opsi ini salah karena Pasal 31 ayat (4) mengatur alokasi anggaran pendidikan, bukan fasilitas kesehatan. Sektor anggaran yang dibahas tidak sesuai.",
+        "E": "Opsi ini tertukar subjek karena Pasal 28H ayat (1) merumuskan hak warga sebagai subjek HAM. Soal ini menanyakan kewajiban konstitusional pihak negara."
+      },
+      "mnemonic": "Warga menuntut hak sehat = Pasal 28H(1); negara wajib bangun fasilitas kesehatan = Pasal 34(3).",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-13"
+  },
+  {
+    "id": "TWK-PIL-010",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "UUD-1945",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pasal 31 UUD NRI Tahun 1945 Amandemen IV terdiri atas lima ayat yang mengatur hak dan penyelenggaraan pendidikan nasional. Dari kebijakan pemerintah berikut, manakah yang BUKAN merupakan implementasi langsung dari amanat lima ayat Pasal 31 UUD NRI Tahun 1945 tersebut?",
+    "options": {
+      "A": "Membebaskan biaya pendidikan dasar sembilan tahun yang wajib diikuti warga sesuai Pasal 31 ayat (2).",
+      "B": "Menetapkan alokasi anggaran pendidikan minimal dua puluh persen dalam APBN dan APBD sesuai Pasal 31 ayat (4).",
+      "C": "Mewajibkan kerja sama sponsor komersial antara sekolah negeri dan korporasi swasta untuk membiayai gaji guru.",
+      "D": "Menyelenggarakan sistem pendidikan nasional yang meningkatkan keimanan dan akhlak mulia sesuai Pasal 31 ayat (3).",
+      "E": "Mengembangkan ilmu pengetahuan dan teknologi dengan menjunjung nilai agama dan persatuan sesuai Pasal 31 ayat (5)."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Stage 1 (Polaritas Kecuali) & Klaster 6 (Pasal 31 Ayat 1-5)",
+    "decision_tree_node": "Klaster 6",
+    "trap_tags": [
+      "polaritas_negatif",
+      "sekunder_non_konstitusional"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #3 | 06:27]",
+        "[Part #3 | 07:32]",
+        "[Part #36 | 10:03]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Amandemen IV Pasal 31 ayat (1)–(5)"
+    },
+    "rationale": {
+      "key_reason": "Soal meminta kebijakan yang bukan amanat langsung Pasal 31. Kemitraan sponsor komersial untuk gaji guru tidak tercantum dalam kelima ayat Pasal 31.",
+      "option_analysis": {
+        "A": "Opsi ini merupakan amanat resmi Pasal 31 ayat (2) tentang wajib belajar pendidikan dasar yang dibiayai pemerintah. Karena sesuai konstitusi, opsi ini bukan pengecualian.",
+        "B": "Opsi ini sesuai tepat dengan Pasal 31 ayat (4) mengenai prioritas anggaran pendidikan minimal 20 persen. Kebijakan ini termasuk pelaksanaan langsung konstitusi.",
+        "C": "Opsi ini tepat dipilih sebagai pengecualian karena Pasal 31 mewajibkan pembiayaan negara, bukan sponsor komersial korporasi. Kemitraan swasta bersifat langkah sekunder di luar teks pasal.",
+        "D": "Opsi ini mencerminkan bunyi Pasal 31 ayat (3) mengenai satu sistem pendidikan nasional pembentuk akhlak mulia. Karena akurat secara hukum, opsi ini gugur.",
+        "E": "Opsi ini merujuk langsung Pasal 31 ayat (5) tentang pemajuan iptek berlandaskan agama dan persatuan. Pernyataan ini merupakan bagian sah Pasal 31."
+      },
+      "mnemonic": "Pasal 31: (1) hak, (2) dasar gratis, (3) sisdiknas akhlak, (4) anggaran 20%, (5) iptek.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-075"
+  },
+  {
+    "id": "TWK-PIL-011",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "UUD-1945",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pasal 28F UUD NRI Tahun 1945 menjamin hak setiap orang untuk berkomunikasi serta mencari, memperoleh, memiliki, menyimpan, mengolah, dan menyampaikan informasi. Kasus manakah yang paling tepat menggambarkan pelanggaran terhadap jaminan Pasal 28F dalam skala kebijakan nasional?",
+    "options": {
+      "A": "Pembatasan akses warga membuka buku harian pribadi milik rekan sekantor tanpa izin pemiliknya.",
+      "B": "Penutupan forum diskusi internal karang taruna desa karena jadwal rapat berbenturan dengan acara adat.",
+      "C": "Pengaturan jam penggunaan ponsel pintar bagi peserta didik selama jam pelajaran tatap muka di sekolah.",
+      "D": "Manipulasi data statistik publik oleh pejabat pusat untuk menutupi kegagalan kebijakan nasional.",
+      "E": "Larangan menyebarluaskan dokumen rahasia keamanan keluarga serta rekam medis pasien tanpa persetujuan hukum."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 5 (Skala Nasional vs Lokal/Privat)",
+    "decision_tree_node": "Stage 1",
+    "trap_tags": [
+      "salah_skala_objek",
+      "privasi_bukan_pelanggaran"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #3 | 09:22]",
+        "[Part #3 | 10:07]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Amandemen II Pasal 28F"
+    },
+    "rationale": {
+      "key_reason": "Soal meminta pelanggaran Pasal 28F dalam konteks nasional. Pejabat pusat yang memanipulasi data statistik publik mencederai hak warga memperoleh informasi akurat.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena buku harian termasuk ranah privasi pribadi, bukan hak informasi publik nasional. Perlindungan rahasia pribadi justru sejalan dengan etika.",
+        "B": "Opsi ini salah karena penjadwalan forum karang taruna bersifat teknis dan lokal di tingkat desa. Tidak ada pembatasan sistematis hak informasi berskala nasional.",
+        "C": "Opsi ini meleset karena tata tertib ponsel di kelas bertujuan menjaga efektivitas belajar. Aturan sekolah lokal tersebut tidak melanggar Pasal 28F.",
+        "D": "Opsi ini tepat karena pejabat pusat memanipulasi hasil olah informasi kebijakan yang menyangkut kepentingan publik nasional. Warga kehilangan hak memperoleh informasi yang jujur.",
+        "E": "Opsi ini gugur karena melindungi rekam medis pasien merupakan kewajiban menjaga kerahasiaan data pribadi. Tindakan itu tidak melanggar kebebasan informasi publik."
+      },
+      "mnemonic": "Pasal 28F skala nasional menyasar hak informasi publik, bukan buku harian atau tata tertib lokal.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-076"
+  },
+  {
+    "id": "TWK-PIL-012",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "UUD-1945",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Sekelompok warga mengajukan permohonan pengujian materi sebuah undang-undang yang dinilai bertentangan dengan UUD NRI Tahun 1945 karena aturan tersebut berpotensi merugikan hak konstitusional mereka. Sesuai Pasal 24C ayat (1) UUD NRI Tahun 1945, bagaimanakah kedudukan dan sifat putusan Mahkamah Konstitusi terhadap permohonan tersebut?",
+    "options": {
+      "A": "Memeriksa dan memutus pada tingkat pertama dan terakhir dengan putusan bersifat final serta mengikat seluruh Indonesia.",
+      "B": "Mengeluarkan rekomendasi hukum yang wajib dimintakan persetujuan lebih dulu kepada Dewan Perwakilan Rakyat Daerah.",
+      "C": "Menyerahkan pengujian materi undang-undang tersebut kepada Mahkamah Agung karena berwenang menguji semua regulasi.",
+      "D": "Memutus perkara secara sementara sehingga pemerintah daerah tetap boleh mengabaikan putusan sebelum revisi undang-undang.",
+      "E": "Mengajukan rancangan putusan ke Komisi Yudisial untuk disahkan bersama Majelis Permusyawaratan Rakyat dalam sidang."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 6 (Kewenangan MK vs MA/KY/MPR)",
+    "decision_tree_node": "Klaster 6",
+    "trap_tags": [
+      "kewenangan_lembaga_tertukar"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #3 | 15:58]",
+        "[Part #3 | 18:04]",
+        "[Part #8 | 12:07]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Amandemen III Pasal 24C ayat (1)"
+    },
+    "rationale": {
+      "key_reason": "Pasal 24C ayat (1) memberi Mahkamah Konstitusi wewenang menguji undang-undang terhadap UUD. Putusan lembaga ini bersifat final dan langsung mengikat seluruh wilayah Indonesia.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena sesuai bunyi Pasal 24C ayat (1) UUD NRI Tahun 1945. Putusan Mahkamah Konstitusi bersifat final tanpa upaya hukum banding lagi.",
+        "B": "Opsi ini salah karena pengadilan konstitusi bersifat mandiri dan merdeka. Putusannya tidak memerlukan persetujuan lembaga legislatif pusat ataupun daerah.",
+        "C": "Opsi ini keliru karena Mahkamah Agung berdasarkan Pasal 24A ayat (1) hanya menguji peraturan di bawah undang-undang. Pengujian undang-undang terhadap UUD menjadi tugas Mahkamah Konstitusi.",
+        "D": "Opsi ini keliru karena putusan Mahkamah Konstitusi langsung berlaku sejak diucapkan di sidang pleno. Pemerintah daerah wajib mematuhi amar putusan tersebut.",
+        "E": "Opsi ini salah karena Komisi Yudisial bertugas mengusulkan hakim agung dan menjaga perilaku hakim sesuai Pasal 24B. Lembaga itu tidak mengesahkan putusan konstitusi."
+      },
+      "mnemonic": "MK uji UU terhadap UUD (final dan mengikat); MA uji aturan di bawah UU; KY jaga etik hakim.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-079"
+  },
+  {
+    "id": "TWK-PIL-013",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "UUD-1945",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dalam pembekalan wawasan konstitusi bagi calon ASN, pemateri meminta peserta membedakan secara tegas antara rumusan cita-cita negara dan rumusan tujuan nasional dalam Pembukaan UUD NRI Tahun 1945. Manakah rumusan yang tepat menunjukkan cita-cita negara Indonesia menurut Pembukaan UUD NRI Tahun 1945?",
+    "options": {
+      "A": "Melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia dalam alinea keempat Pembukaan.",
+      "B": "Negara Indonesia yang merdeka, bersatu, berdaulat, adil, dan makmur dalam alinea kedua Pembukaan.",
+      "C": "Memajukan kesejahteraan umum dan mencerdaskan kehidupan bangsa dalam alinea keempat Pembukaan.",
+      "D": "Ikut melaksanakan ketertiban dunia berdasarkan kemerdekaan dan perdamaian abadi dalam alinea keempat.",
+      "E": "Pernyataan kemerdekaan atas berkat rahmat Allah Yang Maha Kuasa dalam alinea ketiga Pembukaan."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 5 & Klaster 6 (Cita-cita Alinea 2 vs Tujuan Alinea 4)",
+    "decision_tree_node": "Klaster 6",
+    "trap_tags": [
+      "salah_tingkat_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #7 | 00:39]",
+        "[Part #7 | 02:11]",
+        "[Part #5 | 10:00]"
+      ],
+      "primary_ref": "Pembukaan UUD NRI Tahun 1945 Alinea Kedua dan Alinea Keempat"
+    },
+    "rationale": {
+      "key_reason": "Pembukaan UUD NRI Tahun 1945 memisahkan cita-cita negara pada alinea kedua dan tujuan nasional pada alinea keempat. Cita-cita tersebut berbunyi merdeka, bersatu, berdaulat, adil, dan makmur.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena frasa melindungi segenap bangsa merupakan tujuan nasional pada alinea keempat. Soal menanyakan rumusan cita-cita negara.",
+        "B": "Opsi ini tepat karena alinea kedua merumuskan lima sifat cita-cita negara, yakni merdeka, bersatu, berdaulat, adil, dan makmur. Letak alinea dan maknanya akurat.",
+        "C": "Opsi ini meleset karena kesejahteraan umum dan pencerdasan bangsa adalah bagian tujuan negara. Rumusan itu berada pada alinea keempat, bukan alinea kedua.",
+        "D": "Opsi ini salah karena ketertiban dunia termasuk empat tujuan nasional di alinea keempat. Peserta wajib membedakan konsep tujuan dari konsep cita-cita.",
+        "E": "Opsi ini gugur karena alinea ketiga berisi motivasi religius dan pernyataan proklamasi kemerdekaan. Kalimat tersebut tidak merinci lima cita-cita negara."
+      },
+      "mnemonic": "Alinea 2 = Cita-cita (merdeka, bersatu, berdaulat, adil, makmur); Alinea 4 = 4 Tujuan Nasional.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-086"
+  },
+  {
+    "id": "TWK-PIL-014",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "UUD-1945",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pemerintah kota merancang rencana tata ruang kawasan terpadu dengan menjadikan Pokok Pikiran Ketiga Pembukaan UUD NRI Tahun 1945 sebagai pijakan utama. Kebijakan manakah yang paling tepat mencerminkan penerapan pokok pikiran tersebut dalam proses perencanaan pembangunan?",
+    "options": {
+      "A": "Memprioritaskan pembangunan rumah ibadah megah di pusat kota untuk mencerminkan nilai Ketuhanan Yang Maha Esa.",
+      "B": "Menyalurkan subsidi pangan merata ke seluruh kelurahan guna mempercepat pencapaian keadilan sosial warga.",
+      "C": "Menyusun standar pelayanan kemanusiaan terpadu untuk melindungi pekerja sektor informal dari kesewenang-wenangan.",
+      "D": "Membuka forum musyawarah mufakat bersama perwakilan warga dan DPRD untuk merumuskan arah kebijakan tata ruang.",
+      "E": "Mengutamakan proyek infrastruktur pertahanan wilayah pesisir agar persatuan dan kedaulatan daerah tetap terjaga."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 4 (Pemetaan 4 Pokok Pikiran Pembukaan → Sila Pancasila)",
+    "decision_tree_node": "Klaster 4 Q2",
+    "trap_tags": [
+      "konteks_sila_melenceng"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #7 | 02:39]",
+        "[Part #7 | 04:01]"
+      ],
+      "primary_ref": "Penjelasan UUD 1945; Empat Pokok Pikiran Pembukaan UUD NRI Tahun 1945"
+    },
+    "rationale": {
+      "key_reason": "Pokok Pikiran Ketiga berintikan kedaulatan rakyat yang selaras dengan sila keempat Pancasila. Perencanaan pembangunan yang membuka forum musyawarah mufakat mewujudkan pokok pikiran tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini mencerminkan Pokok Pikiran Keempat yang berakar pada sila pertama Ketuhanan Yang Maha Esa. Soal meminta implementasi Pokok Pikiran Ketiga.",
+        "B": "Opsi ini merujuk pada Pokok Pikiran Kedua tentang keadilan sosial bagi seluruh rakyat. Fokus subsidi pangan terletak pada hasil pemerataan, bukan mekanisme kedaulatan rakyat.",
+        "C": "Opsi ini mengarah ke Pokok Pikiran Keempat pada unsur kemanusiaan yang adil dan beradab. Perlindungan pekerja tidak menonjolkan proses permusyawaratan.",
+        "D": "Opsi ini tepat karena melibatkan warga dan wakil rakyat melalui musyawarah mufakat. Praktik tersebut menjelmakan kedaulatan rakyat pada Pokok Pikiran Ketiga.",
+        "E": "Opsi ini mengacu pada Pokok Pikiran Pertama tentang negara persatuan yang melindungi segenap bangsa. Pertahanan wilayah berkaitan dengan sila ketiga."
+      },
+      "mnemonic": "Pokok Pikiran: 1=Persatuan (Sila 3), 2=Keadilan (Sila 5), 3=Kedaulatan Rakyat (Sila 4), 4=Ketuhanan-Kemanusiaan (Sila 1&2).",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-087"
+  },
+  {
+    "id": "TWK-PIL-015",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "UUD-1945",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Dalam mewujudkan Pokok Pikiran Kedua Pembukaan UUD NRI Tahun 1945 yang selaras dengan prinsip keadilan sosial dan amanat kelima ayat Pasal 33 serta Pasal 34, pemerintah berupaya merancang kebijakan inklusif jangka panjang. Kebijakan manakah yang paling tepat menumbuhkan keadilan sosial bagi seluruh lapisan masyarakat?",
+    "options": {
+      "A": "Menghentikan seluruh program pengentasan kemiskinan di daerah tertinggal agar warga mandiri tanpa bantuan negara.",
+      "B": "Membebankan tarif pajak lebih tinggi hanya kepada kelompok berpenghasilan menengah untuk menutup defisit anggaran.",
+      "C": "Membagikan bantuan tunai seragam kepada seluruh warga kaya maupun miskin tanpa verifikasi kebutuhan dasar.",
+      "D": "Menyerahkan penuh pengelolaan cabang produksi hajat hidup orang banyak kepada swasta asing tanpa kendali negara.",
+      "E": "Menyediakan akses pendidikan berkualitas serta layanan dasar merata bagi seluruh lapisan masyarakat."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 4 Q4 & Klaster 6 (Pokok Pikiran Kedua: Keadilan Sosial Inklusif)",
+    "decision_tree_node": "Klaster 4 Q4",
+    "trap_tags": [
+      "kebijakan_tidak_inklusif",
+      "bertentangan_pasal_33"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #7 | 05:35]",
+        "[Part #7 | 06:36]",
+        "[Part #15 | 04:08]"
+      ],
+      "primary_ref": "Pokok Pikiran Kedua Pembukaan UUD NRI Tahun 1945; Pasal 33 (5 ayat) dan Pasal 34 UUD NRI Tahun 1945"
+    },
+    "rationale": {
+      "key_reason": "Pokok Pikiran Kedua menuntut negara mewujudkan keadilan sosial yang berkelanjutan dan merata. Pendidikan berkualitas dan layanan dasar bagi semua lapisan membangun keadilan tanpa diskriminasi.",
+      "option_analysis": {
+        "A": "Opsi ini bertentangan dengan Pasal 34 ayat (1) yang mewajibkan negara memelihara fakir miskin. Menarik diri dari pengentasan kemiskinan justru memperlebar ketimpangan sosial.",
+        "B": "Opsi ini tidak adil karena menekan kelas menengah secara tidak proporsional. Keadilan sosial menuntut asas keberimbangan sesuai kemampuan ekonomi warga.",
+        "C": "Opsi ini kurang tepat karena bantuan tanpa sasaran jelas memboroskan anggaran dan tidak memberdayakan warga rentan. Keadilan sosial berbeda dengan penyamarataan tanpa ukuran.",
+        "D": "Opsi ini melanggar kelima ayat Pasal 33 terutama ayat (2) dan ayat (4) tentang demokrasi ekonomi. Cabang produksi penting wajib dikuasai negara.",
+        "E": "Opsi ini tepat karena membuka kesempatan setara bagi seluruh warga meningkatkan kesejahteraan hidupnya. Kebijakan inklusif ini membumikan Pokok Pikiran Kedua secara nyata."
+      },
+      "mnemonic": "Pokok Pikiran Kedua (Keadilan Sosial) memilih akses pendidikan dan layanan merata, bukan bansos buta.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-088"
+  },
+  {
+    "id": "TWK-PIL-016",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pasal 1 ayat (1) UUD NRI Tahun 1945 menegaskan bahwa \"Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik\", sedangkan Pasal 18 ayat (5) mengatur penyelenggaraan otonomi daerah. Bagaimana batas kewenangan pemerintahan daerah yang paling tepat menurut konstitusi?",
+    "options": {
+      "A": "Pemerintah daerah memegang kedaulatan penuh dan berhak membuat perjanjian militer langsung dengan negara asing.",
+      "B": "Pemerintah pusat hanya mengurus pertahanan, sementara seluruh kebijakan fiskal dan moneter diserahkan ke daerah.",
+      "C": "Pemerintah daerah menjalankan otonomi seluas-luasnya di luar urusan pemerintahan pusat sesuai undang-undang.",
+      "D": "Pemerintah daerah hanya menerima tugas delegasi administratif tanpa memiliki hak mengatur anggaran wilayah sendiri.",
+      "E": "Kewenangan pemerintah pusat dan pemerintah daerah dibagi sama rata tanpa mengenal pembatasan undang-undang nasional."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 4 (Moderasi & Batas UU) & Pasal 18 ayat (5)",
+    "decision_tree_node": "Klaster 6",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "salah_konsep_kesatuan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #7 | 11:03]",
+        "[Part #7 | 11:34]",
+        "[Part #15 | 10:29]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 1 ayat (1) dan Pasal 18 ayat (5); UU No. 23 Tahun 2014"
+    },
+    "rationale": {
+      "key_reason": "Dalam negara kesatuan, otonomi daerah bukan kedaulatan absolut melainkan pelimpahan kewenangan dalam batas hukum. Pasal 18 ayat (5) memberi otonomi seluas-luasnya di luar urusan pemerintah pusat.",
+      "option_analysis": {
+        "A": "Opsi ini salah karena kebijakan luar negeri dan pertahanan merupakan urusan absolut pemerintah pusat. Dalam negara kesatuan, daerah tidak berdaulat keluar.",
+        "B": "Opsi ini keliru karena kebijakan moneter dan fiskal nasional tetap menjadi kewenangan pemerintah pusat. Penyerahan penuh urusan itu menyalahi prinsip kesatuan ekonomi.",
+        "C": "Opsi ini tepat karena mengutip akurat ketentuan Pasal 18 ayat (5) UUD NRI Tahun 1945. Otonomi daerah berjalan luas namun tetap tunduk pada batas undang-undang.",
+        "D": "Opsi ini terlalu sempit karena daerah otonom tetap berwenang menyusun peraturan daerah serta anggaran belanja daerah. Konsep desentralisasi melampaui sekadar tugas delegasi.",
+        "E": "Opsi ini tidak tepat karena menafikan hierarki konstitusional negara kesatuan. Undang-undang mengatur pembagian urusan pemerintahan secara tegas."
+      },
+      "mnemonic": "NKRI Pasal 1(1) negara kesatuan; Pasal 18(5) otonomi seluas-luasnya kecuali urusan pusat menurut UU.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-090"
+  },
+  {
+    "id": "TWK-PIL-017",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Seorang ASN aktif mengikuti pameran ekonomi kreatif daerah dan konsisten mempromosikan produk kerajinan lokal Indonesia sebagai wujud kesadaran atas jati diri bangsa yang majemuk. Dalam kerangka nilai wawasan kebangsaan pada tata kelola NKRI, dorongan sikap utama manakah yang paling tepat tercermin dari langkah tersebut?",
+    "options": {
+      "A": "Kebanggaan terhadap jati diri bangsa dan partisipasi aktif memperkuat persatuan nasional.",
+      "B": "Penutupan total pasar domestik dari seluruh barang impor luar negeri agar produk lokal berjaya secara mutlak.",
+      "C": "Penguasaan wilayah teritorial darat, laut, dan udara sebagai satu kesatuan pertahanan keamanan bersenjata.",
+      "D": "Penekanan pada kemenangan kompetisi ekonomi pribadi agar pelaku usaha daerah mengungguli rekan usaha lain.",
+      "E": "Kewajiban seluruh instansi pusat menggunakan anggaran negara untuk membeli produk mewah berlabel impor."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 7 Q3 (Wawasan Kebangsaan: Jati Diri & Partisipasi)",
+    "decision_tree_node": "Klaster 7 Q3",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #23 | 14:55]",
+        "[Part #23 | 17:30]",
+        "[Part #23 | 08:55]"
+      ],
+      "primary_ref": "Nilai Dasar Wawasan Kebangsaan dan Bela Negara"
+    },
+    "rationale": {
+      "key_reason": "Wawasan kebangsaan berpusat pada kesadaran jati diri, kebanggaan nasional, dan partisipasi menjaga persatuan. Promosi karya lokal menumbuhkan kebanggaan bangsa serta partisipasi memajukan negeri.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena memadukan unsur kebanggaan identitas bangsa dan partisipasi aktif memperkuat persatuan. Kedua unsur ini merupakan nilai inti wawasan kebangsaan.",
+        "B": "Opsi ini jatuh ke jebakan absolutisme karena menuntut penutupan total perdagangan internasional. Indonesia tetap membuka kerja sama ekonomi terukur sesuai kepentingan nasional.",
+        "C": "Opsi ini lebih condong ke definisi wawasan nusantara yang menyoroti kedaulatan geografis wilayah darat, laut, dan udara. Narasi soal berfokus pada kesadaran jati diri.",
+        "D": "Opsi ini melenceng karena menonjolkan persaingan individu, bukan penguatan persatuan bangsa. Wawasan kebangsaan mendahulukan kepentingan kolektif nasional.",
+        "E": "Opsi ini jelas bertentangan dengan semangat kemandirian ekonomi dan keberpihakan pada karya anak bangsa. Belanja publik seharusnya mendukung produk dalam negeri."
+      },
+      "mnemonic": "Wawasan Kebangsaan = jati diri, kebanggaan negara, dan partisipasi; hindari pelarangan impor mutlak.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-095"
+  },
+  {
+    "id": "TWK-PIL-018",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pemerintah menertibkan praktik perdagangan lintas batas melalui platform social commerce yang membanjiri pasar nasional dengan barang impor murah tanpa standar izin edar. Langkah regulasi tersebut diambil guna memandang wilayah darat, laut, dan udara Nusantara sebagai satu kesatuan ekonomi nasional yang berdaulat. Konsep pilar NKRI manakah yang paling tepat menjadi landasan kebijakan itu?",
+    "options": {
+      "A": "Nasionalisme simbolik yang berfokus pada pengibaran bendera Merah Putih di berbagai perhelatan olahraga internasional.",
+      "B": "Wawasan nasional sempit yang hanya menelusuri perjalanan sejarah perjuangan kerajaan kuno di Nusantara.",
+      "C": "Otonomi daerah absolut yang menyerahkan pengaturan tarif perdagangan lintas negara kepada setiap pemerintah kabupaten.",
+      "D": "Chauvinisme ekonomi yang menolak seluruh bentuk kerja sama dagang asing dengan merendahkan mutu negara lain.",
+      "E": "Wawasan nusantara yang menjaga kedaulatan ekonomi serta kesatuan wilayah NKRI dari gangguan persaingan tidak sehat."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 7 Q1 (Wawasan Nusantara: Kesatuan Ekonomi & Wilayah)",
+    "decision_tree_node": "Klaster 7 Q1",
+    "trap_tags": [
+      "salah_konsep_wawasan",
+      "absolutisme_bermoral"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #23 | 17:33]",
+        "[Part #23 | 19:37]",
+        "[Part #23 | 03:52]"
+      ],
+      "primary_ref": "Wawasan Nusantara sebagai Satu Kesatuan Politik, Ekonomi, Sosial Budaya, dan Hankam"
+    },
+    "rationale": {
+      "key_reason": "Wawasan nusantara memandang wilayah darat, laut, dan udara sebagai satu kesatuan politik serta ekonomi. Penataan perdagangan digital melindungi kedaulatan ekonomi dalam kesatuan wilayah nasional.",
+      "option_analysis": {
+        "A": "Opsi ini melenceng karena simbol bendera di arena olahraga masuk ranah identitas nasionalisme simbolik. Soal ini membahas perlindungan kedaulatan pasar nasional.",
+        "B": "Opsi ini kurang tepat karena wawasan nasional bertumpu pada cara pandang sejarah bangsa. Penataan ekosistem niaga digital berlandaskan kesatuan wilayah ekonomi.",
+        "C": "Opsi ini salah secara konstitusi karena perdagangan lintas negara menjadi kewenangan pemerintah pusat. Kabupaten tidak berwenang mengatur tarif impor nasional.",
+        "D": "Opsi ini keliru karena chauvinisme merendahkan bangsa lain secara berlebihan. Regulasi niaga digital bertujuan menegakkan aturan adil, bukan memusuhi negara lain.",
+        "E": "Opsi ini tepat karena memposisikan seluruh wilayah negara sebagai satu kesatuan ekonomi yang wajib dilindungi. Penataan perdagangan menjaga kemandirian bangsa."
+      },
+      "mnemonic": "Satu kesatuan ekonomi dan wilayah darat-laut-udara selalu mengarah ke Wawasan Nusantara.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-096"
+  },
+  {
+    "id": "TWK-PIL-019",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Bhinneka",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Ketegangan antarwarga berbeda latar belakang suku maupun keyakinan dari enam agama dan penghayat kepercayaan seperti potensi konflik komunal Sampit dapat mengancam keutuhan bangsa. Dalam kerangka Bhinneka Tunggal Ika, langkah penyelesaian konflik manakah yang paling komprehensif dan konstitusional?",
+    "options": {
+      "A": "Mengandalkan inisiatif dialog antarmasyarakat setempat secara mandiri tanpa perlu keterlibatan peran pemerintah daerah.",
+      "B": "Mendorong dialog antarmasyarakat yang aktif disertai penguatan penegakan toleransi serta kepastian hukum oleh pemerintah.",
+      "C": "Menerapkan pengawasan militer bersenjata secara permanen guna membatasi seluruh interaksi sosial antarwarga di daerah.",
+      "D": "Memberikan status otonomi khusus berbasis suku atau agama tertentu agar tiap kelompok mengurus wilayahnya sendiri.",
+      "E": "Melarang warga menampilkan ekspresi tradisi budaya daerah di ruang publik untuk mencegah gesekan antarkelompok."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 3 (Kelengkapan Subjek: Sinergi Pemerintah + Masyarakat)",
+    "decision_tree_node": "Stage 2",
+    "trap_tags": [
+      "separuh_syarat_pelaku",
+      "absolutisme_bermoral"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #3 | 11:30]",
+        "[Part #3 | 12:13]"
+      ],
+      "primary_ref": "Bhinneka Tunggal Ika; UUD NRI Tahun 1945 Pasal 18 dan Pasal 29 ayat (2)"
+    },
+    "rationale": {
+      "key_reason": "Penyelesaian konflik keberagaman menuntut sinergi antara partisipasi dialog warga dan otoritas penegakan hukum pemerintah. Pendekatan ganda ini menjaga keadilan bagi enam agama, kepercayaan, dan semua suku.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena hanya memenuhi separuh syarat pelaku, yakni masyarakat tanpa pemerintah. Tanpa otoritas hukum negara, kesepakatan warga rawan rapuh.",
+        "B": "Opsi ini tepat karena menggabungkan dialog akar rumput warga dengan tindakan pemerintah menegakkan aturan toleransi. Sinergi kedua unsur mencegah konflik berulang.",
+        "C": "Opsi ini berlebihan karena membatasi seluruh interaksi sosial warga melalui pendekatan keamanan keras. Langkah represif tidak menyembuhkan akar persoalan sosial.",
+        "D": "Opsi ini keliru karena otonomi daerah diberikan kepada wilayah administratif, bukan kepada suku atau agama tertentu. Sekat eksklusif itu membahayakan persatuan.",
+        "E": "Opsi ini menyalahi semangat Bhinneka Tunggal Ika karena menghapus keberagaman ekspresi budaya daerah. Keberagaman justru harus dikelola secara inklusif."
+      },
+      "mnemonic": "Konflik keberagaman wajib menggabungkan dialog warga plus penegakan hukum pemerintah; tolak otonomi suku.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-077"
+  },
+  {
+    "id": "TWK-PIL-020",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Bhinneka",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Semboyan Bhinneka Tunggal Ika yang ditetapkan resmi melalui Peraturan Pemerintah Nomor 66 Tahun 1951 menjadi prinsip pemersatu dalam kerja sama tim instansi pemerintah yang pegawainya berasal dari berbagai daerah. Praktik manakah yang paling tepat menerapkan semboyan tersebut untuk memperkuat kolaborasi kerja?",
+    "options": {
+      "A": "Menyusun standar komunikasi dan tata krama kerja resmi tim berdasarkan kebiasaan budaya kelompok mayoritas saja.",
+      "B": "Membentuk tim proyek strategis khusus dari pegawai beretnis sama agar koordinasi lapangan berlangsung lebih cepat.",
+      "C": "Menghargai perbedaan latar belakang rekan kerja serta membangun sikap inklusif dan sinergis menuju tujuan instansi.",
+      "D": "Mendorong kompetisi individual antardivisi tanpa kerja sama lintas unit guna memacu produktivitas pegawai terbaik.",
+      "E": "Memberikan penilaian kinerja yang seragam kepada seluruh anggota tim tanpa memperhatikan konteks tugas masing-masing."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 7 Q3 (Prinsip Inklusif & Kolaborasi Budaya)",
+    "decision_tree_node": "Klaster 7 Q3",
+    "trap_tags": [
+      "eksklusivisme_kelompok",
+      "salah_konsep_kesetaraan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #3 | 18:34]",
+        "[Part #3 | 19:03]",
+        "[Part #19 | 13:01]"
+      ],
+      "primary_ref": "PP No. 66 Tahun 1951 tentang Lambang Negara; Prinsip Bhinneka Tunggal Ika"
+    },
+    "rationale": {
+      "key_reason": "Bhinneka Tunggal Ika di tempat kerja menuntut penghormatan terhadap keberagaman tanpa dominasi satu golongan. Sikap inklusif dan sinergis mengarahkan perbedaan menjadi kekuatan kolaborasi tim.",
+      "option_analysis": {
+        "A": "Opsi ini melanggar prinsip tidak sektarian karena memaksakan budaya mayoritas sebagai standar tunggal. Keragaman latar belakang pegawai terabaikan.",
+        "B": "Opsi ini bersifat eksklusif dan diskriminatif karena membatasi anggota proyek pada satu etnis saja. Pengelompokan sempit menghambat pertukaran gagasan lintas budaya.",
+        "C": "Opsi ini tepat karena memadukan rasa hormat atas perbedaan dengan perilaku inklusif dan sinergis. Prinsip konvergen tersebut langsung memperkuat kerja sama instansi.",
+        "D": "Opsi ini keliru karena menonjolkan persaingan individual, bukan gotong royong dan kolaborasi lintas unit. Tujuan kerja sama bersama tidak tercapai.",
+        "E": "Opsi ini tidak objektif karena menyamaratakan nilai kinerja tanpa menimbang beban tugas nyata. Keadilan kerja menuntut penilaian berbasis capaian terukur."
+      },
+      "mnemonic": "PP 66/1951 Bhinneka di kantor = hargai beda, inklusif, sinergis; buang acuan mayoritas dan tim seetnis.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-080"
+  },
+  {
+    "id": "TWK-PIL-021",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Bhinneka",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Seorang kepala bidang di instansi pemerintah secara terbuka mengakui dan mengapresiasi setiap kontribusi maupun prestasi seluruh anggota tim tanpa membeda-bedakan jabatan, senioritas, ataupun kedekatan pribadi. Prinsip Bhinneka Tunggal Ika manakah yang paling tepat tercermin dari perilaku kepemimpinan tersebut?",
+    "options": {
+      "A": "Prinsip pluralistik yang semata-mata mencatat keragaman suku dan bahasa daerah pegawai dalam data kepegawaian.",
+      "B": "Prinsip musyawarah mufakat yang menuntut seluruh keputusan penghargaan diputuskan lewat pemungutan suara anggota.",
+      "C": "Prinsip chauvinistik yang mengunggulkan capaian unit kerja sendiri dengan meremehkan kontribusi unit instansi lain.",
+      "D": "Prinsip tidak sektarian atau sikap inklusif yang merangkul dan menghargai seluruh anggota secara adil tanpa eksklusivitas.",
+      "E": "Prinsip formalistis yang membatasi pengakuan prestasi hanya pada seremoni upacara peringatan hari besar resmi."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 7 Q3 (Inklusif/Tidak Sektarian vs Pluralistik & Musyawarah)",
+    "decision_tree_node": "Klaster 7 Q3",
+    "trap_tags": [
+      "salah_tingkat_konsep",
+      "pengetahuan_di_luar_teks"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/05_PILAR_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #9 | 11:07]",
+        "[Part #9 | 05:34]"
+      ],
+      "primary_ref": "Prinsip-Prinsip Bhinneka Tunggal Ika (Inklusif / Tidak Eksklusif)"
+    },
+    "rationale": {
+      "key_reason": "Pimpinan mengakui prestasi semua anggota tanpa sekat kedekatan atau status. Keterbukaan merangkul seluruh pihak tanpa sikap eksklusif merupakan wujud prinsip inklusif.",
+      "option_analysis": {
+        "A": "Opsi ini melenceng karena narasi soal tidak menguraikan keragaman etnis atau bahasa pegawai. Tanpa konteks multikultural eksplisit, prinsip pluralistik tidak menjadi fokus utama.",
+        "B": "Opsi ini tidak tepat karena soal menggambarkan apresiasi pimpinan secara langsung, bukan rapat pengambilan suara. Tidak ada unsur musyawarah dalam skenario.",
+        "C": "Opsi ini bertolak belakang dengan Bhinneka Tunggal Ika karena chauvinisme bersifat sempit dan merendahkan pihak lain. Perilaku pimpinan justru merangkul semua anggota.",
+        "D": "Opsi ini tepat karena sikap inklusif berarti tidak eksklusif dan menghargai peran setiap orang. Pengakuan adil terhadap seluruh anggota mencerminkan prinsip tersebut.",
+        "E": "Opsi ini salah karena Bhinneka Tunggal Ika bersifat tidak formalistis. Apresiasi nyata melampaui sekadar acara seremonial resmi."
+      },
+      "mnemonic": "Mengakui prestasi semua anggota tanpa sekat = Inklusif; bukan pluralistik jika tak ada narasi ragam budaya.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-116"
+  }
+]

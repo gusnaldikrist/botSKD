@@ -1,0 +1,926 @@
+[
+  {
+    "id": "TKP-PP-001",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Prioritas Layanan Pelanggan",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-PP-01",
+    "pair_variable": "Peran petugas loket layanan vs staf non-loket saat kantor sibuk",
+    "difficulty": "medium",
+    "stem": "Anda bertugas sebagai petugas loket pelayanan terpadu yang sedang merekap laporan harian yang tenggatnya masih akhir pekan. Tiba-tiba seorang warga datang ke meja Anda dengan wajah kecewa karena berkas permohonannya tertunda sejak pagi. Bagaimana sikap Anda menghadapi situasi tersebut?",
+    "options": {
+      "A": "Menghentikan sejenak rekapitulasi laporan harian, menyapa warga dengan ramah, dan langsung melayani keluhan berkasnya sampai tuntas.",
+      "B": "Meminta bantuan rekan loket sebelah yang sama-sama sibuk agar mau menangani keluhan warga tersebut sementara waktu.",
+      "C": "Menyelesaikan rekapitulasi laporan harian terlebih dahulu supaya seluruh pekerjaan administrasi meja loket beres sebelum menerima aduan.",
+      "D": "Menyarankan warga untuk menunggu di ruang tunggu sambil mengisi buku tamu karena petugas loket sedang fokus menyusun laporan.",
+      "E": "Menyampaikan dengan nada datar bahwa seluruh antrean aduan baru dibuka kembali setelah jam istirahat siang selesai."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "responsif_prioritas_layanan_tuntas",
+        "B": "pingpong_bebani_rekan",
+        "C": "tunda_layanan_demi_tugas_longgar",
+        "D": "pasif_tunda_tanpa_kepastian",
+        "E": "kaku_menolak_tidak_empatik"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 1 Q4",
+    "trap_tags": [
+      "pingpong",
+      "menunda_layanan",
+      "robot_sop"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V025 | 2023 | 03:32]",
+        "[V025 | 2023 | 04:33]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan)"
+    },
+    "rationale": {
+      "key_reason": "Petugas loket wajib mendahulukan warga yang datang mengeluh karena tugas administrasi tidak bersifat mendesak. Layanan langsung mencegah antrean menumpuk dan menjaga kepuasan masyarakat.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena petugas menghentikan tugas longgar dan langsung melayani warga. Tindakan nyata ini sesuai tupoksi loket pelayanan.",
+        "B": "Opsi ini meraih poin 3 karena petugas melempar tugasnya kepada rekan yang sama-sama sibuk. Pola ini memindahkan masalah tanpa menyelesaikan keluhan.",
+        "C": "Opsi ini meraih poin 4 karena petugas tetap berniat melayani setelah rekap selesai. Namun, menunda warga demi tugas akhir pekan kurang tepat sasaran.",
+        "D": "Opsi ini meraih poin 2 karena petugas membiarkan warga menunggu tanpa kepastian waktu layanan. Sikap ini mengutamakan kenyamanan kerja sendiri.",
+        "E": "Opsi ini meraih poin 1 karena petugas menolak keluhan dengan nada datar di jam kerja aktif. Perilaku tersebut merusak mutu layanan publik."
+      },
+      "mnemonic": "Sebagai petugas loket, tunda kerja longgar dan layani warga sekarang.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q4, Opsi A meraih poin 5 karena langsung melayani keluhan warga sekarang. Opsi C turun ke poin 4 karena menunda warga demi rekap laporan yang tenggatnya masih longgar."
+    },
+    "seed_id": "TKP-MP-01"
+  },
+  {
+    "id": "TKP-PP-002",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Batas Tupoksi Staf Non-Loket",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-PP-01",
+    "pair_variable": "Peran petugas loket layanan vs staf non-loket saat kantor sibuk",
+    "difficulty": "medium",
+    "stem": "Anda bekerja sebagai staf kepegawaian internal yang ruang kerjanya berada di dekat lobi kantor. Siang itu seluruh petugas loket pelayanan sedang sibuk menangani antrean panjang, lalu seorang warga mendatangi meja Anda untuk menyampaikan keluhan berkasnya yang tertunda. Apa tindakan paling tepat Anda?",
+    "options": {
+      "A": "Mengambil alih berkas warga dan mencatat sendiri seluruh keluhan untuk langsung diproses agar antrean loket tidak makin panjang.",
+      "B": "Meminta maaf atas antrean yang padat lalu mempersilakan warga menunggu dengan nyaman di kursi antrean loket resmi.",
+      "C": "Mempersilakan warga langsung duduk di ruang tunggu loket tanpa perlu menyapa agar tidak mengganggu konsentrasi kerja staf kepegawaian.",
+      "D": "Menyampaikan kepada warga bahwa bagian kepegawaian tidak mengurus publik sehingga warga harus mencari sendiri petugas loket yang kosong.",
+      "E": "Menerima berkas warga lalu menaruhnya di meja petugas loket tanpa memberi penjelasan apa pun kepada pemilik berkas."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "bak_pahlawan_lampaui_tupoksi",
+        "B": "ramah_jaga_batas_tupoksi",
+        "C": "arahkan_tanpa_empati",
+        "D": "defensif_melepas_warga",
+        "E": "tanpa_komunikasi_jelas"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 1 Q1",
+    "trap_tags": [
+      "bak_pahlawan",
+      "lampaui_tupoksi",
+      "komunikasi_kurang_empatik"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V008 | 2024 | 04:07]",
+        "[V008 | 2024 | 06:23]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Staf kepegawaian tidak memiliki wewenang memproses keluhan layanan publik. Permintaan maaf dan arahan sopan ke antrean loket menjaga keramahan sekaligus ketertiban kewenangan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena niatnya membantu warga dengan cepat. Namun, staf kepegawaian melampaui batas tugas jabatannya saat memproses keluhan layanan.",
+        "B": "Opsi ini meraih poin 5 karena memadukan permintaan maaf yang tulus dengan arahan resmi ke antrean loket. Staf menjaga empati tanpa melanggar tupoksi.",
+        "C": "Opsi ini meraih poin 3 karena staf mengarahkan ke jalur benar tetapi mengabaikan sapaan ramah. Warga tidak mendapat sambutan yang menenangkan.",
+        "D": "Opsi ini meraih poin 1 karena staf menolak mentah-mentah dan membiarkan warga kebingungan. Sikap defensif ini merusak citra pelayanan instansi.",
+        "E": "Opsi ini meraih poin 2 karena staf tidak memberi kepastian alur kepada warga. Berkas berisiko tertukar atau terabaikan di meja loket."
+      },
+      "mnemonic": "Bukan tugas loket, minta maaf ramah lalu arahkan ke kursi antrean.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q1, Opsi B meraih poin 5 karena menjaga batas tupoksi kepegawaian sambil tetap ramah. Opsi A turun ke poin 4 karena bertindak bak pahlawan di luar kewenangan."
+    },
+    "seed_id": "TKP-MP-01"
+  },
+  {
+    "id": "TKP-PP-003",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Verifikasi Klaim Kesalahan Ketik",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-PP-02",
+    "pair_variable": "Verifikasi data sumber sebelum memperbaiki kesalahan surat warga",
+    "difficulty": "hard",
+    "stem": "Anda bertugas di loket penerbitan surat keterangan kependudukan. Seorang warga kembali ke loket dengan nada kecewa karena suratnya ditolak instansi lain akibat salah ketik tanggal lahir, padahal warga tersebut tidak membawa dokumen bukti asli dan meminta Anda langsung mengubahnya sesuai ucapannya. Apa tindakan Anda?",
+    "options": {
+      "A": "Meminta maaf atas kendala tersebut dan langsung mencetak surat baru mengikuti tanggal lahir yang diucapkan warga agar urusannya cepat beres.",
+      "B": "Menjelaskan dengan tenang bahwa kesalahan pengetikan sepenuhnya terjadi akibat warga kurang teliti membaca draf surat sebelum tanda tangan.",
+      "C": "Meminta maaf, memeriksa arsip data sumber permohonan dahulu, lalu memperbaiki surat jika data resmi terbukti berbeda.",
+      "D": "Menyampaikan penolakan halus karena loket perbaikan surat hanya melayani perubahan data apabila pemohon mengambil nomor antrean baru besok pagi.",
+      "E": "Menyalahkan sistem input kantor yang sering mengalami gangguan dan meminta warga menunggu konfirmasi dari pimpinan bagian pada pekan depan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "cepat_tanpa_verifikasi_data",
+        "B": "defensif_menyalahkan_pemohon",
+        "C": "verifikatif_empatik_akuntabel",
+        "D": "robot_sop_tunda_layanan",
+        "E": "lepas_tangan_tanpa_kepastian"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 1 Q2",
+    "trap_tags": [
+      "tanpa_verifikasi_data",
+      "defensif",
+      "robot_sop"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V003 | 2026 | 21:03]",
+        "[V003 | 2026 | 22:06]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Petugas harus memadukan empati dengan akuntabilitas dokumen negara. Memeriksa data sumber mencegah penerbitan surat yang menyalahi catatan resmi.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena petugas sigap meminta maaf dan memperbaiki surat. Namun, mengubah data resmi hanya dari ucapan lisan melanggar akuntabilitas.",
+        "B": "Opsi ini meraih poin 2 karena petugas menyalahkan warga secara defensif. Cara tersebut memperkeruh suasana tanpa menyelesaikan masalah dokumen.",
+        "C": "Opsi ini meraih poin 5 karena petugas meminta maaf, mengecek arsip data sumber, lalu memperbaiki sesuai bukti sah. Ketertiban data dan layanan tetap terjaga.",
+        "D": "Opsi ini meraih poin 3 karena petugas menerapkan prosedur antrean secara kaku tanpa memeriksa akar kesalahan. Warga harus bolak-balik tanpa kepastian.",
+        "E": "Opsi ini meraih poin 1 karena petugas melempar kesalahan ke sistem dan menunda berhari-hari. Sikap ini menelantarkan kebutuhan mendesak warga."
+      },
+      "mnemonic": "Jangan ubah data dari lisan saja; cek arsip sumber dulu.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q2, Opsi C meraih poin 5 karena memeriksa arsip data sumber sebelum merevisi surat. Opsi A turun ke poin 4 karena langsung mencetak ulang tanpa verifikasi bukti."
+    },
+    "seed_id": "TKP-MP-11"
+  },
+  {
+    "id": "TKP-PP-004",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Perbaikan Salah Ketik Terbukti Berkas",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-PP-02",
+    "pair_variable": "Verifikasi data sumber sebelum memperbaiki kesalahan surat warga",
+    "difficulty": "hard",
+    "stem": "Seorang warga datang kembali ke loket pelayanan karena surat keterangannya ditolak instansi tujuan akibat kesalahan penulisan alamat. Warga tersebut langsung menunjukkan formulir pendaftaran asli dan kartu keluarganya untuk membuktikan kesalahan ketik petugas. Setelah menerima keluhan itu, apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Mengucapkan maaf lalu menanyakan petugas sif sebelumnya yang mencetak surat tersebut agar dia sendiri yang menanggung koreksinya.",
+      "B": "Meminta warga menunggu di luar loket sambil menyuruh rekan lain mencetak ulang seluruh surat tanpa perlu mencocokkan berkas lagi.",
+      "C": "Meminta warga mengambil nomor antrean reguler seperti pemohon baru supaya urutan pelayanan tetap adil bagi seluruh pengunjung loket.",
+      "D": "Meminta maaf atas kesalahan ketik, mencocokkan ulang data sumber pada berkas asli dengan sistem, lalu segera mencetak surat perbaikan.",
+      "E": "Menjelaskan bahwa perubahan alamat pada surat yang sudah terbit tidak bisa dilakukan hari ini karena memerlukan persetujuan tertulis kepala dinas."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "lempar_kesalahan_rekan",
+        "B": "perbaikan_tanpa_verifikasi_ulang",
+        "C": "robot_sop_abaikan_kesalahan_internal",
+        "D": "verifikatif_solutif_cepat_akuntabel",
+        "E": "menolak_mempersulit_warga"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 1 Q2",
+    "trap_tags": [
+      "tanpa_verifikasi_data",
+      "robot_sop",
+      "pingpong"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V003 | 2026 | 21:03]",
+        "[V003 | 2026 | 22:06]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Walaupun warga membawa dokumen bukti, petugas tetap wajib mencocokkan berkas sumber dengan sistem sebelum mencetak ulang. Langkah ini menuntaskan keluhan tanpa menyuruh warga mengulang antrean.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena petugas melempar masalah ke petugas sif sebelumnya. Pemohon harus menunggu lagi tanpa kepastian perbaikan.",
+        "B": "Opsi ini meraih poin 4 karena surat segera dicetak ulang agar warga cepat terbantu. Namun, melewatkan pencocokan berkas dan sistem berisiko mengulang salah ketik.",
+        "C": "Opsi ini meraih poin 3 karena petugas menyamaratakan koreksi kesalahan kantor dengan permohonan baru. Warga dirugikan dua kali oleh sikap kaku.",
+        "D": "Opsi ini meraih poin 5 karena memadukan permintaan maaf, verifikasi berkas terhadap sistem, dan perbaikan langsung. Kesalahan teratasi cepat secara akurat.",
+        "E": "Opsi ini meraih poin 1 karena petugas mengada-adakan syarat birokrasi untuk menolak koreksi salah ketik. Warga kehilangan hak layanan yang benar."
+      },
+      "mnemonic": "Ada bukti tetap cocokkan dengan sistem, lalu perbaiki segera.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q2, Opsi D meraih poin 5 karena mencocokkan berkas asli terhadap sistem sebelum mencetak ulang. Opsi B turun ke poin 4 karena langsung mencetak ulang tanpa verifikasi."
+    },
+    "seed_id": "TKP-MP-11"
+  },
+  {
+    "id": "TKP-PP-005",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Gangguan Sistem Pusat di Meja Resepsionis",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda bertugas sebagai resepsionis kantor pelayanan publik. Siang itu sistem server pusat mengalami gangguan mendadak sehingga proses verifikasi dokumen terhenti dan waktu pemulihannya belum bisa dipastikan. Beberapa warga mulai resah karena sudah lama menunggu. Tindakan manakah yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Meminta seluruh warga yang sudah mengantre untuk pulang dahulu lalu mengecek secara mandiri status pemulihan sistem lewat media sosial kantor.",
+      "B": "Mencatat lengkap seluruh data keperluan dan berkas permohonan warga di buku tamu untuk langsung Anda proses begitu sistem pusat pulih.",
+      "C": "Menjelaskan bahwa gangguan berasal dari server kementerian pusat sehingga resepsionis tidak bisa berbuat banyak selain menunggu kabar teknisi.",
+      "D": "Menyampaikan penyesalan atas gangguan sistem yang terjadi sambil menyarankan warga tetap duduk menunggu di lobi sampai jaringan kembali normal.",
+      "E": "Menjelaskan gangguan sistem secara jujur serta mencatat kontak warga untuk dihubungi kembali saat layanan sudah normal."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "mengusir_halus_tanpa_tindak_lanjut",
+        "B": "bak_pahlawan_melampaui_tupoksi",
+        "C": "defensif_lepas_tangan",
+        "D": "simpati_tanpa_kepastian_waktu",
+        "E": "transparan_solutif_sesuai_tupoksi"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 1 Q4",
+    "trap_tags": [
+      "bak_pahlawan",
+      "simpati_kosong",
+      "defensif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V003 | 2026 | 12:17]",
+        "[V003 | 2026 | 14:20]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Resepsionis wajib memberi informasi jujur sekaligus kepastian tindak lanjut tanpa mengambil alih tugas pemrosesan berkas unit teknis. Pencatatan kontak menjaga kepercayaan warga dan batas peran.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena membebankan pemantauan pemulihan sistem kepada warga. Resepsionis tidak memberi kepastian layanan lanjutan.",
+        "B": "Opsi ini meraih poin 4 karena tampak proaktif meringankan beban warga. Namun, resepsionis melampaui tupoksi saat menjanjikan pemrosesan layanan teknis.",
+        "C": "Opsi ini meraih poin 1 karena resepsionis lepas tangan dan melempar kesalahan ke pusat. Warga kehilangan rasa aman atas layanan.",
+        "D": "Opsi ini meraih poin 3 karena hanya menenangkan warga tanpa kepastian waktu. Pemohon terpaksa membuang waktu menunggu tanpa batas jelas.",
+        "E": "Opsi ini meraih poin 5 karena resepsionis bersikap transparan dan mencatat kontak warga untuk dihubungi kembali. Solusi ini tepat sasaran dan sesuai kewenangan."
+      },
+      "mnemonic": "Sistem gangguan, jujur jelaskan lalu catat kontak warga, bukan proses berkasnya.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q4 dan Sumbu 3, Opsi E meraih poin 5 karena menjaga batas peran resepsionis dengan mencatat kontak warga. Opsi B turun ke poin 4 karena melampaui tupoksi dengan berjanji memproses seluruh keperluan."
+    },
+    "seed_id": "TKP-MAT-001"
+  },
+  {
+    "id": "TKP-PP-006",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Konfirmasi Data Tertulis Kelompok Rentan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Seorang pemuda mendampingi ibunya yang lanjut usia dan memiliki keterbatasan pendengaran ke loket layanan. Saat Anda membacakan ringkasan data dari pemuda tersebut, sang ibu menuliskan catatan koreksi kecil di kertas karena merasa data yang disebutkan anaknya keliru. Bagaimana tindakan Anda?",
+    "options": {
+      "A": "Mengonfirmasi ulang catatan koreksi tersebut langsung kepada sang ibu melalui komunikasi tertulis sebelum melanjutkan proses layanan.",
+      "B": "Langsung mempercayai catatan tulisan sang ibu dan mengubah seluruh data di sistem agar proses layanan lansia tidak terhambat lama.",
+      "C": "Meminta pemuda pendamping memastikan ulang kebenaran tulisan ibunya supaya Anda tetap mengikuti keterangan dari pihak yang lebih lancar berbicara.",
+      "D": "Mengalihkan berkas pasangan ibu dan anak tersebut kepada rekan senior di loket sebelah agar mereka melakukan verifikasi ulang dari awal.",
+      "E": "Menunda pemrosesan berkas hari itu dan meminta keluarga menyepakati terlebih dahulu versi data mana yang benar di rumah."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "inklusif_adaptif_verifikatif",
+        "B": "ubah_langsung_tanpa_konfirmasi_ulang",
+        "C": "abaikan_suara_pemilik_data",
+        "D": "pingpong_hindari_tanggung_jawab",
+        "E": "hambat_layanan_kelompok_rentan"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 1 Q2",
+    "trap_tags": [
+      "tanpa_verifikasi_data",
+      "pingpong",
+      "kurang_inklusif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V003 | 2026 | 14:38]",
+        "[V003 | 2026 | 16:23]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan, Akuntabel & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Pemohon utama berhak atas keakuratan datanya sendiri. Petugas harus menyesuaikan saluran komunikasi secara tertulis sekaligus memverifikasi kebenaran data sebelum melanjutkan layanan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena petugas menghormati hak lansia, beradaptasi memakai tulisan, dan memastikan validitas data. Pelayanan menjadi inklusif dan akuntabel.",
+        "B": "Opsi ini meraih poin 4 karena petugas sigap merespons catatan sang ibu. Namun, petugas belum mengonfirmasi ulang kesesuaian maksud tulisan sebelum mengubah sistem.",
+        "C": "Opsi ini meraih poin 3 karena petugas mengabaikan aksesibilitas komunikasi langsung dengan pemilik data. Sang ibu berisiko tidak terwakili kehendaknya.",
+        "D": "Opsi ini meraih poin 2 karena petugas melempar tugas verifikasi ke rekan lain. Tindakan pingpong ini memperlambat layanan kelompok rentan.",
+        "E": "Opsi ini meraih poin 1 karena petugas memulangkan pemohon lansia tanpa solusi. Layanan publik gagal memenuhi hak kemudahan wajar."
+      },
+      "mnemonic": "Adaptasi lewat tulisan, konfirmasi langsung ke pemilik data.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q2 dan Q3, Opsi A meraih poin 5 karena mengonfirmasi ulang data secara tertulis langsung kepada sang ibu. Opsi B turun ke poin 4 karena langsung mengubah sistem tanpa konfirmasi dua arah."
+    },
+    "seed_id": "TKP-MAT-002"
+  },
+  {
+    "id": "TKP-PP-007",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Keadilan Prosedur Percepatan Izin",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Seorang pelaku usaha mikro datang ke dinas perizinan meminta agar izin usahanya diterbitkan lebih cepat karena kontrak kerja samanya akan segera ditandatangani. Anda kebetulan mengenal dekat staf teknis di bagian verifikasi izin tersebut. Apa langkah yang paling tepat Anda ambil?",
+    "options": {
+      "A": "Menolak permohonan tersebut secara tegas dengan menyampaikan bahwa seluruh pemohon wajib mengikuti durasi standar antrean tanpa pengecualian apa pun.",
+      "B": "Memeriksa terlebih dahulu ketersediaan jalur percepatan resmi dalam peraturan layanan lalu membantu pengajuannya apabila pemohon memenuhi syarat.",
+      "C": "Menghubungi staf teknis yang Anda kenal dekat supaya berkas pelaku usaha tersebut didahulukan proses verifikasinya demi menjaga kelancaran bisnisnya.",
+      "D": "Menyarankan pelaku usaha agar menemui langsung kepala dinas untuk meminta surat disposisi khusus di luar mekanisme loket pelayanan.",
+      "E": "Menjanjikan kepada pemohon bahwa izin pasti terbit lebih awal asalkan seluruh berkas fotokopi yang diminta sudah diserahkan di meja Anda."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "robot_sop_tanpa_cek_mekanisme",
+        "B": "cek_jalur_resmi_adil_akuntabel",
+        "C": "nilai_mati_jalur_kenalan",
+        "D": "dorong_jalan_pintas_nonprosedural",
+        "E": "janji_cepat_tanpa_cek_syarat_resmi"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 1 Q1",
+    "trap_tags": [
+      "jalur_kenalan",
+      "robot_sop",
+      "janji_tanpa_cek_aturan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V003 | 2026 | 16:39]",
+        "[V003 | 2026 | 18:44]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Keadilan layanan melarang penggunaan jalur kenalan pribadi, sementara penolakan kaku bisa merugikan warga jika ada jalur resmi. Pemeriksaan mekanisme percepatan resmi menjaga akuntabilitas sekaligus solusi.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena petugas mematuhi prosedur secara kaku tanpa memeriksa kemungkinan mekanisme percepatan yang sah. Warga tidak mendapat jalan keluar.",
+        "B": "Opsi ini meraih poin 5 karena petugas mengecek aturan jalur percepatan resmi terlebih dahulu lalu memproses sesuai kriteria. Keadilan dan efektivitas layanan terpenuhi.",
+        "C": "Opsi ini meraih poin 1 karena menggunakan jalur kenalan pribadi melanggar keadilan antrean. Praktik nepotisme ini merusak integritas pelayanan publik.",
+        "D": "Opsi ini meraih poin 2 karena mendorong pemohon memintas alur resmi ke pimpinan. Cara tersebut mengacaukan tata kelola loket.",
+        "E": "Opsi ini meraih poin 4 karena petugas bersemangat membantu pemohon. Namun, menjanjikan percepatan sebelum memeriksa aturan resmi berisiko melampaui kewenangan."
+      },
+      "mnemonic": "Tolak jalur kenalan dan jangan robot SOP; cek jalur percepatan resmi.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q1 dan Sumbu 5, Opsi B meraih poin 5 karena mengecek aturan percepatan resmi sebelum mengajukan permohonan. Opsi E turun ke poin 4 karena langsung menjanjikan percepatan tanpa dasar mekanisme resmi."
+    },
+    "seed_id": "TKP-MAT-003"
+  },
+  {
+    "id": "TKP-PP-008",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Perbedaan Informasi Situs dan Loket",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Seorang warga datang ke loket dengan membawa syarat sesuai daftar di situs resmi instansi, tetapi ternyata syarat itu berbeda dengan papan pengumuman terbaru di ruang pelayanan. Warga tersebut bingung dan mempertanyakan informasi mana yang berlaku. Apa tindakan paling tepat Anda?",
+    "options": {
+      "A": "Menjelaskan bahwa pengumuman di loket selalu lebih mutakhir sehingga warga diminta melengkapi kekurangan dokumen sesuai papan pengumuman saja.",
+      "B": "Menyampaikan kepada warga agar mengikuti ketentuan di situs web terlebih dahulu sambil mengatakan bahwa informasi memang sedang dalam proses penyelarasan.",
+      "C": "Memastikan aturan resmi yang berlaku kepada unit berwenang, menjelaskannya secara jelas kepada warga, lalu mencatat perbedaan informasi untuk pembaruan.",
+      "D": "Meminta maaf atas perbedaan pengumuman tersebut dan menyarankan warga menelepon bagian hubungan masyarakat untuk memastikan aturan yang benar.",
+      "E": "Menerima saja dokumen versi situs web yang dibawa warga agar dia tidak merasa dirugikan oleh kesalahan pembaruan pengumuman kantor."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "pilih_satu_sumber_tanpa_verifikasi",
+        "B": "akui_masalah_tanpa_verifikasi_dan_catat",
+        "C": "verifikatif_informatif_adaptif_tuntas",
+        "D": "pingpong_lempar_ke_humas",
+        "E": "terima_berkas_langgar_syarat_berlaku"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 1 Q2",
+    "trap_tags": [
+      "tanpa_verifikasi_data",
+      "tidak_adaptif",
+      "pingpong"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V003 | 2026 | 19:03]",
+        "[V003 | 2026 | 20:47]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan, Akuntabel & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Perbedaan saluran informasi publik menuntut verifikasi aturan sah, penjelasan utuh kepada warga, serta pencatatan masalah agar kesalahan serupa tidak terulang. Langkah ini menutup celah informasi di kedua sisi.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena petugas langsung memilih papan loket tanpa memastikan status aturan resmi. Informasi situs yang keliru dibiarkan tanpa perbaikan.",
+        "B": "Opsi ini meraih poin 4 karena petugas memberi pegangan sementara kepada warga. Namun, petugas tidak memastikan aturan terbaru dan tidak mencatat celah informasi.",
+        "C": "Opsi ini meraih poin 5 karena memverifikasi aturan berlaku, memberi penjelasan akurat, dan mencatat perbedaan untuk perbaikan sistem. Solusi ini bersifat akuntabel dan adaptif.",
+        "D": "Opsi ini meraih poin 2 karena petugas melempar warga untuk menghubungi unit lain sendiri. Kebingungan pemohon tidak selesai di loket.",
+        "E": "Opsi ini meraih poin 1 karena petugas meloloskan berkas yang belum tentu sesuai aturan sah. Tindakan tersebut berisiko membatalkan produk layanan."
+      },
+      "mnemonic": "Pastikan aturan berlaku, jelaskan ke warga, catat agar diperbaiki.",
+      "point_5_vs_4_diff": "Pada Uji Inklusi dan Klaster 1 Q2, Opsi C meraih poin 5 karena memverifikasi aturan berlaku dan mencatat perbedaan informasi. Opsi B turun ke poin 4 karena hanya memilih satu sumber tanpa verifikasi maupun pencatatan perbaikan."
+    },
+    "seed_id": "TKP-MAT-004"
+  },
+  {
+    "id": "TKP-PP-009",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Penanganan Aduan Pencairan Bantuan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda bertugas di meja pengaduan dinas sosial. Seorang warga datang sambil marah karena dana bantuan sosialnya belum cair, padahal tetangganya yang mendaftar bersamaan sudah menerimanya sejak kemarin. Bagaimana respons terbaik Anda?",
+    "options": {
+      "A": "Meminta warga bersabar dulu dan berjanji akan mempercepat proses pencairan dananya minggu ini agar haknya segera menyusul tetangganya.",
+      "B": "Menjelaskan dengan nada tinggi bahwa pencairan bantuan diatur langsung oleh bank penyalur pusat sehingga petugas dinas daerah tidak berwenang.",
+      "C": "Menyarankan warga datang langsung ke kantor bank penyalur atau kantor kelurahan agar ia memperoleh kepastian lebih cepat di sana.",
+      "D": "Meminta maaf atas ketidaknyamanan, menjelaskan kemungkinan kendala pemadanan data secara tenang, lalu menindaklanjuti pengecekan ke petugas berwenang.",
+      "E": "Mendengarkan keluhan warga sampai selesai dengan penuh empati lalu memintanya pulang menunggu pengumuman resmi tahap pencairan berikutnya."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "janji_percepat_lampaui_wewenang",
+        "B": "balas_emosi_lepas_tangan",
+        "C": "pingpong_lempar_warga",
+        "D": "tenang_transparan_tindak_lanjut",
+        "E": "simpati_kosong_tanpa_tindak_lanjut"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 1 Q4",
+    "trap_tags": [
+      "bak_pahlawan",
+      "simpati_kosong",
+      "pingpong"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V003 | 2026 | 23:15]",
+        "[V003 | 2026 | 25:14]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan & Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Warga yang marah membutuhkan ketenangan, penjelasan penyebab yang jujur, dan pengawalan ke petugas teknis berwenang. Petugas tidak boleh menjanjikan percepatan yang melampaui kewenangannya.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena petugas berusaha menenangkan warga dengan niat membantu. Namun, menjanjikan percepatan pencairan melampaui kewenangan meja pengaduan.",
+        "B": "Opsi ini meraih poin 1 karena petugas membalas kemarahan dengan nada tinggi dan melempar tanggung jawab. Sikap ini memicu konflik terbuka dengan masyarakat.",
+        "C": "Opsi ini meraih poin 2 karena petugas mengoper warga ke instansi lain tanpa mengecek status datanya terlebih dahulu.",
+        "D": "Opsi ini meraih poin 5 karena petugas meminta maaf, menjelaskan kendala pemadanan data, dan meneruskan pengecekan ke petugas berwenang. Warga mendapat kepastian tanpa janji palsu.",
+        "E": "Opsi ini meraih poin 3 karena petugas hanya mendengarkan tanpa mengecek penyebab data warga tertahan. Masalah tetap menggantung tanpa kejelasan."
+      },
+      "mnemonic": "Minta maaf, jelaskan kendala data, tindak lanjuti ke petugas teknis.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q4, Opsi D meraih poin 5 karena menjelaskan kendala pemadanan data dan menindaklanjuti ke petugas berwenang. Opsi A turun ke poin 4 karena menjanjikan percepatan di luar wewenang."
+    },
+    "seed_id": "TKP-MAT-006"
+  },
+  {
+    "id": "TKP-PP-010",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Kemudahan Wajar bagi Kelompok Rentan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Ruang tunggu loket pelayanan pagi itu sangat padat hingga seluruh kursi terisi penuh. Anda melihat seorang ibu hamil yang tampak kelelahan berdiri cukup lama di ujung antrean. Bagaimana tindakan yang paling tepat Anda lakukan sebagai petugas layanan?",
+    "options": {
+      "A": "Menegur para pemuda di baris depan agar segera sadar diri dan memberikan tempat duduknya kepada ibu hamil tersebut.",
+      "B": "Meminta maaf atas keterbatasan kursi ruang tunggu lalu menganjurkan ibu hamil tersebut datang kembali besok pagi saat antrean lebih sepi.",
+      "C": "Menyampaikan bahwa semua pemohon harus menunggu sesuai nomor urut masing-masing agar tidak memicu protes dari warga lain yang sudah datang pagi.",
+      "D": "Menghampiri ibu hamil tersebut, menawarkan kursi pegawai cadangan, lalu membiarkannya tetap menunggu sampai nomor antreannya tiba sore nanti.",
+      "E": "Memanggil ibu hamil tersebut lebih awal lewat jalur prioritas kelompok rentan tanpa mengabaikan keadilan antrean."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "mengatur_pengunjung_tanpa_solusi_layanan",
+        "B": "menunda_layanan_kelompok_rentan",
+        "C": "kaku_abaikan_kelompok_rentan",
+        "D": "simpati_parsial_belum_tuntas",
+        "E": "kemudahan_wajar_kelompok_rentan"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "simpati_kosong",
+      "robot_sop",
+      "kurang_inklusif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V028 | 2023 | 07:32]",
+        "[V028 | 2023 | 08:43]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan & Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Pelayanan publik wajib menyediakan kemudahan wajar bagi kelompok rentan seperti ibu hamil, lansia, anak, dan pengguna dengan disabilitas. Prioritas layanan terukur membantu mereka tanpa merusak ketertiban antrean.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena petugas hanya menyuruh pengunjung lain tanpa menggerakkan mekanisme prioritas layanan kantor.",
+        "B": "Opsi ini meraih poin 2 karena petugas menyuruh ibu hamil pulang dan mengulang perjalanan esok hari. Layanan tidak menyelesaikan kebutuhannya hari ini.",
+        "C": "Opsi ini meraih poin 1 karena petugas mengabaikan kondisi fisik kelompok rentan di tengah kerumunan. Standar pelayanan publik mewajibkan keberpihakan wajar.",
+        "D": "Opsi ini meraih poin 4 karena petugas menunjukkan empati dengan menyediakan kursi duduk. Namun, ibu hamil tersebut tetap menunggu terlalu lama tanpa kemudahan layanan.",
+        "E": "Opsi ini meraih poin 5 karena petugas memberi jalur prioritas yang terukur bagi ibu hamil. Tindakan ini menuntaskan kebutuhan kelompok rentan secara adil."
+      },
+      "mnemonic": "Kelompok rentan butuh prioritas layanan wajar, bukan sekadar kursi.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q3, Opsi E meraih poin 5 karena memanggil lebih awal atau memberi kemudahan layanan wajar. Opsi D turun ke poin 4 karena hanya menawarkan kursi tanpa mempercepat penanganan layanan."
+    },
+    "seed_id": "TKP-MAT-008"
+  },
+  {
+    "id": "TKP-PP-011",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Warga Memaksa Sebelum Jam Layanan Buka",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pukul 07.15 pagi Anda sudah tiba di kantor sebagai staf arsip, sementara loket pelayanan baru resmi dibuka pukul 08.00. Seorang warga datang tergesa-gesa dan memaksa agar berkasnya segera diproses saat itu juga karena harus berangkat ke luar kota. Apa tindakan Anda?",
+    "options": {
+      "A": "Menolak halus proses dini, menjelaskan jam buka resmi, lalu membantu mengecek kelengkapan berkasnya sambil menunggu loket buka.",
+      "B": "Menelepon petugas loket pelayanan yang belum datang agar segera mempercepat perjalanan ke kantor demi melayani warga yang terburu-buru.",
+      "C": "Mempersilakan warga menunggu di kursi depan lobi hingga pukul 08.00 tanpa menyentuh berkasnya karena Anda bukan petugas loket pelayanan.",
+      "D": "Membuka sendiri loket pelayanan dan langsung memproses permohonan warga tersebut karena alasan keberangkatannya ke luar kota bersifat darurat.",
+      "E": "Menegur warga secara tegas agar mematuhi papan jam operasional kantor dan tidak memaksakan kehendak kepada pegawai yang baru datang."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "patuh_jam_resmi_plus_bantu_cek_syarat",
+        "B": "ganggu_rekan_di_luar_jam_kerja",
+        "C": "patuh_aturan_minim_inisiatif_bantu",
+        "D": "bak_pahlawan_langgar_jam_dan_tupoksi",
+        "E": "tegur_kasar_defensif"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 1 Q4",
+    "trap_tags": [
+      "bak_pahlawan",
+      "robot_sop",
+      "kurang_solutif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V028 | 2023 | 13:38]",
+        "[V028 | 2023 | 14:45]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Jam layanan resmi harus dijaga demi kepastian prosedur, terutama oleh staf non-loket. Memanfaatkan waktu tunggu untuk mengecek kelengkapan berkas membantu warga tetap siap saat loket dibuka.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena menolak halus di luar jam buka sambil mengecek kelengkapan dokumen warga. Warga terhindar dari bolak-balik saat loket mulai melayani.",
+        "B": "Opsi ini meraih poin 3 karena membebani rekan di luar jam kerja resminya. Permintaan warga tidak bisa membatalkan jadwal operasional kantor.",
+        "C": "Opsi ini meraih poin 4 karena menjaga kepatuhan jam layanan secara sopan. Namun, pegawai tidak memanfaatkan waktu tunggu untuk mengecek kesiapan dokumen warga.",
+        "D": "Opsi ini meraih poin 2 karena staf arsip membuka loket di luar tupoksi dan jam resmi. Tindakan tersebut melanggar prosedur dan keamanan sistem layanan.",
+        "E": "Opsi ini meraih poin 1 karena menegur warga dengan nada keras menciptakan kesan arogan. Pelayanan publik wajib menjaga keramahan."
+      },
+      "mnemonic": "Belum jam buka: tolak halus, jelaskan jam resmi, cek kelengkapan berkas.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q4, Opsi A meraih poin 5 karena menambahkan bantuan cek kelengkapan berkas sambil menunggu jam buka. Opsi C turun ke poin 4 karena hanya meminta warga menunggu tanpa bantuan persiapan."
+    },
+    "seed_id": "TKP-MAT-009"
+  },
+  {
+    "id": "TKP-PP-012",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Warga Datang Setelah Loket Tutup",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Jam operasional loket pelayanan hari itu baru saja berakhir dan sistem pencetakan sudah ditutup sesuai jadwal. Seorang pencari kerja datang dengan napas terengah-engah karena sangat membutuhkan surat keterangan untuk melamar pekerjaan besok siang. Bagaimana sikap terbaik Anda?",
+    "options": {
+      "A": "Menyalakan kembali komputer loket dan memproses surat pemohon tersebut lembur agar ia tidak kehilangan kesempatan melamar pekerjaan.",
+      "B": "Meminta maaf karena loket sudah tutup, menjelaskan daftar syarat lengkap, lalu memintanya datang awal esok pagi.",
+      "C": "Menunjukkan papan pengumuman jam layanan di pintu kaca sambil meminta pemohon datang kembali pada hari kerja berikutnya.",
+      "D": "Mengajak pemohon berdiskusi dengan petugas keamanan agar berkasnya dititipkan di pos jaga untuk diproses keesokan harinya.",
+      "E": "Menyampaikan bahwa keterlambatan warga bukan tanggung jawab petugas loket karena jadwal tutup kantor sudah diumumkan secara terbuka."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "bak_pahlawan_langgar_tutup_loket",
+        "B": "kepastian_syarat_dan_jadwal_esok",
+        "C": "robot_sop_minim_informasi_syarat",
+        "D": "titip_berkas_nonprosedural",
+        "E": "defensif_menyalahkan_pemohon"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 1 Q4",
+    "trap_tags": [
+      "bak_pahlawan",
+      "robot_sop",
+      "defensif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V056 | 2022 | 15:06]",
+        "[V056 | 2022 | 17:26]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Saat jam loket resmi berakhir, petugas tetap menjaga kepatuhan jam tutup sambil memastikan pemohon siap pada kunjungan berikutnya. Informasi syarat lengkap mencegah warga gagal lagi esok hari.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena dilandasi niat baik menolong pencari kerja. Namun, membuka kembali sistem yang sudah ditutup melampaui ketentuan jam layanan resmi.",
+        "B": "Opsi ini meraih poin 5 karena petugas bersikap empatik, menjelaskan daftar syarat lengkap, dan memberi kepastian jadwal besok pagi. Pemohon siap dan tidak bolak-balik.",
+        "C": "Opsi ini meraih poin 3 karena petugas bertindak seperti robot SOP. Ia menyuruh pulang tanpa memastikan warga mengetahui seluruh syarat berkas.",
+        "D": "Opsi ini meraih poin 2 karena menitipkan berkas pribadi di pos keamanan berisiko menimbulkan kehilangan dokumen serta menyalahi alur loket.",
+        "E": "Opsi ini meraih poin 1 karena petugas bersikap defensif dan menyalahkan pemohon yang sedang terdesak kebutuhan kerja."
+      },
+      "mnemonic": "Loket tutup, bekali warga daftar syarat agar besok langsung beres.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q4, Opsi B meraih poin 5 karena menjaga batas jam tutup sekaligus membekali informasi syarat lengkap untuk besok pagi. Opsi A turun ke poin 4 karena membuka kembali layanan di luar jam tutup resmi."
+    },
+    "seed_id": "TKP-MAT-010"
+  },
+  {
+    "id": "TKP-PP-013",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Revisi Berulang Klien Menjelang Tenggat",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Anda bekerja di unit layanan publikasi desain instansi dengan beban proyek lain yang juga hampir jatuh tempo. Seorang klien mitra meminta revisi materi desain berulang kali menjelang tenggat, padahal konsep awalnya sudah disepakati bersama. Bagaimana solusi paling tepat Anda?",
+    "options": {
+      "A": "Menolak seluruh permintaan revisi tambahan karena klien sudah menyetujui rancangan awal dan jadwal proyek lain sangat padat.",
+      "B": "Menyanggupi permintaan revisi dengan syarat tenggat waktu pengerjaan tetap dipaksakan selesai malam ini agar klien merasa puas sepenuhnya.",
+      "C": "Menerima permintaan revisi tersebut dengan kesepakatan bahwa pengerjaannya dilakukan di sela tugas prioritas tanpa tenggat ketat.",
+      "D": "Meminta klien membayar biaya tambahan untuk setiap revisi baru di luar kesepakatan awal supaya waktu kerja tim lebih dihargai.",
+      "E": "Mengalihkan permintaan revisi klien tersebut kepada staf magang baru tanpa pendampingan karena pekerjaan utama Anda sedang menumpuk."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "kaku_tolak_kebutuhan_klien",
+        "B": "janji_tenggat_tidak_realistis",
+        "C": "win_win_terima_revisi_atur_tenggat",
+        "D": "pungut_biaya_tidak_sesuai_aturan",
+        "E": "lepas_tanggung_jawab_ke_magang"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 1 Q4",
+    "trap_tags": [
+      "janji_tidak_realistis",
+      "robot_sop",
+      "kualitas_dikorbankan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V028 | 2023 | 02:29]",
+        "[V028 | 2023 | 04:02]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Saat kebutuhan klien berbenturan dengan beban tugas lain, solusi menang-menang menjaga kepuasan layanan tanpa merusak jadwal kerja utama. Kesepakatan tenggat fleksibel mencegah wanprestasi.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena bersikap kaku dan menutup peluang perbaikan bagi klien. Hubungan layanan publik menjadi kurang responsif.",
+        "B": "Opsi ini meraih poin 4 karena bersemangat melayani revisi klien. Namun, memaksakan tenggat ketat berisiko mengorbankan kualitas atau melanggar janji kerja lain.",
+        "C": "Opsi ini meraih poin 5 karena menghadirkan solusi menang-menang. Klien tetap terlayani revisinya sambil menjaga penyelesaian proyek prioritas.",
+        "D": "Opsi ini meraih poin 1 karena meminta imbalan tambahan di luar ketentuan resmi merusak etika layanan publik.",
+        "E": "Opsi ini meraih poin 2 karena melempar tanggung jawab ke peserta magang tanpa pengawasan menurunkan mutu hasil desain."
+      },
+      "mnemonic": "Terima revisi klien secara win-win: kerjakan di sela tugas tanpa janji muluk.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q4 dan Sumbu 5, Opsi C meraih poin 5 karena menerima revisi dengan jadwal pengerjaan realistis di sela kesibukan. Opsi B turun ke poin 4 karena memaksakan tenggat singkat yang berisiko gagal."
+    },
+    "seed_id": "TKP-MAT-011"
+  },
+  {
+    "id": "TKP-PP-014",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Ketiadaan Ruang Laktasi bagi Ibu Menyusui",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Kantor pelayanan tempat Anda bertugas belum memiliki ruang laktasi khusus. Suatu siang, seorang ibu yang mengantre bersama bayinya bertanya kepada Anda mengenai lokasi ruang menyusui karena bayinya mulai rewel. Sebagai petugas frontliner, apa tindakan terbaik Anda?",
+    "options": {
+      "A": "Meminta maaf dengan sangat sopan bahwa gedung kantor ini memang belum menyediakan fasilitas ruang laktasi sama sekali bagi pengunjung.",
+      "B": "Menyampaikan penyesalan lalu menyarankan ibu tersebut memakai bilik toilet khusus yang bersih agar tetap tertutup saat menyusui bayinya.",
+      "C": "Meminta ibu tersebut menunggu sebentar sementara Anda menulis surat usulan resmi kepada kepala kantor agar segera membangun ruang laktasi.",
+      "D": "Meminta maaf atas belum tersedianya ruang laktasi khusus lalu menawarkan ruang kerja atau ruang rapat kosong yang layak dan tertutup.",
+      "E": "Menyarankan ibu tersebut keluar sebentar mencari ruangan di masjid atau pusat perbelanjaan di seberang kantor agar lebih nyaman."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 5,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "simpati_kosong_tanpa_ruang_ganti",
+        "B": "solusi_tidak_layak_tawarkan_toilet",
+        "C": "jangka_panjang_abaikan_butuh_sekarang",
+        "D": "solusi_nyata_layak_sesuai_wewenang",
+        "E": "lempar_warga_keluar_kantor"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "simpati_kosong",
+      "salah_urgensi",
+      "kurang_empati"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V025 | 2023 | 00:29]",
+        "[V025 | 2023 | 01:39]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan & Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Ibu menyusui dan bayi membutuhkan ruang yang layak dan aman sekarang juga. Meminjamkan ruang kosong kantor memberi solusi konkret sesuai wewenang petugas harian.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena petugas hanya meminta maaf tanpa menghadirkan tempat sementara bagi ibu dan bayi.",
+        "B": "Opsi ini meraih poin 1 karena menawarkan toilet untuk menyusui bayi tidak higienis dan merendahkan martabat layanan publik.",
+        "C": "Opsi ini meraih poin 4 karena memikirkan pengadaan fasilitas jangka panjang. Namun, usulan tertulis tidak menyelesaikan kebutuhan bayi yang rewel saat ini.",
+        "D": "Opsi ini meraih poin 5 karena petugas meminta maaf sekaligus menyediakan ruang kosong yang layak dan tertutup. Kebutuhan mendesak kelompok rentan terpenuhi langsung.",
+        "E": "Opsi ini meraih poin 2 karena menyuruh pengunjung keluar gedung membuat ibu harus meninggalkan antrean layanan."
+      },
+      "mnemonic": "Belum ada ruang laktasi, minta maaf lalu pinjamkan ruang kosong yang layak.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q3 dan Sumbu 4, Opsi D meraih poin 5 karena memberi ruang kosong yang layak untuk kebutuhan saat ini. Opsi C turun ke poin 4 karena hanya membuat usulan jangka panjang tanpa menolong bayi sekarang."
+    },
+    "seed_id": "TKP-MAT-012"
+  }
+]

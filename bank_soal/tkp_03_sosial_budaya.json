@@ -1,0 +1,796 @@
+[
+  {
+    "id": "TKP-SB-001",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Adaptasi Budaya Lokal Positif",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-SB-01",
+    "pair_variable": "Batas adaptasi budaya lokal terhadap aturan agama dan negara",
+    "difficulty": "medium",
+    "stem": "Anda baru bertugas sebagai ASN di daerah yang memiliki kebiasaan mengenakan pakaian adat setempat setiap hari Kamis. Kebiasaan ini selaras dengan aturan kedinasan dan tidak bertentangan dengan nilai agama maupun hukum negara. Sebagai pendatang dari suku berbeda, tindakan manakah yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Mengenakan pakaian adat setempat dengan penuh kesadaran untuk ikut merawat dan melestarikan budaya daerah tersebut.",
+      "B": "Mengenakan pakaian adat setempat sekadar untuk mematuhi imbauan pimpinan kantor agar terhindar dari teguran disiplin.",
+      "C": "Menunggu rekan kerja pendatang lain membeli pakaian adat terlebih dahulu agar seragam dan tidak merasa canggung sendiri.",
+      "D": "Tetap memakai seragam dinas harian biasa karena merasa aturan pakaian adat hanya berlaku bagi pegawai putra daerah.",
+      "E": "Mengusulkan penghapusan anjuran pakaian adat karena menganggap pakaian daerah menghambat keseragaman penampilan ASN."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "kesadaran_pelestarian_budaya",
+        "B": "patuh_pasif_aturan",
+        "C": "menunggu_ragu_pasif",
+        "D": "eksklusif_mengelak_adaptasi",
+        "E": "nilai_mati_menolak_keragaman"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "kepatuhan_pasif",
+      "menunggu_rekan",
+      "menolak_adaptasi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/04_SOSIAL_BUDAYA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V028 | 2023 | 04:43]",
+        "[V085 | 2021 | 05:49]",
+        "[V085 | 2021 | 06:21]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "ASN perlu beradaptasi pada budaya lokal positif atas kesadaran merawat kekayaan bangsa. Kesadaran nilai mengalahkan kepatuhan pasif yang hanya takut teguran.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda ikut memakai pakaian adat atas kesadaran melestarikan budaya. Sikap ini mencerminkan nilai Harmonis BerAKHLAK.",
+        "B": "Opsi ini meraih poin 4 karena Anda memakai pakaian adat hanya untuk mematuhi imbauan pimpinan. Motif patuh pasif belum menunjukkan penghayatan nilai.",
+        "C": "Opsi ini meraih poin 3 karena Anda bersikap pasif menunggu rekan pendatang lain. Anda belum berinisiatif menyesuaikan diri dengan lingkungan baru.",
+        "D": "Opsi ini meraih poin 2 karena Anda mengelak dari ajuran lokal dengan alasan bukan putra daerah. Sikap tersebut membatasi pembauran sosial.",
+        "E": "Opsi ini meraih poin 1 karena Anda menolak pelestarian budaya daerah secara aktif. Tindakan itu bertentangan dengan peran ASN sebagai perekat bangsa."
+      },
+      "mnemonic": "Jika adat positif dan sah, ikuti atas kesadaran merawat budaya.",
+      "point_5_vs_4_diff": "Mengacu Klaster 3 Q3, opsi A meraih Poin 5 karena berlandaskan kesadaran melestarikan budaya. Opsi B turun ke Poin 4 karena motifnya sekadar kepatuhan pasif."
+    },
+    "seed_id": "TKP-MP-06"
+  },
+  {
+    "id": "TKP-SB-002",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Batas Adaptasi Budaya Terhadap Aturan",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-SB-01",
+    "pair_variable": "Batas adaptasi budaya lokal terhadap aturan agama dan negara",
+    "difficulty": "hard",
+    "stem": "Anda baru bertugas sebagai ASN di daerah yang memiliki kebiasaan jamuan adat dengan minuman keras tradisional untuk menghormati tamu baru. Kebiasaan tersebut bertentangan dengan ajaran agama Anda serta aturan kedisiplinan pegawai negara. Ketika warga mengajak Anda ikut meminumnya dalam acara penyambutan, tindakan manakah yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Menerima gelas jamuan itu lalu meminumnya sedikit demi menjaga perasaan para tokoh adat setempat.",
+      "B": "Menyetujui kebiasaan itu dengan syarat acara jamuan berlangsung secara tertutup di luar jam dinas kantor.",
+      "C": "Menolak ajakan tersebut secara sopan dengan menjelaskan batasan aturan agama dan kedisiplinan tanpa merendahkan tradisi warga.",
+      "D": "Mengucapkan terima kasih atas sambutan warga sambil berdiam diri dan menunda memberi jawaban tegas kepada penyelenggara.",
+      "E": "Menegur penyelenggara acara di hadapan tamu lain karena menganggap tradisi penyambutan tersebut keliru dan melanggar hukum."
+    },
+    "scoring": {
+      "scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "nilai_mati_melanggar_aturan",
+        "B": "kompromi_bersyarat_keliru",
+        "C": "tegas_beretika_patuh_aturan",
+        "D": "hargai_pasif_tanpa_sikap",
+        "E": "tegur_keras_picu_gesekan"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 3 Q1",
+    "trap_tags": [
+      "enggak_enakan",
+      "kompromi_aturan",
+      "sikap_konfrontatif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/04_SOSIAL_BUDAYA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V028 | 2023 | 04:43]",
+        "[V085 | 2021 | 05:49]",
+        "[V085 | 2021 | 06:21]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Aturan negara dan norma agama memiliki kedudukan lebih tinggi daripada kebiasaan lokal. ASN harus menolak dengan santun tanpa merendahkan masyarakat setempat.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 1 karena Anda melanggar aturan agama dan kedisiplinan ASN demi sungkan. Kepatuhan norma lebih tinggi tidak boleh ditawar.",
+        "B": "Opsi ini meraih poin 2 karena Anda berkompromi dengan pelanggaran aturan asalkan dilakukan tertutup. Sikap ini mengorbankan integritas pribadi.",
+        "C": "Opsi ini meraih poin 5 karena Anda menolak secara sopan sesuai aturan yang lebih tinggi. Anda menjaga prinsip sekaligus menghormati warga.",
+        "D": "Opsi ini meraih poin 4 karena Anda menghargai sambutan warga tanpa ikut meminumnya. Namun, Anda belum menyampaikan batas sikap secara jelas.",
+        "E": "Opsi ini meraih poin 3 karena Anda memang menolak pelanggaran, tetapi menegur di depan umum memicu gesekan sosial. Komunikasi santun tetap wajib."
+      },
+      "mnemonic": "Aturan negara dan agama mengalahkan adat; tolak sopan tanpa menghina.",
+      "point_5_vs_4_diff": "Mengacu Klaster 3 Q1, opsi C meraih Poin 5 karena tegas menolak dengan sopan dan menjelaskan batas aturan. Opsi D turun ke Poin 4 karena diam tanpa kepastian sikap."
+    },
+    "seed_id": "TKP-MP-06"
+  },
+  {
+    "id": "TKP-SB-003",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Penerimaan Tulus Budaya Antrean Lokal",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-SB-02",
+    "pair_variable": "Penerimaan tulus budaya antrean lokal vs ungkapan belum ikhlas",
+    "difficulty": "hard",
+    "stem": "Anda sedang mengantre untuk pemeriksaan kesehatan di sebuah puskesmas desa terpencil. Sesuai kebiasaan setempat, petugas selalu mendahulukan warga lanjut usia yang baru datang untuk masuk ke ruang periksa. Sikap Anda yang mencerminkan penerimaan sosial budaya paling utuh adalah...",
+    "options": {
+      "A": "Mencoba ikhlas menerima situasi tersebut dan berusaha sabar menunggu hingga giliran nama saya dipanggil petugas.",
+      "B": "Diam dan tetap ikut menunggu dengan tenang karena memahami bahwa hal tersebut merupakan budaya antrean di desa itu.",
+      "C": "Meminta petugas puskesmas menjelaskan alasan pengutamaan lansia kepada seluruh pengantre supaya tidak terjadi salah paham.",
+      "D": "Mengeluhkan ketidaktertiban nomor urut antrean kepada sesama pengunjung sambil tetap duduk menunggu giliran periksa.",
+      "E": "Memprotes petugas loket karena merasa setiap warga seharusnya mendapat urutan pemeriksaan sesuai waktu kedatangan masing-masing."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "penerimaan_belum_utuh",
+        "B": "terima_tulus_pahami_budaya",
+        "C": "kaku_prosedur_tuntut_penjelasan",
+        "D": "mengeluh_keluar_ketidaknyamanan",
+        "E": "nilai_mati_protes_budaya_lokal"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "ungkapan_belum_ikhlas",
+      "robot_sop",
+      "protes_budaya_lokal"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/04_SOSIAL_BUDAYA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V071 | 2021 | 14:12]",
+        "[V071 | 2021 | 16:21]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Penghormatan terhadap kelompok rentan merupakan budaya lokal yang positif. Penerimaan tulus tanpa ganjalan batin lebih tinggi nilainya daripada kalimat yang masih berjuang untuk ikhlas.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda bersedia menunggu dengan sabar. Namun, frasa mencoba ikhlas menandakan penerimaan Anda belum sepenuhnya tulus.",
+        "B": "Opsi ini meraih poin 5 karena Anda menerima aturan adat secara tenang tanpa keluhan. Pemahaman atas budaya setempat membuktikan adaptasi yang matang.",
+        "C": "Opsi ini meraih poin 3 karena Anda bersikap kaku menuntut penjelasan formal petugas. Penghormatan terhadap warga lanjut usia sudah lumrah di lingkungan desa.",
+        "D": "Opsi ini meraih poin 2 karena Anda mengeluh kepada pengunjung lain. Sikap tersebut menyebarkan ketegangan di ruang tunggu layanan kesehatan.",
+        "E": "Opsi ini meraih poin 1 karena Anda memprotes kebijakan lokal yang ramah kelompok rentan. Tindakan itu tidak peka terhadap nilai sosial masyarakat."
+      },
+      "mnemonic": "Hindari kata mencoba ikhlas; terima tulus budaya hormati lansia.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 6 dan Klaster 3 Q3, opsi B meraih Poin 5 karena langsung menerima budaya lokal dengan tenang. Opsi A turun ke Poin 4 karena frasa mencoba ikhlas menyiratkan keterpaksaan."
+    },
+    "seed_id": "TKP-MP-15"
+  },
+  {
+    "id": "TKP-SB-004",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Penerimaan Tulus Budaya Antrean Lokal",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-SB-02",
+    "pair_variable": "Penerimaan tulus budaya antrean lokal vs ungkapan belum ikhlas",
+    "difficulty": "hard",
+    "stem": "Saat mengurus administrasi kependudukan di balai desa tempat penugasan baru, Anda melihat warga setempat secara spontan mempersilakan para sesepuh desa dan ibu hamil mengambil nomor layanan lebih dahulu. Anda juga sedang mengantre di barisan yang sama. Respons manakah yang menunjukkan kepekaan sosial budaya tertinggi?",
+    "options": {
+      "A": "Menyarankan petugas balai desa memasang pembatas antrean tunggal agar seluruh pemohon tidak mendahulukan pihak mana pun.",
+      "B": "Menggeser posisi duduk menjauh sambil merasa tidak nyaman melihat antrean yang melompati urutan kedatangan warga.",
+      "C": "Menyampaikan keberatan langsung kepada perangkat desa karena merasa waktu tunggu Anda menjadi lebih lama akibat kebiasaan itu.",
+      "D": "Berusaha menahan rasa kesal sambil mencoba menerima keadaan tersebut sampai nama saya dipanggil ke meja layanan.",
+      "E": "Mengikuti alur antrean dengan tenang dan menghormati tata krama warga desa yang mendahulukan sesepuh serta ibu hamil."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "robot_sop_kaku",
+        "B": "enggan_membaur_pasif",
+        "C": "nilai_mati_protes_rentan",
+        "D": "menahan_kesal_belum_ikhlas",
+        "E": "adaptif_hormat_budaya_tulus"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "ungkapan_belum_ikhlas",
+      "robot_sop",
+      "ketidaknyamanan_pribadi"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/04_SOSIAL_BUDAYA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V071 | 2021 | 14:12]",
+        "[V071 | 2021 | 16:21]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Kematangan sosial budaya tampak dari ketulusan menghargai tata krama lokal yang melindungi kelompok rentan. Upaya menahan kesal menandakan penerimaan belum tuntas.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda bersikap kaku menuntut aturan antrean seragam tanpa ruang bagi kelompok rentan. Kepekaan sosial belum muncul.",
+        "B": "Opsi ini meraih poin 2 karena Anda menjauh dengan rasa tidak nyaman. Sikap ini menciptakan jarak sosial terhadap warga setempat.",
+        "C": "Opsi ini meraih poin 1 karena Anda memprotes kemudahan bagi sesepuh dan ibu hamil. Tindakan tersebut bertentangan dengan empati sosial.",
+        "D": "Opsi ini meraih poin 4 karena Anda tetap menunggu tertib. Namun, usaha menahan kesal dan mencoba menerima menunjukkan ketulusan belum penuh.",
+        "E": "Opsi ini meraih poin 5 karena Anda tenang mengikuti alur sekaligus menghormati tata krama desa. Anda beradaptasi penuh tanpa rasa keberatan."
+      },
+      "mnemonic": "Hormati tata krama lokal dengan tenang; buang frasa menahan kesal.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 6 dan Klaster 3 Q3, opsi E meraih Poin 5 karena tulus menghormati tata krama lokal. Opsi D turun ke Poin 4 karena masih menahan kesal saat menunggu."
+    },
+    "seed_id": "TKP-MP-15"
+  },
+  {
+    "id": "TKP-SB-005",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Toleransi Beribadah dan Bantuan Teknis",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda warga transmigran yang memelihara anjing penjaga di pekarangan rumah. Suatu sore, tetangga berbeda agama meminta izin memakai sebagian halaman Anda untuk parkir tamu pengajian serta meminta anjing diamankan sementara. Tindakan manakah yang paling mencerminkan sikap Harmonis?",
+    "options": {
+      "A": "Menolak permintaan parkir karena khawatir kendaraan tamu pengajian mengganggu ketenangan serta keamanan anjing peliharaan di halaman.",
+      "B": "Mengizinkan halaman digunakan dengan syarat warga menanggung sendiri segala kerusakan halaman dan menyingkirkan anjing mereka sendiri.",
+      "C": "Menerima permintaan tetangga lalu mempersilakan halaman rumah dipakai untuk parkir para tamu selama pengajian berlangsung.",
+      "D": "Menerima permintaan tetangga, mengamankan anjing, mempersilakan halaman, dan ikut mengatur parkir agar tertib.",
+      "E": "Menyarankan tetangga memindahkan lokasi parkir tamu ke lapangan desa agar tidak perlu merepotkan warga sekitar rumah."
+    },
+    "scoring": {
+      "scores": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "nilai_mati_tolak_toleransi",
+        "B": "syarat_memberatkan_egois",
+        "C": "izinkan_tanpa_bantu_teknis",
+        "D": "toleran_aktif_bantu_teknis",
+        "E": "lepas_tangan_alihkan_lokasi"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "bantuan_setengah_jalan",
+      "syarat_memberatkan",
+      "lepas_tangan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/04_SOSIAL_BUDAYA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V028 | 2023 | 12:09]",
+        "[V028 | 2023 | 13:23]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Toleransi antarumat beragama menuntut kelapangan hati sekaligus bantuan teknis nyata. Mengarahkan parkir menjaga ketertiban lingkungan serta kelancaran ibadah tetangga.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 1 karena Anda menutup ruang kerukunan bertetangga. Penolakan mentah menghambat hubungan harmonis lintas agama.",
+        "B": "Opsi ini meraih poin 2 karena Anda mengajukan syarat yang menyulitkan dan kurang empatik. Sikap itu menunjukkan keraguan untuk membantu.",
+        "C": "Opsi ini meraih poin 4 karena Anda sudah berbaik hati mengizinkan pemakaian halaman. Namun, Anda belum membantu mengatur teknis parkir dan keamanan hewan.",
+        "D": "Opsi ini meraih poin 5 karena Anda mengamankan anjing, mengizinkan halaman, dan ikut mengarahkan parkir. Tindakan lengkap ini melancarkan kegiatan tetangga.",
+        "E": "Opsi ini meraih poin 3 karena Anda mengalihkan kebutuhan tetangga ke tempat lain secara halus. Anda belum menunjukkan keterlibatan aktif."
+      },
+      "mnemonic": "Terima dengan ramah, amankan kendala, dan bantu arahkan agar tertib.",
+      "point_5_vs_4_diff": "Mengacu Klaster 3 Q3 dan Uji Inklusi, opsi D meraih Poin 5 karena mengamankan hewan dan ikut mengarahkan parkir. Opsi C turun ke Poin 4 karena sekadar memberi izin."
+    },
+    "seed_id": "TKP-MAT-040"
+  },
+  {
+    "id": "TKP-SB-006",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Resolusi Konflik Antarsuku Akut",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Sebagai pimpinan pemerintahan daerah, Anda menghadapi konflik terbuka antarsuku di wilayah kerja yang sudah memicu pembakaran rumah dan pertumpahan darah. Situasi keamanan sangat genting dan warga dari kedua kelompok saling menaruh dendam. Langkah strategis manakah yang paling prioritas Anda tempuh?",
+    "options": {
+      "A": "Memprakarsai rekonsiliasi antara tokoh kedua suku untuk menghentikan pertikaian dan memulihkan hubungan sosial warga.",
+      "B": "Menggelar program pembinaan untuk menumbuhkembangkan sikap toleransi lintas budaya secara bertahap di masyarakat.",
+      "C": "Menyelenggarakan penyuluhan umum tentang persatuan bangsa melalui media sosial pemerintah daerah dan papan pengumuman.",
+      "D": "Menjatuhkan vonis hukum langsung kepada para warga yang dianggap memicu kerusuhan agar situasi segera tenang.",
+      "E": "Membiarkan kedua kelompok menyelesaikan persoalan secara adat sendiri sambil menunggu laporan perkembangan dari kecamatan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "rekonsiliasi_akar_konflik",
+        "B": "bina_toleransi_sekunder",
+        "C": "penyuluhan_umum_normatif",
+        "D": "melampaui_wewenang_yudikatif",
+        "E": "nilai_mati_membiarkan_konflik"
+      }
+    },
+    "discriminator_axis": "Sumbu 4 (Kalibrasi Skala & Urgensi)",
+    "decision_tree_node": "Klaster 3 Q2",
+    "trap_tags": [
+      "salah_urgensi",
+      "bak_pahlawan",
+      "membiarkan_konflik"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/04_SOSIAL_BUDAYA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V075 | 2021 | 09:49]",
+        "[V075 | 2021 | 11:51]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Saat konflik terbuka pecah, pemulihan hubungan antarkelompok menjadi langkah paling mendesak. Pembinaan toleransi baru efektif berjalan setelah kedua pihak berdamai.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena rekonsiliasi menyentuh akar konflik dan mendamaikan kedua kubu. Langkah ini tepat saat bentrokan sudah menimbulkan korban.",
+        "B": "Opsi ini meraih poin 4 karena pembinaan toleransi bernilai positif, tetapi sifatnya jangka panjang. Langkah tersebut kurang mendesak untuk menghentikan bentrokan.",
+        "C": "Opsi ini meraih poin 3 karena penyuluhan normatif terlalu umum dan tidak menjangkau pihak bertikai secara langsung. Konflik akut membutuhkan mediasi nyata.",
+        "D": "Opsi ini meraih poin 2 karena kepala daerah tidak berwenang menjatuhkan vonis hukum. Tugas menjatuhkan vonis berada pada lembaga peradilan.",
+        "E": "Opsi ini meraih poin 1 karena membiarkan pertumpahan darah melanggar tanggung jawab pimpinan daerah. Keselamatan warga wajib segera diselamatkan."
+      },
+      "mnemonic": "Konflik pecah butuh rekonsiliasi dulu, baru bina toleransi.",
+      "point_5_vs_4_diff": "Mengacu Klaster 3 Q2, opsi A meraih Poin 5 karena memulihkan hubungan lewat rekonsiliasi saat konflik memuncak. Opsi B turun ke Poin 4 karena pembinaan toleransi bersifat lanjutan."
+    },
+    "seed_id": "TKP-MAT-043"
+  },
+  {
+    "id": "TKP-SB-007",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Empati dan Edukasi Lingkungan Inklusif",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda melihat keluarga Pak Andi dikucilkan oleh sebagian tetangga di kompleks perumahan karena memeluk agama yang berbeda dari mayoritas warga. Warga juga sering mempersulit keluarga tersebut saat hendak mengadakan kegiatan ibadah keluarga. Sebagai bagian dari warga lingkungan itu, tindakan manakah yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Menyadarkan para tetangga bahwa perbedaan latar belakang keyakinan adalah hal wajar yang tidak perlu dipermasalahkan dalam pergaulan.",
+      "B": "Mendorong Pak Andi mengungkapkan rasa kecewanya secara terbuka dalam rapat warga agar tetangga yang mengucilkan merasa jera.",
+      "C": "Menyadarkan tetangga secara persuasif agar memberi kesempatan keluarga Pak Andi tinggal, beribadah, dan bergaul wajar di perumahan.",
+      "D": "Mendatangi rumah Pak Andi untuk menyampaikan simpati pribadi lalu menasihatinya agar tetap bersabar menghadapi sikap tetangga.",
+      "E": "Menyarankan keluarga Pak Andi mencari tempat tinggal baru di kawasan lain agar terhindar dari perlakuan tidak adil warga."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "edukasi_umum_kurang_hak_ibadah",
+        "B": "picu_eskalasi_konflik_baru",
+        "C": "edukasi_lengkap_hak_warga",
+        "D": "simpati_kosong_tanpa_ubah_lingkungan",
+        "E": "nilai_mati_legitimasi_eksklusi"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "simpati_kosong",
+      "solusi_setengah_jalan",
+      "memicu_konflik_baru"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/04_SOSIAL_BUDAYA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V075 | 2021 | 12:34]",
+        "[V075 | 2021 | 14:50]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; UUD NRI 1945 Pasal 28E ayat (1); BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Pengucilan warga minoritas harus diselesaikan dengan mengedukasi lingkungan sekitar agar menjamin hak hidup, ibadah, dan pergaulan sosial secara setara.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda berupaya menyadarkan tetangga soal keberagaman. Namun, pesan itu belum menyentuh hak beribadah dan bergaul Pak Andi.",
+        "B": "Opsi ini meraih poin 2 karena mendorong korban mengonfrontasi warga berisiko memperkeruh ketegangan. Masalah pengucilan membutuhkan jembatan dialog.",
+        "C": "Opsi ini meraih poin 5 karena Anda langsung menyadarkan tetangga untuk menjamin hak tinggal, beribadah, dan bergaul. Solusi ini tuntas menyentuh akar masalah.",
+        "D": "Opsi ini meraih poin 3 karena Anda hanya memberi simpati pribadi kepada korban. Sikap lingkungan yang mengucilkan belum berubah sama sekali.",
+        "E": "Opsi ini meraih poin 1 karena Anda justru menyuruh korban mengalah dan pindah rumah. Tindakan tersebut membenarkan diskriminasi lingkungan."
+      },
+      "mnemonic": "Rangkul korban dan sadarkan lingkungan soal hak tinggal serta ibadah.",
+      "point_5_vs_4_diff": "Mengacu Uji Inklusi pada Stage 4 Playbook, opsi C meraih Poin 5 karena menjamin hak beribadah dan bergaul. Opsi A turun ke Poin 4 karena imbauannya masih umum."
+    },
+    "seed_id": "TKP-MAT-044"
+  },
+  {
+    "id": "TKP-SB-008",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Peran Perekat Bangsa dalam Perbedaan Pendapat",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda menjabat sebagai Ketua RW di lingkungan pemukiman yang beragam. Menjelang masa pemilihan umum, perdebatan pilihan politik antartetangga memanas di pos ronda sehingga membuat suasana lingkungan menjadi tidak nyaman. Langkah nyata manakah yang paling tepat Anda lakukan sesuai peran perekat persatuan?",
+    "options": {
+      "A": "Berusaha mencari cara terbaik secara diam-diam agar suasana lingkungan kembali kondusif tanpa perlu menegur warga yang berdebat.",
+      "B": "Mengingatkan warga dengan bijak bahwa kerukunan warga jauh lebih penting daripada perbedaan pilihan politik.",
+      "C": "Menutup sementara kegiatan pos ronda selama masa kampanye agar warga tidak lagi berkumpul membahas isu politik.",
+      "D": "Meminta ketua RT setempat mencatat nama warga yang sering memulai perdebatan politik untuk diberi surat teguran lingkungan.",
+      "E": "Ikut menyampaikan pandangan politik pribadi di pos ronda agar perdebatan warga terasa lebih seimbang dari berbagai sisi."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "niat_kondusif_tanpa_aksi",
+        "B": "aksi_nyata_perekat_persatuan",
+        "C": "batasi_ruang_kaku",
+        "D": "pendekatan_represif_keliru",
+        "E": "nilai_mati_ikut_berdebat"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "niat_tanpa_aksi",
+      "robot_sop",
+      "melanggar_netralitas"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/04_SOSIAL_BUDAYA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V071 | 2021 | 18:24]",
+        "[V071 | 2021 | 20:40]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Pemimpin lingkungan wajib turun langsung menjaga persatuan warga saat tensi politik naik. Aksi nyata mengingatkan nilai kebersamaan mengalahkan rencana mencari cara tanpa tindakan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda berniat menciptakan suasana kondusif. Namun, sekadar mencari cara tanpa tindakan langsung belum meredakan ketegangan warga.",
+        "B": "Opsi ini meraih poin 5 karena Anda langsung mengingatkan warga akan pentingnya kebersamaan. Langkah ini menjalankan fungsi perekat persatuan secara nyata.",
+        "C": "Opsi ini meraih poin 3 karena menutup pos ronda memang mengurangi gesekan sesaat, tetapi menghilangkan sarana silaturahmi serta ronda keamanan warga.",
+        "D": "Opsi ini meraih poin 2 karena pendataan untuk surat teguran terkesan represif dan kaku terhadap warga yang sekadar berbeda pendapat.",
+        "E": "Opsi ini meraih poin 1 karena Anda ikut terlibat dalam perdebatan politik. Peran tokoh lingkungan seharusnya menengahi, bukan memperkeruh suasana."
+      },
+      "mnemonic": "Jangan cuma cari cara; langsung ingatkan warga bahwa rukun lebih utama.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 1 Playbook, opsi B meraih Poin 5 karena memuat aksi nyata mengingatkan warga. Opsi A turun ke Poin 4 karena baru sebatas mencari cara."
+    },
+    "seed_id": "TKP-MAT-045"
+  },
+  {
+    "id": "TKP-SB-009",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Pelestarian Budaya dalam Momentum Nasional",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda menjadi panitia peringatan hari kemerdekaan tingkat instansi. Dalam rapat persiapan, seorang anggota mengusulkan agar rangkaian acara memasukkan pertunjukan dan lomba bertema budaya tradisional daerah. Sikap dan alasan dukungan manakah yang paling tepat Anda sampaikan?",
+    "options": {
+      "A": "Mendukung usulan tersebut sebagai sarana mengenalkan ragam budaya tradisional kepada pegawai generasi muda di kantor.",
+      "B": "Menyetujui usulan itu asalkan panitia tetap memprioritaskan perlombaan hiburan modern yang paling diminati mayoritas peserta.",
+      "C": "Menerima usulan peserta dengan menyerahkan sepenuhnya rincian konsep acara budaya kepada pihak pengusul tanpa pembahasan.",
+      "D": "Menolak usulan acara budaya tradisional karena peringatan kemerdekaan sebaiknya berfokus pada lomba ketangkasan dan upacara saja.",
+      "E": "Mendukung penuh usulan tersebut sebagai sarana merawat dan melestarikan kekayaan budaya tradisional bangsa di tengah masyarakat."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "alasan_edukasi_sekunder",
+        "B": "syarat_mayoritas_modern",
+        "C": "lepas_tangan_ke_pengusul",
+        "D": "nilai_mati_tolak_budaya",
+        "E": "tujuan_utama_rawat_budaya"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "alasan_kurang_utama",
+      "syarat_memberatkan",
+      "lepas_tangan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/04_SOSIAL_BUDAYA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V056 | 2022 | 20:24]",
+        "[V056 | 2022 | 22:48]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Kegiatan budaya dalam perayaan nasional bertujuan utama merawat keberlanjutan budaya tradisional bangsa. Mengenalkan kepada generasi muda merupakan bagian turunan yang cakupannya lebih sempit.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena bertujuan baik mengenalkan budaya ke generasi muda. Namun, pengenalan semata dapat dilakukan kapan saja dan lebih sempit.",
+        "B": "Opsi ini meraih poin 3 karena memosisikan unsur budaya tradisional sekadar pelengkap setelah lomba modern. Komitmen pelestarian belum kuat.",
+        "C": "Opsi ini meraih poin 2 karena Anda melepas tanggung jawab koordinasi panitia ke pengusul. Kolaborasi rapat tidak berjalan optimal.",
+        "D": "Opsi ini meraih poin 1 karena Anda menutup ruang partisipasi budaya tradisional dalam acara kebangsaan. Sikap itu mengabaikan nilai kebhinekaan.",
+        "E": "Opsi ini meraih poin 5 karena mendukung usulan langsung untuk merawat budaya tradisional. Tujuan ini paling mendasar dan mencakup seluruh peserta."
+      },
+      "mnemonic": "Dukung acara adat untuk merawat budaya bangsa, bukan sekadar mengenalkan.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 2 Playbook, opsi E meraih Poin 5 karena menyasar tujuan utama merawat kelestarian budaya. Opsi A turun ke Poin 4 karena fokus pada pengenalan semata."
+    },
+    "seed_id": "TKP-MAT-046"
+  },
+  {
+    "id": "TKP-SB-010",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Penanaman Nilai Kebinekaan Sejak Dini",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda adalah seorang guru sekolah dasar yang diminta merancang metode pembelajaran agar nilai persatuan, toleransi, dan Pancasila mudah diterima oleh peserta didik usia dini. Pendekatan manakah yang paling efektif Anda pilih agar nilai tersebut melekat dalam keseharian siswa?",
+    "options": {
+      "A": "Menjelaskan definisi sikap toleransi dan tenggang rasa melalui ceramah lisan serta penugasan hafalan setiap awal jam pelajaran.",
+      "B": "Mengusulkan penambahan jam pelajaran Pendidikan Pancasila dan meminta orang tua mengawasi pergaulan anak di rumah masing-masing.",
+      "C": "Memberikan hadiah kecil bagi siswa yang mampu menghafal butir-butir sila Pancasila paling cepat di hadapan teman sekelasnya.",
+      "D": "Mengajarkan nilai Pancasila melalui aktivitas sederhana yang menyenangkan seperti permainan kelompok dan kegiatan kerja bakti bersama.",
+      "E": "Membiarkan siswa berinteraksi sendiri tanpa arahan khusus karena menganggap anak usia sekolah dasar belum memahami konflik sosial."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "ceramah_hafalan_teoretis",
+        "B": "tambah_jam_pelajaran",
+        "C": "orientasi_hadiah_hafalan",
+        "D": "praktik_sederhana_melekat",
+        "E": "nilai_mati_abai_edukasi"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "pendekatan_teoretis",
+      "salah_metode_usia",
+      "mengabaikan_pembinaan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/04_SOSIAL_BUDAYA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V075 | 2021 | 21:12]",
+        "[V075 | 2021 | 22:53]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Anak usia sekolah dasar lebih mudah memahami nilai persatuan melalui pengalaman langsung. Permainan bersama dan kerja bakti menanamkan kebiasaan nyata sejak dini.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena ceramah dan hafalan kurang efektif membangun empati anak usia dini. Siswa butuh praktik kebersamaan.",
+        "B": "Opsi ini meraih poin 4 karena pelibatan orang tua dan jam belajar memang mendukung. Namun, metode pengajarannya belum menyentuh praktik nyata siswa.",
+        "C": "Opsi ini meraih poin 2 karena hadiah hafalan membuat anak berfokus pada imbalan, bukan penghayatan nilai toleransi dalam bergaul.",
+        "D": "Opsi ini meraih poin 5 karena permainan kelompok dan kerja bakti sesuai dengan psikologi anak. Nilai Pancasila melekat lewat pengalaman langsung.",
+        "E": "Opsi ini meraih poin 1 karena guru melepaskan tanggung jawab pembinaan karakter kebangsaan sejak dini."
+      },
+      "mnemonic": "Untuk anak SD, tanamkan nilai Pancasila lewat permainan dan kerja bakti.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 2 Playbook, opsi D meraih Poin 5 karena memakai praktik sederhana yang tepat sasaran usia SD. Opsi B turun ke Poin 4 karena baru menambah jam tanpa metode praktik."
+    },
+    "seed_id": "TKP-MAT-047"
+  },
+  {
+    "id": "TKP-SB-011",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Minat dan Wawasan Kebudayaan Bangsa",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Setelah sepekan bekerja padat, Anda berencana menonton film hiburan luar negeri untuk melepas lelah. Tiba-tiba seorang rekan mengajak Anda menonton pertunjukan seni tari dan teater daerah di gedung kesenian setempat, padahal Anda kurang menyukai pertunjukan tersebut. Keputusan dan alasan manakah yang paling tepat?",
+    "options": {
+      "A": "Memilih menonton pertunjukan seni daerah tersebut meskipun kurang suka demi memperluas wawasan kebudayaan bangsa.",
+      "B": "Ikut menonton pertunjukan seni daerah karena merasa sangat bangga dan menilai budaya daerah itu paling unggul.",
+      "C": "Tetap mengajak rekan menonton film luar negeri saja dengan alasan jadwal tayangnya sudah direncanakan sejak awal pekan.",
+      "D": "Menolak ajakan rekan dengan sopan karena merasa selera hiburan pribadi di akhir pekan tidak boleh terganggu pekerjaan.",
+      "E": "Mengusulkan kepada rekan agar hanya menonton cuplikan pertunjukan seni daerah itu sebentar lalu pindah ke bioskop."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "apresiasi_perluas_wawasan_bangsa",
+        "B": "etnosentris_bangga_berlebih",
+        "C": "utamakan_hiburan_asing",
+        "D": "nilai_mati_tolak_seni_daerah",
+        "E": "kompromi_setengah_hati"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "etnosentrisme",
+      "hiburan_asing",
+      "setengah_hati"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/04_SOSIAL_BUDAYA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V026 | 2023 | 04:10]",
+        "[V056 | 2022 | 37:59]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Keterbukaan mempelajari seni daerah menunjukkan kecintaan dan wawasan kebudayaan bangsa. Kebanggaan berlebihan pada satu daerah justru mendekati sikap etnosentrisme.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda bersedia mengapresiasi seni daerah untuk menambah wawasan kebudayaan bangsa. Anda melampaui selera pribadi demi inklusivitas.",
+        "B": "Opsi ini meraih poin 4 karena Anda ikut hadir menonton seni daerah. Namun, rasa bangga berlebihan berisiko memunculkan sikap meremehkan budaya daerah lain.",
+        "C": "Opsi ini meraih poin 2 karena Anda tetap memilih hiburan asing dan menolak ajakan mengenal seni lokal.",
+        "D": "Opsi ini meraih poin 1 karena Anda menutup diri dari kegiatan budaya bersama rekan tanpa upaya beradaptasi.",
+        "E": "Opsi ini meraih poin 3 karena Anda menonton hanya sebentar dan setengah hati untuk segera beralih ke bioskop."
+      },
+      "mnemonic": "Pilih seni daerah untuk menambah wawasan bangsa, bukan karena fanatik sempit.",
+      "point_5_vs_4_diff": "Mengacu Klaster 3 Q3, opsi A meraih Poin 5 karena bertujuan menambah wawasan kebudayaan bangsa. Opsi B turun ke Poin 4 karena mengandung kebanggaan sempit berlebihan."
+    },
+    "seed_id": "TKP-MAT-049"
+  },
+  {
+    "id": "TKP-SB-012",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Empati dan Berbagi Pengetahuan Tanpa Mengambil Alih",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dalam sebuah tugas kelompok proyek sosial, Anda yang memiliki kemampuan analisis cepat dipasangkan oleh pengajar dengan seorang teman dari daerah lain yang masih kesulitan memahami materi tugas tersebut. Tindakan manakah yang paling tepat Anda lakukan agar kolaborasi berjalan efektif?",
+    "options": {
+      "A": "Menerima pembagian pasangan itu dengan baik lalu mengerjakan seluruh bagian tugas teman agar hasil kelompok cepat selesai tepat waktu.",
+      "B": "Meminta pengajar menukar pasangan kelompok dengan alasan perbedaan kecepatan belajar menghambat pencapaian nilai kelompok.",
+      "C": "Menerima pembagian kelompok dengan ramah lalu mengajari teman tersebut agar memahami materi dan mandiri.",
+      "D": "Membagi tugas menjadi dua bagian terpisah secara kaku tanpa saling berdiskusi agar masing-masing fokus pada tanggung jawab sendiri.",
+      "E": "Membiarkan teman tersebut mencari tahu materi sendiri terlebih dahulu sementara saya langsung menyelesaikan seluruh draf utama proyek."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "ambil_alih_tidak_mandiri",
+        "B": "nilai_mati_diskriminatif_kelompok",
+        "C": "peduli_ajar_berdayakan",
+        "D": "kerja_terpisah_tanpa_empati",
+        "E": "abai_kesulitan_rekan"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "one_man_show",
+      "tidak_memberdayakan",
+      "menolak_keragaman"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/04_SOSIAL_BUDAYA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V071 | 2021 | 16:44]",
+        "[V071 | 2021 | 18:09]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis & Kolaboratif)"
+    },
+    "rationale": {
+      "key_reason": "Kerja sama dalam keberagaman menuntut kepedulian untuk saling menguatkan. Mengajari rekan lebih bermakna daripada mengambil alih seluruh tugas yang membuat rekan tetap tertinggal.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda berbaik hati menerima pasangan dan menjaga tenggat. Namun, mengerjakan semua tugas membuat teman Anda tidak belajar mandiri.",
+        "B": "Opsi ini meraih poin 1 karena Anda menolak bekerja sama dengan rekan yang berbeda kemampuan dan latar belakang. Sikap itu tidak inklusif.",
+        "C": "Opsi ini meraih poin 5 karena Anda menerima dengan ramah sekaligus mengajari teman agar berdaya. Ilmu terbagi dan tugas kelompok terselesaikan bersama.",
+        "D": "Opsi ini meraih poin 3 karena Anda bekerja secara kaku dan terpisah tanpa membantu kesulitan teman satu kelompok.",
+        "E": "Opsi ini meraih poin 2 karena Anda mengabaikan teman yang kesulitan dan memilih melangkah sendiri."
+      },
+      "mnemonic": "Peduli itu mengajari agar teman ikut paham, bukan mengambil alih tugasnya.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 6 Playbook, opsi C meraih Poin 5 karena mengajari rekan agar paham dan mandiri. Opsi A turun ke Poin 4 karena mengambil alih semua tugasnya."
+    },
+    "seed_id": "TKP-MAT-052"
+  }
+]

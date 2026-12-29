@@ -1,0 +1,732 @@
+[
+  {
+    "id": "TKP-TIK-001",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Transfer Pengetahuan Teknologi ke Rekan Senior",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-TIK-01",
+    "pair_variable": "Kapasitas beban kerja dan pengulangan pertanyaan bantuan aplikasi rekan",
+    "difficulty": "medium",
+    "stem": "Kantor Anda baru mewajibkan seluruh pegawai memakai sistem surat elektronik dan tata naskah digital. Sebagai pegawai muda yang telah menguasai aplikasi tersebut, Anda melihat seorang rekan senior masih terus mencatat manual karena kebingungan. Kebetulan beban kerja Anda hari ini sedang longgar. Tindakan manakah yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Mengambil alih sementara seluruh penginputan dokumen milik rekan senior tersebut agar laporan unit cepat selesai sesuai jadwal.",
+      "B": "Membantu memasukkan sebagian berkas milik rekan senior hanya saat waktu istirahat tanpa menjelaskan langkah kerjanya.",
+      "C": "Membiarkan rekan senior berlatih sendiri hingga terbiasa karena setiap pegawai wajib belajar mandiri sesuai aturan kantor.",
+      "D": "Menjelaskan manfaat sistem digital lalu membimbing rekan senior mempraktikkannya agar ia bekerja mandiri.",
+      "E": "Mengusulkan kepada kepala bagian agar rekan senior tersebut diberi pengecualian tetap memakai cara manual menjelang masa pensiun."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "ambil_alih_ketergantungan",
+        "B": "bantu_sesekali_tanpa_ajar",
+        "C": "abai_kesulitan_rekan",
+        "D": "edukasi_bimbing_kemandirian",
+        "E": "nilai_mati_tolak_transformasi"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "one_man_show",
+      "tidak_memberdayakan",
+      "ketergantungan_rekan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/05_TIK_TEKNOLOGI_INFORMASI.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V071 | 2021 | 26:59]",
+        "[V071 | 2021 | 29:31]",
+        "[V026 | 2023 | 02:20]",
+        "[V026 | 2023 | 03:24]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif & Kolaboratif)"
+    },
+    "rationale": {
+      "key_reason": "Saat beban kerja longgar, ASN wajib membantu rekan senior beradaptasi dengan teknologi baru. Mengajari langsung membangun kemandirian sekaligus menumbuhkan kesadaran akan manfaat sistem digital.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda mengambil alih seluruh pekerjaan rekan senior. Cara ini menjaga jadwal sesaat, tetapi membuat rekan tetap bergantung.",
+        "B": "Opsi ini meraih poin 4 karena Anda bersedia membantu rekan saat sempat. Namun, membantu tanpa menjelaskan langkah membuat rekan belum bisa mandiri.",
+        "C": "Opsi ini meraih poin 2 karena Anda membiarkan rekan kesulitan tanpa dukungan. Sikap itu menghambat adaptasi teknologi di unit kerja.",
+        "D": "Opsi ini meraih poin 5 karena Anda menjelaskan manfaat sistem lalu membimbing praktik langsung. Rekan senior menjadi paham dan mampu mengoperasikannya sendiri.",
+        "E": "Opsi ini meraih poin 1 karena Anda meminta pengecualian dari kewajiban sistem digital kantor. Usulan tersebut menentang kebijakan modernisasi kerja."
+      },
+      "mnemonic": "Saat waktu longgar, jelaskan manfaat teknologi dan ajari rekan sampai mandiri.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q3, opsi D meraih Poin 5 karena membimbing rekan agar mandiri memakai sistem. Opsi B turun ke Poin 4 karena hanya membantu tanpa mengajari."
+    },
+    "seed_id": "TKP-MP-10"
+  },
+  {
+    "id": "TKP-TIK-002",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Batas Kapasitas Kerja dan Panduan Mandiri",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-TIK-01",
+    "pair_variable": "Kapasitas beban kerja dan pengulangan pertanyaan bantuan aplikasi rekan",
+    "difficulty": "hard",
+    "stem": "Seorang rekan kerja kembali meminta Anda mengajarinya cara mengoperasikan aplikasi pelaporan kantor, padahal Anda sudah pernah menjelaskannya secara rinci pekan lalu. Saat ini Anda sedang dikejar tenggat laporan penting yang menumpuk dan membutuhkan konsentrasi penuh. Tindakan manakah yang paling tepat Anda ambil?",
+    "options": {
+      "A": "Meminta maaf dengan sopan belum bisa mendampingi langsung karena tugas menumpuk, lalu mengarahkan rekan mempelajari video panduan resmi kantor.",
+      "B": "Tetap meluangkan waktu mengajarinya sebentar karena merasa tidak enak hati menolak permintaan rekan meskipun pekerjaan sendiri tertunda.",
+      "C": "Menjanjikan akan membantunya nanti setelah seluruh laporan saya selesai tanpa memberikan petunjuk belajar apa pun untuk saat ini.",
+      "D": "Meminta rekan tersebut menyerahkan data mentahnya kepada saya agar bisa saya bantu inputkan secara cepat pada malam hari.",
+      "E": "Menolak permintaannya dengan ketus karena menganggap rekan tersebut malas mencatat saat pelatihan aplikasi minggu lalu."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "santun_jaga_target_panduan_mandiri",
+        "B": "enggak_enakan_korbankan_tugas",
+        "C": "janji_tunda_tanpa_solusi",
+        "D": "ambil_alih_tidak_berdayakan",
+        "E": "nilai_mati_sikap_kasar"
+      }
+    },
+    "discriminator_axis": "Sumbu 4 (Kalibrasi Skala & Urgensi)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "enggak_enakan",
+      "janji_tunda",
+      "one_man_show"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/05_TIK_TEKNOLOGI_INFORMASI.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V071 | 2021 | 26:59]",
+        "[V071 | 2021 | 29:31]",
+        "[V026 | 2023 | 02:20]",
+        "[V026 | 2023 | 03:24]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kompeten & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Saat beban tugas pribadi padat dan materi sudah pernah diajarkan, mengarahkan rekan ke panduan belajar mandiri menjaga dua kepentingan. Target pribadi selesai sekaligus rekan tetap terbantu.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda menjaga tenggat tugas sambil tetap memberi solusi belajar mandiri lewat video panduan. Komunikasi tetap santun.",
+        "B": "Opsi ini meraih poin 4 karena Anda berniat menolong rekan dengan ramah. Namun, rasa sungkan itu justru mengganggu tenggat pekerjaan utama Anda.",
+        "C": "Opsi ini meraih poin 3 karena Anda sekadar menunda bantuan tanpa memberi panduan yang bisa langsung dipakai rekan saat itu.",
+        "D": "Opsi ini meraih poin 2 karena Anda menawarkan mengambil alih input data. Cara tersebut menambah beban kerja sekaligus meniadakan proses belajar rekan.",
+        "E": "Opsi ini meraih poin 1 karena Anda merespons rekan dengan nada ketus dan merendahkan. Sikap kasar merusak suasana kerja tim."
+      },
+      "mnemonic": "Jika sibuk dan sudah pernah diajari, minta maaf lalu arahkan ke video tutorial.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 4 dan Playbook baris 10, opsi A meraih Poin 5 karena mengarahkan ke tutorial mandiri tanpa mengorbankan tenggat. Opsi B turun ke Poin 4 karena terjebak rasa sungkan."
+    },
+    "seed_id": "TKP-MP-10"
+  },
+  {
+    "id": "TKP-TIK-003",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Etika Digital dan Keteladanan Kolektif",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-TIK-02",
+    "pair_variable": "Keteladanan kolektif memakai aplikasi legal vs kepatuhan pribadi saja",
+    "difficulty": "medium",
+    "stem": "Anda bersama kelompok mahasiswa sedang menjalankan pengabdian masyarakat di desa dan ingin menonton pertandingan tim nasional melalui layar bersama warga. Seorang rekan menawarkan tautan siaran streaming ilegal gratis agar kelompok tidak perlu mengeluarkan biaya langganan. Sikap manakah yang paling tepat Anda ambil?",
+    "options": {
+      "A": "Berlangganan aplikasi siaran resmi berbayar untuk perangkat pribadi saya sendiri lalu menonton terpisah di kamar penginapan.",
+      "B": "Menolak tautan ilegal dan mengajak seluruh anggota kelompok memakai aplikasi resmi berbayar untuk memberi teladan baik bagi warga.",
+      "C": "Mengizinkan penggunaan tautan gratis sekali itu saja dengan alasan kegiatan menonton bersama warga hanya bersifat hiburan sementara.",
+      "D": "Diam saja dan memilih tidak ikut acara menonton bersama tanpa mengingatkan rekan mengenai bahaya serta pelanggaran tautan ilegal.",
+      "E": "Membantu rekan menyambungkan tautan siaran gratis ke proyektor agar warga desa tetap terhibur dan biaya kelompok lebih hemat."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "patuh_legal_diri_sendiri",
+        "B": "keteladanan_kolektif_legal",
+        "C": "kompromi_pelanggaran_sementara",
+        "D": "pasif_hindari_tanpa_ajak",
+        "E": "nilai_mati_pakai_bajakan"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 4 Q1",
+    "trap_tags": [
+      "kepatuhan_individual",
+      "pembiaran_ilegal",
+      "aplikasi_bajakan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/05_TIK_TEKNOLOGI_INFORMASI.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V002 | 2026 | 19:07]",
+        "[V002 | 2026 | 20:24]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; UU Hak Cipta; BerAKHLAK (Akuntabel & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Kepatuhan hukum digital berdampak lebih luas apabila diwujudkan melalui ajakan bersama. Keteladanan kolektif memakai layanan resmi jauh lebih kuat daripada sekadar patuh untuk diri sendiri.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda memilih aplikasi resmi yang legal. Namun, dampaknya hanya untuk diri sendiri dan membiarkan rekan memakai akses ilegal.",
+        "B": "Opsi ini meraih poin 5 karena Anda menolak tautan ilegal sekaligus mengajak kelompok memakai layanan resmi. Tindakan ini memberi teladan positif bagi warga.",
+        "C": "Opsi ini meraih poin 2 karena Anda tetap melanggar hak cipta dengan dalih hiburan sesaat. Pelanggaran digital tetap berbahaya bagi keamanan perangkat.",
+        "D": "Opsi ini meraih poin 3 karena Anda menghindar dari akses ilegal tanpa mengingatkan rekan tentang risiko hukum dan etika digital.",
+        "E": "Opsi ini meraih poin 1 karena Anda memfasilitasi pemutaran siaran ilegal di ruang publik desa. Perbuatan itu melanggar hukum dan merusak keteladanan."
+      },
+      "mnemonic": "Jangan cuma patuh sendiri; ajak tim memakai aplikasi legal sebagai teladan.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q1, opsi B meraih Poin 5 karena mengajak seluruh kelompok memakai aplikasi resmi. Opsi A turun ke Poin 4 karena kepatuhannya hanya untuk diri sendiri."
+    },
+    "seed_id": "TKP-MP-17"
+  },
+  {
+    "id": "TKP-TIK-004",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Etika Digital dan Keteladanan Kolektif",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-TIK-02",
+    "pair_variable": "Keteladanan kolektif memakai aplikasi legal vs kepatuhan pribadi saja",
+    "difficulty": "hard",
+    "stem": "Tim publikasi unit kerja Anda perlu mengolah desain poster layanan masyarakat secara cepat, tetapi anggaran pembelian lisensi perangkat lunak desain berbayar belum tersedia. Seorang anggota tim membagikan tautan aplikasi desain bajakan agar seluruh anggota dapat langsung menginstalnya gratis. Tindakan manakah yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Menolak tautan bajakan itu lalu diam-diam memakai aplikasi resmi pribadi di laptop sendiri tanpa menegur anggota tim lainnya.",
+      "B": "Menyarankan tim tetap memakai aplikasi bajakan sementara waktu sampai proses pengadaan lisensi resmi kantor selesai diajukan.",
+      "C": "Memasang aplikasi bajakan di komputer khusus ruang publikasi kantor agar perangkat pribadi pegawai tetap aman dari gangguan virus.",
+      "D": "Menunda pengerjaan seluruh materi publikasi selama berbulan-bulan sambil menunggu pengadaan perangkat lunak berbayar dari pusat.",
+      "E": "Menolak file bajakan tersebut dan mengajak seluruh tim memakai aplikasi desain gratis berlisensi resmi agar tetap aman dan legal."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "patuh_individual_diam",
+        "B": "kompromi_bajakan_sementara",
+        "C": "nilai_mati_pakai_bajakan_kantor",
+        "D": "robot_sop_tunda_layanan",
+        "E": "ajak_kolektif_aplikasi_legal"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 4 Q1",
+    "trap_tags": [
+      "kepatuhan_individual",
+      "aplikasi_bajakan",
+      "robot_sop"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/05_TIK_TEKNOLOGI_INFORMASI.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V002 | 2026 | 19:07]",
+        "[V002 | 2026 | 20:24]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Penggunaan perangkat lunak bajakan melanggar hukum dan membahayakan keamanan data instansi. ASN perlu menolak sekaligus mengajak rekan beralih ke alternatif resmi yang legal.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda menjaga perangkat pribadi tetap memakai aplikasi resmi. Namun, Anda membiarkan tim memakai perangkat lunak bajakan.",
+        "B": "Opsi ini meraih poin 2 karena Anda membenarkan penggunaan perangkat lunak ilegal untuk sementara. Praktik tersebut membuka celah pelanggaran hak cipta dan kebocoran data.",
+        "C": "Opsi ini meraih poin 1 karena Anda memasang perangkat lunak ilegal pada aset komputer kantor. Tindakan ini membahayakan jaringan dan melanggar aturan.",
+        "D": "Opsi ini meraih poin 3 karena Anda bersikap kaku menunda publikasi layanan masyarakat tanpa mencari alternatif aplikasi legal yang gratis.",
+        "E": "Opsi ini meraih poin 5 karena Anda menolak cara ilegal sekaligus mengajak seluruh tim memakai aplikasi gratis resmi. Kinerja berjalan dan legalitas terjaga."
+      },
+      "mnemonic": "Tolak perangkat lunak bajakan; ajak seluruh tim memakai alternatif resmi yang legal.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q1, opsi E meraih Poin 5 karena mengajak seluruh tim beralih ke aplikasi legal. Opsi A turun ke Poin 4 karena hanya patuh secara pribadi."
+    },
+    "seed_id": "TKP-MP-17"
+  },
+  {
+    "id": "TKP-TIK-005",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Keamanan Informasi dan Pencegahan Phishing",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda menerima pesan surel yang mengatasnamakan penyelenggara program penghargaan ASN dan meminta Anda segera mengisi nama pengguna serta kata sandi akun kedinasan untuk mengklaim hadiah. Saat diperhatikan, alamat tautan URL dalam surel itu sedikit berbeda dari domain resmi instansi. Langkah pertama manakah yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Membalas surel pengirim tersebut untuk menanyakan langsung keaslian program penghargaan sebelum memasukkan data akun kedinasan.",
+      "B": "Langsung menghapus pesan surel tersebut tanpa memeriksa keaslian domain maupun melaporkan adanya potensi penipuan ke unit TI.",
+      "C": "Memeriksa keaslian alamat domain situs dan memverifikasi kebenarannya lewat saluran resmi sebelum bertindak.",
+      "D": "Mengklik tautan tersebut sebentar untuk melihat tampilan halaman situsnya tanpa memasukkan kata sandi akun kedinasan.",
+      "E": "Meneruskan tautan hadiah tersebut ke grup percakapan rekan kantor agar teman lain ikut memeriksa apakah hadiahnya benar."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "konfirmasi_ke_penyerang",
+        "B": "abai_tanpa_verifikasi_laporan",
+        "C": "verifikasi_domain_saluran_resmi",
+        "D": "klik_tautan_berisiko_malware",
+        "E": "nilai_mati_sebar_tautan_phishing"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 4 Q1",
+    "trap_tags": [
+      "tanpa_verifikasi_data",
+      "klik_tautan_palsu",
+      "sebar_ancaman"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/05_TIK_TEKNOLOGI_INFORMASI.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V010 | 2024 | 12:06]",
+        "[V010 | 2024 | 13:32]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Tautan mencurigakan dengan domain menyerupai situs resmi berpotensi menjadi serangan phishing. Verifikasi domain dan konfirmasi melalui saluran resmi mencegah kebocoran akun instansi.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda justru mengonfirmasi ke alamat pengirim palsu. Penipu pasti mengaku asli dan tetap memancing data Anda.",
+        "B": "Opsi ini meraih poin 4 karena Anda menghindari jebakan pengisian sandi. Namun, mengabaikan tanpa verifikasi tidak mencegah rekan lain menjadi korban.",
+        "C": "Opsi ini meraih poin 5 karena Anda memeriksa domain dan memverifikasi ke saluran resmi sebelum bertindak. Langkah verifikatif ini melindungi keamanan data.",
+        "D": "Opsi ini meraih poin 2 karena membuka tautan asing berisiko memicu skrip berbahaya atau pengunduhan perangkat lunak perusak otomatis.",
+        "E": "Opsi ini meraih poin 1 karena menyebarkan tautan phishing ke grup kantor memperluas ancaman pembobolan akun bagi seluruh pegawai."
+      },
+      "mnemonic": "Domain mirip bukan berarti asli; cek domain dan verifikasi lewat jalur resmi.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q1, opsi C meraih Poin 5 karena memeriksa domain dan memverifikasi lewat saluran resmi. Opsi B turun ke Poin 4 karena langsung mengabaikan tanpa verifikasi."
+    },
+    "seed_id": "TKP-MAT-054"
+  },
+  {
+    "id": "TKP-TIK-006",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Etika Bermedia Sosial dan Kepatuhan UU ITE",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Anda menjabat sebagai ketua organisasi mahasiswa. Anda mendapati staf divisi humas mengunggah konten kritik terhadap kebijakan pimpinan lembaga dengan bahasa menyerang pribadi dan tuduhan tanpa bukti yang sudah mulai tersebar luas di media sosial. Konten tersebut berpotensi melanggar Undang-Undang ITE. Tindakan tegas manakah yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Menegur secara halus sambil memberi contoh cara mengkritik yang santun tanpa melarang tegas pengunggahan konten tersebut.",
+      "B": "Merencanakan diskusi internal pekan depan untuk merumuskan tata cara penyampaian kritik kebijakan yang lebih baik melalui forum resmi.",
+      "C": "Membiarkan unggahan tersebut tetap tayang karena menganggap kebebasan berpendapat di ruang digital harus dihormati tanpa pembatasan.",
+      "D": "Melarang perbuatan staf tersebut secara tegas dan memintanya segera menarik unggahan karena sudah tersebar serta berisiko melanggar hukum.",
+      "E": "Meminta sekretaris organisasi membuat pernyataan klarifikasi bahwa pendapat staf humas merupakan pandangan pribadi yang tidak mewakili organisasi."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "contoh_tanpa_larang_tegas",
+        "B": "rencana_tunda_saat_tersebar",
+        "C": "nilai_mati_biarkan_langgar_ite",
+        "D": "tegas_larang_hentikan_sebaran",
+        "E": "lepas_tangan_klarifikasi_saja"
+      }
+    },
+    "discriminator_axis": "Sumbu 4 (Kalibrasi Skala & Urgensi)",
+    "decision_tree_node": "Klaster 4 Q1",
+    "trap_tags": [
+      "kurang_tegas",
+      "niat_tanpa_aksi",
+      "pelanggaran_uu_ite"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/05_TIK_TEKNOLOGI_INFORMASI.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V002 | 2026 | 20:40]",
+        "[V002 | 2026 | 22:33]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; UU ITE; BerAKHLAK (Akuntabel & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Konten bermuatan pelanggaran hukum yang sudah tersebar membutuhkan ketegasan pemimpin untuk segera dihentikan. Memberi contoh atau merencanakan tata cara baru saja tidak menghentikan sebaran risiko hukum.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda memberi teladan komunikasi santun. Namun, tidak melarang tegas membuat konten bermasalah tetap beredar di media sosial.",
+        "B": "Opsi ini meraih poin 3 karena Anda baru merencanakan diskusi tata cara kritik pada pekan depan. Konten berisiko hukum itu tetap tersebar hari ini.",
+        "C": "Opsi ini meraih poin 1 karena Anda membiarkan potensi pelanggaran Undang-Undang ITE. Kebebasan berpendapat tetap memiliki batas hukum dan etika.",
+        "D": "Opsi ini meraih poin 5 karena Anda langsung melarang tegas dan menghentikan penyebaran konten. Tindakan itu tepat sasaran menyelamatkan staf dan organisasi.",
+        "E": "Opsi ini meraih poin 2 karena Anda melepaskan tanggung jawab pembinaan staf humas dan membiarkan unggahan berbahaya tetap beredar."
+      },
+      "mnemonic": "Konten sudah tersebar dan rawan langgar UU ITE wajib dilarang tegas sekarang.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q1, opsi D meraih Poin 5 karena melarang tegas saat konten sudah tersebar. Opsi A turun ke Poin 4 karena sekadar memberi contoh tanpa menghentikan pelanggaran."
+    },
+    "seed_id": "TKP-MAT-056"
+  },
+  {
+    "id": "TKP-TIK-007",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Pemanfaatan Aplikasi Kerja dengan Kontrol Kualitas",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Sebagai sekretaris rapat pimpinan, Anda sering kerepotan menyusun notulen panjang secara manual hingga melewati jam kerja. Seorang rekan menyarankan penggunaan aplikasi pencatat rapat otomatis berbasis transkripsi suara yang baru dirilis. Langkah manakah yang paling tepat Anda lakukan agar kinerja meningkat dan akurasi terjaga?",
+    "options": {
+      "A": "Langsung menggunakan aplikasi pencatat otomatis itu untuk menyusun draf notulen rapat, lalu memeriksa ulang isinya sebelum diserahkan kepada pimpinan.",
+      "B": "Menyusun draf notulen menggunakan aplikasi pencatat otomatis tersebut kemudian langsung mengirimkannya ke pimpinan supaya hasil rapat cepat tersedia.",
+      "C": "Mencari tahu dan mempelajari dahulu seluruh fitur aplikasi itu selama beberapa pekan sebelum berani memakainya dalam rapat dinas.",
+      "D": "Tetap menulis notulen seluruhnya secara manual karena merasa cara lama lebih aman daripada bergantung pada perangkat lunak baru.",
+      "E": "Menyerahkan penggunaan aplikasi pencatat otomatis tersebut kepada staf magang sambil tetap mencatat ulang semua isi rapat di buku catatan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "gunakan_nyata_plus_review",
+        "B": "lepas_kontrol_tanpa_review",
+        "C": "belajar_tanpa_pakai_nyata",
+        "D": "nilai_mati_tolak_teknologi",
+        "E": "lempar_tugas_kerja_ganda"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 4 Q2",
+    "trap_tags": [
+      "niat_tanpa_aksi",
+      "lepas_kontrol_kualitas",
+      "menolak_adaptasi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/05_TIK_TEKNOLOGI_INFORMASI.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V028 | 2023 | 05:51]",
+        "[V028 | 2023 | 06:40]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Aplikasi produktivitas harus langsung dipakai untuk menghasilkan kinerja nyata, sambil tetap dikawal lewat pemeriksaan ulang. Penundaan belajar tanpa praktik memperlambat efisiensi unit.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda langsung memakai aplikasi untuk mempercepat kerja sekaligus mereviu akurasi notulen. Efisiensi dan ketelitian terjaga.",
+        "B": "Opsi ini meraih poin 3 karena Anda memang memakai aplikasi, tetapi langsung menyerahkan hasil tanpa reviu. Kesalahan transkripsi berisiko merusak dokumen resmi.",
+        "C": "Opsi ini meraih poin 4 karena Anda mau mempelajari aplikasi baru. Namun, sekadar mencari tahu tanpa langsung memakai menunda penyelesaian masalah saat ini.",
+        "D": "Opsi ini meraih poin 1 karena Anda menolak beradaptasi pada teknologi yang jelas membantu efisiensi kerja.",
+        "E": "Opsi ini meraih poin 2 karena Anda melempar pemanfaatan teknologi ke staf magang sekaligus melakukan pekerjaan ganda secara manual."
+      },
+      "mnemonic": "Langsung pakai aplikasinya untuk hasil nyata, lalu reviu sebelum diserahkan.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q2, opsi A meraih Poin 5 karena langsung memakai aplikasi dan mereviu hasilnya. Opsi C turun ke Poin 4 karena baru sebatas mempelajari tanpa aksi nyata."
+    },
+    "seed_id": "TKP-MAT-057"
+  },
+  {
+    "id": "TKP-TIK-008",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Pemilihan Teknologi Tepat Akar Masalah",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Sebagai staf bagian kepegawaian, Anda menemukan kejanggalan saat inspeksi mendadak pagi hari. Daftar laporan presensi manual terlihat rapi dan penuh, tetapi banyak pegawai ternyata belum tiba di kantor dan belum mengisi presensi secara jujur. Solusi teknologi manakah yang paling tepat sasaran untuk Anda usulkan kepada pimpinan?",
+    "options": {
+      "A": "Mengusulkan penerbitan surat imbauan disiplin berkala melalui grup percakapan pegawai agar semua karyawan datang tepat waktu.",
+      "B": "Mengusulkan penambahan kamera pengawas di pintu masuk kantor untuk memantau jam kedatangan setiap pegawai dari ruang keamanan.",
+      "C": "Mengusulkan penggunaan mesin absensi sidik jari konvensional yang diletakkan di meja pos jaga gerbang depan gedung kantor.",
+      "D": "Membiarkan kondisi tersebut sambil mencatat nama pegawai yang terlambat saja tanpa mengusulkan perubahan sistem pencatatan.",
+      "E": "Mengusulkan aplikasi presensi digital berbasis lokasi yang hanya dapat diakses di wilayah kerja kantor."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "imbauan_tanpa_kontrol_sistem",
+        "B": "solusi_kamera_tidak_otomatis",
+        "C": "teknologi_kurang_mumpuni_antrean",
+        "D": "nilai_mati_pasrah_pelanggaran",
+        "E": "solusi_digital_berbasis_lokasi"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "teknologi_kurang_mumpuni",
+      "salah_sasaran",
+      "pasrah_pelanggaran"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/05_TIK_TEKNOLOGI_INFORMASI.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V028 | 2023 | 10:58]",
+        "[V028 | 2023 | 11:41]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Manipulasi daftar hadir menuntut solusi teknologi yang memverifikasi keberadaan fisik pegawai secara akurat. Aplikasi presensi berbasis lokasi memastikan pegawai benar berada di kantor saat mengisi kehadiran.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena surat imbauan bersifat administratif semata dan tidak menutup celah pengisian presensi fiktif.",
+        "B": "Opsi ini meraih poin 3 karena kamera pengawas hanya merekam visual tanpa menghasilkan rekap data kehadiran yang terintegrasi otomatis.",
+        "C": "Opsi ini meraih poin 4 karena mesin sidik jari sudah mengurangi titip absen. Namun, perangkat konvensional di gerbang masih kalah fleksibel dibandingkan sistem lokasi digital.",
+        "D": "Opsi ini meraih poin 1 karena membiarkan kecurangan presensi berulang merusak akuntabilitas disiplin pegawai.",
+        "E": "Opsi ini meraih poin 5 karena aplikasi presensi berbasis lokasi memvalidasi keberadaan pegawai di kantor secara akurat dan real time."
+      },
+      "mnemonic": "Atasi presensi fiktif dengan aplikasi berbasis lokasi yang mengunci titik kantor.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q3, opsi E meraih Poin 5 karena memilih aplikasi presensi digital berbasis lokasi paling mumpuni. Opsi C turun ke Poin 4 karena masih memilih perangkat sidik jari lama."
+    },
+    "seed_id": "TKP-MAT-058"
+  },
+  {
+    "id": "TKP-TIK-009",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Pemenuhan Kompetensi Sertifikasi Digital",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda berulang kali gagal dalam seleksi penempatan posisi analis data karena instansi mewajibkan kepemilikan sertifikasi perangkat lunak pengolah data resmi. Padahal, Anda merasa sudah mampu mengoperasikan perangkat lunak tersebut secara otodidak dalam pekerjaan sehari-hari. Langkah paling tepat untuk mengatasi hambatan itu adalah...",
+    "options": {
+      "A": "Membeli buku panduan terbaru lalu berlatih mandiri setiap malam di rumah agar kemampuan analisis data semakin terasah.",
+      "B": "Mendaftar dan mengikuti ujian sertifikasi resmi perangkat lunak yang paling banyak dipersyaratkan oleh instansi tujuan.",
+      "C": "Mengikuti kursus daring berbayar dari komunitas pengolah data tanpa mengecek apakah program itu menerbitkan sertifikat resmi.",
+      "D": "Berhenti melamar posisi analis data dan beralih mencari lowongan pekerjaan administratif yang tidak mensyaratkan keahlian perangkat lunak.",
+      "E": "Tetap melampirkan surat pernyataan pengalaman kerja otodidak ke panitia seleksi meskipun tidak memiliki dokumen sertifikat resmi."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "belajar_mandiri_tanpa_sertifikat",
+        "B": "ambil_sertifikasi_wajib",
+        "C": "kursus_belum_pasti_sertifikat",
+        "D": "nilai_mati_menyerah_kompetensi",
+        "E": "abaikan_syarat_administrasi"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "kurang_syarat_kunci",
+      "belajar_tanpa_sertifikasi",
+      "menyerah"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/05_TIK_TEKNOLOGI_INFORMASI.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V026 | 2023 | 06:09]",
+        "[V026 | 2023 | 07:42]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kompeten & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Hambatan utama pada kasus ini ialah ketiadaan bukti sertifikasi resmi yang diwajibkan. Mengikuti sertifikasi perangkat lunak menjawab langsung syarat seleksi secara tuntas.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena belajar dari buku memang menambah wawasan, tetapi tidak menghasilkan sertifikat resmi yang menjadi syarat mutlak seleksi.",
+        "B": "Opsi ini meraih poin 5 karena Anda langsung mengambil sertifikasi perangkat lunak yang disyaratkan. Langkah ini menuntaskan akar penolakan berkas.",
+        "C": "Opsi ini meraih poin 4 karena kursus daring meningkatkan keahlian teknis. Namun, tanpa kepastian sertifikat resmi, syarat administrasi belum tentu terpenuhi.",
+        "D": "Opsi ini meraih poin 1 karena Anda memilih menyerah dan menghindari tuntutan kompetensi digital pada era kerja modern.",
+        "E": "Opsi ini meraih poin 2 karena surat pernyataan pribadi tidak dapat menggantikan bukti sertifikasi resmi yang telah ditetapkan panitia seleksi."
+      },
+      "mnemonic": "Jika syarat wajibnya sertifikasi resmi, langsung ikuti ujian sertifikasinya.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q3, opsi B meraih Poin 5 karena menjawab langsung syarat wajib sertifikasi resmi. Opsi C turun ke Poin 4 karena kursus belum menjamin adanya sertifikat resmi."
+    },
+    "seed_id": "TKP-MAT-059"
+  },
+  {
+    "id": "TKP-TIK-010",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Penanganan Masalah Kapasitas Perangkat Kerja",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda mendapatkan tugas menyusun model visualisasi tiga dimensi untuk proyek infrastruktur daerah yang membutuhkan pemasangan perangkat lunak berukuran sangat besar. Saat akan memasang aplikasi itu, ruang penyimpanan laptop kerja Anda ternyata sudah penuh. Tindakan paling efektif untuk mengatasi akar masalah tersebut adalah...",
+    "options": {
+      "A": "Meminjam laptop milik rekan kerja lain setiap kali perlu mengoperasikan perangkat lunak visualisasi selama pengerjaan proyek berlangsung.",
+      "B": "Menghapus sebagian aplikasi serta dokumen proyek yang dianggap kurang penting demi mengosongkan ruang penyimpanan sementara waktu.",
+      "C": "Memeriksa sisa ruang penyimpanan lalu meningkatkan kapasitas memori penyimpanan laptop agar perangkat lunak dapat terpasang lancar.",
+      "D": "Mengajukan permintaan pengadaan laptop baru berharga tinggi kepada bagian umum meskipun anggaran unit sedang dibatasi ketat.",
+      "E": "Mengusulkan penggantian konsep presentasi menjadi gambar dua dimensi sederhana saja agar tidak perlu memasang perangkat lunak berat."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "bergantung_perangkat_rekan",
+        "B": "hapus_berkas_darurat",
+        "C": "periksa_tingkatkan_kapasitas",
+        "D": "minta_perangkat_baru_mahal",
+        "E": "nilai_mati_turunkan_kualitas"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "manajemen_file_buruk",
+      "bergantung_rekan",
+      "menurunkan_kualitas"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/05_TIK_TEKNOLOGI_INFORMASI.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V056 | 2022 | 34:26]",
+        "[V056 | 2022 | 36:19]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kompeten & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Kekurangan ruang penyimpanan untuk perangkat lunak berat harus diatasi pada sumber masalahnya. Memeriksa dan meningkatkan kapasitas penyimpanan menjaga berkas kerja aman sekaligus memastikan aplikasi berjalan lancar.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena meminjam laptop teman membuat Anda bergantung pada perangkat orang lain dan mengganggu jadwal kerja pemiliknya.",
+        "B": "Opsi ini meraih poin 4 karena menghapus berkas memberi ruang sementara. Namun, langkah itu berisiko membuang data penting atau menandakan tata kelola arsip kurang baik.",
+        "C": "Opsi ini meraih poin 5 karena Anda memeriksa kondisi ruang lalu meningkatkan kapasitas penyimpanan laptop. Masalah teratasi tuntas tanpa mengorbankan arsip kerja.",
+        "D": "Opsi ini meraih poin 2 karena meminta laptop baru langsung membebani anggaran saat peningkatan kapasitas komponen sudah memadai.",
+        "E": "Opsi ini meraih poin 1 karena Anda menurunkan standar kualitas hasil proyek hanya demi menghindari kendala kapasitas perangkat."
+      },
+      "mnemonic": "Jika penyimpanan penuh untuk aplikasi berat, periksa lalu tingkatkan kapasitasnya.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q3, opsi C meraih Poin 5 karena langsung meningkatkan kapasitas penyimpanan sesuai akar masalah. Opsi B turun ke Poin 4 karena sekadar menghapus file sementara."
+    },
+    "seed_id": "TKP-MAT-060"
+  },
+  {
+    "id": "TKP-TIK-011",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Kreativitas dan Pemasaran Digital",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda mengelola program pendampingan pemasaran daring bagi kelompok perajin lokal di daerah. Saat produk mulai diunggah ke lokapasar, Anda melihat banyak pesaing sudah menampilkan desain produk serta materi promosi digital yang jauh lebih menarik. Langkah paling konstruktif yang perlu Anda tempuh adalah...",
+    "options": {
+      "A": "Meniru seluruh format desain serta gaya kalimat promosi milik pesaing terlaris agar produk perajin lokal cepat laku di lokapasar.",
+      "B": "Tetap mencoba mengunggah foto produk apa adanya sambil menjaga semangat para perajin agar tidak berkecil hati menghadapi persaingan.",
+      "C": "Mengusulkan penurunan harga jual produk secara drastis agar pembeli tetap memilih kerajinan lokal meskipun tampilan promosinya biasa saja.",
+      "D": "Mempelajari teknik desain produk yang lebih menarik serta mencari referensi strategi pemasaran daring untuk meningkatkan daya saing.",
+      "E": "Menghentikan sementara penjualan melalui lokapasar dan memfokuskan kembali pemasaran kerajinan lewat pameran tatap muka tradisional."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "meniru_tanpa_kreativitas",
+        "B": "semangat_kurang_konkret",
+        "C": "banting_harga_tidak_inovatif",
+        "D": "inovatif_desain_strategi_digital",
+        "E": "nilai_mati_mundur_dari_digital"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "kurang_kreatif",
+      "kurang_konkret",
+      "menyerah_digital"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/05_TIK_TEKNOLOGI_INFORMASI.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V056 | 2022 | 12:46]",
+        "[V056 | 2022 | 14:52]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Persaingan di lokapasar menuntut peningkatan kualitas desain dan strategi pemasaran digital secara kreatif. Sekadar menjaga semangat atau meniru pesaing tidak membangun keunggulan produk lokal.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena sekadar meniru cara pesaing mematikan ciri khas produk lokal dan kurang mencerminkan inovasi.",
+        "B": "Opsi ini meraih poin 4 karena menjaga semangat perajin adalah modal positif. Namun, mengunggah foto apa adanya kurang konkret menjawab kalah saing desain.",
+        "C": "Opsi ini meraih poin 2 karena menurunkan harga drastis merugikan keuntungan perajin tanpa memperbaiki kualitas tampilan dan promosi produk.",
+        "D": "Opsi ini meraih poin 5 karena mempelajari desain menarik dan strategi pemasaran daring langsung menjawab tantangan daya saing produk di era digital.",
+        "E": "Opsi ini meraih poin 1 karena mundur dari lokapasar menutup peluang pasar luas yang dibutuhkan perajin lokal."
+      },
+      "mnemonic": "Kalah bersaing di lokapasar harus dijawab dengan belajar desain dan strategi digital.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 2 Playbook, opsi D meraih Poin 5 karena mengambil langkah konkret belajar desain dan pemasaran daring. Opsi B turun ke Poin 4 karena sekadar menjaga semangat."
+    },
+    "seed_id": "TKP-MAT-061"
+  }
+]

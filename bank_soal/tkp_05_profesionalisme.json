@@ -1,0 +1,926 @@
+[
+  {
+    "id": "TKP-PRO-001",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Prioritas Perintah Sah Atasan",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-PRO-01",
+    "pair_variable": "Legalitas perintah mendadak atasan (sah mendesak vs melanggar aturan)",
+    "difficulty": "medium",
+    "stem": "Anda sedang menyusun paparan bahan presentasi penting untuk rapat evaluasi esok pagi. Tiba-tiba atasan meminta Anda segera menyiapkan laporan realisasi keuangan yang dibutuhkan pimpinan instansi pada sore hari ini juga. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Menerima arahan atasan, menuntaskan laporan keuangan mendesak tersebut lebih dahulu, lalu melanjutkan penyusunan bahan presentasi.",
+      "B": "Menyusun laporan keuangan bersamaan dengan bahan presentasi agar kedua berkas dapat selesai tepat pada waktu yang berdekatan.",
+      "C": "Meminta atasan memberi tambahan waktu hingga besok pagi agar laporan keuangan dan bahan presentasi sama-sama tersusun rapi.",
+      "D": "Merekomendasikan rekan lain untuk mengerjakan laporan keuangan tersebut karena Anda sedang berfokus menyiapkan bahan presentasi.",
+      "E": "Menolak permintaan atasan secara halus agar konsentrasi penyelesaian bahan presentasi untuk rapat esok pagi tidak terganggu."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "prioritas_tepat_taat_atasan",
+        "B": "multitasking_risiko_tidak_fokus",
+        "C": "menunda_perintah_mendesak",
+        "D": "melampaui_wewenang_penugasan",
+        "E": "nilai_mati_menolak_tugas_sah"
+      }
+    },
+    "discriminator_axis": "Sumbu 4 (Kalibrasi Skala & Urgensi)",
+    "decision_tree_node": "Klaster 5 Q3",
+    "trap_tags": [
+      "salah_skala_urgensi",
+      "melampaui_wewenang",
+      "menunda_tugas"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V010 | 2024 | 18:33]",
+        "[V010 | 2024 | 19:07]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Pegawai wajib mendahulukan perintah sah atasan yang memiliki tenggat lebih mendesak pada sore hari. Setelah laporan selesai, pegawai dapat melanjutkan bahan presentasi untuk esok pagi.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 5 karena mengatur urutan prioritas kerja sesuai tenggat sore ini. Pegawai menaati perintah sah atasan lalu menuntaskan tugas awal.",
+        "B": "Opsi B meraih poin 4 karena berusaha memenuhi kedua tugas sekaligus. Namun, pembagian fokus pada dua berkas penting berisiko menurunkan ketelitian laporan.",
+        "C": "Opsi C meraih poin 3 karena menunda laporan yang dibutuhkan pimpinan sore ini. Permintaan waktu tambahan tidak menjawab kebutuhan mendesak instansi.",
+        "D": "Opsi D meraih poin 2 karena menunjuk rekan lain untuk tugas dari atasan langsung. Penentuan pelaksana tugas merupakan kewenangan pimpinan, bukan staf.",
+        "E": "Opsi E meraih poin 1 karena menolak perintah dinas yang sah dari atasan. Sikap ini melanggar kepatuhan kerja dalam tata kelola ASN."
+      },
+      "mnemonic": "Perintah sah dan mendesak atasan maju dulu, lalu lanjutkan tugas berikutnya.",
+      "point_5_vs_4_diff": "Opsi A meraih Poin 5 karena mengurutkan prioritas secara tegas sesuai Sumbu 4 dan Klaster 5 Q3. Opsi B turun ke Poin 4 karena memaksakan kerja rangkap yang berisiko mengorbankan kualitas."
+    },
+    "seed_id": "TKP-MP-04"
+  },
+  {
+    "id": "TKP-PRO-002",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Batas Legalitas Perintah Atasan",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-PRO-01",
+    "pair_variable": "Legalitas perintah mendadak atasan (sah mendesak vs melanggar aturan)",
+    "difficulty": "hard",
+    "stem": "Anda sedang menyusun laporan evaluasi triwulan saat atasan yang sedang dinas luar kota menghubungi Anda lewat telepon. Beliau memerintahkan Anda segera menandatangani dan mengunggah dokumen pencairan anggaran memakai akun resmi beliau tanpa dasar penugasan tertulis karena prosesnya mendesak. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Menunggu atasan kembali dari dinas luar kota agar dokumen pencairan anggaran tersebut ditandatangani langsung sesuai ketentuan.",
+      "B": "Menjalankan perintah atasan segera dengan mengakses akun resmi beliau demi menjaga kelancaran penyerapan anggaran unit kerja.",
+      "C": "Meminta pegawai senior lain di ruangan untuk ikut menandatangani dokumen pencairan tersebut agar risikonya tidak ditanggung sendiri.",
+      "D": "Menolak perintah dengan sopan karena melanggar aturan, lalu mengusulkan solusi resmi berupa surat kuasa atau penunjukan PLH.",
+      "E": "Membiarkan dokumen pencairan anggaran di meja kerja dan tidak merespons panggilan lanjutan karena takut terseret masalah hukum."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "patuh_aturan_tetapi_pasif",
+        "B": "nilai_mati_langgar_aturan",
+        "C": "libatkan_pihak_tanpa_dasar",
+        "D": "tolak_sopan_solusi_resmi",
+        "E": "defensif_hindari_komunikasi"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 5 Q1",
+    "trap_tags": [
+      "bak_pahlawan",
+      "nilai_mati_langgar_aturan",
+      "pasif_menunggu"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V068 | 2021 | 34:31]",
+        "[V068 | 2021 | 36:19]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Peraturan perundang-undangan dan etika pemerintahan membatasi kepatuhan ASN pada pimpinan. Pegawai harus menolak perintah yang menyalahi aturan sambil menawarkan mekanisme pelimpahan wewenang resmi.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena menjaga kepatuhan pada tanda tangan resmi. Namun, sikap menunggu pasif tidak memberi solusi atas proses pencairan yang mendesak.",
+        "B": "Opsi B meraih poin 1 karena menyalahgunakan akun dan kewenangan atasan tanpa dasar hukum. Tindakan tersebut melanggar akuntabilitas keuangan negara.",
+        "C": "Opsi C meraih poin 3 karena menyeret rekan senior ke dalam prosedur tanpa mandat tertulis. Langkah ini tetap menyalahi batas kewenangan resmi.",
+        "D": "Opsi D meraih poin 5 karena menolak pelanggaran aturan dengan sopan sekaligus memberi jalan keluar sah. Surat kuasa atau PLH menjaga legalitas dan kelancaran kerja.",
+        "E": "Opsi E meraih poin 2 karena memutus komunikasi kerja saat ada masalah. Pegawai seharusnya menjelaskan batas aturan secara terbuka kepada atasan."
+      },
+      "mnemonic": "Aturan lebih tinggi daripada perintah tidak sah; tolak sopan dan ajukan PLH.",
+      "point_5_vs_4_diff": "Opsi D meraih Poin 5 sesuai Klaster 5 Q1 karena menolak perintah ilegal sekaligus mengusulkan surat kuasa atau PLH. Opsi A turun ke Poin 4 karena hanya menunggu tanpa menawarkan solusi resmi."
+    },
+    "seed_id": "TKP-MP-04"
+  },
+  {
+    "id": "TKP-PRO-003",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Pengendalian Rapat yang Sudah Terganggu",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-PRO-02",
+    "pair_variable": "Tindakan pencegahan kondusivitas di awal rapat vs reaksi sesudah terganggu",
+    "difficulty": "hard",
+    "stem": "Anda ditunjuk mendadak menggantikan pimpinan sebagai moderator saat rapat proyek triwulan sudah berjalan di tengah sesi. Seorang rekan kerja tampak sudah mulai mendominasi pembicaraan dan memaksakan usulan teknis yang kurang realistis sehingga peserta lain tidak kebagian waktu. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Menunggu rekan tersebut selesai menyampaikan seluruh gagasannya baru mempersilakan peserta lain memberi tanggapan secara bergiliran.",
+      "B": "Mengalihkan fokus pembicaraan secara sopan kembali ke agenda rapat agar seluruh peserta memperoleh kesempatan berpendapat.",
+      "C": "Mencatat masukan rekan tersebut untuk ditinjau pada rapat bulan depan sebelum peserta lain menyampaikan pendapat baru hari ini.",
+      "D": "Menghentikan pembicaraan rekan tersebut dengan nada keras di depan forum agar suasana rapat segera kembali berada di bawah kendali.",
+      "E": "Membiarkan diskusi mengalir bebas mengikuti usulan rekan tersebut daripada memicu perdebatan terbuka di tengah rapat berlangsung."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "pasif_tunggu_dominasi_selesai",
+        "B": "alihkan_fokus_sopan_sesuai_peran",
+        "C": "tunda_bahasan_kurang_seimbang",
+        "D": "nilai_mati_hentikan_kasar",
+        "E": "mengelak_biarkan_rapat_melenceng"
+      }
+    },
+    "discriminator_axis": "Sumbu 4 (Kalibrasi Skala & Urgensi)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "salah_skala_urgensi",
+      "pasif_menghindari_konflik",
+      "reaktif_kasar"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V010 | 2024 | 09:48]",
+        "[V010 | 2024 | 11:19]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kompeten & Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Saat rapat sudah berjalan dan dominasi telanjur terjadi, moderator harus segera mengembalikan arah diskusi ke agenda inti secara santun. Langkah ini memulihkan ruang partisipasi seluruh peserta.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 3 karena membiarkan dominasi menghabiskan waktu rapat sebelum peserta lain berbicara. Moderator gagal menjaga efisiensi forum.",
+        "B": "Opsi B meraih poin 5 karena mengendalikan jalannya rapat secara sopan dan terarah. Semua peserta kembali memperoleh hak berpendapat sesuai agenda.",
+        "C": "Opsi C meraih poin 4 karena berusaha mencatat masukan dengan tertib. Namun, menunda pembahasan tanpa langsung menengahi fokus rapat membuat alur diskusi tetap terganggu.",
+        "D": "Opsi D meraih poin 1 karena menegur rekan dengan nada keras di depan umum. Cara tersebut merusak keharmonisan dan etika komunikasi tim.",
+        "E": "Opsi E meraih poin 2 karena membiarkan rapat melenceng demi menghindari ketidaknyamanan. Moderator mengabaikan tanggung jawab menjaga target rapat."
+      },
+      "mnemonic": "Saat rapat telanjur dikuasai satu orang, alihkan sopan ke agenda utama.",
+      "point_5_vs_4_diff": "Opsi B meraih Poin 5 karena langsung mengembalikan fokus forum ke agenda saat dominasi berlangsung. Opsi C turun ke Poin 4 karena sekadar menunda masukan tanpa menertibkan jalannya diskusi."
+    },
+    "seed_id": "TKP-MP-18"
+  },
+  {
+    "id": "TKP-PRO-004",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Pencegahan Dominasi di Awal Rapat",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-PRO-02",
+    "pair_variable": "Tindakan pencegahan kondusivitas di awal rapat vs reaksi sesudah terganggu",
+    "difficulty": "hard",
+    "stem": "Anda memimpin rapat perencanaan proyek mingguan sejak awal sesi dibuka. Anda mengetahui salah satu rekan peserta rapat kerap mendominasi diskusi dan melontarkan gagasan tidak realistis di luar topik jika tidak diarahkan sejak mula. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Menyiapkan kalimat pengalih fokus dan baru menerapkannya ketika rekan tersebut sudah mulai mendominasi jalannya rapat proyek.",
+      "B": "Membagikan daftar agenda tertulis di meja peserta tanpa menyampaikan aturan batas waktu bicara secara lisan kepada seluruh tim.",
+      "C": "Tidak mengundang rekan tersebut ke dalam rapat perencanaan berikutnya agar pembahasan target tim dapat berjalan lebih ringkas.",
+      "D": "Menegur langsung rekan tersebut sebelum rapat dimulai dan memintanya cukup mendengarkan tanpa mengajukan usulan apa pun.",
+      "E": "Mengingatkan dengan sopan di awal rapat agar semua peserta menjaga kondusivitas diskusi dan tetap berfokus pada agenda utama."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "reaktif_setelah_terganggu",
+        "B": "minimalis_hanya_agenda_tertulis",
+        "C": "eksklusif_tidak_undang_rekan",
+        "D": "nilai_mati_bungkam_hak_suara",
+        "E": "pencegahan_kondusif_awal_rapat"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "reaktif_bukan_pencegahan",
+      "eksklusif_otoriter",
+      "robot_sop"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V010 | 2024 | 09:48]",
+        "[V010 | 2024 | 11:19]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kompeten & Kolaboratif)"
+    },
+    "rationale": {
+      "key_reason": "Pemimpin rapat yang memegang kendali sejak awal sesi perlu mencegah gangguan diskusi sebelum terjadi. Pengingat sopan yang berlaku umum menjaga ketertiban tanpa menyinggung satu pihak.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena siap mengendalikan rapat saat melenceng. Namun, tindakan ini bersifat reaktif setelah dominasi telanjur mengganggu diskusi.",
+        "B": "Opsi B meraih poin 3 karena hanya mengandalkan kertas agenda tanpa penyamaan aturan forum. Peserta tetap berpeluang melebar saat diskusi berjalan.",
+        "C": "Opsi C meraih poin 2 karena menyingkirkan anggota tim dari rapat perencanaan. Langkah ini menghambat keterlibatan dan kolaborasi tim kerja.",
+        "D": "Opsi D meraih poin 1 karena membungkam hak berpendapat rekan sebelum rapat dibuka. Sikap otoriter ini mencederai etika kepemimpinan.",
+        "E": "Opsi E meraih poin 5 karena mencegah gangguan sejak awal secara inklusif dan santun. Seluruh peserta memahami batas diskusi sebelum agenda dimulai."
+      },
+      "mnemonic": "Pimpin rapat dari awal dengan pencegahan sopan, bukan menunggu kekacauan.",
+      "point_5_vs_4_diff": "Opsi E meraih Poin 5 berdasarkan Sumbu 5 dan Klaster 5 Q4 karena mencegah dominasi sebelum rapat terganggu. Opsi A turun ke Poin 4 karena baru bereaksi setelah rekan mendominasi forum."
+    },
+    "seed_id": "TKP-MP-18"
+  },
+  {
+    "id": "TKP-PRO-005",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Ketahanan Emosional di Bawah Tekanan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Rumah Budi baru saja mengalami musibah kebakaran ringan pada malam hari, meski keluarganya sudah aman di rumah kerabat. Keesokan paginya, atasan memberikan tugas mendesak yang sangat krusial bagi target unit kerja dan harus selesai hari itu juga. Jika Anda berada pada posisi Budi, tindakan apa yang paling tepat dilakukan?",
+    "options": {
+      "A": "Menyelesaikan tugas mendesak tersebut semata-mata karena kewajiban pegawai tanpa berupaya menata kondisi emosional terlebih dahulu.",
+      "B": "Tetap hadir di kantor dan mengerjakan tugas sambil menjelaskan kepada atasan bahwa kualitas hasilnya mungkin tidak dapat maksimal.",
+      "C": "Menyelesaikan tugas krusial dengan penuh tanggung jawab sambil menjaga kestabilan emosi agar kualitas kinerja tetap terjaga.",
+      "D": "Meminta izin menunda seluruh pekerjaan selama beberapa hari meskipun tenggat tugas krusial unit kerja jatuh pada hari yang sama.",
+      "E": "Menolak penugasan mendesak dari atasan dengan alasan suasana hati masih kacau akibat musibah yang baru menimpa keluarga."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "tuntaskan_tugas_tanpa_kelola_emosi",
+        "B": "bekerja_dengan_alasan_turun_mutu",
+        "C": "tuntas_tanggung_jawab_kendali_emosi",
+        "D": "tunda_tugas_krusial",
+        "E": "nilai_mati_tolak_tugas_krusial"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 5 Q3",
+    "trap_tags": [
+      "patuh_tanpa_kendali_emosi",
+      "menghindar_tugas",
+      "nilai_mati_tolak_tugas"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V010 | 2024 | 14:25]",
+        "[V010 | 2024 | 16:43]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Profesionalisme menuntut ASN tetap menuntaskan tugas krusial ketika keluarga sudah berada dalam kondisi aman. Pengelolaan emosi menjaga mutu hasil kerja di bawah tekanan.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena tetap menuntaskan tugas mendesak. Namun, pegawai belum menunjukkan langkah sadar mengelola kondisi emosinya agar hasil tetap baik.",
+        "B": "Opsi B meraih poin 3 karena bekerja sambil menurunkan standar kualitas sejak awal. Sikap ini menandakan ketahanan kerja di bawah tekanan belum optimal.",
+        "C": "Opsi C meraih poin 5 karena memadukan ketuntasan tugas krusial dan pengendalian emosi. Kedua unsur menjaga kinerja unit tetap stabil dan bermutu.",
+        "D": "Opsi D meraih poin 2 karena menunda tugas krusial yang jatuh pada hari yang sama. Keluarga sudah aman sehingga tugas mendesak tetap perlu diprioritaskan.",
+        "E": "Opsi E meraih poin 1 karena menolak tugas mendesak instansi secara langsung. Keputusan tersebut mengorbankan target organisasi."
+      },
+      "mnemonic": "Keluarga aman, tuntaskan tugas krusial sambil jaga emosi tetap stabil.",
+      "point_5_vs_4_diff": "Opsi C meraih Poin 5 sesuai Klaster 5 Q3 karena menuntaskan tugas sekaligus menjaga kestabilan emosi. Opsi A turun ke Poin 4 karena hanya patuh menjalankan kewajiban tanpa upaya mengendalikan emosi."
+    },
+    "seed_id": "TKP-MAT-068"
+  },
+  {
+    "id": "TKP-PRO-006",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Keseimbangan Aturan Kerja dan Izin Ibadah",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Sebagai pimpinan unit layanan, Anda mendapati seorang pegawai sering mengajukan izin tidak masuk untuk merayakan ritual keagamaan hingga beberapa target kinerjanya terbengkalai dan membebani tim. Anda ingin tetap menghormati keyakinannya sekaligus menegakkan disiplin kerja. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Menjelaskan ketentuan jam kerja resmi lalu berdiskusi dengan pegawai tersebut untuk menyepakati penyesuaian jadwal kerja dan ibadah.",
+      "B": "Berdiskusi secara santai untuk menyeimbangkan jadwal ibadahnya tanpa menegaskan aturan disiplin dan target kinerja yang berlaku.",
+      "C": "Menerbitkan surat peringatan tertulis secara langsung tanpa terlebih dahulu mengajak pegawai yang bersangkutan berdialog mencari solusi.",
+      "D": "Memberikan keleluasaan izin khusus secara sepihak hanya bagi pegawai tersebut tanpa mengatur mekanisme penggantian jam kerjanya.",
+      "E": "Melarang pegawai tersebut mengajukan izin ritual keagamaan apa pun ke depannya agar target layanan kantor tidak lagi terhambat."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "komunikatif_tegas_aturan_win_win",
+        "B": "diskusi_tanpa_tegaskan_aturan",
+        "C": "robot_sop_sanksi_tanpa_dialog",
+        "D": "kebijakan_khusus_tidak_adil",
+        "E": "nilai_mati_larang_ibadah"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 5 Q3",
+    "trap_tags": [
+      "kurang_tegas_aturan",
+      "robot_sop",
+      "nilai_mati_intoleran"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V010 | 2024 | 28:24]",
+        "[V010 | 2024 | 30:58]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Pimpinan wajib menegakkan aturan jam kerja dan target unit tanpa melanggar kebebasan beribadah pegawai. Dialog terbuka menghasilkan kesepakatan penyesuaian tugas yang adil bagi tim.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 5 karena memadukan kejelasan aturan kerja dengan dialog penyesuaian jadwal. Kinerja tim terjaga dan hak beribadah tetap dihormati.",
+        "B": "Opsi B meraih poin 4 karena mengajak berdiskusi secara baik. Namun, pimpinan melewatkan penjelasan aturan kerja resmi sebagai rujukan yang mengikat.",
+        "C": "Opsi C meraih poin 3 karena langsung menjatuhkan sanksi tertulis tanpa pembinaan dialogis. Pendekatan kaku ini belum menggali akar pengaturan jadwal kerja.",
+        "D": "Opsi D meraih poin 2 karena memberi perlakuan istimewa tanpa kompensasi tugas. Kebijakan sepihak tersebut berpotensi memicu rasa tidak adil di tim.",
+        "E": "Opsi E meraih poin 1 karena melarang hak menjalankan ibadah keagamaan. Tindakan itu bertentangan dengan nilai toleransi dan konstitusi."
+      },
+      "mnemonic": "Jelaskan aturan kerja dulu, lalu diskusikan cara menyesuaikan ibadah dan target.",
+      "point_5_vs_4_diff": "Opsi A meraih Poin 5 karena menjelaskan aturan resmi sebelum menyepakati penyesuaian kerja dan ibadah. Opsi B turun ke Poin 4 karena langsung berdiskusi tanpa menegaskan aturan kerja yang berlaku."
+    },
+    "seed_id": "TKP-MAT-070"
+  },
+  {
+    "id": "TKP-PRO-007",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Kepastian Solusi dan Batas Peran Layanan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda bekerja sebagai pramusaji di kantin resmi sebuah balai pelatihan instansi. Seorang tamu datang menyampaikan keluhan karena hidangan yang ia pesan tanpa rasa pedas ternyata tetap terasa sangat pedas sehingga tidak dapat disantap. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Meminta maaf dengan sopan lalu langsung melaporkan kekeliruan pesanan ke bagian dapur tanpa memberi kepastian waktu kepada tamu.",
+      "B": "Masuk ke area dapur untuk memasak ulang hidangan pengganti sendiri agar tamu tidak perlu menunggu lebih lama lagi.",
+      "C": "Menjelaskan kepada tamu bahwa standar resep dapur memang sedikit pedas sehingga keluhan tersebut bukan kesalahan petugas.",
+      "D": "Meminta maaf dengan ramah dan memohon tamu menunggu sebentar sementara bagian dapur membuatkan pesanan baru yang sesuai.",
+      "E": "Mengabaikan keluhan tamu tersebut karena hidangan sudah terlanjur tersaji di meja dan tidak dapat ditukar menurut aturan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "simpati_tanpa_kepastian_tamu",
+        "B": "bak_pahlawan_ambil_peran_dapur",
+        "C": "defensif_bela_resep_dapur",
+        "D": "minta_maaf_kepastian_sesuai_peran",
+        "E": "nilai_mati_abaikan_keluhan"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 5 Q2",
+    "trap_tags": [
+      "simpati_kosong",
+      "bak_pahlawan",
+      "defensif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V084 | 2021 | 02:40]",
+        "[V084 | 2021 | 06:49]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Petugas pelayanan wajib menghargai tamu dengan memberi kepastian penggantian pesanan sesuai peran kerjanya. Pramusaji tidak perlu mengambil alih tugas juru masak di dapur.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena meminta maaf dan meneruskan keluhan ke dapur. Namun, tamu tidak memperoleh kepastian apakah pesanan baru sedang dibuatkan.",
+        "B": "Opsi B meraih poin 3 karena pramusaji mengambil alih pekerjaan dapur di luar perannya. Langkah tersebut melanggar pembagian tugas kerja.",
+        "C": "Opsi C meraih poin 2 karena bersikap defensif dan menyalahkan selera tamu. Keluhan atas pesanan tanpa rasa pedas tetap tidak tertangani.",
+        "D": "Opsi D meraih poin 5 karena menggabungkan permohonan maaf, kepastian menu pengganti, dan ketaatan peran. Tamu merasa dihargai serta terlayani tuntas.",
+        "E": "Opsi E meraih poin 1 karena menolak bertanggung jawab atas kekeliruan pesanan. Sikap acuh merusak kepercayaan tamu terhadap layanan instansi."
+      },
+      "mnemonic": "Minta maaf, beri kepastian pesanan baru, tetap bekerja sesuai peran.",
+      "point_5_vs_4_diff": "Opsi D meraih Poin 5 karena memberi kepastian bahwa dapur sedang membuat menu baru sesuai peran. Opsi A turun ke Poin 4 karena sekadar melapor ke dapur tanpa memberi kepastian kepada tamu."
+    },
+    "seed_id": "TKP-MAT-071"
+  },
+  {
+    "id": "TKP-PRO-008",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Pelaporan Berjenjang Temuan Audit Internal",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Anda adalah anggota tim auditor internal pemerintah daerah yang sedang bertugas membersihkan dan memvalidasi data penerima bantuan sosial. Di tengah pemeriksaan berkas, Anda menemukan bukti adanya penerima ganda pada beberapa kecamatan. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Melakukan verifikasi lapangan secara langsung ke rumah warga penerima ganda untuk memastikan kebenaran data di luar surat tugas.",
+      "B": "Mendokumentasikan bukti temuan penerima ganda tersebut lalu melaporkannya kepada atasan atau ketua tim audit secara berjenjang.",
+      "C": "Menghubungi langsung pejabat teknis di Dinas Sosial agar mereka segera memperbaiki daftar penerima ganda sebelum audit selesai.",
+      "D": "Menandai baris data penerima ganda di lembar kerja pribadi dan menunggu hingga ketua tim menanyakan hasil temuan Anda.",
+      "E": "Menghapus langsung nama penerima ganda dari basis data utama tanpa melapor agar pekerjaan pembersihan data lekas tuntas."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "verifikasi_lapangan_di_luar_perintah",
+        "B": "lapor_berjenjang_sesuai_tupoksi",
+        "C": "koordinasi_langsung_lewati_atasan",
+        "D": "pasif_simpan_temuan_pribadi",
+        "E": "nilai_mati_ubah_data_tanpa_lapor"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 5 Q2",
+    "trap_tags": [
+      "bak_pahlawan",
+      "melampaui_wewenang",
+      "pasif_menunggu"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V084 | 2021 | 09:33]",
+        "[V084 | 2021 | 11:27]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Anggota tim audit internal wajib mengikuti jalur pelaporan berjenjang kepada ketua tim atau atasan. Langkah resmi menjaga keabsahan bukti sebelum instansi mengambil tindak lanjut.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena berusaha memastikan kebenaran fakta. Namun, turun ke lapangan di luar mandat surat tugas berarti menambah pekerjaan di luar kewenangan.",
+        "B": "Opsi B meraih poin 5 karena mencatat bukti secara tertib lalu melapor berjenjang kepada atasan. Prosedur audit terlaksana secara akuntabel dan resmi.",
+        "C": "Opsi C meraih poin 3 karena langsung meminta Dinas Sosial mengubah data tanpa melalui ketua tim. Langkah tersebut melompati hierarki audit.",
+        "D": "Opsi D meraih poin 2 karena bersikap pasif dan menunda pelaporan temuan penting. Keterlambatan laporan berisiko menghambat perbaikan penyaluran bantuan.",
+        "E": "Opsi E meraih poin 1 karena menghapus data negara secara sepihak tanpa dokumentasi resmi. Perbuatan itu melanggar integritas dan tata kelola audit."
+      },
+      "mnemonic": "Temuan tim audit dilaporkan berjenjang ke atasan, jangan jalan sendiri.",
+      "point_5_vs_4_diff": "Opsi B meraih Poin 5 sesuai Sumbu 3 dan Klaster 5 Q2 karena melapor berjenjang kepada atasan. Opsi A turun ke Poin 4 karena melakukan verifikasi lapangan di luar mandat penugasan."
+    },
+    "seed_id": "TKP-MAT-072"
+  },
+  {
+    "id": "TKP-PRO-009",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Kreativitas Mengolah Sumber Daya Tersisa",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Setelah acara syukuran ulang tahun atasan di rumah dinas selesai, masih tersisa banyak nasi putih yang sudah dingin namun kondisinya masih layak konsumsi. Sebagai panitia kecil konsumsi yang diminta membereskan sisa jamuan, tindakan kreatif apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Membagikan nasi putih dingin tersebut langsung kepada tetangga sekitar atau panti terdekat tanpa diolah terlebih dahulu.",
+      "B": "Mengumpulkan seluruh sisa nasi dingin dalam wadah tertutup untuk diserahkan ke peternak unggas di sekitar lingkungan kantor.",
+      "C": "Menyimpan nasi dingin di lemari pendingin dapur agar dapat diputuskan penggunaannya oleh pemilik rumah pada hari berikutnya.",
+      "D": "Membuang seluruh sisa nasi dingin ke tempat sampah organik supaya area dapur acara lekas bersih dan rapi kembali.",
+      "E": "Mengolah nasi dingin tersebut menjadi nasi goreng hangat dengan bumbu sederhana agar kembali lezat dan bernilai guna."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "berbagi_tetapi_kurang_kreatif",
+        "B": "alih_fungsi_pakan_kurang_tepat",
+        "C": "pasif_tunda_keputusan",
+        "D": "nilai_mati_buang_sumber_daya",
+        "E": "kreatif_inovatif_olah_bernilai"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "kurang_kreatif",
+      "pasif_menyerahkan",
+      "pemborosan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V084 | 2021 | 22:42]",
+        "[V084 | 2021 | 24:18]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kompeten & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Soal ini menguji inovasi dalam memanfaatkan bahan sisa layak pakai agar kembali bernilai tinggi. Mengolah nasi dingin menjadi sajian hangat memadukan kreativitas dan efisiensi.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena berusaha menyelamatkan makanan sisa bagi sesama. Namun, membagikan nasi yang sudah dingin belum menunjukkan daya kreasi olahan.",
+        "B": "Opsi B meraih poin 3 karena mengalihkan makanan layak konsumsi menjadi pakan ternak. Nilai guna pangan manusia menurun drastis.",
+        "C": "Opsi C meraih poin 2 karena hanya memindahkan beban keputusan kepada tuan rumah. Panitia tidak menyelesaikan pengelolaan sisa jamuan.",
+        "D": "Opsi D meraih poin 1 karena membuang bahan pangan yang masih layak makan. Tindakan itu mencerminkan pemborosan sumber daya.",
+        "E": "Opsi E meraih poin 5 karena mengubah sisa nasi dingin menjadi hidangan baru yang lezat. Langkah ini menunjukkan kreativitas dan pemanfaatan aset secara optimal."
+      },
+      "mnemonic": "Ubah bahan sisa layak pakai menjadi produk baru yang lebih bernilai.",
+      "point_5_vs_4_diff": "Opsi E meraih Poin 5 karena mengolah nasi dingin menjadi masakan baru yang layak dan lezat. Opsi A turun ke Poin 4 karena langsung membagikan nasi dingin tanpa sentuhan kreativitas."
+    },
+    "seed_id": "TKP-MAT-073"
+  },
+  {
+    "id": "TKP-PRO-010",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Efektivitas dan Efisiensi Koreksi Teknis",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Sebagai insinyur proyek infrastruktur daerah, Anda baru menyadari adanya kekeliruan pada desain struktur jembatan yang sedang dibangun, sementara jadwal pelaksanaan sudah terlambat dari target kontrak. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Membongkar total bagian jembatan yang sudah terlanjur dibangun lalu merancang konstruksi baru tanpa menghitung efisiensi biaya.",
+      "B": "Meneruskan pembangunan sesuai gambar awal karena perubahan desain di tengah jalan akan membuat keterlambatan semakin parah.",
+      "C": "Memilih metode perbaikan desain yang paling efektif dan efisien melalui skema teknis terukur agar keamanan tetap terjamin.",
+      "D": "Mengeluhkan kelalaian tim perencana sebelumnya dalam rapat evaluasi sambil menunggu arahan anggaran tambahan dari pimpinan.",
+      "E": "Menghentikan seluruh pengerjaan proyek tanpa batas waktu sambil menyerahkan keputusan teknis sepenuhnya kepada kontraktor."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "koreksi_berlebihan_boros_biaya",
+        "B": "nilai_mati_teruskan_desain_keliru",
+        "C": "solusi_efektif_efisien_terukur",
+        "D": "mengeluh_dan_menunggu",
+        "E": "lepas_tangan_ke_kontraktor"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "tidak_efisien",
+      "mengeluh_pasif",
+      "nilai_mati_abaikan_mutu"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V084 | 2021 | 28:14]",
+        "[V084 | 2021 | 29:16]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Perbaikan kesalahan teknis pada proyek terlambat harus mengutamakan keselamatan struktur dengan biaya serta waktu paling efisien. Insinyur tidak boleh membiarkan desain keliru ataupun membongkar tanpa perhitungan.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena berupaya membetulkan struktur demi keselamatan. Namun, pembongkaran total tanpa hitung efisiensi justru memperparah pemborosan biaya dan waktu.",
+        "B": "Opsi B meraih poin 1 karena tetap meneruskan desain struktur yang salah. Keputusan ini membahayakan keselamatan pengguna jembatan.",
+        "C": "Opsi C meraih poin 5 karena memadukan ketepatan koreksi teknis dan efisiensi penyelesaian. Keamanan konstruksi terjaga tanpa mengorbankan sumber daya berlebih.",
+        "D": "Opsi D meraih poin 3 karena lebih berfokus menyalahkan perencana lama daripada mencari solusi teknis. Proyek tetap macet tanpa jalan keluar.",
+        "E": "Opsi E meraih poin 2 karena melepaskan tanggung jawab teknis instansi kepada kontraktor. Pengawasan negara terhadap mutu bangunan menjadi hilang."
+      },
+      "mnemonic": "Perbaiki desain salah lewat metode paling efektif dan efisien.",
+      "point_5_vs_4_diff": "Opsi C meraih Poin 5 karena memilih perbaikan desain yang efektif, efisien, dan terukur. Opsi A turun ke Poin 4 karena langsung membongkar total tanpa mempertimbangkan efisiensi."
+    },
+    "seed_id": "TKP-MAT-074"
+  },
+  {
+    "id": "TKP-PRO-011",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Keterbukaan pada Pujian dan Kritik",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Seorang ASN mengelola kanal media sosial edukasi di luar jam kerja secara tertib tanpa mengganggu tugas kedinasan. Kontennya mulai ramai ditonton hingga menerima beragam komentar berupa pujian maupun kritik tajam dari warganet. Sikap apa yang paling tepat ditunjukkan?",
+    "options": {
+      "A": "Menjadikan seluruh pujian dan kritik dari warganet sebagai masukan berharga untuk terus memperbaiki kualitas diri dan karya.",
+      "B": "Bersikap terbuka menerima seluruh komentar yang masuk sambil mengucapkan terima kasih khusus kepada pemberi komentar pujian.",
+      "C": "Berfokus membalas komentar bernada kritik saja agar kesalahan dapat diluruskan, lalu membiarkan komentar pujian berlalu.",
+      "D": "Menonaktifkan kolom komentar pada setiap unggahan baru supaya tidak perlu menghadapi perdebatan atau kritik dari warganet.",
+      "E": "Membalas komentar kritik dengan nada emosional dan membela diri secara terbuka agar reputasi pribadi di media sosial terjaga."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "olah_pujian_kritik_perbaikan_diri",
+        "B": "apresiasi_pujian_kurang_olah_kritik",
+        "C": "fokus_parsial_kritik_saja",
+        "D": "menghindar_tutup_komentar",
+        "E": "nilai_mati_balas_emosional"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "parsial_pilih_kasih",
+      "defensif",
+      "nilai_mati_emosional"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V084 | 2021 | 29:45]",
+        "[V084 | 2021 | 31:43]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kompeten & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Profesional yang dewasa menerima pujian sebagai dorongan dan kritik sebagai bahan evaluasi nyata. Semua masukan diolah secara seimbang untuk peningkatan kualitas diri.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 5 karena merangkul pujian maupun kritik menjadi bahan perbaikan menyeluruh. Sikap ini mencerminkan kesiapan belajar yang matang.",
+        "B": "Opsi B meraih poin 4 karena terlihat ramah menerima komentar. Namun, ucapan terima kasih hanya tertuju pada pujian sehingga sisi kritik kurang diolah.",
+        "C": "Opsi C meraih poin 3 karena bersikap parsial dengan mengabaikan apresiasi positif audiens. Respons tersebut kurang seimbang dalam membangun komunikasi publik.",
+        "D": "Opsi D meraih poin 2 karena menutup ruang umpan balik dari masyarakat. Pegawai kehilangan masukan berharga untuk evaluasi diri.",
+        "E": "Opsi E meraih poin 1 karena bereaksi emosional di ruang publik digital. Perilaku tersebut merendahkan citra profesional aparatur negara."
+      },
+      "mnemonic": "Pujian dan kritik keduanya bahan bakar untuk menjadi lebih baik.",
+      "point_5_vs_4_diff": "Opsi A meraih Poin 5 sesuai Sumbu 2 karena mengolah pujian sekaligus kritik untuk perbaikan diri. Opsi B turun ke Poin 4 karena hanya memberi perhatian khusus pada komentar bernada pujian."
+    },
+    "seed_id": "TKP-MAT-075"
+  },
+  {
+    "id": "TKP-PRO-012",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Ketuntasan Tugas Individu dan Batas Peran",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Indah dan seorang rekan sejajar menerima tugas individu mendadak dari atasan dengan tenggat pengumpulan dua hari. Sehari sebelum tenggat, Indah sudah menuntaskan pekerjaannya secara lengkap dan akurat, sedangkan rekannya belum selesai. Tindakan apa yang paling tepat dilakukan Indah?",
+    "options": {
+      "A": "Menyerahkan hasil pekerjaannya kepada atasan sekaligus melaporkan bahwa rekan kerja lainnya belum dapat menyelesaikan tugas tepat waktu.",
+      "B": "Menahan pengumpulan hasil kerjanya hingga besok agar dapat menyerahkan berkas secara bersamaan dengan rekan sebagai bentuk setia kawan.",
+      "C": "Mengambil alih sisa bagian pekerjaan rekan tersebut dan menyelesaikannya diam-diam agar tidak ada anggota unit yang terlambat.",
+      "D": "Segera menyerahkan hasil pekerjaannya sendiri tepat waktu kepada atasan sesuai batas penugasan tanpa melaporkan kondisi rekan kerja.",
+      "E": "Menyimpan hasil kerjanya sampai atasan menagih secara langsung karena merasa tenggat resmi pengumpulan masih tersisa satu hari."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "tuntas_tetapi_lapor_rekan_sejajar",
+        "B": "tunda_serahkan_demi_setia_kawan",
+        "C": "one_man_show_ambil_tugas_individu",
+        "D": "tuntas_tepat_waktu_jaga_batas_peran",
+        "E": "nilai_mati_pasif_tunggu_ditagih"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 5 Q2",
+    "trap_tags": [
+      "lapor_prematur",
+      "menunda_tugas",
+      "one_man_show"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V056 | 2022 | 03:23]",
+        "[V056 | 2022 | 05:03]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Batas penugasan individu adalah menyerahkan hasil kerja sendiri secara tepat waktu. Pegawai sejajar tidak perlu mengadukan progres rekan yang masih memiliki sisa waktu hingga tenggat.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena sudah mengumpulkan hasil kerjanya tepat waktu. Namun, tindakan melaporkan rekan yang belum melewati tenggat melampaui batas penugasan.",
+        "B": "Opsi B meraih poin 3 karena menunda penyerahan tugas yang sebenarnya sudah siap. Pengertian setia kawan tersebut tidak tepat dalam konteks tugas mendadak.",
+        "C": "Opsi C meraih poin 2 karena mengambil alih tugas individu orang lain tanpa diminta. Kebiasaan ini menghilangkan tanggung jawab belajar rekan kerja.",
+        "D": "Opsi D meraih poin 5 karena fokus menyerahkan hasil kerja sendiri segera tanpa mencampuri penilaian rekan. Batas peran dan disiplin waktu sama-sama terjaga.",
+        "E": "Opsi E meraih poin 1 karena menunda pekerjaan yang sudah tuntas sampai ditagih atasan. Sikap pasif tersebut melemahkan responsivitas kerja."
+      },
+      "mnemonic": "Tugas individu selesai, serahkan hasil sendiri tanpa mengadu soal rekan.",
+      "point_5_vs_4_diff": "Opsi D meraih Poin 5 sesuai Sumbu 3 karena menyerahkan hasil kerja sendiri tanpa melapor kondisi rekan. Opsi A turun ke Poin 4 karena ikut melaporkan progres rekan sejajar yang belum melewati tenggat."
+    },
+    "seed_id": "TKP-MAT-076"
+  },
+  {
+    "id": "TKP-PRO-013",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Solusi Nyata Saat Insiden Teknis Pribadi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Seorang dosen ASN telah lembur semalaman menyusun bahan ajar penting untuk kuliah pagi. Setibanya di ruang kelas beberapa menit sebelum jadwal dimulai, ia baru menyadari bahwa diska lepas berisi materi salindia tersebut tertinggal di rumah. Tindakan apa yang paling tepat dilakukan?",
+    "options": {
+      "A": "Meminta maaf dengan tulus kepada seluruh mahasiswa dan berjanji akan membawa salinan materi tersebut pada pertemuan berikutnya.",
+      "B": "Segera mencari cara alternatif untuk menyampaikan materi ajar hari itu secara langsung agar perkuliahan tetap berjalan efektif.",
+      "C": "Menunda jadwal perkuliahan selama satu jam sambil menunggu seseorang dari rumah mengantarkan diska lepas tersebut ke ruang kelas.",
+      "D": "Mengisi jam perkuliahan dengan sesi perkenalan ulang dan obrolan ringan karena bahan salindia tidak dapat ditayangkan di layar.",
+      "E": "Membatalkan kelas pagi secara sepihak sambil menyalahkan kelalaian diri sendiri setelah lembur semalaman menyiapkan bahan ajar."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "niat_janji_minggu_depan",
+        "B": "solusi_nyata_saat_ini",
+        "C": "tunda_jam_kuliah_tunggu_antar",
+        "D": "isi_waktu_tanpa_materi",
+        "E": "nilai_mati_batal_kelas_sepihak"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "niat_tanpa_aksi",
+      "menunda_tugas",
+      "nilai_mati_lepas_tangan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V056 | 2022 | 05:19]",
+        "[V056 | 2022 | 07:14]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Kendala perlengkapan pribadi tidak boleh menghentikan kewajiban layanan pengajaran hari itu. Dosen profesional segera memakai metode alternatif seperti penjelasan papan tulis atau ringkasan lisan terstruktur.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena bersikap jujur meminta maaf dan berjanji untuk pertemuan depan. Namun, janji masa depan belum mengatasi kebutuhan belajar mahasiswa pagi ini.",
+        "B": "Opsi B meraih poin 5 karena langsung bertindak mencari cara penyampaian materi saat itu juga. Hak belajar mahasiswa tetap terpenuhi secara efektif.",
+        "C": "Opsi C meraih poin 3 karena membuang waktu perkuliahan untuk menunggu pengiriman dari rumah. Jadwal mahasiswa terganggu akibat ketidakpastian tersebut.",
+        "D": "Opsi D meraih poin 2 karena mengganti substansi kuliah dengan obrolan di luar target ajar. Materi yang dijanjikan tidak tersampaikan.",
+        "E": "Opsi E meraih poin 1 karena membatalkan kelas sepihak akibat kecerobohan sendiri. Sikap meratapi kesalahan tidak menyelesaikan tugas pengajaran."
+      },
+      "mnemonic": "Alat tertinggal bukan alasan berhenti; cari solusi mengajar saat itu juga.",
+      "point_5_vs_4_diff": "Opsi B meraih Poin 5 sesuai Sumbu 1 karena langsung melakukan aksi penyampaian materi saat ini. Opsi A turun ke Poin 4 karena baru berhenti pada permintaan maaf dan janji pertemuan berikutnya."
+    },
+    "seed_id": "TKP-MAT-077"
+  },
+  {
+    "id": "TKP-PRO-014",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Kewenangan Sekretariat Mengatur Tamu Pimpinan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda bertugas sebagai sekretaris pimpinan di sebuah instansi daerah saat jadwal rapat pimpinan hari itu sedang sangat padat. Tiba-tiba seorang teman lama pimpinan datang ke ruang tunggu tanpa membuat janji sebelumnya dan ingin langsung bertemu. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Menanyakan terlebih dahulu keperluan kedatangan tamu tersebut lalu memutuskan sendiri apakah ia perlu menemui pimpinan hari itu.",
+      "B": "Meminta teman lama pimpinan tersebut pulang dengan sopan dan menjadwalkan ulang pertemuan di hari lain karena jadwal penuh.",
+      "C": "Mempersilakan tamu tersebut langsung masuk ke ruang kerja pimpinan di sela pergantian rapat demi menjaga hubungan baik pribadi.",
+      "D": "Menolak tamu tersebut secara ketus di meja depan karena kedatangan tanpa janji resmi melanggar tata tertib tamu di kantor.",
+      "E": "Mempersilakan tamu menunggu sejenak, menyampaikan kehadirannya kepada pimpinan, lalu menjalankan petunjuk yang diberikan beliau."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "putuskan_sendiri_lampaui_wewenang",
+        "B": "robot_sop_tolak_halus_tanpa_lapor",
+        "C": "langgar_jadwal_tanpa_izin_pimpinan",
+        "D": "nilai_mati_tolak_kasar",
+        "E": "sopan_lapor_minta_petunjuk_pimpinan"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 5 Q2",
+    "trap_tags": [
+      "melampaui_wewenang",
+      "robot_sop",
+      "nilai_mati_kasar"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V056 | 2022 | 23:49]",
+        "[V056 | 2022 | 25:35]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Sekretaris berperan sebagai penyambung informasi dan pengelola agenda, bukan pengambil keputusan akhir atas tamu pimpinan. Keputusan menerima atau menjadwal ulang tamu berada di tangan pimpinan.",
+      "option_analysis": {
+        "A": "Opsi A meraih poin 4 karena tampak berinisiatif menyaring tamu. Namun, sekretaris tidak berwenang memutuskan sendiri perlu atau tidaknya tamu bertemu pimpinan.",
+        "B": "Opsi B meraih poin 3 karena menyuruh tamu pulang tanpa mengonfirmasi pimpinan terlebih dahulu. Pimpinan bisa saja memiliki kepentingan mendesak dengan tamu tersebut.",
+        "C": "Opsi C meraih poin 2 karena memasukkan tamu tanpa arahan di tengah jadwal rapat padat. Tindakan ini mengganggu ketertiban agenda pimpinan.",
+        "D": "Opsi D meraih poin 1 karena melayani tamu dengan sikap ketus di ruang tunggu. Sikap tidak ramah mencederai citra instansi.",
+        "E": "Opsi E meraih poin 5 karena menghormati tamu, melapor kepada pimpinan, dan menunggu arahan resmi. Sekretaris bekerja tepat dalam batas kewenangannya."
+      },
+      "mnemonic": "Tamu datang tanpa janji, laporkan ke pimpinan dan ikuti petunjuk beliau.",
+      "point_5_vs_4_diff": "Opsi E meraih Poin 5 sesuai Sumbu 3 karena menyerahkan keputusan penerimaan tamu kepada pimpinan. Opsi A turun ke Poin 4 karena sekretaris mengambil alih wewenang untuk memutuskan sendiri."
+    },
+    "seed_id": "TKP-MAT-078"
+  }
+]

@@ -1,0 +1,737 @@
+[
+  {
+    "id": "TWK-NAS-001",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Cinta Tanah Air dan Produk Lokal",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-NAS-01",
+    "pair_variable": "Kehadiran simbol identitas resmi negara vs promosi produk lokal",
+    "difficulty": "hard",
+    "stem": "Seorang wirausahawan muda mengembangkan usaha sepatu kulit dengan mempekerjakan perajin lokal dan memakai seluruh bahan baku dari daerah di Indonesia. Ia aktif mempromosikan sepatu tersebut agar masyarakat bangga memakai barang buatan bangsa sendiri tanpa menonjolkan simbol resmi kenegaraan. Sikap kebangsaan manakah yang paling tepat tercermin dari tindakan tersebut?",
+    "options": {
+      "A": "Nasionalisme karena ia membawa nama identitas resmi negara dalam pameran dagang internasional.",
+      "B": "Cinta tanah air karena ia mengutamakan produk dalam negeri dan membanggakan karya bangsa.",
+      "C": "Bela negara karena ia menjalankan kewajiban profesi pengusaha sesuai aturan perundang-undangan.",
+      "D": "Patriotisme karena ia berani menanggung risiko kerugian usaha demi bersaing dengan produk impor.",
+      "E": "Nasionalisme tradisional karena ia mempertahankan teknik kerajinan kulit warisan budaya leluhur."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 1 Q2-Q3: Simbol Identitas Negara vs Produk Lokal",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "hierarki_sikap_kebangsaan",
+      "kualitas_positif_tanpa_syarat",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #20 | 15:41]",
+        "[Part #35 | 12:54]"
+      ],
+      "primary_ref": "Hierarki Sikap Kebangsaan (Klaster 1); 02_NASIONALISME.md"
+    },
+    "rationale": {
+      "key_reason": "Pelaku memajukan produk dalam negeri tanpa menonjolkan simbol resmi negara. Tindakan ini mencerminkan cinta tanah air pada spektrum sikap kebangsaan.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena narasi tidak menyebut penggunaan bendera, lambang, atau lagu kebangsaan. Tanpa simbol resmi, sikap tersebut belum masuk kategori nasionalisme.",
+        "B": "Opsi ini tepat karena pelaku memilih bahan baku lokal dan membanggakan produk buatan Indonesia. Indikator produk dalam negeri langsung merujuk pada cinta tanah air.",
+        "C": "Opsi ini gugur karena berdagang sepatu bukan tugas wajib pertahanan negara berdasarkan profesi tertentu. Konteks usaha pribadi tidak memenuhi unsur bela negara.",
+        "D": "Opsi ini tidak tepat karena persaingan bisnis wajar belum termasuk pengorbanan melebihi kewajiban. Pelaku tidak mempertaruhkan nyawa atau menanggung cedera berat.",
+        "E": "Opsi ini kurang tepat karena narasi menekankan promosi produk buatan bangsa masa kini. Fokus utama bukan pelestarian adat dari gempuran budaya asing."
+      },
+      "mnemonic": "Produk lokal tanpa simbol negara masuk cinta tanah air; simbol resmi di panggung dunia masuk nasionalisme.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-11"
+  },
+  {
+    "id": "TWK-NAS-002",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Identitas Nasional di Arena Internasional",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-NAS-01",
+    "pair_variable": "Kehadiran simbol identitas resmi negara vs promosi produk lokal",
+    "difficulty": "hard",
+    "stem": "Seorang wirausahawan perlengkapan olahraga mendampingi atlet Indonesia pada kejuaraan dunia di luar negeri. Saat seremoni podium berlangsung, kontingen Indonesia mengibarkan bendera Sang Merah Putih dan mengumandangkan lagu Indonesia Raya sebagai penanda kehormatan bangsa di hadapan negara peserta lain. Sikap dan fungsi identitas nasional manakah yang paling tepat tercermin?",
+    "options": {
+      "A": "Cinta tanah air karena kontingen mengenalkan prestasi olahraga Indonesia kepada masyarakat mancanegara.",
+      "B": "Patriotisme karena seluruh atlet berlatih keras melebihi batas waktu latihan harian demi medali emas.",
+      "C": "Bela negara karena pengibaran bendera hanya menjadi kewajiban resmi pejabat diplomatik kedutaan.",
+      "D": "Nasionalisme karena bendera dan lagu kebangsaan menjadi pembeda jati diri bangsa di dunia.",
+      "E": "Nasionalisme tradisional karena seremoni podium menampilkan kesenian daerah di arena olahraga global."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 1 Q3 & Sumbu 5: Fungsi Pembeda Identitas Nasional",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "hierarki_sikap_kebangsaan",
+      "kualitas_positif_tanpa_syarat",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #19 | 04:13]",
+        "[Part #19 | 06:25]"
+      ],
+      "primary_ref": "PP No. 66 Tahun 1951; UU No. 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara serta Lagu Kebangsaan"
+    },
+    "rationale": {
+      "key_reason": "Kontingen menampilkan bendera Merah Putih dan lagu Indonesia Raya di arena internasional. Kehadiran simbol resmi negara menegaskan nasionalisme sekaligus fungsi pembeda antarbangsa.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena pusat narasi berada pada simbol resmi negara di podium. Pengenalan prestasi hanya efek pengiring dari pengibaran simbol tersebut.",
+        "B": "Opsi ini gugur karena berlatih keras untuk bertanding normal tidak melampaui kewajiban profesi atlet. Narasi tidak menyebut adanya pengorbanan cedera berat.",
+        "C": "Opsi ini salah karena pengibaran bendera merupakan hak dan kebanggaan warga, bukan tugas eksklusif diplomat. Kesimpulan ini menyempitkan peran warga negara.",
+        "D": "Opsi ini benar karena bendera dan lagu kebangsaan membedakan Indonesia dari negara lain di ajang global. Unsur simbol identitas langsung mengunci jawaban ke nasionalisme.",
+        "E": "Opsi ini tidak sesuai teks karena seremoni podium menampilkan lagu kebangsaan nasional, bukan kesenian daerah. Narasi tidak menyinggung pertunjukan tradisi lokal."
+      },
+      "mnemonic": "Bendera dan lagu kebangsaan di pentas global menjadi pembeda identitas sekaligus wujud nasionalisme.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-11"
+  },
+  {
+    "id": "TWK-NAS-003",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Diplomasi Kemerdekaan: Perjanjian Linggarjati",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-NAS-02",
+    "pair_variable": "Wilayah pengakuan de facto dan garis demarkasi perundingan diplomasi",
+    "difficulty": "medium",
+    "stem": "Dalam upaya mempertahankan kemerdekaan melalui jalur diplomasi pada November 1946 yang disahkan Maret 1947, delegasi Indonesia dan Belanda menyepakati pengakuan kekuasaan secara de facto atas wilayah Jawa, Sumatera, dan Madura. Kesepakatan tersebut juga merancang pembentukan negara serikat. Perundingan manakah yang dimaksud?",
+    "options": {
+      "A": "Perjanjian Linggarjati yang mengakui kekuasaan Republik secara de facto atas Jawa, Sumatera, dan Madura.",
+      "B": "Perjanjian Renville yang mengakui wilayah Indonesia meliputi Jawa Tengah, Yogyakarta, serta sebagian Sumatera.",
+      "C": "Perjanjian Roem-Royen yang mewajibkan penghentian gerilya dan pengembalian pemerintahan ke Yogyakarta.",
+      "D": "Konferensi Meja Bundar yang mengakhiri sengketa melalui penyerahan pengakuan kedaulatan penuh kepada Indonesia.",
+      "E": "Perundingan Kalijati yang menandai penyerahan kekuasaan militer Belanda kepada pemerintah pendudukan Jepang."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 5 (Skala Wilayah Pengakuan De Facto Diplomasi)",
+    "decision_tree_node": "Sejarah Diplomasi Kemerdekaan",
+    "trap_tags": [
+      "konteks_mirip_konsep_bergeser",
+      "jebakan_kronologi_diplomasi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #45 | 02:11]",
+        "[Part #45 | 04:58]"
+      ],
+      "primary_ref": "Sejarah Diplomasi RI–Belanda: Perjanjian Linggarjati (1946–1947)"
+    },
+    "rationale": {
+      "key_reason": "Perjanjian Linggarjati memuat pengakuan de facto Belanda atas Jawa, Sumatera, dan Madura. Cakupan tiga pulau ini membedakannya dari perjanjian lanjutan.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena Linggarjati mengakui kekuasaan de facto Republik atas Jawa, Sumatera, dan Madura. Ciri wilayah tersebut sesuai rincian sejarah pada soal.",
+        "B": "Opsi ini keliru karena Renville justru mempersempit wilayah Indonesia tanpa menyertakan Madura. Perjanjian Renville baru berlangsung pada awal tahun 1948.",
+        "C": "Opsi ini salah karena Roem-Royen fokus pada penghentian tembak-menembak dan pemulihan pemerintahan di Yogyakarta. Perundingan itu terjadi jauh sesudah tahun 1947.",
+        "D": "Opsi ini tidak sesuai karena Konferensi Meja Bundar menghasilkan pengakuan kedaulatan penuh pada akhir 1949. Soal hanya membahas pengakuan de facto awal.",
+        "E": "Opsi ini melenceng karena Kalijati terjadi pada 8 Maret 1942 saat Belanda menyerah kepada Jepang. Peristiwa tersebut mendahului proklamasi kemerdekaan."
+      },
+      "mnemonic": "Linggarjati ingat tiga wilayah: Jawa, Sumatera, dan Madura masih utuh.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-16"
+  },
+  {
+    "id": "TWK-NAS-004",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Diplomasi Kemerdekaan: Perjanjian Renville",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-NAS-02",
+    "pair_variable": "Wilayah pengakuan de facto dan garis demarkasi perundingan diplomasi",
+    "difficulty": "medium",
+    "stem": "Dalam perundingan diplomasi di atas kapal perang Amerika Serikat pada Januari 1948, wilayah Republik Indonesia menyempit hanya meliputi sebagian Jawa Tengah, Yogyakarta, dan Sumatera tanpa Madura. Akibat garis demarkasi Van Mook, pasukan TNI harus ditarik mundur dari wilayah kantong di belakang garis Belanda. Perundingan manakah yang dimaksud?",
+    "options": {
+      "A": "Perjanjian Linggarjati yang mengakui kedaulatan Republik secara de facto atas Jawa, Sumatera, dan Madura.",
+      "B": "Perjanjian Roem-Royen yang membuka jalan bagi persiapan Konferensi Meja Bundar di Den Haag.",
+      "C": "Perjanjian Renville yang mempersempit wilayah Republik tanpa Madura serta mewajibkan TNI mundur.",
+      "D": "Konferensi Meja Bundar yang membentuk persekutuan Uni Indonesia dan Belanda di bawah kerajaan.",
+      "E": "Perundingan Kalijati yang mengakhiri pemerintahan kolonial Belanda sebelum pendudukan militer Jepang."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 5 (Skala Wilayah Pengakuan De Facto & Garis Van Mook)",
+    "decision_tree_node": "Sejarah Diplomasi Kemerdekaan",
+    "trap_tags": [
+      "konteks_mirip_konsep_bergeser",
+      "jebakan_kronologi_diplomasi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #45 | 02:49]",
+        "[Part #45 | 03:41]"
+      ],
+      "primary_ref": "Sejarah Diplomasi RI–Belanda: Perjanjian Renville (1948)"
+    },
+    "rationale": {
+      "key_reason": "Perjanjian Renville menyempitkan wilayah Republik menjadi tanpa Madura dan memberlakukan garis demarkasi Van Mook. TNI wajib mundur dari wilayah kantong Belanda.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena Linggarjati masih menyertakan wilayah Madura dalam pengakuan de facto. Linggarjati juga tidak mewajibkan penarikan pasukan TNI di garis Van Mook.",
+        "B": "Opsi ini tidak tepat karena Roem-Royen berfokus pada penghentian gerilya dan pembebasan pemimpin Republik. Perundingan tersebut berlangsung pada tahun 1949.",
+        "C": "Opsi ini benar karena hilangnya Madura dan penarikan TNI di garis Van Mook menjadi ciri khas Renville. Perundingan berlangsung di atas kapal USS Renville.",
+        "D": "Opsi ini salah karena Konferensi Meja Bundar merupakan perundingan pengakuan kedaulatan penuh akhir 1949. Isinya bukan penyempitan wilayah ke Jawa Tengah dan Yogyakarta.",
+        "E": "Opsi ini melenceng karena Kalijati terjadi pada tahun 1942 antara Belanda dan Jepang. Peristiwa itu tidak melibatkan delegasi pemerintah Republik Indonesia."
+      },
+      "mnemonic": "Renville di atas kapal menghilangkan Madura dan memaksa TNI mundur dari garis Van Mook.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-16"
+  },
+  {
+    "id": "TWK-NAS-005",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Bahasa Indonesia sebagai Alat Interaksi",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-NAS-03",
+    "pair_variable": "Keseimbangan bahasa pemersatu dengan ruang pelestarian bahasa daerah",
+    "difficulty": "hard",
+    "stem": "Sebuah sekolah berasrama nasional menampung pelajar dari beragam suku dan provinsi dengan bahasa ibu yang berbeda-beda. Pengurus asrama menemukan hambatan komunikasi antarsiswa saat berinteraksi, sekaligus kekhawatiran tergerusnya bahasa daerah asli mereka. Kebijakan komunikasi asrama manakah yang paling tepat menjaga persatuan sekaligus kebinekaan?",
+    "options": {
+      "A": "Mewajibkan pemakaian bahasa Indonesia sepanjang hari serta melarang seluruh percakapan memakai bahasa daerah.",
+      "B": "Membiarkan setiap kelompok pelajar memakai bahasa daerah masing-masing tanpa menetapkan bahasa pergaulan bersama.",
+      "C": "Menerapkan bahasa daerah wilayah lokasi sekolah sebagai standar wajib agar semua pelajar pendatang cepat beradaptasi.",
+      "D": "Menetapkan bahasa asing internasional sebagai bahasa komunikasi harian asrama supaya tidak memihak suku mana pun.",
+      "E": "Menjadikan bahasa Indonesia sebagai alat interaksi utama bersama sekaligus membuka ruang pelestarian bahasa daerah."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Sumbu 4 (Moderasi) & Klaster 7 (Common Denominator)",
+    "decision_tree_node": "Klaster 7 (Bhinneka)",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "etnosentrisme_terselubung",
+      "mengabaikan_identitas_nasional"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #1 | 07:26]",
+        "[Part #1 | 08:57]"
+      ],
+      "primary_ref": "Fungsi Bahasa Indonesia sebagai Alat Interaksi & Prinsip Bhinneka Tunggal Ika (Common Denominator)"
+    },
+    "rationale": {
+      "key_reason": "Sekolah perlu menjadikan bahasa Indonesia sebagai jembatan komunikasi bersama tanpa mematikan bahasa daerah. Pendekatan seimbang ini mewujudkan prinsip kesatuan dalam keberagaman.",
+      "option_analysis": {
+        "A": "Opsi ini jatuh ke sikap ekstrem karena melarang seluruh bahasa daerah. Kebijakan tersebut merusak kekayaan budaya lokal yang dijamin konstitusi.",
+        "B": "Opsi ini gagal mengatasi hambatan komunikasi lintas suku karena meniadakan bahasa persatuan. Tanpa titik temu, pelajar rentan membentuk kelompok eksklusif.",
+        "C": "Opsi ini memaksakan bahasa daerah tertentu kepada seluruh pendatang. Tindakan tersebut bertentangan dengan asas keadilan dan kesetaraan antarbudaya.",
+        "D": "Opsi ini mengabaikan kedudukan bahasa Indonesia sebagai identitas dan perekat nasional. Memakai bahasa asing untuk interaksi sesama warga tidak memperkuat nasionalisme.",
+        "E": "Opsi ini tepat karena memosisikan bahasa Indonesia sebagai titik temu bersama sekaligus menjaga bahasa daerah. Solusi ini bersifat inklusif dan akomodatif."
+      },
+      "mnemonic": "Bahasa Indonesia menjadi jembatan bersama, sedangkan bahasa daerah tetap dirawat sebagai kekayaan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-18"
+  },
+  {
+    "id": "TWK-NAS-006",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Kebijakan Bahasa Resmi di Lingkungan Akademik",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-NAS-03",
+    "pair_variable": "Keseimbangan bahasa pemersatu dengan ruang pelestarian bahasa daerah",
+    "difficulty": "hard",
+    "stem": "Pimpinan perguruan tinggi negeri menyusun pedoman tata kelola komunikasi akademik untuk mahasiswa dari seluruh Indonesia. Mereka ingin memastikan seluruh dokumen resmi dan forum kampus menjunjung identitas bahasa nasional, namun tetap memberi apresiasi bagi pengembangan sastra daerah. Ketentuan manakah yang paling tepat ditetapkan rektorat?",
+    "options": {
+      "A": "Menetapkan bahasa Indonesia pada seluruh forum resmi kampus sekaligus mendukung komunitas kajian sastra daerah.",
+      "B": "Menghapus seluruh unit kegiatan budaya daerah agar mahasiswa memusatkan perhatian hanya pada bahasa nasional.",
+      "C": "Menggunakan bahasa Indonesia dalam rapat senat, namun menulis pengumuman resmi memakai bahasa daerah setempat.",
+      "D": "Membebaskan fakultas memilih bahasa daerah mayoritas atau bahasa asing sebagai bahasa pengantar sidang akademik.",
+      "E": "Menerjemahkan seluruh istilah budaya daerah dalam naskah riset ke bahasa asing demi standar publikasi global."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 4 (Keutuhan Klausa & Moderasi)",
+    "decision_tree_node": "Klaster 7 (Bhinneka)",
+    "trap_tags": [
+      "tail_clause_poison",
+      "absolutisme_bermoral",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #1 | 08:57]",
+        "[Part #19 | 08:00]"
+      ],
+      "primary_ref": "UU No. 24 Tahun 2009; Prinsip Common Denominator dan Pluralistik"
+    },
+    "rationale": {
+      "key_reason": "Rektorat menjaga bahasa Indonesia pada forum resmi sekaligus memelihara kajian sastra daerah. Langkah ini memadukan ketegasan identitas nasional dan pelestarian budaya lokal.",
+      "option_analysis": {
+        "A": "Opsi ini benar karena menempatkan bahasa Indonesia sebagai standar resmi tanpa memusnahkan sastra daerah. Kedua kepentingan berjalan selaras sesuai amanat undang-undang.",
+        "B": "Opsi ini bersifat absolut karena menghapus ruang pelestarian budaya lokal mahasiswa. Penyeragaman kaku justru mengurangi kekayaan identitas kebangsaan.",
+        "C": "Opsi ini mengandung klausa akhir beracun karena pengumuman resmi kampus justru meninggalkan bahasa Indonesia. Mahasiswa dari daerah lain akan kesulitan memahami aturan.",
+        "D": "Opsi ini mengaburkan standar bahasa negara dalam forum akademik resmi. Kebebasan tanpa bahasa pengantar nasional berisiko memicu eksklusivitas di kampus.",
+        "E": "Opsi ini lebih mengejar publikasi luar negeri sambil menghilangkan kekayaan istilah lokal. Langkah tersebut tidak menjawab kebutuhan penguatan identitas nasional."
+      },
+      "mnemonic": "Tegakkan bahasa Indonesia di forum resmi, sambil tetap merawat sastra daerah.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-18"
+  },
+  {
+    "id": "TWK-NAS-007",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Identitas Nasional dalam Terminologi Hukum",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Berbagai naskah peraturan daerah dan surat keputusan birokrasi masih sering menyelipkan istilah hukum berbahasa asing secara mentah sehingga warga awam bingung memaknai hak dan kewajibannya. Dalam kerangka penguatan nasionalisme melalui identitas bahasa persatuan, kebijakan manakah yang paling tepat dijalankan lembaga?",
+    "options": {
+      "A": "Mengutamakan bahasa Indonesia dalam penyuluhan warga, namun tetap memakai istilah asing pada naskah aturan.",
+      "B": "Menghapus paksa seluruh kata serapan dari kamus hukum meski belum tersedia padanan kata yang tepat.",
+      "C": "Mengembangkan padanan istilah hukum berbahasa Indonesia yang baku agar identitas nasional dan keterpahaman terjaga.",
+      "D": "Mengadopsi penuh istilah hukum internasional supaya dokumen daerah lebih mudah diakui oleh investor asing.",
+      "E": "Menyerahkan perumusan istilah hukum resmi kepada bahasa daerah masing-masing pemerintah kabupaten dan kota."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 4 (Keutuhan Klausa & Moderasi) + Sumbu 1 (Hilirisasi)",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "tail_clause_poison",
+      "absolutisme_bermoral",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #1 | 03:18]",
+        "[Part #1 | 04:04]"
+      ],
+      "primary_ref": "Identitas Nasional Bahasa Indonesia (UU No. 24 Tahun 2009); 02_NASIONALISME.md"
+    },
+    "rationale": {
+      "key_reason": "Pengembangan padanan istilah hukum berbahasa Indonesia menjawab masalah keterpahaman warga sekaligus menjaga kedaulatan identitas nasional. Kebijakan ini menghindari sikap ekstrem maupun ketergantungan asing.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena klausa akhirnya tetap mempertahankan istilah asing dalam naskah resmi. Penggunaan bahasa Indonesia dalam penyuluhan tidak menuntaskan akar masalah.",
+        "B": "Opsi ini jatuh pada sikap absolut karena melarang seluruh kata serapan tanpa solusi padanan. Penghapusan membabi buta malah merusak ketepatan makna hukum.",
+        "C": "Opsi ini tepat karena membangun padanan bahasa Indonesia memperkuat jati diri bangsa dan memudahkan pemahaman warga. Langkah tersebut konsisten dari hulu hingga akhir.",
+        "D": "Opsi ini salah karena lebih mengutamakan pengakuan investor asing daripada kemandirian bahasa hukum nasional. Kepentingan praktis ekonomi menggeser tujuan identitas bangsa.",
+        "E": "Opsi ini keliru karena memecah keseragaman istilah hukum resmi menjadi beragam bahasa daerah. Produk hukum daerah harus tetap mengacu pada bahasa negara."
+      },
+      "mnemonic": "Ciptakan padanan istilah Indonesia yang jelas; coret klausa pengkhianat dan sikap serba mutlak.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-015"
+  },
+  {
+    "id": "TWK-NAS-008",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Cinta Tanah Air: Menjaga Keutuhan Wilayah",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Sekelompok nelayan dan warga pesisir di pulau terluar secara sukarela mengawasi patok batas wilayah serta segera melapor apabila melihat kapal asing melakukan perusakan terumbu karang. Aksi itu lahir dari kepedulian mendalam terhadap kelestarian ruang hidup bangsa tanpa atribut dinas militer. Nilai apakah yang paling dominan mendasari tindakan warga tersebut?",
+    "options": {
+      "A": "Nasionalisme karena warga menonjolkan pemakaian simbol negara pada setiap perahu penangkap ikan.",
+      "B": "Bela negara karena warga menjalankan fungsi resmi penjagaan kedaulatan sebagai aparat pertahanan.",
+      "C": "Patriotisme karena warga mengorbankan seluruh harta benda dan nyawa demi merebut pulau perbatasan.",
+      "D": "Cinta tanah air karena warga menjaga wilayah negara sebagai wujud keterikatan pada tanah airnya.",
+      "E": "Chauvinisme karena warga mencurigai seluruh kapal asing sebagai ancaman yang merendahkan martabat bangsa."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 1 Q2-Q3: Wilayah Negara sebagai Kata Kunci Cinta Tanah Air",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #1 | 06:09]",
+        "[Part #20 | 15:41]"
+      ],
+      "primary_ref": "Spektrum Cinta Tanah Air (Menjaga Wilayah Negara); 02_NASIONALISME.md"
+    },
+    "rationale": {
+      "key_reason": "Kesigapan warga menjaga patok batas dan kelestarian wilayah pesisir memuat kata kunci wilayah negara. Dalam peta konsep korpus, penjagaan wilayah merujuk langsung pada cinta tanah air.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena narasi tidak membahas pemasangan bendera atau simbol identitas resmi pada perahu nelayan. Fokus cerita adalah kepedulian atas ruang wilayah.",
+        "B": "Opsi ini kurang tepat karena nelayan bertindak secara sukarela, bukan sebagai aparat militer atau petugas patroli resmi. Tugas tersebut tidak melekat pada jabatan pertahanan.",
+        "C": "Opsi ini gugur karena warga melapor secara wajar tanpa kehilangan nyawa atau mengorbankan seluruh hartanya. Syarat pengorbanan ekstrem untuk patriotisme tidak muncul.",
+        "D": "Opsi ini benar karena menjaga keutuhan dan kelestarian wilayah negara merupakan indikator utama cinta tanah air. Kata kunci wilayah langsung membedakannya dari konsep lain.",
+        "E": "Opsi ini salah karena nelayan hanya melaporkan perusakan terumbu karang oleh kapal asing. Sikap tersebut bersifat waspada dan tidak merendahkan bangsa lain."
+      },
+      "mnemonic": "Waspada menjaga wilayah negara dan lingkungan pesisir tanpa simbol resmi mengarah ke cinta tanah air.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-016"
+  },
+  {
+    "id": "TWK-NAS-009",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Organisasi Pergerakan Nasional",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Kebangkitan kesadaran nasional sejak awal abad ke-20 melahirkan organisasi pergerakan dengan fokus perjuangan yang beragam sesuai tuntutan zaman. Pemetaan sejarah berikut yang paling tepat menghubungkan nama organisasi pergerakan nasional dengan bidang gerak utamanya adalah...",
+    "options": {
+      "A": "Budi Utomo memperjuangkan parlemen merdeka, sedangkan Indische Partij memusatkan gerak pada koperasi batik.",
+      "B": "Budi Utomo memajukan pendidikan dan budaya, sedangkan Indische Partij menggerakkan persatuan politik.",
+      "C": "Sarekat Dagang Islam menggerakkan pasukan bersenjata, sedangkan Partai Nasional Indonesia mengurus beasiswa.",
+      "D": "Indische Partij menghimpun kelompok eksklusif Eropa, sedangkan Budi Utomo menginisiasi mogok kerja nasional.",
+      "E": "Perhimpunan Indonesia membatasi anggota pada wilayah Jawa, sedangkan Budi Utomo menuntut kemerdekaan penuh."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 5 (Ketepatan Konsep dan Bidang Gerak Organisasi Pergerakan)",
+    "decision_tree_node": "Sejarah Pergerakan Nasional",
+    "trap_tags": [
+      "pertukaran_atribut_organisasi",
+      "eksklusivitas_sejarah"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md"
+      ],
+      "citations": [
+        "[Part #4 | 01:25]",
+        "[Part #29 | 02:04]",
+        "[Part #29 | 03:26]"
+      ],
+      "primary_ref": "Sejarah Pergerakan Nasional (Budi Utomo, SDI, Indische Partij, PI, PNI)"
+    },
+    "rationale": {
+      "key_reason": "Budi Utomo berfokus pada pendidikan dan kebudayaan sejak gagasan beasiswa Wahidin Sudirohusodo dan Sutomo. Sebaliknya, Indische Partij bentukan Tiga Serangkai langsung bergerak pada persatuan politik.",
+      "option_analysis": {
+        "A": "Opsi ini terbalik karena koperasi dan perlindungan pedagang batik merupakan fokus Sarekat Dagang Islam. Budi Utomo tidak langsung bergerak pada politik parlemen.",
+        "B": "Opsi ini tepat karena Budi Utomo memelopori gerakan pendidikan serta budaya bagi pribumi. Indische Partij merupakan organisasi politik pertama yang mengusung persatuan.",
+        "C": "Opsi ini keliru karena Sarekat Dagang Islam bergerak di bidang ekonomi perdagangan dan keagamaan, bukan militer. Partai Nasional Indonesia justru bergerak pada politik nonkooperatif.",
+        "D": "Opsi ini salah karena Indische Partij justru terbuka bagi seluruh penduduk Hindia tanpa memandang keturunan. Budi Utomo tidak pernah memimpin mogok kerja buruh nasional.",
+        "E": "Opsi ini tidak sesuai fakta karena Perhimpunan Indonesia aktif menyuarakan kemerdekaan Indonesia secara nasional di Belanda. Budi Utomo awalnya lebih bersifat sosial budaya."
+      },
+      "mnemonic": "Budi Utomo bidang pendidikan dan budaya; SDI bidang ekonomi dan agama; Indische Partij bidang politik.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-018"
+  },
+  {
+    "id": "TWK-NAS-010",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Patriotisme dalam Pengabdian Masyarakat",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Seorang pegawai di daerah tertinggal prihatin melihat rendahnya literasi kebangsaan para remaja putus sekolah. Di luar jam dinas dan bukan bagian dari tugas jabatannya, ia rutin menyisihkan gaji pribadinya untuk mengadakan pelatihan wawasan Pancasila serta menyediakan buku bacaan gratis. Sikap tersebut paling tepat dikategorikan sebagai...",
+    "options": {
+      "A": "Cinta tanah air karena ia menyebarkan buku bacaan berbahasa daerah karya penulis setempat.",
+      "B": "Nasionalisme karena ia membuka kegiatan pelatihan dengan menyanyikan lagu kebangsaan secara khidmat.",
+      "C": "Bela negara karena ia menjalankan tugas kedinasan utama sesuai kontrak kerja sebagai aparatur.",
+      "D": "Kesadaran berbangsa karena ia mematuhi seluruh ketentuan pelaporan kegiatan kepada kepala desa.",
+      "E": "Patriotisme karena ia berkorban harta dan waktu pribadi melampaui batas kewajiban jabatannya."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 1 Q1: Pengorbanan Pribadi Melampaui Kewajiban",
+    "decision_tree_node": "Klaster 1 Q1",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "hierarki_sikap_kebangsaan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #12 | 08:18]",
+        "[Part #12 | 10:26]",
+        "[Part #12 | 12:54]"
+      ],
+      "primary_ref": "Hierarki Sikap Patriotisme (Pengorbanan Melebihi Kewajiban); 02_NASIONALISME.md"
+    },
+    "rationale": {
+      "key_reason": "Tokoh tersebut mengorbankan gaji pribadi dan waktu luang di luar tugas resminya demi membina masyarakat. Pengorbanan melampaui kewajiban ini menempati puncak tangga patriotisme.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena cerita tidak menyoroti buku berbahasa daerah maupun promosi produk lokal. Pusat pengabdian berada pada pengorbanan pribadi tokoh.",
+        "B": "Opsi ini kurang tepat karena teks tidak menjadikan lagu kebangsaan atau simbol negara sebagai fokus utama. Unsur yang paling menonjol ialah pengorbanan dana pribadi.",
+        "C": "Opsi ini gugur karena soal menegaskan bahwa kegiatan itu berlangsung di luar jam dan tugas jabatannya. Jika sesuai tugas dinas biasa, barulah masuk bela negara.",
+        "D": "Opsi ini tidak akurat karena kepatuhan administratif bukan inti cerita dalam skenario tersebut. Pelaku justru mengambil langkah pengorbanan di atas kewajiban biasa.",
+        "E": "Opsi ini benar karena pengorbanan uang pribadi dan waktu di luar tugas dinas memenuhi syarat utama patriotisme. Sifat rela berkorban melampaui kewajiban membedakannya dari nilai lain."
+      },
+      "mnemonic": "Bila pelaku memakai uang pribadi di luar tugas resmi, naikkan pilihan ke patriotisme.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-019"
+  },
+  {
+    "id": "TWK-NAS-011",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Ancaman Penghambat Nasionalisme: Sukuisme",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Perselisihan antara dua kelompok masyarakat di kawasan pertambangan dipicu oleh sengketa batas lahan ulayat. Masing-masing pihak bersikeras hanya membela hak anggota sukunya sendiri serta menolak dialog pembagian ruang yang melibatkan warga suku lain di daerah tersebut. Paham penyimpang yang paling tepat menggambarkan situasi ini adalah...",
+    "options": {
+      "A": "Sukuisme karena masing-masing kelompok mengutamakan kepentingan sukunya sendiri di atas kepentingan bersama.",
+      "B": "Chauvinisme karena kedua kelompok mengagungkan bangsa Indonesia sambil merendahkan kedaulatan negara lain.",
+      "C": "Etnosentrisme karena warga menilai kebudayaan suku pendatang memakai ukuran selera seni daerah lain.",
+      "D": "Nasionalisme integral karena masyarakat memperjuangkan hak ulayat daerah tanpa campur tangan pusat.",
+      "E": "Separatisme karena kedua kelompok bersepakat membentuk negara baru yang terlepas dari Republik Indonesia."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 1B Q2: Sukuisme vs Chauvinisme vs Etnosentrisme",
+    "decision_tree_node": "Klaster 1B Q2",
+    "trap_tags": [
+      "istilah_penghambat_mirip",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #12 | 19:13]",
+        "[Part #12 | 19:36]",
+        "[Part #12 | 20:20]"
+      ],
+      "primary_ref": "Faktor Penghambat Nasionalisme (Sukuisme); 02_NASIONALISME.md"
+    },
+    "rationale": {
+      "key_reason": "Kedua kelompok memprioritaskan kepentingan suku masing-masing hingga memicu sengketa lahan antarsuku. Sikap mementingkan suku sendiri secara berlebihan merupakan definisi tepat sukuisme.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena sukuisme berarti mengutamakan kepentingan suku sendiri dan mengabaikan kelompok lain. Sengketa tanah antarsuku menjadi ciri nyata paham tersebut.",
+        "B": "Opsi ini keliru karena chauvinisme merendahkan bangsa lain di tingkat antarnegara. Konflik pada soal terjadi di antara kelompok suku dalam satu negara.",
+        "C": "Opsi ini kurang tepat karena etnosentrisme menyoroti penilaian budaya lain menggunakan tolok ukur budaya sendiri. Soal menekankan rebutan kepentingan dan hak lahan antarsuku.",
+        "D": "Opsi ini salah kaprah karena nasionalisme integral justru menempatkan kepentingan nasional di atas kepentingan suku atau daerah. Tindakan dalam soal malah sebaliknya.",
+        "E": "Opsi ini melampaui fakta karena narasi tidak menyebut adanya gerakan memisahkan diri dari negara kesatuan. Perselisihan warga murni berakar pada konflik antarsuku."
+      },
+      "mnemonic": "Mengutamakan suku sendiri dalam konflik lahan adalah sukuisme; merendahkan negara lain adalah chauvinisme.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-020"
+  },
+  {
+    "id": "TWK-NAS-012",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Bela Negara melalui Prestasi Profesi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Seorang atlet bulu tangkis pelatnas menjalani latihan teratur sesuai jadwal pembinaan dan tampil prima pada turnamen internasional. Tanpa mengalami cedera atau pengorbanan luar biasa di luar tugasnya, ia berhasil meraih medali emas sehingga mengharumkan nama Indonesia. Berdasarkan hierarki sikap kebangsaan, tindakan atlet tersebut paling tepat disebut...",
+    "options": {
+      "A": "Patriotisme karena meraih kemenangan internasional menuntut pengorbanan nyawa melampaui tugas negara.",
+      "B": "Cinta tanah air karena ia menggunakan perlengkapan olahraga buatan produsen sepatu dalam negeri.",
+      "C": "Bela negara karena ia mengabdi dan berprestasi sesuai kewajiban profesinya sebagai atlet negara.",
+      "D": "Nasionalisme tradisional karena bulu tangkis berkembang dari permainan rakyat di daerah pedesaan.",
+      "E": "Nasionalisme integral karena prestasi atlet meniadakan kepentingan pribadi seluruh anggota tim pelatih."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 1 Q1-Q2: Pengabdian Profesi Tanpa Pengorbanan Ekstrem",
+    "decision_tree_node": "Klaster 1 Q2",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "hierarki_sikap_kebangsaan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #35 | 07:15]",
+        "[Part #35 | 08:23]"
+      ],
+      "primary_ref": "UU No. 23 Tahun 2019 (Pengabdian sesuai Profesi); 02_NASIONALISME.md"
+    },
+    "rationale": {
+      "key_reason": "Atlet berprestasi secara wajar melalui kewajiban profesinya tanpa pengorbanan melampaui batas. Pengabdian sesuai profesi tersebut masuk kategori bela negara.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena atlet tampil prima tanpa cedera berat atau risiko nyawa. Unsur pengorbanan melebihi kewajiban yang menjadi syarat patriotisme tidak terpenuhi.",
+        "B": "Opsi ini melenceng karena narasi tidak menyebut penggunaan merek peralatan lokal. Kemenangan atlet merupakan hasil pembinaan resmi profesi olahraga.",
+        "C": "Opsi ini tepat karena bela negara mencakup pengabdian warga negara melalui profesi masing-masing. Atlet mengharumkan bangsa sesuai tanggung jawab tugasnya.",
+        "D": "Opsi ini keliru karena bulu tangkis merupakan cabang olahraga modern berstandar internasional, bukan pelestarian adat tradisional. Fokus cerita ada pada peran profesi.",
+        "E": "Opsi ini berlebihan karena keberhasilan tim pelatih dan atlet berjalan melalui kerja profesional, bukan peniadaan hak pribadi. Konsep yang diminta ialah bela negara."
+      },
+      "mnemonic": "Atlet menang normal sesuai tugas profesi adalah bela negara; kalau bertanding saat cedera berat baru patriotisme.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-021"
+  },
+  {
+    "id": "TWK-NAS-013",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Patriotisme Atlet dalam Kondisi Cedera",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pada partai puncak kejuaraan dunia, seorang atlet angkat besi nasional mengalami cedera otot serius pada percobaan kedua. Dokter tim menyarankan agar ia mundur demi keselamatan kariernya, tetapi ia tetap memaksakan diri tampil pada angkatan penentuan demi mempersembahkan emas bagi Indonesia. Nilai kebangsaan manakah yang paling tepat?",
+    "options": {
+      "A": "Bela negara karena ia sekadar melaksanakan kewajiban kontrak bertanding dari federasi olahraga.",
+      "B": "Patriotisme karena ia berani berkorban menanggung risiko berat melampaui kewajiban profesinya.",
+      "C": "Cinta tanah air karena ia merasa bangga memakai seragam tim nasional berwarna merah putih.",
+      "D": "Nasionalisme karena upacara pengalungan medali mengumandangkan lagu Indonesia Raya di stadion.",
+      "E": "Kesadaran berbangsa karena ia mematuhi seluruh jadwal pertandingan yang ditetapkan panitia."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 1 Q1: Pengorbanan Fisik Melampaui Kewajiban Profesi",
+    "decision_tree_node": "Klaster 1 Q1",
+    "trap_tags": [
+      "hierarki_sikap_kebangsaan",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #35 | 04:59]",
+        "[Part #35 | 06:31]"
+      ],
+      "primary_ref": "Hierarki Sikap Kebangsaan (Patriotisme vs Bela Negara); 02_NASIONALISME.md"
+    },
+    "rationale": {
+      "key_reason": "Atlet tetap bertanding meski mengalami cedera berat dan disarankan mundur oleh dokter. Keberanian menanggung risiko di atas kewajiban profesi menaikkan sikapnya menjadi patriotisme.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena secara medis ia sudah boleh berhenti tanpa melanggar kontrak profesi. Keputusannya bertanding justru melampaui batas kewajiban biasa.",
+        "B": "Opsi ini benar karena terdapat pengorbanan fisik nyata yang melampaui tuntutan tugas atlet. Syarat gerbang pertama pada tangga sikap kebangsaan terpenuhi.",
+        "C": "Opsi ini melenceng karena seragam tim nasional tidak menjadi inti perjuangan dalam cerita. Pusat narasi ialah keteguhan hati menghadapi cedera demi bangsa.",
+        "D": "Opsi ini keliru karena cerita berakhir pada aksi pengorbanan di arena tanding, bukan seremoni lagu kebangsaan. Pemicu utamanya adalah pengorbanan melebihi tugas.",
+        "E": "Opsi ini terlalu lemah karena sekadar patuh pada jadwal panitia tidak menjelaskan pengorbanan atlet melawan rasa sakit. Nilai dominannya jauh lebih tinggi."
+      },
+      "mnemonic": "Cedera berat tetapi tetap berjuang demi negara melampaui tugas profesi sehingga menjadi patriotisme.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-022"
+  },
+  {
+    "id": "TWK-NAS-014",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nasionalisme Tradisional di Era Globalisasi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Arus budaya populer lintas negara melalui internet membuat generasi muda di berbagai kota kian akrab dengan tren gaya hidup asing. Untuk menjaga jati diri bangsa tanpa memusuhi budaya luar, komunitas pemuda menggencarkan dokumentasi serta pentas seni reog Ponorogo dan batik Pekalongan di ruang digital. Upaya tersebut mencerminkan corak...",
+    "options": {
+      "A": "Chauvinisme karena komunitas menolak seluruh produk budaya asing guna mengunggulkan tradisi sendiri.",
+      "B": "Nasionalisme jacobin karena komunitas menuntut penyeragaman kesenian daerah menjadi satu bentuk baku.",
+      "C": "Etnosentrisme karena komunitas menilai kesenian negara lain selalu lebih rendah dari budaya lokal.",
+      "D": "Nasionalisme tradisional karena komunitas merawat keunikan tradisi, sejarah, dan kebudayaan lokal.",
+      "E": "Nasionalisme integral karena komunitas menghapus kebebasan ekspresi budaya warga di tingkat daerah."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 5 (Jenis Nasionalisme: Fokus Pelestarian Budaya Lokal)",
+    "decision_tree_node": "Jenis Nasionalisme (02_NASIONALISME.md §1.2)",
+    "trap_tags": [
+      "istilah_penghambat_mirip",
+      "absolutisme_bermoral"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/02_NASIONALISME.md"
+      ],
+      "citations": [
+        "[Part #42 | 01:23]",
+        "[Part #42 | 02:00]",
+        "[Part #42 | 02:33]"
+      ],
+      "primary_ref": "Tipologi Nasionalisme (Nasionalisme Tradisional); 02_NASIONALISME.md"
+    },
+    "rationale": {
+      "key_reason": "Komunitas pemuda merawat seni reog dan batik sebagai warisan budaya lokal di tengah gempuran budaya internet. Penekanan pada tradisi dan keunikan budaya lokal menandai nasionalisme tradisional.",
+      "option_analysis": {
+        "A": "Opsi ini salah karena narasi menyatakan komunitas tetap terbuka dan tidak memusuhi budaya luar. Mereka menyaring pengaruh global melalui pelestarian seni lokal.",
+        "B": "Opsi ini tidak sesuai karena nasionalisme jacobin menekankan keseragaman warga negara yang kaku. Komunitas justru merayakan ragam kesenian khas daerah.",
+        "C": "Opsi ini keliru karena melestarikan batik dan reog tidak berarti merendahkan budaya bangsa lain. Tidak ada sikap memaksakan ukuran budaya sendiri dalam soal.",
+        "D": "Opsi ini tepat karena nasionalisme tradisional berpusat pada perawatan tradisi, sejarah, dan budaya lokal bangsa. Contoh reog dan batik langsung menunjuk pada konsep ini.",
+        "E": "Opsi ini melenceng karena nasionalisme integral berbicara soal pengutamaan negara di atas golongan. Fokus cerita pada soal adalah ketahanan tradisi lokal di era digital."
+      },
+      "mnemonic": "Melestarikan tradisi, sejarah, dan budaya lokal seperti reog atau batik adalah nasionalisme tradisional.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-024"
+  }
+]

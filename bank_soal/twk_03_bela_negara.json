@@ -1,0 +1,736 @@
+[
+  {
+    "id": "TWK-BEL-001",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Nilai Dasar Bela Negara: Kesadaran Berbangsa",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-BEL-01",
+    "pair_variable": "Ada tidaknya pengorbanan biaya dan waktu pribadi di atas kewajiban biasa",
+    "difficulty": "hard",
+    "stem": "Pada hari pemungutan suara pemilihan kepala daerah, Raka datang pagi ke TPS di kelurahan tempat tinggalnya sesuai daftar pemilih tetap. Ia menertibkan diri dalam antrean, menyalurkan hak pilih secara rahasia, dan kembali bekerja setelah urusan selesai tanpa pengorbanan biaya khusus. Nilai dasar bela negara manakah yang paling tepat tercermin dari tindakan Raka?",
+    "options": {
+      "A": "Kesadaran berbangsa dan bernegara karena menjalankan kewajiban konstitusional warga secara tertib.",
+      "B": "Rela berkorban untuk bangsa dan negara karena meluangkan waktu kerja demi menyukseskan pemilu.",
+      "C": "Kemampuan awal bela negara karena menjaga kesiapan fisik dan kedisiplinan diri selama mengantre.",
+      "D": "Cinta tanah air karena berpartisipasi menjaga ketertiban wilayah kelurahan pada masa pemungutan suara.",
+      "E": "Setia pada Pancasila karena mengutamakan hasil suara terbanyak di tingkat daerah secara mutlak."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 3 Q1: Pengorbanan Nyata vs Kewajiban Normal",
+    "decision_tree_node": "Klaster 3 Q5",
+    "trap_tags": [
+      "naik_kelas_tanpa_pengorbanan",
+      "salah_nilai_dasar",
+      "absolutisme_bermoral"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #18 | 16:31]",
+        "[Part #18 | 20:02]"
+      ],
+      "primary_ref": "UU No. 3 Tahun 2002 jo. UU No. 23 Tahun 2019; 04_BELA_NEGARA.md"
+    },
+    "rationale": {
+      "key_reason": "Raka menunaikan hak dan kewajiban warga negara secara normal sesuai aturan pemilu. Kondisi tanpa pengorbanan khusus itu masuk nilai kesadaran berbangsa dan bernegara.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena kepatuhan terhadap kaidah negara dalam pemilu biasa menunjukkan kesadaran berbangsa. Raka bertindak tertib tanpa beban pengorbanan tambahan.",
+        "B": "Opsi ini keliru karena hari pencoblosan adalah hari libur nasional bagi pemilih. Raka tidak mengeluarkan biaya atau pengorbanan pribadi yang melampaui kewajiban normal.",
+        "C": "Opsi ini meleset karena fokus narasi ada pada pemenuhan hak pilih warga. Narasi tidak menonjolkan pembinaan kebugaran jasmani atau peningkatan kompetensi kerja.",
+        "D": "Opsi ini kurang tepat karena cinta tanah air berfokus pada wilayah negara atau produk lokal. Tindakan mencoblos lebih dekat pada ketaatan kaidah bernegara.",
+        "E": "Opsi ini gugur karena mencampur nilai kesetiaan ideologi dengan kepatuhan mutlak pada suara terbanyak. Prinsip demokrasi Pancasila tetap menghargai musyawarah."
+      },
+      "mnemonic": "Pemilu biasa masuk kesadaran berbangsa; bila berkorban biaya dan waktu pribadi, naik ke rela berkorban.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-03"
+  },
+  {
+    "id": "TWK-BEL-002",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Nilai Dasar Bela Negara: Rela Berkorban",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-BEL-01",
+    "pair_variable": "Ada tidaknya pengorbanan biaya dan waktu pribadi di atas kewajiban biasa",
+    "difficulty": "hard",
+    "stem": "Ali sedang bertugas di luar kota saat jadwal pemilihan kepala daerah berlangsung di kampung halamannya. Agar suaranya tetap berkontribusi menentukan pemimpin daerah, ia mengambil cuti pribadi dan membeli tiket perjalanan mendadak dengan uang sendiri demi mencoblos di TPS asal. Nilai dasar bela negara manakah yang paling menonjol pada sikap Ali?",
+    "options": {
+      "A": "Kesadaran berbangsa dan bernegara karena menggunakan hak pilih sesuai ketentuan perundang-undangan.",
+      "B": "Kemampuan awal bela negara karena mengatur ketahanan mental serta jadwal kerja secara mandiri.",
+      "C": "Rela berkorban untuk bangsa dan negara karena mendahulukan kewajiban publik dengan biaya pribadi.",
+      "D": "Cinta tanah air karena pulang menjaga kelestarian kampung halaman serta masyarakat di daerah asal.",
+      "E": "Setia pada Pancasila karena membela eksistensi sistem demokrasi dari pengaruh ideologi luar."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 3 Q1: Pengorbanan Nyata vs Kewajiban Normal",
+    "decision_tree_node": "Klaster 3 Q1",
+    "trap_tags": [
+      "kurang_naik_kelas",
+      "salah_nilai_dasar"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #18 | 16:31]",
+        "[Part #18 | 20:02]"
+      ],
+      "primary_ref": "UU No. 3 Tahun 2002 jo. UU No. 23 Tahun 2019; 04_BELA_NEGARA.md"
+    },
+    "rationale": {
+      "key_reason": "Ali mengorbankan uang pribadi dan waktu cutinya agar tetap dapat berpartisipasi dalam pemilu. Pengorbanan nyata itu mengangkat sikapnya menjadi rela berkorban.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena hanya memotret keikutsertaan pemilu secara umum. Penilaian itu mengabaikan pengorbanan biaya dan waktu cuti yang ditanggung Ali.",
+        "B": "Opsi ini meleset karena fokus utama cerita ada pada pengorbanan harta dan waktu. Pengaturan jadwal pribadi hanya menjadi sarana keberangkatan Ali.",
+        "C": "Opsi ini tepat karena rela berkorban menuntut kesediaan merelakan tenaga, waktu, atau uang demi kepentingan bangsa. Tindakan Ali memenuhi syarat tersebut.",
+        "D": "Opsi ini keliru karena kepulangan Ali bertujuan mencoblos di TPS asal. Ia tidak sedang melakukan promosi produk lokal atau pelestarian wilayah.",
+        "E": "Opsi ini gugur karena cerita tidak memuat konflik ideologi atau upaya membela dasar negara. Isu utamanya murni pengorbanan demi partisipasi warga."
+      },
+      "mnemonic": "Ada uang dan cuti pribadi yang dikorbankan demi bangsa, pilih rela berkorban.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-03"
+  },
+  {
+    "id": "TWK-BEL-003",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Ancaman Nonmiliter: Kejahatan Lintas Negara",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-BEL-02",
+    "pair_variable": "Ada tidaknya unsur spionase pertahanan atau kekuatan bersenjata dibandingkan kejahatan nonmiliter",
+    "difficulty": "medium",
+    "stem": "Aparat penegak hukum menggerebek sindikat penyelundup narkotika lintas negara yang menyembunyikan paket terlarang di pelabuhan perbatasan untuk diedarkan ke generasi muda. Operasi penindakan ini tidak melibatkan kontak senjata antarangkatan perang ataupun pencurian dokumen pertahanan negara. Dalam klasifikasi bela negara, kasus tersebut termasuk kategori ancaman apa?",
+    "options": {
+      "A": "Ancaman militer terbuka karena melibatkan jaringan pelaku yang berasal dari luar wilayah negara.",
+      "B": "Ancaman hibrida bersenjata karena menyasar jalur perairan strategis pada kawasan perbatasan negara.",
+      "C": "Ancaman agresi teritorial karena melanggar batas kedaulatan pelabuhan resmi milik pemerintah.",
+      "D": "Ancaman nonmiliter karena merusak ketahanan generasi muda lewat kejahatan barang terlarang.",
+      "E": "Ancaman spionase karena sindikat menggunakan samaran kargo niaga untuk menembus pengawasan."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 3 B: Ancaman Militer vs Nonmiliter",
+    "decision_tree_node": "Klaster 3 B",
+    "trap_tags": [
+      "salah_kategori_ancaman",
+      "jebakan_lokasi_perbatasan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #16 | 03:38]",
+        "[Part #16 | 03:53]"
+      ],
+      "primary_ref": "UU No. 3 Tahun 2002 tentang Pertahanan Negara; 04_BELA_NEGARA.md"
+    },
+    "rationale": {
+      "key_reason": "Perdagangan gelap narkotika tanpa kekuatan bersenjata atau tujuan intelijen pertahanan termasuk ancaman nonmiliter. Ancaman ini melemahkan ketahanan sosial dan kualitas generasi muda.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena asal pelaku dari luar negeri tidak otomatis menjadikannya ancaman militer. Ancaman militer menuntut penggunaan kekuatan bersenjata atau sabotase pertahanan.",
+        "B": "Opsi ini tidak tepat karena soal menegaskan tidak ada kontak senjata maupun operasi militer. Pelanggaran di pelabuhan tetap ditangani sebagai kejahatan kriminal.",
+        "C": "Opsi ini salah karena agresi berarti penggunaan kekuatan bersenjata negara lain terhadap kedaulatan wilayah. Penyelundupan barang terlarang berbeda dengan invasi.",
+        "D": "Opsi ini tepat karena perdagangan barang terlarang dan kejahatan narkotika masuk kategori ancaman nonmiliter. Penanganannya berada pada fungsi penegakan hukum sipil.",
+        "E": "Opsi ini gugur karena spionase bertujuan mencuri informasi rahasia pertahanan negara. Sindikat narkotika beroperasi untuk keuntungan kejahatan komersial."
+      },
+      "mnemonic": "Narkoba, siber, dan hedonisme tanpa kekuatan bersenjata selalu masuk ancaman nonmiliter.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-12"
+  },
+  {
+    "id": "TWK-BEL-004",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Ancaman Militer: Spionase",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-BEL-02",
+    "pair_variable": "Ada tidaknya unsur spionase pertahanan atau kekuatan bersenjata dibandingkan kejahatan nonmiliter",
+    "difficulty": "medium",
+    "stem": "Petugas pengamanan perbatasan di Pulau Sebatik menangkap seorang warga negara asing yang menyamar sebagai peneliti ekologi. Dari perangkat yang disita, pelaku terbukti memetakan titik gelar pasukan serta menyadap frekuensi komunikasi pos pertahanan untuk kepentingan negara lain. Dalam sistem pertahanan negara, tindakan tersebut digolongkan sebagai apa?",
+    "options": {
+      "A": "Ancaman nonmiliter bidang sosial budaya karena pelaku memakai kedok kegiatan penelitian lapangan.",
+      "B": "Ancaman militer berbentuk spionase karena mengumpulkan informasi rahasia pertahanan secara tertutup.",
+      "C": "Ancaman pelanggaran keimigrasian biasa karena hanya menyalahgunakan izin tinggal di perbatasan.",
+      "D": "Ancaman kejahatan siber sipil karena pelaku menggunakan perangkat pemindai frekuensi radio.",
+      "E": "Ancaman ekonomi perbatasan karena aktivitas ilegal tersebut mengganggu kelancaran riset wilayah."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 3 B: Ancaman Militer vs Nonmiliter",
+    "decision_tree_node": "Klaster 3 B",
+    "trap_tags": [
+      "jebakan_cover_penelitian",
+      "salah_kategori_ancaman"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #16 | 05:03]",
+        "[Part #43 | 12:10]"
+      ],
+      "primary_ref": "UU No. 3 Tahun 2002 tentang Pertahanan Negara; 04_BELA_NEGARA.md"
+    },
+    "rationale": {
+      "key_reason": "Aktivitas tertutup memakai samaran untuk mengambil data rahasia pertahanan dan gelar pasukan merupakan spionase. Undang-undang memasukkan spionase ke dalam jenis ancaman militer.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena penelitian ekologi hanyalah samaran atau kedok pelaku. Sasaran sebenarnya adalah rahasia pos pertahanan negara.",
+        "B": "Opsi ini tepat karena spionase dan penyadapan rahasia kekuatan pertahanan termasuk ancaman militer. Penyamaran pelaku justru menjadi ciri khas operasi intelijen.",
+        "C": "Opsi ini mengecilkan masalah karena pelanggaran tidak berhenti pada dokumen izin tinggal. Pelaku secara aktif mencuri informasi strategis militer.",
+        "D": "Opsi ini kurang tepat karena penyadapan menyasar jaringan komunikasi pos pertahanan, bukan transaksi sipil. Sifatnya langsung mengancam keamanan negara.",
+        "E": "Opsi ini gugur karena cerita tidak membahas kerugian perdagangan atau gangguan riset ekonomi. Bahaya utamanya adalah kebocoran rahasia pertahanan."
+      },
+      "mnemonic": "Aktivitas tertutup berburu rahasia pertahanan berarti spionase dan masuk ancaman militer.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-12"
+  },
+  {
+    "id": "TWK-BEL-005",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Nilai Dasar Bela Negara: Kemampuan Awal",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Seorang pegawai aparatur sipil negara di unit layanan terpadu menghadapi lonjakan antrean akibat peralihan sistem digital. Alih-alih menyerah, ia menjaga kebugaran jasmani dengan rutin berolahraga, mengikuti pelatihan perangkat lunak baru di luar jam padat, dan tetap gigih menuntaskan target layanan. Nilai dasar bela negara manakah yang paling sesuai dengan sikap tersebut?",
+    "options": {
+      "A": "Cinta tanah air karena menjaga citra kantor pelayanan publik di hadapan masyarakat daerah.",
+      "B": "Kesadaran berbangsa dan bernegara karena mematuhi peraturan jam kerja instansi pemerintah.",
+      "C": "Setia pada Pancasila karena melayani masyarakat secara adil tanpa membedakan latar belakang.",
+      "D": "Rela berkorban untuk negara karena mengabaikan waktu istirahat demi mengejar target sistem.",
+      "E": "Kemampuan awal bela negara karena memelihara kesehatan jasmani serta ketangguhan kompetensi kerja."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 3 Q3: Kesiapan Jasmani, Mental, dan Kompetensi",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "salah_nilai_dasar",
+      "kualitas_positif_tanpa_syarat_perlu"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #5 | 05:43]",
+        "[Part #5 | 07:02]",
+        "[Part #18 | 04:41]"
+      ],
+      "primary_ref": "UU No. 23 Tahun 2019; 04_BELA_NEGARA.md"
+    },
+    "rationale": {
+      "key_reason": "Kemampuan awal bela negara mencakup kesehatan jasmani, ketangguhan mental, dan peningkatan kecakapan kerja. Pegawai itu menunjukkan ketiganya lewat olahraga, belajar sistem baru, dan kegigihan.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena cinta tanah air menekankan kebanggaan terhadap wilayah, budaya, atau produk bangsa. Cerita lebih menyoroti kesiapan diri pegawai.",
+        "B": "Opsi ini meleset karena kepatuhan jam kerja hanya satu aspek kecil. Inti cerita membahas kebugaran tubuh, belajar keahlian baru, dan ketangguhan mental.",
+        "C": "Opsi ini keliru karena cerita tidak menyinggung konflik antarwarga atau isu keadilan layanan. Fokus utama terletak pada pembinaan kapasitas pribadi pegawai.",
+        "D": "Opsi ini tidak tepat karena tidak ada pengorbanan harta atau pengabaian kesehatan. Pegawai justru menjaga kebugaran agar tetap produktif.",
+        "E": "Opsi ini tepat karena menjaga fisik, membina keterampilan kerja, dan bersikap gigih adalah inti kemampuan awal bela negara. Kesiapan psikis dan fisik saling menguatkan."
+      },
+      "mnemonic": "Sehat jasmani, tangguh mental, dan terampil bekerja adalah tanda kemampuan awal bela negara.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-050"
+  },
+  {
+    "id": "TWK-BEL-006",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Tujuan Utama Bela Negara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Sesuai amanat Pasal 27 ayat (3) UUD NRI Tahun 1945 dan UU No. 3 Tahun 2002 jo. UU No. 23 Tahun 2019, keikutsertaan warga negara dalam upaya bela negara memiliki sasaran strategis jangka panjang. Rumusan manakah yang paling tepat menggambarkan tujuan utama penyelenggaraan bela negara?",
+    "options": {
+      "A": "Mempertahankan kelangsungan hidup bangsa dan menjaga kedaulatan negara dari berbagai ancaman.",
+      "B": "Meningkatkan penerimaan pajak nasional agar anggaran belanja sektor pertahanan terus bertambah.",
+      "C": "Mewajibkan seluruh pemuda sipil mengikuti pelatihan dasar kemiliteran untuk mengganti peran TNI.",
+      "D": "Mendorong perluasan ekspor komoditas strategis guna memperkuat posisi tawar di pasar global.",
+      "E": "Menghapus seluruh pengaruh budaya asing dari ruang digital agar identitas lokal tetap seragam."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 1 (Hilirisasi vs Dampak Turunan)",
+    "decision_tree_node": "Stage 3 Sumbu 1",
+    "trap_tags": [
+      "dampak_turunan",
+      "absolutisme_bermoral",
+      "keliru_peran_tni"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #11 | 02:11]",
+        "[Part #11 | 02:36]",
+        "[Part #11 | 03:14]"
+      ],
+      "primary_ref": "Pasal 27 ayat (3) UUD NRI 1945; UU No. 3 Tahun 2002 jo. UU No. 23 Tahun 2019"
+    },
+    "rationale": {
+      "key_reason": "Tujuan utama bela negara adalah mempertahankan kelangsungan hidup bangsa dan kedaulatan negara dari ancaman militer maupun nonmiliter. Tujuan itu menjadi muara seluruh kontribusi warga.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena langsung menyasar inti tujuan bela negara, yaitu keselamatan bangsa dan keutuhan kedaulatan negara. Rumusan ini selaras dengan konstitusi.",
+        "B": "Opsi ini keliru karena pajak adalah kewajiban warga dan instrumen pembiayaan negara. Pajak merupakan efek turunan ekonomi, bukan tujuan utama bela negara.",
+        "C": "Opsi ini salah karena warga sipil tidak menggantikan tugas pokok TNI sebagai komponen utama pertahanan. Keikutsertaan warga juga mencakup pendidikan dan profesi.",
+        "D": "Opsi ini gugur karena ekspor komoditas adalah dampak turunan ekonomi. Ekspor tidak mewakili tujuan pokok perlindungan eksistensi negara.",
+        "E": "Opsi ini jatuh ke sikap ekstrem karena menolak seluruh pengaruh budaya asing. Bangsa Indonesia cukup menyaring unsur asing agar sesuai kepribadian nasional."
+      },
+      "mnemonic": "Tujuan utama bela negara selalu bermuara pada kelangsungan hidup bangsa dan kedaulatan negara.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-051"
+  },
+  {
+    "id": "TWK-BEL-007",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Hak dan Kewajiban Bela Negara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pasal 27 ayat (3) UUD NRI Tahun 1945 menegaskan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Dalam hubungan timbal balik antara warga dan negara, peristiwa manakah yang menunjukkan pemenuhan sisi hak warga negara?",
+    "options": {
+      "A": "Warga desa melaksanakan giliran ronda keamanan lingkungan sesuai jadwal kesepakatan pengurus RT.",
+      "B": "Seorang prajurit melaksanakan tugas pengamanan wilayah perbatasan negara sesuai perintah komando satuannya.",
+      "C": "Aparatur desa menggerakkan warga melakukan kerja bakti membersihkan drainase menjelang musim hujan.",
+      "D": "Seorang mahasiswa menerima beasiswa pendidikan kewarganegaraan dan riset pertahanan dari negara.",
+      "E": "Komunitas pemuda menyelenggarakan santunan rutin bagi penyintas bencana alam di daerah tetangga."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 5 (Arah Tujuan: Hak vs Kewajiban)",
+    "decision_tree_node": "Stage 1 Polaritas Hak",
+    "trap_tags": [
+      "tertukar_hak_dan_kewajiban"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md"
+      ],
+      "citations": [
+        "[Part #11 | 09:00]",
+        "[Part #11 | 10:22]"
+      ],
+      "primary_ref": "Pasal 27 ayat (3) UUD NRI 1945; UU No. 3 Tahun 2002 jo. UU No. 23 Tahun 2019"
+    },
+    "rationale": {
+      "key_reason": "Hak adalah sesuatu yang diterima warga dari negara untuk mengembangkan kapasitas bela negara. Beasiswa pendidikan kewarganegaraan bagi mahasiswa merupakan bentuk pemenuhan hak tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena ronda malam sesuai jadwal RT merupakan bentuk pelaksanaan kewajiban menjaga ketertiban lingkungan. Warga memberi kontribusi langsung bagi masyarakat.",
+        "B": "Opsi ini tidak tepat karena prajurit tersebut menjalankan tugas dan kewajiban pertahanan negara. Ia menunaikan amanat profesi, bukan menerima hak.",
+        "C": "Opsi ini salah karena kerja bakti lingkungan merupakan kewajiban sosial warga dalam menjaga wilayah. Tindakan itu bukan fasilitas yang diterima dari negara.",
+        "D": "Opsi ini tepat karena penerimaan beasiswa pendidikan kewarganegaraan memperlihatkan dukungan negara kepada warga. Warga menerima hak pembinaan kapasitas sebagai modal bela negara.",
+        "E": "Opsi ini gugur karena santunan bencana merupakan aksi rela berkorban dan kepedulian sosial warga. Peristiwa itu bukan penerimaan hak dari negara."
+      },
+      "mnemonic": "Hak bela negara berarti diterima warga seperti beasiswa; kewajiban berarti dijalankan warga.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-052"
+  },
+  {
+    "id": "TWK-BEL-008",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Dimensi Sosial Budaya Bela Negara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Seorang pekerja seni di daerah perbatasan menggarap proyek teater kolaboratif yang mengangkat cerita rakyat lintas etnis dengan melibatkan pemuda setempat. Ia menolak memasukkan muatan yang memicu persaingan antarkelompok. Dalam kerangka bela negara dimensi sosial budaya, dampak nilai manakah yang paling tepat diwujudkan melalui proyek tersebut?",
+    "options": {
+      "A": "Menaikkan nilai jual properti wisata di sekitar lokasi pementasan teater daerah.",
+      "B": "Mendorong popularitas kelompok seni daerah agar segera memperoleh kontrak komersial.",
+      "C": "Memperkuat toleransi antaretnis serta kebersamaan sosial di lingkungan masyarakat.",
+      "D": "Menjadikan seni pertunjukan sebagai hiburan utama tanpa pesan kebangsaan apa pun.",
+      "E": "Menggantikan seluruh kesenian tradisional tunggal dengan gaya pertunjukan luar negeri."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 1 (Hilirisasi vs Dampak Turunan)",
+    "decision_tree_node": "Stage 3 Sumbu 1",
+    "trap_tags": [
+      "dampak_turunan",
+      "tail_clause_poison"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md"
+      ],
+      "citations": [
+        "[Part #11 | 15:22]",
+        "[Part #11 | 16:33]",
+        "[Part #11 | 22:15]"
+      ],
+      "primary_ref": "Dimensi Sosial Budaya Bela Negara; 04_BELA_NEGARA.md"
+    },
+    "rationale": {
+      "key_reason": "Karya seni kolaboratif lintas etnis memperkuat kohesi sosial di tengah keragaman warga. Dampak utama yang dicari dalam bela negara sosial budaya adalah toleransi dan kebersamaan.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena kenaikan harga properti merupakan dampak ekonomi sampingan. Hal itu tidak mencerminkan ketahanan sosial budaya masyarakat.",
+        "B": "Opsi ini salah karena popularitas dan kontrak komersial berorientasi pada keuntungan pribadi. Tujuan bela negara menuntut kemanfaatan bagi persatuan warga.",
+        "C": "Opsi ini tepat karena keterlibatan pemuda lintas etnis membangun saling pengertian dan toleransi. Kohesi sosial yang kokoh menjaga ketahanan wilayah perbatasan.",
+        "D": "Opsi ini gugur karena membatasi seni sebagai hiburan kosong tanpa pesan kebangsaan. Klausa terakhirnya meniadakan misi penguatan persatuan.",
+        "E": "Opsi ini tidak tepat karena mencabut akar budaya daerah sendiri. Pelestarian kearifan lokal justru menjadi kekuatan sosial budaya bangsa."
+      },
+      "mnemonic": "Bela negara sosial budaya selalu bermuara pada toleransi dan kebersamaan lintas kelompok.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-053"
+  },
+  {
+    "id": "TWK-BEL-009",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Nilai Dasar Bela Negara: Cinta Tanah Air",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pak Mulki mengelola usaha pengadaan seragam kerja dan secara konsisten memilih kain tenun produksi perajin lokal meskipun bahan impor menawarkan harga lebih murah. Langkah itu membuat usaha mikro tekstil di daerahnya bertahan dan membuka lapangan kerja baru. Sikap Pak Mulki paling tepat mencerminkan pengamalan nilai dasar bela negara yang mana?",
+    "options": {
+      "A": "Kemampuan awal bela negara karena menerapkan strategi efisiensi rantai pasok bahan baku.",
+      "B": "Setia pada Pancasila karena menyalurkan dana pribadi untuk membela ideologi negara.",
+      "C": "Rela berkorban karena menjual aset usaha demi menolong keluarga perajin secara gratis.",
+      "D": "Kesadaran berbangsa karena menyetorkan pajak penghasilan perusahaan secara tepat waktu.",
+      "E": "Cinta tanah air karena mengutamakan produk dalam negeri demi ekonomi bangsa."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 3 Q4: Produk Dalam Negeri & Ekonomi Lokal",
+    "decision_tree_node": "Klaster 3 Q4",
+    "trap_tags": [
+      "salah_nilai_dasar",
+      "kualitas_positif_tanpa_syarat_perlu"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #11 | 20:23]",
+        "[Part #11 | 21:09]",
+        "[Part #18 | 08:22]"
+      ],
+      "primary_ref": "UU No. 23 Tahun 2019; 04_BELA_NEGARA.md"
+    },
+    "rationale": {
+      "key_reason": "Keberpihakan pada produk dalam negeri untuk menopang ekonomi rakyat adalah indikator utama cinta tanah air. Pak Mulki memilih kain lokal meskipun bahan impor lebih murah.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena bahan lokal pada cerita justru lebih mahal dibandingkan bahan impor. Fokusnya bukan efisiensi biaya, melainkan keberpihakan pada perajin lokal.",
+        "B": "Opsi ini meleset karena narasi tidak membahas penolakan ideologi bertentangan. Pak Mulki menjalankan keputusan bisnis yang berpihak pada karya anak bangsa.",
+        "C": "Opsi ini tidak akurat karena Pak Mulki tetap menjalankan transaksi usaha yang wajar. Ia tidak menjual aset pribadinya atau membagikan barang secara cuma-cuma.",
+        "D": "Opsi ini melenceng karena cerita tidak menyinggung pelaporan pajak perusahaan. Kata kunci utama narasi adalah penggunaan produk dalam negeri.",
+        "E": "Opsi ini tepat karena mencintai dan memakai produk dalam negeri menunjukkan kebanggaan terhadap bangsa. Dampak nyatanya ikut menguatkan ketahanan ekonomi lokal."
+      },
+      "mnemonic": "Produk dalam negeri, kuliner, wisata, dan wilayah adalah penanda cinta tanah air.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-054"
+  },
+  {
+    "id": "TWK-BEL-010",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Setia pada Pancasila dan Pencegahan Konflik",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Dalam rapat desa membahas rencana pembangunan fasilitas umum yang sempat memicu silang pendapat, warga menempuh musyawarah hingga tercapai mufakat tanpa paksaan. Sejalan dengan semangat pencegahan ekstremisme kekerasan pada Perpres No. 7 Tahun 2021 yang ditetapkan pada 6 Januari 2021, perilaku warga dalam forum tersebut menunjukkan pengamalan bela negara berupa apa?",
+    "options": {
+      "A": "Menghormati orang tua agar seluruh usulan generasi muda otomatis gugur tanpa pembahasan.",
+      "B": "Menghargai pendapat yang berbeda secara adil untuk menjaga persatuan sosial di desa.",
+      "C": "Menyerahkan seluruh keputusan teknis pembangunan secara sepihak kepada aparat kelurahan.",
+      "D": "Menolak semua usulan warga pendatang agar tata ruang desa tetap mengikuti tradisi lama.",
+      "E": "Menghentikan rapat desa secepatnya dengan pemungutan suara agar perdebatan segera berakhir."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 4 (Moderasi & Musyawarah Inklusif)",
+    "decision_tree_node": "Klaster 3 Q2",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "separuh_syarat_pelaku",
+      "salah_mekanisme_mufakat"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md"
+      ],
+      "citations": [
+        "[Part #16 | 13:10]",
+        "[Part #16 | 14:35]",
+        "[Part #44 | 03:19]"
+      ],
+      "primary_ref": "Perpres No. 7 Tahun 2021 (6 Januari 2021); 04_BELA_NEGARA.md"
+    },
+    "rationale": {
+      "key_reason": "Musyawarah mufakat menuntut kesediaan mendengar dan menghargai perbedaan pendapat secara setara. Sikap inklusif itu mencegah polarisasi sosial yang dapat memicu konflik atau ekstremisme.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena menghormati yang lebih tua tidak boleh membungkam aspirasi pemuda. Musyawarah memberi ruang setara bagi semua unsur warga.",
+        "B": "Opsi ini tepat karena kesediaan menghargai pandangan berbeda menjaga harmoni dan mencegah pemaksaan kehendak. Nilai tersebut selaras dengan kesetiaan pada Pancasila.",
+        "C": "Opsi ini gugur karena melepaskan partisipasi warga dan menyerahkan kendali penuh kepada aparat. Keterlibatan publik justru esensial dalam mufakat desa.",
+        "D": "Opsi ini jatuh ke sikap eksklusif dan absolut karena menolak seluruh masukan warga pendatang. Sikap diskriminatif merusak persatuan masyarakat.",
+        "E": "Opsi ini tidak tepat karena langsung memilih suara terbanyak sebelum dialog matang. Pengambilan keputusan Pancasila mengutamakan musyawarah mufakat terlebih dahulu."
+      },
+      "mnemonic": "Rapat hingga mufakat berinti menghargai pendapat berbeda tanpa memaksakan kehendak.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-058"
+  },
+  {
+    "id": "TWK-BEL-011",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Identitas Nasional dan Integritas Bangsa",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Saat tim paduan suara mahasiswa Indonesia tampil dalam festival seni di luar negeri, aliran listrik gedung mendadak padam sehingga pengeras suara dan musik pengiring terhenti. Seluruh anggota tim tetap bernyanyi kompak tanpa pengiring hingga lagu kebangsaan dan lagu daerah tuntas dengan tertib. Dalam lima tujuan bela negara, peristiwa ini paling tepat memaknai unsur yang mana?",
+    "options": {
+      "A": "Menjaga identitas negara dan integritas bangsa di hadapan masyarakat internasional.",
+      "B": "Mempertahankan kelangsungan hidup bangsa dari ancaman serangan militer bersenjata.",
+      "C": "Meningkatkan devisa sektor ekonomi kreatif melalui penjualan tiket pertunjukan seni.",
+      "D": "Melatih kemampuan fisik warga agar siap masuk dalam pelatihan dasar kemiliteran.",
+      "E": "Menunjukkan penguasaan teknologi panggung modern agar diakui oleh negara penyelenggara."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 5 (Telos: Identitas vs Kelangsungan Hidup)",
+    "decision_tree_node": "Stage 3 Sumbu 5",
+    "trap_tags": [
+      "salah_tujuan_turunan",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md"
+      ],
+      "citations": [
+        "[Part #17 | 02:31]",
+        "[Part #17 | 03:24]"
+      ],
+      "primary_ref": "Lima Tujuan Bela Negara; 04_BELA_NEGARA.md"
+    },
+    "rationale": {
+      "key_reason": "Tim tetap menjaga kehormatan lagu bangsa saat kendala teknis terjadi di luar negeri. Keteguhan itu menjaga martabat, identitas negara, dan integritas bangsa di panggung dunia.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menuntaskan lagu bangsa dengan tenang di tengah gangguan teknis menjaga kehormatan simbol negara. Solidaritas tim memperlihatkan integritas bangsa.",
+        "B": "Opsi ini berlebihan karena pemadaman listrik gedung bukan ancaman militer yang mengancam eksistensi negara. Pilihan ini salah menakar skala ancaman.",
+        "C": "Opsi ini keliru karena narasi tidak membahas pendapatan ekonomi atau transaksi tiket. Fokus peristiwa ada pada keteguhan membawa nama baik negara.",
+        "D": "Opsi ini meleset karena pertunjukan paduan suara tidak berkaitan dengan latihan fisik kemiliteran. Konteks cerita murni diplomasi budaya dan kehormatan bangsa.",
+        "E": "Opsi ini bertolak belakang dengan fakta bahwa peralatan panggung justru padam. Keunggulan tim muncul dari kekompakan vokal, bukan teknologi."
+      },
+      "mnemonic": "Menuntaskan lagu bangsa di panggung dunia saat kendala terjadi berarti menjaga identitas dan integritas.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-059"
+  },
+  {
+    "id": "TWK-BEL-012",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Pelestarian Budaya dalam Bela Negara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Seorang guru seni tari di sekolah menengah rutin mengajarkan gerak tari tradisional Nusantara kepada muridnya di tengah gempuran tren tarian daring luar negeri. Ia juga menjelaskan filosofi sejarah di balik setiap tarian agar generasi muda tidak kehilangan akar budayanya. Dari lima tujuan bela negara, pengabdian guru tersebut paling tepat masuk kategori apa?",
+    "options": {
+      "A": "Mempertahankan kelangsungan hidup bangsa melalui pengamanan batas wilayah terluar.",
+      "B": "Menjalankan pendidikan militer wajib di lingkungan sekolah menengah bagi seluruh siswa.",
+      "C": "Menolak seluruh pertunjukan seni modern yang masuk melalui jaringan media sosial.",
+      "D": "Melestarikan budaya bangsa sebagai bagian dari ketahanan jati diri generasi muda.",
+      "E": "Mengejar perolehan medali kejuaraan internasional agar melampaui prestasi negara lain."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 5 (Lima Tujuan Bela Negara)",
+    "decision_tree_node": "Stage 3 Sumbu 5",
+    "trap_tags": [
+      "salah_tujuan_turunan",
+      "absolutisme_bermoral"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md"
+      ],
+      "citations": [
+        "[Part #17 | 02:31]",
+        "[Part #17 | 05:52]",
+        "[Part #17 | 09:21]"
+      ],
+      "primary_ref": "Lima Tujuan Bela Negara; 04_BELA_NEGARA.md"
+    },
+    "rationale": {
+      "key_reason": "Pengajaran tari tradisional beserta makna filosofisnya mewariskan kekayaan kultural kepada generasi penerus. Tindakan ini langsung memenuhi tujuan pelestarian budaya dalam bela negara.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena kegiatan berlangsung di ruang kelas seni, bukan penjagaan perbatasan fisik. Fokusnya berada pada ketahanan budaya, bukan pertahanan wilayah.",
+        "B": "Opsi ini salah karena pelajaran seni tari bukan bagian dari pelatihan kemiliteran wajib. Pengabdian guru dilakukan melalui jalur pendidikan dan kebudayaan.",
+        "C": "Opsi ini jatuh ke sikap ekstrem karena menuntut penolakan total terhadap tren luar negeri. Guru cukup menumbuhkan kecintaan pada budaya sendiri agar siswa mampu menyaring.",
+        "D": "Opsi ini tepat karena pelestarian budaya merupakan salah satu dari lima tujuan bela negara. Pewarisan nilai tradisional menjaga jati diri bangsa dari erosi globalisasi.",
+        "E": "Opsi ini melenceng karena cerita tidak menyebutkan perlombaan atau target juara dunia. Inti kegiatan guru adalah mendidik dan mewariskan budaya Nusantara."
+      },
+      "mnemonic": "Mengajar tari tradisional dan filosofinya berarti melestarikan budaya sebagai tujuan bela negara.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-060"
+  },
+  {
+    "id": "TWK-BEL-013",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Bela Negara Lewat Pengabdian Profesi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pak Arif adalah pengajar dan pembina sains yang menjuarai olimpiade kimia tingkat internasional setelah mempersiapkan riset secara disiplin sesuai tugas profesinya. Selama kompetisi berlangsung, tidak ada ancaman keselamatan jiwa maupun pengorbanan harta pribadi di luar kewajiban resmi. Dalam kerangka keikutsertaan bela negara, capaian Pak Arif paling tepat diklasifikasikan sebagai apa?",
+    "options": {
+      "A": "Patriotisme tingkat tinggi karena rela mempertaruhkan keselamatan diri demi meraih gelar juara.",
+      "B": "Pelatihan dasar kemiliteran wajib karena disiplin laboratorium setara dengan kesiapan tempur.",
+      "C": "Bela negara melalui pengabdian sesuai profesi dengan berbuat terbaik mengharumkan bangsa.",
+      "D": "Pendidikan kewarganegaraan formal karena olimpiade kimia menggantikan mata pelajaran ideologi.",
+      "E": "Pelestarian budaya daerah karena prestasi sains internasional langsung memajukan kesenian lokal."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 1 Q1→Q2: Bela Negara Profesi vs Patriotisme",
+    "decision_tree_node": "Klaster 1 Q2",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat_perlu",
+      "salah_bentuk_keikutsertaan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #17 | 10:47]",
+        "[Part #17 | 12:57]",
+        "[Part #20 | 03:07]",
+        "[Part #35 | 08:23]"
+      ],
+      "primary_ref": "UU No. 3 Tahun 2002 Pasal 9 ayat (2); 04_BELA_NEGARA.md"
+    },
+    "rationale": {
+      "key_reason": "Pak Arif berprestasi melalui kompetensi bidang kimia sesuai profesinya tanpa pengorbanan melampaui kewajiban. Capaian itu merupakan wujud pengabdian profesi dan berbuat terbaik bagi bangsa.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena soal menegaskan tidak ada risiko jiwa atau pengorbanan melampaui tugas. Tanpa syarat pengorbanan ekstra, kelas patriotisme tidak terpenuhi.",
+        "B": "Opsi ini keliru karena riset kimia di laboratorium bukan pelatihan kemiliteran wajib. Disiplin ilmiah adalah bentuk ketekunan sipil dalam profesi.",
+        "C": "Opsi ini tepat karena pengabdian sesuai profesi adalah salah satu dari empat bentuk keikutsertaan bela negara. Prestasi keilmuan mewujudkan tujuan berbuat terbaik bagi bangsa.",
+        "D": "Opsi ini salah karena kejuaraan kimia menguji penguasaan sains, bukan materi kewarganegaraan formal. Peran Pak Arif berada pada jalur pengabdian profesi.",
+        "E": "Opsi ini meleset karena prestasi olimpiade kimia tidak berkaitan langsung dengan kesenian lokal. Fokusnya adalah sumbangsih keilmuan di tingkat internasional."
+      },
+      "mnemonic": "Berprestasi sesuai profesi tanpa risiko jiwa masuk bela negara, bukan patriotisme.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-061"
+  },
+  {
+    "id": "TWK-BEL-014",
+    "domain": "TWK",
+    "subskill": "TWK-BEL",
+    "topic_tag": "Diskriminator Lima Nilai Dasar Bela Negara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Setelah banjir bandang melanda sebuah kabupaten, seorang warga menyisihkan sebagian tabungan pribadinya untuk berdonasi pangan dan turun langsung membantu dapur umum selama akhir pekan. Jika dibandingkan dengan empat nilai dasar bela negara lainnya, tindakan warga tersebut paling tepat menjadi wujud nyata dari nilai yang mana?",
+    "options": {
+      "A": "Setia pada Pancasila karena melakukan musyawarah terbuka sebelum menyalurkan bantuan logistik.",
+      "B": "Kesadaran berbangsa karena menyetorkan pajak penghasilan tahunan sesuai tenggat aturan.",
+      "C": "Cinta tanah air karena mempromosikan kuliner khas kabupaten tersebut kepada para relawan.",
+      "D": "Kemampuan awal bela negara karena rutin berolahraga agar fisiknya kuat selama akhir pekan.",
+      "E": "Rela berkorban karena merelakan harta serta tenaga pribadi demi menolong sesama warga bangsa."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 3 Q1: Lima Nilai Dasar Bela Negara",
+    "decision_tree_node": "Klaster 3 Q1",
+    "trap_tags": [
+      "salah_nilai_dasar",
+      "pengetahuan_di_luar_teks"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/04_BELA_NEGARA.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #1 | 05:30]",
+        "[Part #18 | 08:14]",
+        "[Part #18 | 18:55]"
+      ],
+      "primary_ref": "Lima Nilai Dasar Bela Negara; 04_BELA_NEGARA.md"
+    },
+    "rationale": {
+      "key_reason": "Warga menyisihkan tabungan dan menyumbangkan tenaga akhir pekannya bagi penyintas bencana. Pengorbanan uang, waktu, dan tenaga demi sesama menjadi ciri khas nilai rela berkorban.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena narasi tidak memuat kegiatan musyawarah atau pembelaan ideologi. Warga langsung mengambil tindakan kemanusiaan di lokasi bencana.",
+        "B": "Opsi ini meleset karena pembayaran pajak tidak disebut dalam cerita dan merupakan kewajiban rutin. Donasi bencana jauh melampaui kewajiban rutin warga.",
+        "C": "Opsi ini salah karena pembagian pangan di dapur umum bertujuan menolong korban, bukan mempromosikan wisata kuliner. Fokus utamanya adalah pengorbanan pribadi.",
+        "D": "Opsi ini tidak tepat karena soal tidak membahas rutinitas olahraga atau kajian pembinaan diri. Tenaga yang dikeluarkan warga langsung dipakai membantu korban.",
+        "E": "Opsi ini tepat karena mendahulukan kepentingan bangsa dengan mengorbankan harta, waktu, dan tenaga merupakan definisi rela berkorban. Aksi donasi dan kerja dapur umum membuktikan hal itu."
+      },
+      "mnemonic": "Donasi dana dan tenaga untuk korban bencana berarti rela berkorban untuk bangsa.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-063"
+  }
+]

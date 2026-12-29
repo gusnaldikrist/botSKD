@@ -1,0 +1,697 @@
+from __future__ import annotations
+
+import copy
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+import pytest
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+SRC_DIR = REPO_ROOT / "src"
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
+
+import validate_bank as vb  # noqa: E402
+
+
+def _extract_doc_examples() -> tuple[dict, dict]:
+    doc_text = (REPO_ROOT / "docs" / "SCHEMA_AND_RUBRIC.md").read_text(encoding="utf-8")
+    blocks = re.findall(r"```json\s*(\{.*?\})\s*```", doc_text, re.DOTALL)
+    assert len(blocks) >= 2, "Expected at least 2 JSON examples in docs/SCHEMA_AND_RUBRIC.md"
+    twk_ex = json.loads(blocks[0])
+    tkp_ex = json.loads(blocks[1])
+    assert twk_ex["domain"] == "TWK"
+    assert tkp_ex["domain"] == "TKP"
+    return twk_ex, tkp_ex
+
+
+TWK_TEMPLATE, TKP_TEMPLATE = _extract_doc_examples()
+
+
+def make_twk(idx: int = 1, **overrides) -> dict:
+    item = copy.deepcopy(TWK_TEMPLATE)
+    item["id"] = f"TWK-NAS-{idx:03d}"
+    # Make stems mutually distinct across generated items to avoid stem-dedup collision
+    topics = [
+        "peradilan umum",
+        "pelayanan desa",
+        "arsip daerah",
+        "kurikulum sekolah",
+        "tata kelola kearsipan",
+        "komunikasi publik",
+        "dokumen pengadaan",
+        "peraturan gubernur",
+        "rapat koordinasi",
+        "siaran pers resmi",
+        "naskah akademik",
+        "laporan pengawasan",
+        "surat keputusan",
+        "pedoman layanan",
+        "nota kesepahaman",
+    ]
+    label = topics[(idx - 1) % len(topics)]
+    item["stem"] = (
+        f"Pada konteks unit {label} nomor {idx}, sejumlah naskah resmi masih memakai istilah asing "
+        f"sehingga publik kesulitan memahami maknanya. Pendekatan nasionalisme bahasa manakah yang paling tepat?"
+    )
+    for k, v in overrides.items():
+        item[k] = v
+    return item
+
+
+def make_tkp(idx: int = 1, **overrides) -> dict:
+    item = copy.deepcopy(TKP_TEMPLATE)
+    item["id"] = f"TKP-PP-{idx:03d}"
+    settings = [
+        "loket kependudukan",
+        "pos layanan pajak",
+        "meja perizinan usaha",
+        "unit pengaduan rumah sakit",
+        "loket pencatatan sipil",
+        "pusat informasi beasiswa",
+        "klinik bantuan hukum",
+        "kantor layanan ketenagakerjaan",
+        "loket administrasi pertanahan",
+        "pos pelayanan terpadu kecamatan",
+        "meja konsultasi UMKM",
+        "unit registrasi paspor",
+        "loket sertifikasi halal",
+        "pusat layanan disabilitas",
+        "posko bantuan sosial",
+    ]
+    setting = settings[(idx - 1) % len(settings)]
+    item["stem"] = (
+        f"Anda bertugas di {setting} nomor {idx} saat antrean pemohon sedang padat. "
+        "Seorang warga datang mengeluhkan kesalahan ketik pada surat keterangannya dan meminta perbaikan segera. "
+        "Tindakan manakah yang paling tepat Anda lakukan?"
+    )
+    for k, v in overrides.items():
+        item[k] = v
+    return item
+
+
+def _write_json(tmp_path: Path, name: str, payload) -> Path:
+    path = tmp_path / name
+    path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    return path
+
+
+def _set_best_key(item: dict, target_key: str) -> dict:
+    if item["domain"] == "TWK":
+        item["scoring"]["correct_key"] = target_key
+    else:
+        scores = item["scoring"]["scores"]
+        current_5 = next(k for k, v in scores.items() if v == 5)
+        if current_5 != target_key:
+            scores[current_5], scores[target_key] = scores[target_key], scores[current_5]
+    return item
+
+
+def _make_distinct_stem(base_num: int) -> str:
+    # Use coprime tuple sizes (11, 13, 17) + distinct per-item Indonesian vocabulary
+    subjects = [
+        "kantor imigrasi kelas satu",
+        "balai pelatihan vokasi nasional",
+        "dinas perhubungan laut",
+        "inspektorat jenderal kementerian",
+        "puskesmas rawat inap kecamatan",
+        "kantor pelayanan pajak pratama",
+        "pengadilan tata usaha negara",
+        "dinas sosial pemberdayaan daerah",
+        "badan kepegawaian regional",
+        "sekretariat dewan perwakilan",
+        "kantor pertanahan kabupaten",
+    ]
+    actions = [
+        "meninjau arsip surat keputusan tahun berjalan akibat perubahan nomenklatur",
+        "menyusun panduan verifikasi berkas pemohon layanan daring lintas instansi",
+        "mengevaluasi standar waktu respons keluhan warga di loket antrean utama",
+        "memperbaiki alur disposisi dokumen rahasia antarunit kerja teknis daerah",
+        "mengaudit kepatuhan pegawai terhadap kode etik netralitas aparatur negara",
+        "merancang sosialisasi peraturan daerah baru kepada tokoh masyarakat adat",
+        "menyelesaikan perselisihan jadwal piket jaga malam di ruang pelayanan",
+        "memantau keamanan basis data kependudukan dari akses pihak luar ilegal",
+        "menertibkan penggunaan perangkat lunak resmi pada seluruh komputer kantor",
+        "menangani penolakan warga atas kebijakan pembatasan jam buka loket sore",
+        "menyelaraskan prosedur operasional baku dengan undang-undang terbaru",
+        "memeriksa validitas tanda tangan elektronik pada dokumen ekspor resmi",
+        "mengawal aduan kelompok disabilitas mengenai akses gedung layanan publik",
+    ]
+    contexts = [
+        "saat terjadi pemadaman listrik mendadak di gedung utama",
+        "ketika laporan audit eksternal menemukan selisih anggaran",
+        "menjelang tenggat pengumpulan berkas seleksi nasional",
+        "di tengah meningkatnya pengaduan publik melalui kanal media sosial",
+        "setelah pimpinan meminta percepatan digitalisasi layanan",
+        "ketika dua bidang teknis berbeda menafsirkan pasal peraturan",
+        "selama masa transisi pergantian sistem aplikasi perkantoran",
+        "saat menerima tamu delegasi disabilitas tanpa pendamping",
+        "sewaktu server jaringan lokal mengalami gangguan sinkronisasi",
+        "menghadapi lonjakan pemohon menjelang libur panjang nasional",
+        "ketika ditemukan perbedaan data kependudukan lintas kabupaten",
+        "setelah menerima instruksi tertulis dari pejabat pembina kepegawaian",
+        "saat evaluasi triwulan menunjukkan penurunan kepuasan masyarakat",
+        "di tengah rapat koordinasi lintas sektor tingkat provinsi",
+        "ketika warga mempertanyakan dasar hukum tarif retribusi daerah",
+        "sewaktu dokumen perizinan usaha mengalami keterlambatan verifikasi",
+        "setelah muncul usulan revisi tata tertib pelayanan terpadu",
+    ]
+    subj = subjects[base_num % len(subjects)]
+    act = actions[base_num % len(actions)]
+    ctx = contexts[base_num % len(contexts)]
+    return f"Pada {subj}, tim sedang {act} {ctx} (kode kasus {base_num:03d}). Tindakan tepat?"
+
+
+def _error_codes(result: vb.ValidationResult) -> set[str]:
+    return {e.code for e in result.errors}
+
+
+def _warning_codes(result: vb.ValidationResult) -> set[str]:
+    return {w.code for w in result.warnings}
+
+
+# ---------------------------------------------------------------------------
+# 1. Examples from docs/SCHEMA_AND_RUBRIC.md
+# ---------------------------------------------------------------------------
+
+def test_schema_and_rubric_examples_pass(tmp_path: Path) -> None:
+    twk_file = _write_json(tmp_path, "twk_ex.json", [TWK_TEMPLATE])
+    tkp_file = _write_json(tmp_path, "tkp_ex.json", [TKP_TEMPLATE])
+    result = vb.validate_banks([twk_file, tkp_file])
+    assert result.errors == [], f"Unexpected errors: {result.errors}"
+    assert result.warnings == [], f"Unexpected warnings: {result.warnings}"
+    assert result.total_items == 2
+
+
+# ---------------------------------------------------------------------------
+# 2. CLI, Manifest Skipping, Malformed JSON, --report, --json, --strict
+# ---------------------------------------------------------------------------
+
+def test_cli_skips_manifest_and_supports_report_and_json(tmp_path: Path) -> None:
+    twk_file = _write_json(tmp_path, "twk_01.json", [TWK_TEMPLATE])
+    manifest = _write_json(
+        tmp_path,
+        "manifest_v1.json",
+        {"version": "1.0", "created_at": "2026-12-29T00:00:00Z", "sha256": {}},
+    )
+
+    proc_report = subprocess.run(
+        [sys.executable, str(SRC_DIR / "validate_bank.py"), str(twk_file), str(manifest), "--strict", "--report"],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert proc_report.returncode == 0, proc_report.stdout + proc_report.stderr
+    assert "SKIPPED manifest file" in proc_report.stdout
+    assert "Per-File Metrics" in proc_report.stdout
+    assert "Per-Domain Aggregate Metrics" in proc_report.stdout
+
+    proc_json = subprocess.run(
+        [sys.executable, str(SRC_DIR / "validate_bank.py"), str(twk_file), str(manifest), "--strict", "--json"],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert proc_json.returncode == 0
+    payload = json.loads(proc_json.stdout)
+    assert payload["summary"]["passed"] is True
+    assert payload["summary"]["files_checked"] == 1
+    assert payload["summary"]["files_skipped"] == 1
+    assert payload["skipped_files"][0]["file"] == str(manifest)
+
+
+def test_cli_rejects_malformed_and_non_array_json_cleanly(tmp_path: Path) -> None:
+    non_array = _write_json(tmp_path, "bad_obj.json", {"id": "TWK-NAS-001"})
+    malformed = tmp_path / "broken.json"
+    malformed.write_text("[{bad json", encoding="utf-8")
+    missing = tmp_path / "does_not_exist.json"
+
+    for bad_path in (non_array, malformed, missing):
+        proc = subprocess.run(
+            [sys.executable, str(SRC_DIR / "validate_bank.py"), str(bad_path), "--strict"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        assert proc.returncode == 1
+        assert "Traceback" not in proc.stderr
+
+    res_obj = vb.validate_banks([non_array])
+    assert "NON_ARRAY_JSON" in _error_codes(res_obj)
+
+
+def test_glob_pattern_expansion(tmp_path: Path) -> None:
+    _write_json(tmp_path, "twk_a.json", [TWK_TEMPLATE])
+    _write_json(tmp_path, "tkp_b.json", [TKP_TEMPLATE])
+    _write_json(tmp_path, "manifest_v1.json", {"version": "1.0"})
+
+    res = vb.validate_banks([str(tmp_path / "*.json")])
+    assert res.errors == []
+    assert res.files_checked == 2
+    assert len(res.skipped_files) == 1
+
+
+# ---------------------------------------------------------------------------
+# 3. Schema Structure Rules
+# ---------------------------------------------------------------------------
+
+def test_schema_missing_seed_id_and_additional_properties(tmp_path: Path) -> None:
+    no_seed = make_twk(1)
+    del no_seed["seed_id"]
+    extra_top = make_twk(2, extra_field="unexpected")
+    extra_scoring = make_twk(3)
+    extra_scoring["scoring"]["bonus"] = 1
+    null_seed = make_twk(4, seed_id=None)
+
+    # Distinct stems for all 4
+    for i, item in enumerate((no_seed, extra_top, extra_scoring, null_seed), start=1):
+        item["stem"] = _make_distinct_stem(i)
+
+    f1 = _write_json(tmp_path, "no_seed.json", [no_seed])
+    assert "SCHEMA_MISSING_KEY" in _error_codes(vb.validate_banks([f1]))
+
+    f2 = _write_json(tmp_path, "extra_top.json", [extra_top])
+    assert "SCHEMA_ADDITIONAL_PROP" in _error_codes(vb.validate_banks([f2]))
+
+    f3 = _write_json(tmp_path, "extra_scoring.json", [extra_scoring])
+    assert "SCHEMA_ADDITIONAL_PROP" in _error_codes(vb.validate_banks([f3]))
+
+    f4 = _write_json(tmp_path, "null_seed.json", [null_seed])
+    assert vb.validate_banks([f4]).errors == []
+
+
+def test_schema_patterns_enums_and_minimal_pair_iff(tmp_path: Path) -> None:
+    bad_id = make_twk(1, id="TWK-XYZ-001")
+    bad_sub = make_twk(2, subskill="TKP-PP")
+    bad_cat_with_pair = make_twk(3, item_type="cat_5opt", pair_id="MP-TWK-NAS-01", pair_variable=None)
+    bad_mp_null = make_twk(4, item_type="minimal_pair", pair_id=None, pair_variable=None)
+    short_stem = make_twk(5, stem="Terlalu pendek.")
+    empty_traps = make_twk(6, trap_tags=[])
+
+    for i, (item, expected_code) in enumerate(
+        [
+            (bad_id, "SCHEMA_PATTERN"),
+            (bad_sub, "SCHEMA_ENUM"),
+            (bad_cat_with_pair, "SCHEMA_MINIMAL_PAIR"),
+            (bad_mp_null, "SCHEMA_MINIMAL_PAIR"),
+            (short_stem, "SCHEMA_STRING"),
+            (empty_traps, "SCHEMA_ARRAY"),
+        ],
+        start=1,
+    ):
+        p = _write_json(tmp_path, f"bad_{i}.json", [item])
+        res = vb.validate_banks([p])
+        assert expected_code in _error_codes(res), f"Expected {expected_code}, got {res.errors}"
+
+
+# ---------------------------------------------------------------------------
+# 4. ID Uniqueness & Stem Near-Duplicate Detection
+# ---------------------------------------------------------------------------
+
+def test_duplicate_id_across_files_fails(tmp_path: Path) -> None:
+    item1 = make_twk(1)
+    item1["stem"] = _make_distinct_stem(10)
+    item2 = make_twk(1)
+    item2["stem"] = _make_distinct_stem(25)
+
+    f1 = _write_json(tmp_path, "f1.json", [item1])
+    f2 = _write_json(tmp_path, "f2.json", [item2])
+    res = vb.validate_banks([f1, f2])
+    assert "DUPLICATE_ID" in _error_codes(res)
+
+
+def test_stem_near_duplicate_thresholds(tmp_path: Path) -> None:
+    # Non-siblings with >= 0.85 similarity must fail
+    a = make_twk(1)
+    b = make_twk(2)
+    a["stem"] = (
+        "Seorang pejabat pengadaan barang menerima tawaran hadiah perjalanan wisata dari penyedia jasa "
+        "setelah proses evaluasi teknis selesai dilaksanakan oleh panitia kantor."
+    )
+    b["stem"] = (
+        "Seorang pejabat pengadaan barang menerima tawaran hadiah perjalanan wisata dari penyedia jasa "
+        "sesudah proses evaluasi teknis selesai dilaksanakan oleh panitia kantor."
+    )
+    f_non_sib = _write_json(tmp_path, "non_sib.json", [a, b])
+    assert "STEM_NEAR_DUPLICATE" in _error_codes(vb.validate_banks([f_non_sib]))
+
+    # Minimal-pair siblings with ~0.90 similarity (< 0.96) must pass
+    mp1 = make_twk(
+        3,
+        item_type="minimal_pair",
+        pair_id="MP-TWK-NAS-01",
+        pair_variable="kondisi krisis vs damai",
+    )
+    mp2 = make_twk(
+        4,
+        item_type="minimal_pair",
+        pair_id="MP-TWK-NAS-01",
+        pair_variable="kondisi krisis vs damai",
+    )
+    mp1["stem"] = (
+        "Dalam situasi krisis bencana alam nasional di wilayah perbatasan yang mengancam keselamatan warga, "
+        "prioritas kebijakan nasionalisme pemerintah pusat manakah yang paling tepat?"
+    )
+    mp2["stem"] = (
+        "Dalam situasi pembangunan daerah tertinggal pada masa damai yang aman dan tertib, "
+        "prioritas kebijakan nasionalisme pemerintah pusat manakah yang paling tepat?"
+    )
+    _set_best_key(mp2, "C")
+    f_mp_ok = _write_json(tmp_path, "mp_ok.json", [mp1, mp2])
+    assert vb.validate_banks([f_mp_ok]).errors == []
+
+    # Minimal-pair siblings with >= 0.96 similarity must fail
+    mp2_almost_same = copy.deepcopy(mp2)
+    mp2_almost_same["stem"] = mp1["stem"][:-1] + "!"
+    f_mp_same = _write_json(tmp_path, "mp_same.json", [mp1, mp2_almost_same])
+    assert "STEM_NEAR_DUPLICATE" in _error_codes(vb.validate_banks([f_mp_same]))
+
+
+# ---------------------------------------------------------------------------
+# 5. Options & TKP Scoring / Rationale Rules
+# ---------------------------------------------------------------------------
+
+def test_options_uniqueness_and_length(tmp_path: Path) -> None:
+    short_opt = make_twk(1)
+    short_opt["options"]["E"] = "Ya."
+    dup_opt = make_twk(2)
+    dup_opt["options"]["D"] = "  " + dup_opt["options"]["A"].upper() + "  "
+
+    f1 = _write_json(tmp_path, "short_opt.json", [short_opt])
+    assert "OPTION_INVALID" in _error_codes(vb.validate_banks([f1]))
+
+    f2 = _write_json(tmp_path, "dup_opt.json", [dup_opt])
+    assert "OPTION_DUPLICATE" in _error_codes(vb.validate_banks([f2]))
+
+
+def test_tkp_score_permutation_and_point_5_vs_4_diff(tmp_path: Path) -> None:
+    bad_perm = make_tkp(1)
+    bad_perm["scoring"]["scores"] = {"A": 4, "B": 2, "C": 4, "D": 1, "E": 3}
+
+    bool_score = make_tkp(2)
+    bool_score["scoring"]["scores"]["A"] = True
+
+    short_diff = make_tkp(3)
+    short_diff["rationale"]["point_5_vs_4_diff"] = "Terlalu singkat."
+
+    f1 = _write_json(tmp_path, "bad_perm.json", [bad_perm])
+    assert "TKP_SCORE_PERMUTATION" in _error_codes(vb.validate_banks([f1]))
+
+    f2 = _write_json(tmp_path, "bool_score.json", [bool_score])
+    assert "TKP_SCORE_INVALID" in _error_codes(vb.validate_banks([f2]))
+
+    f3 = _write_json(tmp_path, "short_diff.json", [short_diff])
+    assert "TKP_RATIONALE_DIFF" in _error_codes(vb.validate_banks([f3]))
+
+
+# ---------------------------------------------------------------------------
+# 6. Key Distribution & Length-Bias Rules
+# ---------------------------------------------------------------------------
+
+def _build_balanced_twk_batch(start_idx: int, count: int, keys: list[str]) -> list[dict]:
+    items = []
+    for i in range(count):
+        it = make_twk(start_idx + i)
+        it["stem"] = _make_distinct_stem(start_idx + i)
+        _set_best_key(it, keys[i])
+        # Ensure best_key option is never the longest
+        best = keys[i]
+        for k in ("A", "B", "C", "D", "E"):
+            if k == best:
+                it["options"][k] = f"Langkah konstitusional inti nomor {start_idx + i}."
+            else:
+                it["options"][k] = (
+                    f"Alternatif pengecoh nomor {start_idx + i} huruf {k} dengan uraian tambahan agak panjang."
+                )
+        items.append(it)
+    return items
+
+
+def test_key_distribution_batch_and_domain_75(tmp_path: Path) -> None:
+    # 10-item batch balanced: 2 each = 20% -> pass
+    keys_ok = ["A", "A", "B", "B", "C", "C", "D", "D", "E", "E"]
+    f_ok = _write_json(tmp_path, "batch_ok.json", _build_balanced_twk_batch(1, 10, keys_ok))
+    assert vb.validate_banks([f_ok]).errors == []
+
+    # 10-item batch skewed: A has 3 (30% > 28%) and E has 1 (10% < 12%) -> fail
+    keys_bad = ["A", "A", "A", "B", "B", "C", "C", "D", "D", "E"]
+    f_bad = _write_json(tmp_path, "batch_bad.json", _build_balanced_twk_batch(1, 10, keys_bad))
+    assert "KEY_BALANCE" in _error_codes(vb.validate_banks([f_bad]))
+
+    # 75-item domain aggregate: 5 batches of 15 items each
+    # Valid aggregate: 15 each (20.0%)
+    files_75_ok = []
+    for b in range(5):
+        keys_15 = ["A"] * 3 + ["B"] * 3 + ["C"] * 3 + ["D"] * 3 + ["E"] * 3
+        files_75_ok.append(_write_json(tmp_path, f"ok75_{b}.json", _build_balanced_twk_batch(b * 15 + 1, 15, keys_15)))
+    assert vb.validate_banks(files_75_ok).errors == []
+
+    # Skewed 75-item aggregate: each 15-item batch has 4 A's (26.67% <= 28% batch ok!),
+    # total A = 20/75 = 26.67% > 24.0% domain limit -> MUST fail KEY_BALANCE_DOMAIN
+    files_75_bad = []
+    for b in range(5):
+        keys_15_skew = ["A"] * 4 + ["B"] * 3 + ["C"] * 3 + ["D"] * 3 + ["E"] * 2
+        files_75_bad.append(
+            _write_json(tmp_path, f"bad75_{b}.json", _build_balanced_twk_batch(b * 15 + 1, 15, keys_15_skew))
+        )
+    res_75_bad = vb.validate_banks(files_75_bad)
+    assert "KEY_BALANCE_DOMAIN" in _error_codes(res_75_bad)
+
+
+def test_length_bias_batch_domain_and_item_ratios(tmp_path: Path) -> None:
+    keys_10 = ["A", "A", "B", "B", "C", "C", "D", "D", "E", "E"]
+    items = _build_balanced_twk_batch(1, 10, keys_10)
+
+    # Make 3/10 (30.0%) longest -> allowed (<= 30%) and keep item ratio <= 2.2
+    for i in range(3):
+        best = keys_10[i]
+        items[i]["options"][best] = f"Opsi terbaik kasus {i} dengan uraian yang lebih panjang dari seluruh pengecoh lain."
+        for k in ("A", "B", "C", "D", "E"):
+            if k != best:
+                items[i]["options"][k] = f"Opsi pengecoh {k} kasus {i} dengan panjang berimbang."
+
+    f_30 = _write_json(tmp_path, "len_30.json", items)
+    assert vb.validate_banks([f_30]).errors == []
+
+    # Make 4th item tied for longest -> 4/10 (40% > 30%) -> ERROR
+    best_4 = keys_10[3]
+    tied_text = "Opsi A4 dengan panjang persis sama panjangnya dengan pengecoh terpanjang."
+    other_k = "E" if best_4 != "E" else "A"
+    items[3]["options"][best_4] = tied_text
+    for k in ("A", "B", "C", "D", "E"):
+        if k == other_k:
+            items[3]["options"][k] = "Opsi E4 dengan panjang persis sama panjangnya dengan pengecoh terpanjang."
+        elif k != best_4:
+            items[3]["options"][k] = f"Opsi pengecoh {k} yang sedikit lebih ringkas."
+
+    f_40 = _write_json(tmp_path, "len_40.json", items)
+    res_40 = vb.validate_banks([f_40])
+    assert {"LENGTH_BIAS_AGGREGATE", "LENGTH_BIAS_DOMAIN"}.issubset(_error_codes(res_40))
+
+    # Item ratio > 2.2 and <= 3.0 -> WARNING only (passes --strict)
+    warn_item = make_twk(50)
+    warn_item["options"]["A"] = "Pendek"  # 6 chars
+    warn_item["options"]["C"] = "Teks opsi sepanjang lima belas."  # 31
+    warn_item["options"]["D"] = "Teks opsi sepanjang lima belas2"  # 31
+    warn_item["options"]["E"] = "Teks opsi sepanjang lima belas3"  # 31
+    warn_item["options"]["B"] = "Opsi B singkat"  # 14 chars -> max=31, min=6? wait 31/6=5.16!
+    # Set min=20, max=50 -> ratio=2.5 (warning, not error)
+    warn_item["options"] = {
+        "A": "Opsi A dua puluh kr.",  # 20 chars
+        "B": "Opsi B dua puluh kr!",  # 20 chars (best)
+        "C": "Opsi C sepanjang lima puluh karakter penuh tepat!.",  # 50 chars
+        "D": "Opsi D dua puluh lima kr.",
+        "E": "Opsi E dua puluh lima kr.",
+    }
+    f_warn = _write_json(tmp_path, "warn_ratio.json", [warn_item])
+    res_warn = vb.validate_banks([f_warn])
+    assert res_warn.errors == []
+    assert "LENGTH_BIAS_ITEM_RATIO" in _warning_codes(res_warn)
+
+    proc_strict = subprocess.run(
+        [sys.executable, str(SRC_DIR / "validate_bank.py"), str(f_warn), "--strict"],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert proc_strict.returncode == 0
+
+    # Item ratio > 3.0 -> ERROR
+    err_item = make_twk(51)
+    err_item["options"] = {
+        "A": "12345",  # 5 chars
+        "B": "Opsi B cukupan",
+        "C": "Opsi C cukupan panjangnya.",
+        "D": "Opsi D agak panjang sedikit.",
+        "E": "Opsi E ini jauh lebih panjang daripada opsi A sangat jauh sekali.",
+    }
+    f_err_ratio = _write_json(tmp_path, "err_ratio.json", [err_item])
+    assert "LENGTH_BIAS_ITEM_RATIO" in _error_codes(vb.validate_banks([f_err_ratio]))
+
+
+# ---------------------------------------------------------------------------
+# 7. Minimal-Pair Integrity
+# ---------------------------------------------------------------------------
+
+def test_minimal_pair_integrity_rules(tmp_path: Path) -> None:
+    def _pair_tkp(same_key: bool, same_winner_text: bool) -> tuple[dict, dict]:
+        p1 = make_tkp(1, item_type="minimal_pair", pair_id="MP-TKP-PP-01", pair_variable="status verifikasi")
+        p2 = make_tkp(2, item_type="minimal_pair", pair_id="MP-TKP-PP-01", pair_variable="status verifikasi")
+        p1["stem"] = (
+            "Warga datang membawa bukti pembayaran asli dan meminta koreksi data segera di loket layanan. "
+            "Tindakan paling tepat Anda adalah?"
+        )
+        p2["stem"] = (
+            "Warga datang tanpa membawa dokumen pendukung apa pun dan meminta koreksi data secara lisan. "
+            "Tindakan paling tepat Anda adalah?"
+        )
+        if not same_key:
+            _set_best_key(p2, "A")
+        if not same_winner_text:
+            p2["options"]["C"] = "Menjelaskan prosedur resmi secara empatik sambil membantu warga melengkapi berkas bukti."
+        return p1, p2
+
+    # Valid TKP minimal-pair with same Poin-5 letter "C" but DIFFERENT winning option text
+    ok_a, ok_b = _pair_tkp(same_key=True, same_winner_text=False)
+    assert vb.validate_banks([_write_json(tmp_path, "mp_tkp_ok.json", [ok_a, ok_b])]).errors == []
+
+    # Invalid: same key AND same winning text
+    bad_a, bad_b = _pair_tkp(same_key=True, same_winner_text=True)
+    assert "MINIMAL_PAIR_NO_CONTRAST" in _error_codes(
+        vb.validate_banks([_write_json(tmp_path, "mp_tkp_same.json", [bad_a, bad_b])])
+    )
+
+    # Invalid: count == 1 and count == 3
+    assert "MINIMAL_PAIR_COUNT" in _error_codes(
+        vb.validate_banks([_write_json(tmp_path, "mp_count_1.json", [ok_a])])
+    )
+    ok_c = copy.deepcopy(ok_b)
+    ok_c["id"] = "TKP-PP-003"
+    ok_c["stem"] = _make_distinct_stem(99)
+    assert "MINIMAL_PAIR_COUNT" in _error_codes(
+        vb.validate_banks([_write_json(tmp_path, "mp_count_3.json", [ok_a, ok_b, ok_c])])
+    )
+
+    # Invalid: mismatched subskill & pair_variable
+    mis_a, mis_b = _pair_tkp(same_key=False, same_winner_text=False)
+    mis_b["subskill"] = "TKP-JK"
+    mis_b["pair_variable"] = "variabel berbeda"
+    codes = _error_codes(vb.validate_banks([_write_json(tmp_path, "mp_mis.json", [mis_a, mis_b])]))
+    assert {"MINIMAL_PAIR_SUBSKILL", "MINIMAL_PAIR_VARIABLE"}.issubset(codes)
+
+
+# ---------------------------------------------------------------------------
+# 8. Grounding Files & Citations
+# ---------------------------------------------------------------------------
+
+def test_grounding_files_citations_and_eyd_v_exception(tmp_path: Path) -> None:
+    # Missing source_file
+    missing_sf = make_twk(1)
+    missing_sf["grounding"]["source_files"] = ["twk_skd_cpns_berasn/99_TIDAK_ADA.md"]
+    assert "GROUNDING_FILE_MISSING" in _error_codes(
+        vb.validate_banks([_write_json(tmp_path, "missing_sf.json", [missing_sf])])
+    )
+
+    # Escaped pipe in citation JSON fails format
+    bad_fmt = make_twk(2)
+    bad_fmt["grounding"]["citations"] = ["[Part #1 \\| 03:18]"]
+    assert "CITATION_FORMAT" in _error_codes(
+        vb.validate_banks([_write_json(tmp_path, "bad_fmt.json", [bad_fmt])])
+    )
+
+    # Well-formatted citation absent from source_files
+    missing_cit = make_twk(3)
+    missing_cit["grounding"]["citations"] = ["[Part #99 | 59:59]"]
+    assert "GROUNDING_CITATION_NOT_FOUND" in _error_codes(
+        vb.validate_banks([_write_json(tmp_path, "missing_cit.json", [missing_cit])])
+    )
+
+    # Non-EYD item with empty citations fails
+    empty_cit = make_twk(4)
+    empty_cit["grounding"]["citations"] = []
+    assert "SCHEMA_ARRAY" in _error_codes(
+        vb.validate_banks([_write_json(tmp_path, "empty_cit.json", [empty_cit])])
+    )
+
+    # EYD-V/KBBI-VI item with empty citations passes
+    eyd_item = make_twk(
+        5,
+        id="TWK-BIN-008",
+        subskill="TWK-BIN",
+        topic_tag="EYD-V",
+        seed_id="EYD-V-NEW-01",
+    )
+    eyd_item["grounding"] = {
+        "source_files": ["twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md"],
+        "citations": [],
+        "primary_ref": "EYD-V/KBBI-VI: Tanda Koma Sebelum Konjungsi Pertentangan",
+    }
+    assert vb.validate_banks([_write_json(tmp_path, "eyd_ok.json", [eyd_item])]).errors == []
+
+
+# ---------------------------------------------------------------------------
+# 9. Bahasa Indonesia Plain Language Rules
+# ---------------------------------------------------------------------------
+
+def test_plain_language_sentence_length_and_abbreviations(tmp_path: Path) -> None:
+    # Protected abbreviations (No., UU, PP, Dr., Ir., Moh., H., jo., s.d., a.n., ayat, Pasal, 2.5)
+    # should NOT split and should count cleanly <= 25 words
+    abbr_ok = make_twk(1)
+    abbr_ok["rationale"]["key_reason"] = (
+        "Sesuai UU No. 20 jo. PP No. 66, Dr. Ir. Moh. H. Salim a.n. tim merujuk "
+        "Pasal 33 ayat 2.5 s.d. selesai."
+    )
+    assert vb.validate_banks([_write_json(tmp_path, "abbr_ok.json", [abbr_ok])]).errors == []
+
+    # Exactly 25 words -> PASS
+    w25 = " ".join(["kata"] * 24) + " akhir."
+    item_25 = make_twk(2)
+    item_25["rationale"]["key_reason"] = w25
+    assert vb.validate_banks([_write_json(tmp_path, "w25.json", [item_25])]).errors == []
+
+    # 26 words -> ERROR in key_reason, option_analysis, mnemonic, and point_5_vs_4_diff
+    w26 = " ".join(["kata"] * 25) + " lebih."
+    for field_setter in (
+        lambda it: it["rationale"].__setitem__("key_reason", w26),
+        lambda it: it["rationale"]["option_analysis"].__setitem__("D", w26),
+        lambda it: it["rationale"].__setitem__("mnemonic", w26),
+        lambda it: it["rationale"].__setitem__("point_5_vs_4_diff", w26),
+    ):
+        bad_it = make_tkp(10)
+        field_setter(bad_it)
+        res = vb.validate_banks([_write_json(tmp_path, "w26.json", [bad_it])])
+        assert "PLAIN_SENTENCE_LENGTH" in _error_codes(res)
+
+
+@pytest.mark.parametrize(
+    "bad_phrase",
+    [
+        "Ini soal A vs B.",
+        "Petugas memberi info cepat.",
+        "Aturan terkait hal ini jelas.",
+        "Contohnya mis. surat tugas.",
+        "Hal yang mana wajib dijaga.",
+        "Prinsipnya yaitu adalah kejujuran.",
+        "Langkah yg diambil sudah tepat.",
+        "Petugas bekerja dgn cermat.",
+        "Upaya utk menolong warga.",
+        "Menyiapkan berkas, foto, dll.",
+        "Melayani surat, izin, dsb",
+    ],
+)
+def test_plain_language_forbidden_tokens_rejected(tmp_path: Path, bad_phrase: str) -> None:
+    item = make_twk(1)
+    item["rationale"]["option_analysis"]["A"] = f"Opsi ini gagal. {bad_phrase}"
+    res = vb.validate_banks([_write_json(tmp_path, "forbid.json", [item])])
+    assert "PLAIN_FORBIDDEN_TOKEN" in _error_codes(res), f"Failed to reject {bad_phrase!r}"
+
+
+def test_plain_language_allows_clean_words_with_similar_substrings(tmp_path: Path) -> None:
+    item = make_twk(1)
+    item["rationale"]["key_reason"] = (
+        "Petugas menyampaikan informasi secara terbuka misalnya melalui papan pengumuman dengan bahasa lugas untuk warga."
+    )
+    assert vb.validate_banks([_write_json(tmp_path, "clean_words.json", [item])]).errors == []

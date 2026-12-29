@@ -1,0 +1,210 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://botskd.local/schema/question_twk.schema.json",
+  "title": "SKD TWK Question Item",
+  "description": "Canonical schema for a single calibrated TWK question item in botSKD MVP v1.0.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "domain",
+    "subskill",
+    "topic_tag",
+    "item_type",
+    "pair_id",
+    "pair_variable",
+    "difficulty",
+    "stem",
+    "options",
+    "scoring",
+    "discriminator_axis",
+    "decision_tree_node",
+    "trap_tags",
+    "rule_confidence",
+    "grounding",
+    "rationale",
+    "seed_id"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^TWK-(NAS|INT|BEL|PIL|BIN)-\\d{3}$"
+    },
+    "domain": {
+      "type": "string",
+      "enum": ["TWK"]
+    },
+    "subskill": {
+      "type": "string",
+      "enum": ["TWK-NAS", "TWK-INT", "TWK-BEL", "TWK-PIL", "TWK-BIN"]
+    },
+    "topic_tag": {
+      "type": "string",
+      "minLength": 1
+    },
+    "item_type": {
+      "type": "string",
+      "enum": ["cat_5opt", "minimal_pair"]
+    },
+    "pair_id": {
+      "type": ["string", "null"],
+      "pattern": "^MP-TWK-(NAS|INT|BEL|PIL|BIN)-\\d{2}$"
+    },
+    "pair_variable": {
+      "type": ["string", "null"],
+      "minLength": 1
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["medium", "hard"]
+    },
+    "stem": {
+      "type": "string",
+      "minLength": 40
+    },
+    "options": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["A", "B", "C", "D", "E"],
+      "properties": {
+        "A": { "type": "string", "minLength": 5 },
+        "B": { "type": "string", "minLength": 5 },
+        "C": { "type": "string", "minLength": 5 },
+        "D": { "type": "string", "minLength": 5 },
+        "E": { "type": "string", "minLength": 5 }
+      }
+    },
+    "scoring": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["correct_key"],
+      "properties": {
+        "correct_key": {
+          "type": "string",
+          "enum": ["A", "B", "C", "D", "E"]
+        }
+      }
+    },
+    "discriminator_axis": {
+      "type": "string",
+      "minLength": 5
+    },
+    "decision_tree_node": {
+      "type": "string",
+      "minLength": 3
+    },
+    "trap_tags": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "rule_confidence": {
+      "type": "string",
+      "enum": ["HARD_RULE", "HEURISTIK_PEMATERI"]
+    },
+    "grounding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_files", "citations", "primary_ref"],
+      "properties": {
+        "source_files": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^\\[Part #\\d+ \\| \\d{2}:\\d{2}\\]$"
+          }
+        },
+        "primary_ref": {
+          "type": "string",
+          "minLength": 3
+        }
+      },
+      "if": {
+        "properties": {
+          "primary_ref": {
+            "type": "string",
+            "pattern": "^EYD-V/KBBI-VI"
+          }
+        },
+        "required": ["primary_ref"]
+      },
+      "then": {},
+      "else": {
+        "properties": {
+          "citations": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "rationale": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key_reason", "option_analysis", "mnemonic", "point_5_vs_4_diff"],
+      "properties": {
+        "key_reason": {
+          "type": "string",
+          "minLength": 10
+        },
+        "option_analysis": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["A", "B", "C", "D", "E"],
+          "properties": {
+            "A": { "type": "string", "minLength": 5 },
+            "B": { "type": "string", "minLength": 5 },
+            "C": { "type": "string", "minLength": 5 },
+            "D": { "type": "string", "minLength": 5 },
+            "E": { "type": "string", "minLength": 5 }
+          }
+        },
+        "mnemonic": {
+          "type": "string",
+          "minLength": 5
+        },
+        "point_5_vs_4_diff": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "seed_id": {
+      "type": ["string", "null"],
+      "minLength": 1
+    }
+  },
+  "if": {
+    "properties": {
+      "item_type": { "const": "minimal_pair" }
+    },
+    "required": ["item_type"]
+  },
+  "then": {
+    "properties": {
+      "pair_id": {
+        "type": "string",
+        "pattern": "^MP-TWK-(NAS|INT|BEL|PIL|BIN)-\\d{2}$"
+      },
+      "pair_variable": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "pair_id": { "type": "null" },
+      "pair_variable": { "type": "null" }
+    }
+  }
+}

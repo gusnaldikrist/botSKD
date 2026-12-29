@@ -1,0 +1,128 @@
+{
+  "version": "1.0",
+  "created_at": "2026-12-29T04:41:41+00:00",
+  "sha256": {
+    "bank_twk_v1.json": "e2611cde3a32c1ec1984e031879e5c224854945232abd220c8965b9a9f3c636d",
+    "bank_tkp_v1.json": "ffe16d0d3ffdcf8c011517dbe250249e308a436e4ba183dff7e6284b83dfb4fc"
+  },
+  "total_items": 150,
+  "domain_counts": {
+    "TWK": 75,
+    "TKP": 75
+  },
+  "subskill_counts": {
+    "TWK-NAS": 14,
+    "TWK-INT": 14,
+    "TWK-BEL": 14,
+    "TWK-BIN": 12,
+    "TWK-PIL": 21,
+    "TKP-PP": 14,
+    "TKP-JK": 12,
+    "TKP-SB": 12,
+    "TKP-TIK": 11,
+    "TKP-PRO": 14,
+    "TKP-AR": 12
+  },
+  "key_distribution": {
+    "TWK": {
+      "counts": {
+        "A": 15,
+        "B": 15,
+        "C": 15,
+        "D": 15,
+        "E": 15
+      },
+      "percentages": {
+        "A": 20.0,
+        "B": 20.0,
+        "C": 20.0,
+        "D": 20.0,
+        "E": 20.0
+      }
+    },
+    "TKP": {
+      "counts": {
+        "A": 15,
+        "B": 15,
+        "C": 15,
+        "D": 15,
+        "E": 15
+      },
+      "percentages": {
+        "A": 20.0,
+        "B": 20.0,
+        "C": 20.0,
+        "D": 20.0,
+        "E": 20.0
+      }
+    }
+  },
+  "length_bias": {
+    "TWK": {
+      "longest_correct_count": 9,
+      "longest_correct_pct": 12.0
+    },
+    "TKP": {
+      "longest_correct_count": 11,
+      "longest_correct_pct": 14.67
+    },
+    "overall": {
+      "longest_correct_count": 20,
+      "longest_correct_pct": 13.33
+    }
+  },
+  "minimal_pair_count": 24,
+  "minimal_pair_items": 48,
+  "minimal_pair_by_domain": {
+    "TWK": {
+      "pairs": 12,
+      "items": 24
+    },
+    "TKP": {
+      "pairs": 12,
+      "items": 24
+    }
+  },
+  "eyd_v_count": 5,
+  "eyd_v_ids": [
+    "TWK-BIN-008",
+    "TWK-BIN-009",
+    "TWK-BIN-010",
+    "TWK-BIN-011",
+    "TWK-BIN-012"
+  ],
+  "spot_check_sample_path": "data/spot_check_sample.md",
+  "spot_check_count": 22,
+  "spot_check_ids": [
+    "TWK-NAS-003",
+    "TWK-NAS-004",
+    "TWK-INT-005",
+    "TWK-INT-006",
+    "TWK-BEL-007",
+    "TWK-BEL-010",
+    "TWK-BIN-008",
+    "TWK-BIN-009",
+    "TWK-PIL-008",
+    "TWK-PIL-009",
+    "TWK-PIL-016",
+    "TKP-PP-005",
+    "TKP-PP-012",
+    "TKP-JK-008",
+    "TKP-SB-003",
+    "TKP-SB-004",
+    "TKP-TIK-001",
+    "TKP-TIK-002",
+    "TKP-PRO-003",
+    "TKP-PRO-004",
+    "TKP-AR-001",
+    "TKP-AR-002"
+  ],
+  "spot_check_status": "pending_user_review",
+  "qa_report_path": "data/qa_blind_solver_report.md",
+  "validation": {
+    "batch_errors": 0,
+    "batch_warnings": 0,
+    "release_errors": 0,
+    "release_warnings": 0
+  }
+}

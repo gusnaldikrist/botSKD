@@ -1,0 +1,794 @@
+[
+  {
+    "id": "TKP-JK-001",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Perluasan Jaringan untuk Masalah Berulang",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-JK-01",
+    "pair_variable": "Urgensi kebutuhan layanan besok pagi vs perbaikan sistem jangka panjang",
+    "difficulty": "medium",
+    "stem": "Anda bertugas sebagai koordinator kader posyandu di kecamatan. Dalam rapat evaluasi semester, ditemukan pola berulang bahwa posyandu sering kekurangan dokter pemeriksa pengganti ketika dokter puskesmas utama bertugas di desa lain pada jadwal bulan depan. Tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Mengontak satu dokter kenalan secara pribadi agar bersedia hadir sewaktu-waktu apabila dokter puskesmas utama berhalangan bertugas.",
+      "B": "Mengusulkan kepada pimpinan puskesmas untuk membangun nota kerja sama jejaring dokter pengganti antarfasilitas kesehatan secara resmi.",
+      "C": "Menyampaikan kepada pimpinan bahwa posyandu sebaiknya meniadakan sementara layanan pemeriksaan dokter bila jadwal puskesmas bentrok.",
+      "D": "Menunggu jadwal kegiatan posyandu bulan depan tiba terlebih dahulu baru menghubungi dokter klinik swasta terdekat bila mendadak kosong.",
+      "E": "Menugaskan bidan desa untuk menangani seluruh pemeriksaan medis warga sendirian tanpa perlu mencari dokter pengganti lagi."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "solusi_personal_untuk_masalah_sistemik",
+        "B": "perbaikan_sistem_jejaring_resmi",
+        "C": "pangkas_layanan_menghindari_koordinasi",
+        "D": "reaktif_menunggu_krisis",
+        "E": "lampaui_kompetensi_tanpa_kolaborasi"
+      }
+    },
+    "discriminator_axis": "Sumbu 4 (Kalibrasi Skala & Urgensi)",
+    "decision_tree_node": "Klaster 2 Q2",
+    "trap_tags": [
+      "salah_skala",
+      "reaktif",
+      "komunikasi_kurang_kolaboratif"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/03_JEJARING_KERJA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V001 | 2026 | 25:13]",
+        "[V002 | 2026 | 08:24]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif & Berorientasi Pelayanan)"
+    },
+    "rationale": {
+      "key_reason": "Masalah kekosongan dokter terjadi berulang dan waktunya masih longgar. Kondisi ini menuntut perbaikan sistem melalui perluasan jejaring kerja sama resmi lintas fasilitas kesehatan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena berinisiatif mencari dokter pengganti. Namun, mengandalkan satu kenalan pribadi tidak menyelesaikan masalah sistemik yang berulang.",
+        "B": "Opsi ini meraih poin 5 karena menjawab pola berulang secara sistemik. Usulan kerja sama resmi lintas fasilitas menjamin ketersediaan dokter berkelanjutan.",
+        "C": "Opsi ini meraih poin 2 karena mengurangi layanan warga demi menghindari upaya koordinasi jejaring.",
+        "D": "Opsi ini meraih poin 3 karena koordinator bersikap reaktif menunggu keadaan darurat bulan depan. Waktu longgar saat ini tidak dimanfaatkan.",
+        "E": "Opsi ini meraih poin 1 karena membebankan wewenang medis dokter kepada bidan tanpa dasar kolaborasi resmi."
+      },
+      "mnemonic": "Masalah berulang dengan waktu longgar butuh perbaikan sistem jejaring resmi.",
+      "point_5_vs_4_diff": "Pada Klaster 2 Q2 dan Sumbu 4, Opsi B meraih poin 5 karena mengusulkan sistem jejaring resmi untuk masalah berulang. Opsi A turun ke poin 4 karena memakai pendekatan personal yang rapuh."
+    },
+    "seed_id": "TKP-MP-02"
+  },
+  {
+    "id": "TKP-JK-002",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Kolaborasi Mendesak dengan Mitra Baru",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-JK-01",
+    "pair_variable": "Urgensi kebutuhan layanan besok pagi vs perbaikan sistem jangka panjang",
+    "difficulty": "medium",
+    "stem": "Anda bertugas sebagai kader posyandu yang menyiapkan layanan pemeriksaan balita besok pagi pukul 08.00. Sore ini dokter puskesmas mendadak sakit, sedangkan ada seorang dokter di klinik gugus tetangga yang belum pernah Anda ajak kerja sama. Apa tindakan paling tepat Anda?",
+    "options": {
+      "A": "Menunda jadwal pemeriksaan balita sampai minggu depan hingga dokter puskesmas utama pulih dan dapat hadir kembali bertugas.",
+      "B": "Mengirim surat usulan kepada kepala puskesmas agar mulai bulan depan membuka perluasan jejaring kerja sama dengan klinik sekitar.",
+      "C": "Mencoba bertanya di grup pesan kader apakah ada kenalan perawat yang kebetulan bersedia menggantikan peran dokter besok.",
+      "D": "Menyarankan warga yang sudah telanjur mendaftar besok pagi untuk langsung memeriksakan balitanya ke rumah sakit daerah masing-masing.",
+      "E": "Segera menghubungi dan mengundang dokter dari gugus tetangga tersebut agar layanan posyandu besok pagi tetap terlaksana dengan baik."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "tunda_layanan_mendesak",
+        "B": "perbaikan_sistem_terlambat_untuk_besok",
+        "C": "pasif_lempar_ke_grup_tanpa_dokter",
+        "D": "pingpong_bebani_warga",
+        "E": "tanggap_mendesak_buka_mitra_baru"
+      }
+    },
+    "discriminator_axis": "Sumbu 4 (Kalibrasi Skala & Urgensi)",
+    "decision_tree_node": "Klaster 2 Q1",
+    "trap_tags": [
+      "salah_urgensi",
+      "menolak_mitra_baru",
+      "pingpong"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/03_JEJARING_KERJA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V001 | 2026 | 23:52]",
+        "[V001 | 2026 | 25:30]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif & Berorientasi Pelayanan)"
+    },
+    "rationale": {
+      "key_reason": "Layanan posyandu berlangsung besok pagi sehingga situasinya sangat mendesak. Menghubungi dokter gugus tetangga menyelesaikan kebutuhan esok hari sekaligus merintis mitra kerja sama baru.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena membatalkan layanan warga padahal peluang kerja sama dengan dokter terdekat masih terbuka.",
+        "B": "Opsi ini meraih poin 4 karena mengusulkan perbaikan sistem jangka panjang yang bernilai positif. Namun, usulan untuk bulan depan tidak menutup kekosongan besok pagi.",
+        "C": "Opsi ini meraih poin 3 karena sekadar melempar pertanyaan di grup dan mengganti dokter dengan tenaga non-dokter.",
+        "D": "Opsi ini meraih poin 1 karena melepas tanggung jawab posyandu dan membebani orang tua balita berangkat jauh ke rumah sakit.",
+        "E": "Opsi ini meraih poin 5 karena kader langsung mengundang dokter gugus tetangga untuk kebutuhan besok. Tindakan cepat ini membuka jejaring baru sekaligus menjaga layanan."
+      },
+      "mnemonic": "Butuh besok pagi: hubungi mitra baru sekarang, tunda usulan sistem bulan depan.",
+      "point_5_vs_4_diff": "Pada Klaster 2 Q1 dan Sumbu 4, Opsi E meraih poin 5 karena segera mengundang dokter gugus tetangga untuk jadwal besok pagi. Opsi B turun ke poin 4 karena usulan jangka panjang gagal menyelamatkan layanan esok."
+    },
+    "seed_id": "TKP-MP-02"
+  },
+  {
+    "id": "TKP-JK-003",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Kepemimpinan Proyek saat Anggota Absen",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-JK-02",
+    "pair_variable": "Peran pemimpin proyek vs rekan sejajar saat anggota tim berhalangan",
+    "difficulty": "medium",
+    "stem": "Anda berperan sebagai kepala proyek peluncuran aplikasi layanan daerah yang dimulai dua jam lagi. Anggota tim yang paling menguasai perangkat teknis tiba-tiba tidak hadir tanpa kabar, padahal masih ada anggota tim lain yang tersedia dan panduan teknisnya sudah tertulis lengkap. Apa tindakan Anda?",
+    "options": {
+      "A": "Meminta anggota tim lain menyiapkan perangkat teknis mengikuti panduan tertulis yang tersedia lalu memantau langsung pengerjaannya.",
+      "B": "Mengerjakan sendiri seluruh instalasi perangkat teknis peluncuran dari awal sampai selesai agar acara berjalan cepat tanpa risiko.",
+      "C": "Menunggu anggota tim yang ahli teknis tersebut membalas pesan sampai mendekati jam acara agar tidak salah pengaturan perangkat.",
+      "D": "Mengusulkan kepada pimpinan instansi untuk menunda peluncuran aplikasi ke pekan depan sampai anggota teknis tersebut hadir kembali.",
+      "E": "Menyampaikan teguran keras di grup kerja proyek agar anggota lain lebih berhati-hati dan bertanggung jawab selama acara berlangsung."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "delegasi_sesuai_panduan_dan_pantau",
+        "B": "one_man_show_tidak_gerakkan_tim",
+        "C": "pasif_menunggu_tanpa_cadangan",
+        "D": "menyerah_tunda_peluncuran",
+        "E": "marah_di_grup_tanpa_solusi"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 2 Q3",
+    "trap_tags": [
+      "one_man_show",
+      "kolaborasi_lemah",
+      "reaktif"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/03_JEJARING_KERJA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V008 | 2024 | 02:20]",
+        "[V008 | 2024 | 03:52]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Kepala proyek bertugas menggerakkan anggota tim dan mengawal pelaksanaan kerja, bukan mengambil alih semua tugas teknis sendiri. Delegasi terpandu menjaga ketepatan waktu dan keterlibatan tim.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena kepala proyek menggerakkan rekan tim memakai panduan resmi sambil memantau hasilnya. Peran kepemimpinan kolaboratif berjalan optimal.",
+        "B": "Opsi ini meraih poin 4 karena acara tetap berjalan berkat kerja keras pemimpin. Namun, mengerjakan sendiri jatuh ke pola one man show dan mengabaikan anggota lain.",
+        "C": "Opsi ini meraih poin 2 karena kepala proyek membuang waktu menunggu tanpa langkah cadangan.",
+        "D": "Opsi ini meraih poin 3 karena langsung menyerah menunda jadwal padahal panduan kerja sudah tersedia bagi anggota tim.",
+        "E": "Opsi ini meraih poin 1 karena meluapkan teguran keras di grup tanpa menyelesaikan kebutuhan perangkat peluncuran."
+      },
+      "mnemonic": "Kepala proyek menggerakkan dan memantau tim, bukan kerja sendiri.",
+      "point_5_vs_4_diff": "Pada Klaster 2 Q3, Opsi A meraih poin 5 karena menugaskan anggota tim sesuai panduan dan memantau hasilnya. Opsi B turun ke poin 4 karena kepala proyek melakukan one man show."
+    },
+    "seed_id": "TKP-MP-03"
+  },
+  {
+    "id": "TKP-JK-004",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Kewenangan Atasan saat Rekan Pasangan Sakit",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TKP-JK-02",
+    "pair_variable": "Peran pemimpin proyek vs rekan sejajar saat anggota tim berhalangan",
+    "difficulty": "medium",
+    "stem": "Anda mendapat tugas berpasangan dari atasan untuk menyusun laporan evaluasi dengan tenggat dua hari. Saat bekerja di kantor, rekan pasangan Anda tiba-tiba pingsan dan harus segera dibawa ke rumah sakit. Sebagai rekan kerja sejajar, tindakan apa yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Memilih sendiri rekan kerja lain dari divisi sebelah untuk menggantikan posisi teman Anda tanpa melapor kepada atasan.",
+      "B": "Menunggu kabar kesembuhan teman Anda di rumah sakit sepanjang hari baru memikirkan kelanjutan laporan evaluasi esok pagi.",
+      "C": "Mengajak anggota tim lain mengerjakan tugas sambil berjanji membagi dua tanggung jawab tanpa memberitahu atasan dahulu.",
+      "D": "Mengantar rekan ke rumah sakit untuk memastikan penanganannya lalu segera menemui atasan meminta petunjuk penugasan pengganti.",
+      "E": "Memutuskan menyelesaikan seluruh bagian tugas teman Anda sendirian di kantor tanpa mengantarnya supaya laporan selesai tepat waktu."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "inisiatif_tunjuk_pengganti_tanpa_atasan",
+        "B": "pasif_terbengkalaikan_tenggat",
+        "C": "koordinasi_tanpa_jalur_otoritas",
+        "D": "empatik_hormati_kewenangan_atasan",
+        "E": "abaikan_keselamatan_rekan_one_man_show"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 2 Q3",
+    "trap_tags": [
+      "dominasi_sejawat",
+      "one_man_show",
+      "lampaui_tupoksi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/03_JEJARING_KERJA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V056 | 2022 | 18:07]",
+        "[V056 | 2022 | 19:52]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif & Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Rekan sejajar wajib peduli pada kondisi darurat teman sekaligus menghormati hak atasan dalam menunjuk pengganti tugas. Langkah ini memadukan kemanusiaan dan tata kelola organisasi.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena berinisiatif menjaga kelangsungan laporan. Namun, rekan sejajar tidak berwenang menunjuk pengganti resmi tanpa persetujuan atasan.",
+        "B": "Opsi ini meraih poin 2 karena membiarkan tenggat dua hari terancam gagal tanpa koordinasi dengan pemberi tugas.",
+        "C": "Opsi ini meraih poin 3 karena melakukan pengaturan tim secara informal di luar sepengetahuan atasan yang memberi mandat.",
+        "D": "Opsi ini meraih poin 5 karena memastikan keselamatan rekan di rumah sakit lalu meminta petunjuk atasan untuk penugasan pengganti. Empati dan aturan kewenangan terjaga.",
+        "E": "Opsi ini meraih poin 1 karena mengabaikan rekan yang pingsan dan memaksakan pola one man show secara tidak manusiawi."
+      },
+      "mnemonic": "Sebagai sejajar, antar rekan ke rumah sakit lalu minta petunjuk atasan.",
+      "point_5_vs_4_diff": "Pada Klaster 2 Q3, Opsi D meraih poin 5 karena menghormati kewenangan atasan menunjuk pengganti setelah mengantar rekan. Opsi A turun ke poin 4 karena memilih pengganti sendiri tanpa izin atasan."
+    },
+    "seed_id": "TKP-MP-03"
+  },
+  {
+    "id": "TKP-JK-005",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Kemitraan Spesifik Sesuai Kebutuhan Pasar",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda mengelola galeri UMKM binaan dinas koperasi yang saat ini hanya diisi perajin anyaman bambu dan kuliner tradisional. Belakangan ini banyak pengunjung menanyakan kain tenun khas daerah tersebut. Bagaimana langkah kerja sama yang paling tepat Anda lakukan?",
+    "options": {
+      "A": "Membuka pendaftaran terbuka bagi seluruh jenis usaha kerajinan dan produk kreatif di kota agar galeri semakin ramai variasi barang.",
+      "B": "Mengarahkan para pengunjung yang menanyakan kain tenun agar langsung mendatangi sentra pasar tradisional di kecamatan sebelah.",
+      "C": "Mengupayakan kerja sama kemitraan dengan perajin kain tenun setempat agar produk yang diminta pengunjung tersedia di galeri.",
+      "D": "Menyusun rencana mencari perajin kain tenun setempat apabila ada paguyuban perajin yang terlebih dahulu mengajukan permohonan.",
+      "E": "Meminta perajin anyaman bambu binaan saat ini mencoba beralih memproduksi kain tenun supaya tidak perlu menambah mitra baru."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "terlalu_melebar_kurang_spesifik",
+        "B": "lempar_pengunjung_tanpa_solusi",
+        "C": "mitra_baru_tepat_sasaran_hambatan",
+        "D": "pasif_bersyarat_apabila",
+        "E": "tolak_mitra_baru_paksa_perajin_lama"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 2 Q2",
+    "trap_tags": [
+      "salah_skala",
+      "bersyarat",
+      "menolak_mitra_baru"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/03_JEJARING_KERJA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V001 | 2026 | 11:09]",
+        "[V001 | 2026 | 12:16]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Hambatan spesifik pada soal adalah ketiadaan kain tenun di galeri. Mengajak mitra perajin tenun setempat langsung menjawab kebutuhan pengunjung tanpa melebarkan sasaran secara tidak terarah.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena membuka peluang mitra baru secara luas. Namun, pendaftaran semua jenis usaha terlalu melebar dan belum tentu mendatangkan perajin tenun.",
+        "B": "Opsi ini meraih poin 2 karena melempar peluang usaha keluar galeri binaan alih-alih membangun kemitraan.",
+        "C": "Opsi ini meraih poin 5 karena spesifik menjalin kemitraan dengan perajin tenun setempat. Hambatan permintaan pengunjung terjawab tuntas.",
+        "D": "Opsi ini meraih poin 3 karena menggantungkan tindakan pada syarat apabila ada pihak lain yang melamar duluan.",
+        "E": "Opsi ini meraih poin 1 karena memaksa perajin anyaman mengganti keahlian demi menghindari kerja sama dengan mitra baru."
+      },
+      "mnemonic": "Cari mitra spesifik sesuai hambatan, hindari syarat apabila dan solusi melebar.",
+      "point_5_vs_4_diff": "Pada Sumbu 2 dan Klaster 2 Q2, Opsi C meraih poin 5 karena menyasar langsung kemitraan perajin tenun. Opsi A turun ke poin 4 karena membuka pendaftaran terlalu luas dan tidak tepat sasaran."
+    },
+    "seed_id": "TKP-MAT-018"
+  },
+  {
+    "id": "TKP-JK-006",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Menjembatani Keraguan Tim atas Ide Baru",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dalam rapat tim kerja, salah seorang anggota mengusulkan penggunaan metode pelaporan digital baru yang dinilai lebih ringkas. Namun, sebagian besar anggota lain ragu menerapkannya karena metode itu belum pernah dicoba di unit Anda. Bagaimana sikap paling tepat Anda?",
+    "options": {
+      "A": "Mengapresiasi ide tersebut lalu meminta pengusul membuktikan keberhasilan metodenya secara mandiri di luar pekerjaan tim dahulu.",
+      "B": "Mengajak seluruh anggota tim berdiskusi secara terbuka dan menyepakati uji coba terbatas metode baru tersebut bersama-sama.",
+      "C": "Menyepakati penggunaan metode baru tersebut dalam rapat hari itu juga tanpa perlu uji coba agar perubahan segera berjalan cepat.",
+      "D": "Menunda pembahasan usulan tersebut sampai seluruh anggota tim selesai menyelesaikan beban laporan bulanan dengan metode lama.",
+      "E": "Meminta anggota pengusul tetap memakai metode pelaporan lama karena kekompakan tim lebih utama daripada mencoba hal berisiko."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "apresiasi_tapi_bebankan_ke_individu",
+        "B": "diskusi_terbuka_dan_uji_coba_tim",
+        "C": "paksakan_tanpa_uji_dan_konsensus",
+        "D": "tunda_tanpa_tindak_lanjut",
+        "E": "zona_nyaman_tolak_inovasi"
+      }
+    },
+    "discriminator_axis": "Sumbu 4 (Kalibrasi Skala & Urgensi)",
+    "decision_tree_node": "Klaster 2 Q2",
+    "trap_tags": [
+      "kolaborasi_semu",
+      "zona_nyaman",
+      "salah_skala"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/03_JEJARING_KERJA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V001 | 2026 | 12:32]",
+        "[V001 | 2026 | 14:07]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif & Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Keraguan antara dua kubu dalam tim membutuhkan dialog terbuka serta pembuktian lewat uji coba bersama. Cara ini menghargai gagasan inovatif sekaligus menjawab kekhawatiran anggota lain.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena menghargai gagasan rekan secara positif. Namun, meminta pembuktian sendirian di luar tim tidak menyelesaikan keraguan kolektif.",
+        "B": "Opsi ini meraih poin 5 karena mengajak tim membahas bersama dan menjalankan uji coba terbatas. Keraguan terjawab secara objektif dan kolaboratif.",
+        "C": "Opsi ini meraih poin 3 karena memaksakan penerapan penuh tanpa merangkul keraguan anggota tim lewat tahap uji coba.",
+        "D": "Opsi ini meraih poin 2 karena menunda gagasan tanpa jadwal tindak lanjut yang jelas.",
+        "E": "Opsi ini meraih poin 1 karena menolak gagasan baru demi mempertahankan zona nyaman cara kerja lama."
+      },
+      "mnemonic": "Ada ide baru dan tim ragu: bahas bersama lalu uji coba terbatas.",
+      "point_5_vs_4_diff": "Pada Klaster 2 Q2, Opsi B meraih poin 5 karena mengajak tim berdiskusi dan melakukan uji coba bersama. Opsi A turun ke poin 4 karena hanya meminta pengusul membuktikan sendiri di luar tim."
+    },
+    "seed_id": "TKP-MAT-019"
+  },
+  {
+    "id": "TKP-JK-007",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Aksi Nyata Membujuk Warga sesuai Peran",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda menjabat sebagai Ketua RW setempat, sementara panitia lomba kampung telah dibentuk terpisah tanpa memasukkan Anda sebagai panitia. Menjelang acara, panitia meminta bantuan Anda membujuk beberapa warga yang masih menolak pekarangan rumahnya dipakai untuk lokasi lomba. Apa respons Anda?",
+    "options": {
+      "A": "Menyampaikan kepada ketua panitia bahwa panitia sendiri yang seharusnya menemui warga karena Anda tidak masuk dalam susunan kepanitiaan.",
+      "B": "Menyatakan dukungan penuh atas acara lomba dan merasa tidak ada salahnya ikut membantu membujuk warga apabila waktu luang sudah tersedia.",
+      "C": "Mengirim pesan singkat di grup warga berisi imbauan umum agar masyarakat mendukung seluruh agenda panitia lomba kampung.",
+      "D": "Menyarankan panitia memindahkan saja lokasi lomba ke lapangan terbuka agar tidak perlu repot bernegosiasi dengan pemilik pekarangan.",
+      "E": "Meluangkan waktu mendatangi langsung warga yang keberatan untuk berdialog santun dan meminta kesediaannya mendukung kegiatan kampung."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "kaku_lepas_tangan_peran_sosial",
+        "B": "niat_tanpa_aksi_bersyarat",
+        "C": "imbauan_umum_kurang_personal",
+        "D": "hindari_komunikasi_kompromi",
+        "E": "aksi_nyata_dialog_personal"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 2 Q3",
+    "trap_tags": [
+      "niat_tanpa_aksi",
+      "bersyarat",
+      "salah_skala"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/03_JEJARING_KERJA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V001 | 2026 | 14:25]",
+        "[V001 | 2026 | 15:44]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif & Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Sebagai Ketua RW, pendekatan langsung kepada beberapa warga yang keberatan merupakan aksi nyata yang sepadan dengan skala masalah. Tindakan konkret lebih bernilai daripada sekadar niat bersyarat.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena menolak membantu komunikasi warga hanya karena tidak tercantum di surat tugas panitia.",
+        "B": "Opsi ini meraih poin 4 karena menunjukkan niat baik untuk mendukung panitia. Namun, ucapan merasa tidak ada salahnya membantu belum berupa tindakan nyata.",
+        "C": "Opsi ini meraih poin 3 karena memakai pengumuman massal di grup untuk keberatan beberapa orang yang sebenarnya butuh dialog personal.",
+        "D": "Opsi ini meraih poin 1 karena langsung membatalkan pendekatan tanpa mencoba membangun kesepakatan bersama warga.",
+        "E": "Opsi ini meraih poin 5 karena Ketua RW meluangkan waktu mendatangi langsung warga untuk berdialog. Tindakan nyata ini sesuai peran sosial dan tepat sasaran."
+      },
+      "mnemonic": "Bujuk warga butuh kunjungan nyata, bukan sekadar niat atau pesan grup.",
+      "point_5_vs_4_diff": "Pada Sumbu 1 dan Sumbu 4, Opsi E meraih poin 5 karena langsung mengunjungi warga yang keberatan. Opsi B turun ke poin 4 karena baru sebatas niat bersyarat tanpa aksi konkret."
+    },
+    "seed_id": "TKP-MAT-020"
+  },
+  {
+    "id": "TKP-JK-008",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Seleksi Tim Panitia Secara Inklusif",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Anda ditunjuk sebagai ketua panitia bazar budaya dan diberi wewenang penuh menyusun tim sendiri. Menjelang penutupan susunan panitia, sekelompok mahasiswa asing pertukaran pelajar menyatakan minat bergabung sebagai anggota panitia. Langkah manakah yang paling tepat Anda tempuh?",
+    "options": {
+      "A": "Membuka proses seleksi anggota panitia secara inklusif dan transparan bagi mahasiswa asing maupun seluruh mahasiswa lain yang berminat.",
+      "B": "Mempertimbangkan khusus para mahasiswa asing tersebut untuk langsung dimasukkan ke daftar anggota tanpa membuka proses seleksi tambahan.",
+      "C": "Mempelajari riwayat organisasi serta portofolio mahasiswa asing tersebut terlebih dahulu lalu langsung menolak bila bahasanya belum lancar.",
+      "D": "Menyampaikan penolakan halus karena susunan panitia sudah hampir selesai dan koordinasi bazar lebih mudah dengan teman sekampus saja.",
+      "E": "Menetapkan mereka hanya sebagai tamu kehormatan acara bazar karena keterlibatan mahasiswa asing dalam kepanitiaan dinilai merepotkan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "seleksi_inklusif_terbuka_akuntabel",
+        "B": "terbuka_parsial_tanpa_seleksi_setara",
+        "C": "selektif_berpotensi_diskriminatif",
+        "D": "zona_nyaman_tolak_mitra_baru",
+        "E": "eksklusif_batasi_kontribusi"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 2 Q2",
+    "trap_tags": [
+      "zona_nyaman",
+      "kurang_inklusif",
+      "parsial"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/03_JEJARING_KERJA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V001 | 2026 | 15:57]",
+        "[V001 | 2026 | 18:05]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif & Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Kewenangan menyusun tim wajib dijalankan secara terbuka, inklusif, dan adil. Proses seleksi terbuka sudah mencakup kesempatan mahasiswa asing sekaligus menjaga akuntabilitas pemilihan anggota.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena membuka proses seleksi yang inklusif dan setara bagi semua peminat termasuk mahasiswa asing. Kolaborasi berjalan adil dan profesional.",
+        "B": "Opsi ini meraih poin 4 karena terbuka menerima mahasiswa asing dalam tim. Namun, memasukkan langsung tanpa mekanisme seleksi mengurangi transparansi bagi peminat lain.",
+        "C": "Opsi ini meraih poin 3 karena menilai portofolio tetapi berisiko menyingkirkan pihak baru hanya karena kendala bahasa.",
+        "D": "Opsi ini meraih poin 2 karena lebih memilih zona nyaman bekerja bersama lingkaran teman lama.",
+        "E": "Opsi ini meraih poin 1 karena menutup kesempatan berkontribusi berdasarkan asal kewarganegaraan."
+      },
+      "mnemonic": "Buka seleksi inklusif dan terbuka bagi semua peminat, bukan pilih kasih.",
+      "point_5_vs_4_diff": "Pada Uji Inklusi dan Klaster 2 Q2, Opsi A meraih poin 5 karena membuka seleksi panitia secara inklusif dan setara bagi semua pihak. Opsi B turun ke poin 4 karena hanya menimbang mahasiswa asing tanpa prosedur terbuka."
+    },
+    "seed_id": "TKP-MAT-021"
+  },
+  {
+    "id": "TKP-JK-009",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Berbagi Informasi meski Sedang Ada Gesekan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda seorang perajin batik binaan dinas yang baru memperoleh kabar adanya pameran batik daerah dengan kuota stan masih kosong. Saat ini hubungan pribadi Anda dengan seorang rekan perajin di paguyuban sedang kurang harmonis akibat salah paham pekan lalu. Apa tindakan terbaik Anda?",
+    "options": {
+      "A": "Mengirimkan kabar pameran tersebut secara pribadi hanya kepada rekan-rekan perajin lain yang hubungannya sedang akrab dengan Anda.",
+      "B": "Menyimpan dahulu kabar pameran sampai pendaftaran stan Anda sendiri beres agar tidak bersaing lapak dengan rekan yang bermasalah.",
+      "C": "Membagikan kabar pameran kepada rekan dekat saja sambil menasihati mereka agar tidak menyebarkannya ke pihak yang sedang berselisih.",
+      "D": "Membagikan informasi pameran secara terbuka melalui grup paguyuban dan status media sosial agar seluruh anggota termasuk rekan tersebut menerimanya.",
+      "E": "Menunggu pengurus paguyuban resmi mengumumkan kabar pameran tersebut di grup agar Anda tidak perlu berurusan dengan rekan itu."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "berbagi_parsial_hindari_rekan_konflik",
+        "B": "tahan_informasi_demi_kepentingan_sendiri",
+        "C": "nilai_mati_sabotase_jejaring",
+        "D": "berbagi_terbuka_profesional_atasi_gesekan",
+        "E": "pasif_hindari_komunikasi"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 2 Q3",
+    "trap_tags": [
+      "zona_nyaman",
+      "pilih_kasih",
+      "simpan_informasi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/03_JEJARING_KERJA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V001 | 2026 | 18:20]",
+        "[V001 | 2026 | 20:26]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif & Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Profesionalisme jejaring kerja menuntut keterbukaan informasi peluang bersama meski ada gesekan pribadi. Menyebarkan kabar di saluran grup paguyuban menjaga akses yang adil bagi semua anggota.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena tetap mau berbagi informasi pameran kepada sesama perajin. Namun, mengecualikan rekan yang sedang bermasalah menunjukkan sikap belum profesional.",
+        "B": "Opsi ini meraih poin 2 karena menahan informasi peluang bersama demi keuntungan pribadi.",
+        "C": "Opsi ini meraih poin 1 karena sengaja memblokir akses informasi rekan lain dan memperkeruh perselisihan.",
+        "D": "Opsi ini meraih poin 5 karena menyebarkan kabar secara terbuka di grup paguyuban dan status agar seluruh rekan tetap mendapat hak yang sama.",
+        "E": "Opsi ini meraih poin 3 karena bersikap pasif dan melewatkan kesempatan berbagi informasi cepat saat kuota masih tersedia."
+      },
+      "mnemonic": "Gesekan pribadi jangan halangi berbagi informasi peluang di grup bersama.",
+      "point_5_vs_4_diff": "Pada Sumbu 6 dan Klaster 2 Q3, Opsi D meraih poin 5 karena membagikan informasi secara terbuka sehingga rekan yang bermasalah tetap menerimanya. Opsi A turun ke poin 4 karena hanya mengajak rekan dekat saja."
+    },
+    "seed_id": "TKP-MAT-022"
+  },
+  {
+    "id": "TKP-JK-010",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Penilaian Objektif Kompetensi Mitra Narasumber",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pengurus organisasi Anda berencana mengadakan seminar literasi publik. Salah satu anggota mengusulkan mengundang seorang pembuat konten media sosial yang tidak memiliki gelar akademik di bidang literasi, tetapi karya tulisannya terbukti bermutu tinggi dan relevan. Bagaimana sikap Anda?",
+    "options": {
+      "A": "Menolaknya dengan sopan karena standar narasumber seminar organisasi selama ini mewajibkan gelar akademik yang linear dengan tema.",
+      "B": "Menyetujui undangan tersebut semata-mata karena jumlah pengikut media sosialnya besar sehingga seminar pasti ramai peserta.",
+      "C": "Mendukung undangan terhadapnya sebagai narasumber setelah menilai secara objektif mutu karya tulisannya yang relevan dengan tema.",
+      "D": "Menempatkannya sebagai narasumber pendamping saja di sesi akhir agar posisi narasumber utama tetap diisi akademisi bergelar resmi.",
+      "E": "Meminta anggota pengusul mencari pengganti yang punya latar pendidikan sejalan supaya tidak memicu kritik dari peserta seminar."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "kaku_formalitas_gelar",
+        "B": "nilai_popularitas_bukan_kompetensi",
+        "C": "objektif_nilai_kompetensi_karya",
+        "D": "kompromi_ragu_setengah_hati",
+        "E": "tolak_mitra_takut_kritik"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 2 Q2",
+    "trap_tags": [
+      "formalitas_gelar",
+      "menolak_mitra_baru",
+      "pencitraan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/03_JEJARING_KERJA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V001 | 2026 | 20:56]",
+        "[V001 | 2026 | 23:11]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Jejaring kerja yang terbuka menilai calon mitra berdasarkan kompetensi nyata dan relevansi kontribusi, bukan sekadar gelar formal atau popularitas pengikut. Penilaian objektif memperkaya kualitas seminar.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena menutup pintu kerja sama hanya demi formalitas gelar akademik.",
+        "B": "Opsi ini meraih poin 3 karena menilai narasumber dari popularitas media sosial, bukan substansi karya tulisannya.",
+        "C": "Opsi ini meraih poin 5 karena menilai kompetensi calon narasumber secara objektif melalui mutu karya tulis yang terbukti relevan.",
+        "D": "Opsi ini meraih poin 4 karena masih mau melibatkan sang pembuat konten. Namun, menurunkan perannya hanya karena bukan akademisi mencerminkan keraguan pada kompetensi nyata.",
+        "E": "Opsi ini meraih poin 1 karena menolak kolaborasi bermutu hanya karena takut menghadapi persepsi peserta."
+      },
+      "mnemonic": "Nilai mitra dari kompetensi nyata karyanya, bukan gelar atau jumlah pengikut.",
+      "point_5_vs_4_diff": "Pada Klaster 2 Q2, Opsi C meraih poin 5 karena mengundang narasumber berdasarkan penilaian objektif atas mutu tulisannya. Opsi D turun ke poin 4 karena membatasi perannya sekadar pendamping akibat latar pendidikan."
+    },
+    "seed_id": "TKP-MAT-023"
+  },
+  {
+    "id": "TKP-JK-011",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Koordinasi dan Pencatatan Resmi Insiden",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda panitia kegiatan pelatihan daerah. Resepsionis hotel melaporkan bahwa barang milik salah seorang peserta hilang dari loker yang berada di sebelah meja resepsionis. Peserta tersebut mulai panik karena acara sesi berikutnya segera dimulai. Apa langkah terbaik Anda?",
+    "options": {
+      "A": "Mengajak dua rekan panitia lain langsung berkeliling menyisir seluruh ruangan gedung untuk mencari barang hilang tersebut bersama-sama.",
+      "B": "Membantu mencari barang tersebut bersama pihak hotel sekaligus membuat laporan kehilangan resmi yang tercatat kepada pengelola acara.",
+      "C": "Menyerahkan sepenuhnya urusan kehilangan barang tersebut kepada pihak keamanan hotel karena lokasi loker berada di area pengawasan hotel.",
+      "D": "Menenangkan peserta yang panik dan memintanya tetap masuk mengikuti sesi pelatihan sambil menunggu akhir acara baru mencari barangnya.",
+      "E": "Meminta resepsionis mengganti kerugian barang peserta karena loker penyimpanan terletak persis di sebelah meja jaga resepsionis."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "aksi_cari_tanpa_laporan_resmi",
+        "B": "kolaboratif_cari_dan_catat_resmi",
+        "C": "lepas_tangan_ke_pihak_hotel",
+        "D": "tunda_penanganan_kehilangan",
+        "E": "tuntut_tanpa_penelusuran_fakta"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 2 Q2",
+    "trap_tags": [
+      "kurang_tuntas",
+      "lepas_tangan",
+      "salah_skala"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/03_JEJARING_KERJA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V002 | 2026 | 09:10]",
+        "[V002 | 2026 | 10:40]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif & Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Insiden kehilangan saat acara berlangsung membutuhkan pencarian segera bersama pengelola sekaligus pencatatan laporan resmi. Laporan resmi memperluas jangkauan koordinasi dan menjaga akuntabilitas tindak lanjut.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena panitia langsung turun mencari bersama rekan. Namun, pencarian tanpa laporan resmi membatasi dampak dan jejak tindak lanjut.",
+        "B": "Opsi ini meraih poin 5 karena memadukan pencarian kolaboratif dan pembuatan laporan kehilangan resmi. Penanganan insiden berjalan cepat dan tercatat jelas.",
+        "C": "Opsi ini meraih poin 2 karena melepaskan tanggung jawab koordinasi panitia terhadap peserta pelatihan.",
+        "D": "Opsi ini meraih poin 3 karena menunda pencarian yang seharusnya segera ditangani sebelum jejak barang hilang makin jauh.",
+        "E": "Opsi ini meraih poin 1 karena langsung menuntut ganti rugi sebelum fakta kejadian ditelusuri."
+      },
+      "mnemonic": "Barang hilang: bantu cari bersama dan buat laporan resmi agar tercatat.",
+      "point_5_vs_4_diff": "Pada Uji Inklusi dan Klaster 2 Q2, Opsi B meraih poin 5 karena menggabungkan pencarian bersama dan pembuatan laporan resmi. Opsi A turun ke poin 4 karena hanya mencari tanpa membuat laporan resmi."
+    },
+    "seed_id": "TKP-MAT-025"
+  },
+  {
+    "id": "TKP-JK-012",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Koordinasi Tim tanpa Mengorbankan Tugas Inti",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Anda bersama sesama alumni Paskibraka mendapat mandat resmi bertugas sebagai tim pengibar bendera dalam upacara peringatan hari besar. Lima belas menit sebelum upacara dimulai, petugas pemimpin upacara mendadak jatuh sakit dan tidak sanggup tampil. Tindakan manakah yang paling tepat?",
+    "options": {
+      "A": "Mengajukan diri menjadi pemimpin upacara pengganti karena Anda merasa paling menguasai aba-aba barisan di antara peserta lain.",
+      "B": "Menunggu keputusan pembina upacara tanpa menghubungi pihak lain agar Anda tidak dianggap mencampuri urusan di luar posisi pengibar.",
+      "C": "Meminta anggota barisan peserta upacara yang paling depan maju menggantikan posisi pemimpin upacara meskipun belum terlatih.",
+      "D": "Mengusulkan penundaan upacara selama satu jam sambil menunggu dokter memeriksa kondisi pemimpin upacara yang sedang sakit.",
+      "E": "Segera berkoordinasi dengan sesama alumni Paskibraka yang sedang tidak bertugas untuk saling melengkapi tanpa meninggalkan tugas pengibaran."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "inisiatif_tapi_korbankan_tugas_sendiri",
+        "B": "pasif_tunggu_tanpa_koordinasi_mitra",
+        "C": "asal_tunjuk_tanpa_kompetensi",
+        "D": "tunda_acara_tanpa_cari_pengganti",
+        "E": "koordinasi_jejaring_lengkapi_peran"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 2 Q1",
+    "trap_tags": [
+      "one_man_show",
+      "korbankan_tugas_inti",
+      "pasif"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "tkp_skd_cpns_fandiap/03_JEJARING_KERJA.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[V002 | 2026 | 10:55]",
+        "[V002 | 2026 | 12:52]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif & Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Mengisi kekosongan mendadak dalam acara resmi harus mengandalkan jejaring rekan berkompeten tanpa mengosongkan peran utama kita sendiri. Koordinasi antarsesama alumni Paskibraka menjaga seluruh formasi upacara tetap utuh.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena berani mengambil tanggung jawab saat krisis. Namun, meninggalkan formasi pengibar bendera akan menciptakan kekosongan tugas baru.",
+        "B": "Opsi ini meraih poin 3 karena bersikap pasif padahal jaringan alumni Paskibraka tersedia untuk diajak berkoordinasi cepat.",
+        "C": "Opsi ini meraih poin 2 karena menunjuk peserta yang tidak terlatih justru berisiko mengganggu kekhidmatan upacara resmi.",
+        "D": "Opsi ini meraih poin 1 karena menunda agenda resmi ratusan peserta tanpa mencari solusi pengganti yang tersedia.",
+        "E": "Opsi ini meraih poin 5 karena menggerakkan koordinasi antaralumni untuk menutup kekosongan pemimpin upacara sambil tetap menjaga tugas pengibaran."
+      },
+      "mnemonic": "Tutup kekosongan lewat koordinasi jejaring tanpa meninggalkan pos tugas sendiri.",
+      "point_5_vs_4_diff": "Pada Klaster 2 Q1 dan Sumbu 3, Opsi E meraih poin 5 karena berkoordinasi dengan alumni lain tanpa mengorbankan tugas pengibar bendera. Opsi A turun ke poin 4 karena mengajukan diri menggantikan pemimpin justru mengosongkan posisi pengibar."
+    },
+    "seed_id": "TKP-MAT-026"
+  }
+]

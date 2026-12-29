@@ -1,0 +1,728 @@
+[
+  {
+    "id": "TWK-INT-001",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Disiplin Penggunaan Fasilitas Dinas",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-INT-01",
+    "pair_variable": "Ada tidaknya pembanding biaya dan gaya hidup sederhana vs kepatuhan aturan",
+    "difficulty": "hard",
+    "stem": "Jaksa Agung Baharuddin Lopa melarang keras istri dan anak-anaknya memakai mobil dinas negara untuk pergi berbelanja atau urusan keluarga pada akhir pekan. Beliau menegaskan bahwa kendaraan dinas hanya boleh beroperasi untuk tugas resmi kantor, tanpa menyinggung perbandingan harga kendaraan. Nilai integritas manakah yang paling tepat tercermin?",
+    "options": {
+      "A": "Disiplin karena beliau menaati aturan peruntukan fasilitas negara tanpa penyimpangan penggunaan.",
+      "B": "Sederhana karena beliau melarang keluarganya bergaya hidup mewah memakai kendaraan milik negara.",
+      "C": "Tanggung jawab karena beliau menanggung seluruh biaya perawatan mobil dinas dari kantong pribadi.",
+      "D": "Adil karena beliau membagi hak pemakaian kendaraan dinas secara merata untuk semua pegawai.",
+      "E": "Mandiri karena anggota keluarga diminta menempuh perjalanan pribadi memakai angkutan umum."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 2 Q4 vs Q7: Kepatuhan Aturan tanpa Pembanding Biaya",
+    "decision_tree_node": "Klaster 2 Q7",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "syarat_perlu_sederhana"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #26 | 07:12]",
+        "[Part #31 | 15:00]",
+        "[Part #31 | 17:52]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas (Disiplin vs Sederhana); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Pelarangan memakai mobil dinas di luar urusan kantor menunjukkan kepatuhan pada aturan penggunaan fasilitas negara. Tanpa pembanding biaya atau harga, pilihan sederhana tidak memenuhi syarat.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena disiplin berarti taat pada aturan tertulis maupun tidak tertulis. Kendaraan dinas wajib dipakai sesuai ketentuan peruntukan resmi.",
+        "B": "Opsi ini gugur karena cerita tidak memuat pembanding harga atau pilihan gaya hidup lebih murah. Pelarangan didasarkan pada aturan kantor, bukan penghematan biaya.",
+        "C": "Opsi ini salah karena narasi tidak menyebut pembayaran biaya perawatan memakai uang pribadi. Fokus cerita bukan pada menanggung akibat kesalahan.",
+        "D": "Opsi ini keliru karena soal tidak membahas pembagian jadwal mobil dinas antarkaryawan. Syarat kewenangan memutus perkara antarpihak tidak muncul.",
+        "E": "Opsi ini melenceng karena penekanan cerita terletak pada ketegasan pejabat menjaga aturan dinas. Transportasi keluarga hanya menjadi akibat dari aturan tersebut."
+      },
+      "mnemonic": "Melarang keluarga memakai fasilitas dinas tanpa pembanding biaya adalah disiplin, bukan sederhana.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-06"
+  },
+  {
+    "id": "TWK-INT-002",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kesederhanaan dalam Gaya Hidup dan Biaya",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-INT-01",
+    "pair_variable": "Ada tidaknya pembanding biaya dan gaya hidup sederhana vs kepatuhan aturan",
+    "difficulty": "hard",
+    "stem": "Seorang pejabat negara berhak mengajukan fasilitas kendaraan dinas berkelas mewah dan ruang kerja bernilai tinggi sesuai batas pagu peraturan. Namun, ia justru memilih kendaraan operasional yang jauh lebih murah serta gaya hidup bersahaja agar anggaran publik tetap hemat. Nilai integritas apakah yang paling tepat menggambarkan sikap tersebut?",
+    "options": {
+      "A": "Disiplin karena pejabat tersebut memastikan pengadaan kendaraan operasional sesuai prosedur katalog resmi.",
+      "B": "Jujur karena pejabat tersebut mencantumkan seluruh harga pembelian barang secara terbuka di laporan.",
+      "C": "Mandiri karena pejabat tersebut mengurus administrasi pengadaan barang kantor tanpa bantuan staf.",
+      "D": "Sederhana karena pejabat tersebut memilih barang lebih murah dan bersahaja meski mampu memilih mahal.",
+      "E": "Peduli karena pejabat tersebut ingin memperlihatkan empati kepada warga melalui pernyataan resmi."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 2 Q4: Adanya Pembanding Biaya dan Gaya Hidup Bersahaja",
+    "decision_tree_node": "Klaster 2 Q4",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "syarat_perlu_sederhana"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #6 | 07:34]",
+        "[Part #31 | 12:51]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas (Nilai Etos Kerja: Sederhana); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Pejabat memiliki pilihan yang lebih mahal sesuai aturan, tetapi ia secara sadar memilih yang lebih murah dan bersahaja. Unsur pembanding biaya mengunci jawaban pada nilai sederhana.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena pejabat tersebut sebenarnya tetap sesuai aturan bila memilih fasilitas mahal. Pilihan yang lebih murah melampaui sekadar kepatuhan prosedur.",
+        "B": "Opsi ini melenceng karena narasi tidak menguji keterbukaan kuitansi atau penolakan suap. Fokus cerita terletak pada keputusan menekan biaya fasilitas.",
+        "C": "Opsi ini tidak sesuai teks karena narasi tidak menceritakan pengerjaan tugas secara seorang diri. Inti cerita berada pada pola hidup bersahaja.",
+        "D": "Opsi ini benar karena sederhana ditandai oleh keputusan memilih opsi lebih murah dan tidak berlebihan. Pembanding biaya antara hak pagu dan pilihan hemat tampak jelas.",
+        "E": "Opsi ini kurang kuat karena tidak ada benturan dua kepentingan mendesak yang memaksa pejabat berkorban bagi orang lain. Penghematan gaya hidup mengarah ke sederhana."
+      },
+      "mnemonic": "Jika ada pembanding harga atau memilih opsi lebih murah dari haknya, pilih sederhana.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-06"
+  },
+  {
+    "id": "TWK-INT-003",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kejujuran dalam Pelaporan Dana Hibah",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-INT-02",
+    "pair_variable": "Fokus keterbukaan fakta laporan vs kesiapan menanggung konsekuensi tugas",
+    "difficulty": "hard",
+    "stem": "Tim pelaksana kegiatan kemasyarakatan memperoleh dana hibah pemerintah yang seluruh programnya berhasil tuntas sebelum akhir tahun. Saat menyusun laporan akhir, bendahara menemukan sisa dana kegiatan yang tidak terpakai lalu segera melaporkan jumlahnya secara apa adanya serta mengembalikannya ke kas negara. Nilai integritas dominan manakah yang tercermin?",
+    "options": {
+      "A": "Tanggung jawab karena tim menyelesaikan seluruh rangkaian program kegiatan sesuai amanah jadwal.",
+      "B": "Jujur karena tim melaporkan keadaan anggaran sesuai fakta dan mengembalikan sisa dana hibah.",
+      "C": "Sederhana karena tim menekan pengeluaran belanja rapat di bawah batas pagu anggaran yang tersedia.",
+      "D": "Disiplin karena tim menyusun berkas laporan pertanggungjawaban mengikuti format baku pemerintah.",
+      "E": "Peduli karena tim memikirkan pemanfaatan kembali sisa dana oleh kelompok penerima lain."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 6 & Klaster 2 Q5 vs Q6: Keterbukaan Fakta vs Konsekuensi Tugas",
+    "decision_tree_node": "Klaster 2 Q6",
+    "trap_tags": [
+      "dua_nilai_mirip_ide_pokok",
+      "kualitas_positif_tanpa_syarat"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #40 | 03:40]",
+        "[Part #40 | 04:36]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas (Jujur sebagai Nilai Dominan); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Aksi puncak cerita ialah melaporkan sisa dana hibah secara apa adanya dan mengembalikannya ke kas negara. Keterbukaan fakta tanpa merekayasa laporan merupakan inti nilai jujur.",
+      "option_analysis": {
+        "A": "Opsi ini memang terasa positif, tetapi penyelesaian jadwal hanya menjadi latar cerita. Ide pokok pada kalimat akhir menekankan pelaporan fakta dan pengembalian dana.",
+        "B": "Opsi ini tepat karena keterbukaan atas sisa dana dan pengembaliannya ke negara menunjukkan sikap jujur. Tim menolak memanipulasi angka belanja agar dana terlihat habis.",
+        "C": "Opsi ini gugur karena narasi tidak menyebut keputusan memilih barang lebih murah secara sengaja. Sisa dana muncul sebagai fakta realisasi anggaran.",
+        "D": "Opsi ini terlalu sempit karena kepatuhan format berkas bukan inti konflik integritas pada cerita. Ujian sebenarnya ialah keterbukaan mengakui adanya sisa uang.",
+        "E": "Opsi ini tidak sesuai teks karena tidak ada dua kepentingan orang lain yang saling berbenturan. Pengembalian uang ke kas negara merupakan kewajiban kejujuran."
+      },
+      "mnemonic": "Melaporkan sisa dana apa adanya dan mengembalikan uang ke negara selalu mengunci nilai jujur.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-07"
+  },
+  {
+    "id": "TWK-INT-004",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Tanggung Jawab atas Amanah Akreditasi",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-INT-02",
+    "pair_variable": "Fokus keterbukaan fakta laporan vs kesiapan menanggung konsekuensi tugas",
+    "difficulty": "hard",
+    "stem": "Menjelang tenggat pengunggahan dokumen akreditasi program studi, seorang dosen bekerja lembur merampungkan seluruh borang penjaminan mutu meski kondisi tubuhnya lelah. Ia menegaskan kepada pimpinan fakultas bahwa dirinya siap menanggung seluruh konsekuensi evaluasi apabila kelak ditemukan kekurangan pada berkas yang disusunnya. Nilai integritas dominan apakah yang menonjol?",
+    "options": {
+      "A": "Jujur karena dosen memasukkan data kinerja program studi ke dalam sistem tanpa rekayasa angka.",
+      "B": "Kerja keras karena dosen meluangkan jam lembur malam hari demi mengejar skor akreditasi tertinggi.",
+      "C": "Disiplin karena dosen mengunggah seluruh berkas borang akreditasi sebelum gerbang sistem ditutup.",
+      "D": "Mandiri karena dosen mengetik seluruh dokumen pendukung akreditasi tanpa bantuan tenaga administrasi.",
+      "E": "Tanggung jawab karena dosen menunaikan amanah tugas sekaligus siap menanggung akibat hasilnya."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 2 Q5: Menanggung Konsekuensi Tugas vs Kerja Keras",
+    "decision_tree_node": "Klaster 2 Q5",
+    "trap_tags": [
+      "dua_nilai_mirip_ide_pokok",
+      "syarat_perlu_tanggung_jawab"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #40 | 08:03]",
+        "[Part #40 | 08:52]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas (Tanggung Jawab vs Kerja Keras); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Kalimat penutup menekankan kesiapan dosen menanggung seluruh konsekuensi atas kekurangan berkas yang disusunnya. Kesediaan memikul akibat tugas mengalahkan unsur kerja keras semata.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena cerita tidak menguji godaan memalsukan angka atau mengembalikan sisa dana. Ujian integritasnya berada pada komitmen terhadap akibat tugas.",
+        "B": "Opsi ini menjebak karena lembur memang menunjukkan kegigihan kerja. Namun, kesiapan menanggung konsekuensi di kalimat akhir mengangkat nilai ke tanggung jawab.",
+        "C": "Opsi ini terlalu sempit karena ketepatan waktu unggah tidak menjelaskan sikap dosen menghadapi risiko hasil evaluasi. Fokusnya ada pada penerimaan konsekuensi.",
+        "D": "Opsi ini melenceng karena soal tidak membahas penolakan bantuan dari staf administrasi. Akreditasi biasanya menjadi kerja amanah yang memiliki konsekuensi lembaga.",
+        "E": "Opsi ini benar karena menanggung akibat dan konsekuensi dari amanah tugas merupakan definisi inti tanggung jawab. Pintu gerbang Klaster 2 mengunci jawaban ini."
+      },
+      "mnemonic": "Lembur saja adalah kerja keras, tetapi lembur plus siap menanggung akibat tugas adalah tanggung jawab.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-07"
+  },
+  {
+    "id": "TWK-INT-005",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Tanggung Jawab Menanggung Sanksi Pribadi",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-INT-03",
+    "pair_variable": "Menanggung sanksi atas kesalahan sendiri vs membuka fakta kasus ke publik",
+    "difficulty": "hard",
+    "stem": "Saat mengemudi sendiri di daerah lain, Sri Sultan Hamengkubuwono IX tanpa sengaja melanggar rambu dilarang masuk dan dihentikan oleh polisi lalu lintas. Ketika polisi mengetahui identitas beliau dan hendak membiarkannya lewat, beliau justru meminta tetap ditilang dan menerima sanksi denda sesuai aturan. Nilai integritas dominan manakah yang paling tepat?",
+    "options": {
+      "A": "Berani karena beliau siap menghadapi penolakan aparat kepolisian yang merasa sungkan menilang pejabat.",
+      "B": "Adil karena beliau memutuskan hukum jalan raya secara seimbang bagi seluruh pengguna kendaraan.",
+      "C": "Tanggung jawab karena beliau bersedia menanggung akibat langsung dari pelanggaran yang diperbuatnya.",
+      "D": "Sederhana karena beliau mengemudi kendaraan pribadi seorang diri tanpa pengawalan resmi pejabat.",
+      "E": "Jujur karena beliau segera mengakui identitas jabatan aslinya di hadapan petugas kepolisian."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 2 Q1-Q5: Menanggung Akibat Kesalahan vs Adil/Berani",
+    "decision_tree_node": "Klaster 2 Q5",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "syarat_perlu_tanggung_jawab"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #31 | 18:04]",
+        "[Part #31 | 19:52]"
+      ],
+      "primary_ref": "Keteladanan Tokoh Bangsa (Sri Sultan HB IX — Tanggung Jawab); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Tokoh melakukan kesalahan lalu lintas dan secara aktif meminta sanksi tilang dijatuhkan kepada dirinya sendiri. Kesediaan memikul akibat kesalahan pribadi adalah esensi tanggung jawab.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena polisi justru segan, bukan mengancam atau membahayakan keselamatan beliau. Syarat adanya bahaya atau risiko penolakan untuk nilai berani tidak ada.",
+        "B": "Opsi ini keliru karena kewenangan menjatuhkan tilang berada di tangan polisi lalu lintas, bukan pelanggar. Pelaku tidak berposisi sebagai pemutus perkara.",
+        "C": "Opsi ini tepat karena beliau menolak keistimewaan jabatan dan memilih menanggung sanksi atas kesalahannya sendiri. Tindakan meminta tilang menegaskan nilai tanggung jawab.",
+        "D": "Opsi ini kurang akurat karena mengemudi tanpa pengawal hanya latar cerita. Ide pokok peristiwa ialah kesediaan menerima hukuman tilang atas pelanggaran aturan.",
+        "E": "Opsi ini meleset karena masalah utama bukan pengakuan fakta tersembunyi kepada publik. Polisi sudah melihat pelanggaran secara langsung di jalan raya."
+      },
+      "mnemonic": "Melakukan salah lalu minta dihukum atau ditilang adalah tanggung jawab, bukan berani atau adil.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-09"
+  },
+  {
+    "id": "TWK-INT-006",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kejujuran Membuka Fakta Kasus ke Publik",
+    "item_type": "minimal_pair",
+    "pair_id": "MP-TWK-INT-03",
+    "pair_variable": "Menanggung sanksi atas kesalahan sendiri vs membuka fakta kasus ke publik",
+    "difficulty": "hard",
+    "stem": "Kadapol VII Metro Jaya Widodo Budidarmo (yang kelak menjabat Kapolri) mengetahui bahwa putra kandungnya terlibat dalam suatu pelanggaran pidana yang sedang diselidiki jajarannya. Alih-alih menutupi perkara demi menjaga nama baik keluarga, beliau justru membuka fakta kasus tersebut secara terang kepada publik agar proses hukum berjalan transparan. Nilai integritas dominan manakah yang menonjol?",
+    "options": {
+      "A": "Jujur karena beliau membuka fakta kasus anaknya secara transparan tanpa menutup-nutupi kebenaran.",
+      "B": "Berani karena beliau menghadapi ancaman pemberhentian jabatan apabila perkara hukum anaknya diumumkan.",
+      "C": "Adil karena beliau berperan sebagai hakim pengadilan yang menjatuhkan vonis pidana bagi anaknya.",
+      "D": "Tanggung jawab karena beliau ikut menjalani masa hukuman penjara untuk menggantikan posisi anaknya.",
+      "E": "Disiplin karena beliau memastikan seluruh anggota penyidik mematuhi jam kerja selama konferensi pers."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 2 Q1-Q6: Keterbukaan Fakta Kasus ke Publik (Jujur)",
+    "decision_tree_node": "Klaster 2 Q6",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "syarat_perlu_berani_adil"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #31 | 23:58]",
+        "[Part #31 | 26:47]"
+      ],
+      "primary_ref": "Keteladanan Tokoh Bangsa (Widodo Budidarmo — Jujur); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Pimpinan kepolisian itu membuka perkara anaknya secara terang-terangan kepada publik tanpa menutup fakta. Keterbukaan informasi perkara menjadi ciri utama nilai jujur.",
+      "option_analysis": {
+        "A": "Opsi ini benar karena tindakan membuka kebenaran fakta kepada publik mencerminkan sifat lurus hati dan tidak curang. Beliau mengutamakan kejujuran di atas reputasi keluarga.",
+        "B": "Opsi ini gugur karena cerita tidak memuat ancaman penjara atau risiko keselamatan terhadap diri beliau. Tanpa bahaya atau penolakan nyata, nilai berani tidak terpenuhi.",
+        "C": "Opsi ini salah karena Kapolda tidak berwenang menjatuhkan putusan vonis pengadilan bagi terdakwa. Kewenangan memutus hukuman berada pada majelis hakim.",
+        "D": "Opsi ini keliru karena kesalahan pidana dilakukan oleh anaknya, bukan oleh beliau sendiri. Hukum pidana tidak mengenal penggantian terpidana oleh orang tua.",
+        "E": "Opsi ini melenceng karena cerita menyoroti keterbukaan perkara hukum, bukan kepatuhan jadwal rapat atau tata tertib kerja."
+      },
+      "mnemonic": "Membuka fakta kasus keluarga secara transparan ke publik menandakan nilai jujur.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MP-09"
+  },
+  {
+    "id": "TWK-INT-007",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Keberanian Menyampaikan Pandangan Berisiko",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Dalam rapat pleno penetapan hasil seleksi, Nada menemukan bahwa rancangan keputusan panitia mengandung cacat prosedur yang akan merugikan puluhan peserta. Meski seluruh pimpinan panitia mendukung draf tersebut dan keberatan Nada berisiko ditolak serta mengganggu posisinya, ia tetap menyuarakan pendapat berbeda berbasis fakta. Sikap Nada mencerminkan nilai...",
+    "options": {
+      "A": "Tanggung jawab karena Nada mengusulkan pembahasan ulang hasil seleksi pada rapat berikutnya.",
+      "B": "Adil karena Nada memperlakukan seluruh peserta seleksi secara proporsional tanpa memihak kelompok.",
+      "C": "Peduli karena Nada mempertimbangkan kondisi kesulitan peserta yang berasal dari luar daerah.",
+      "D": "Berani karena Nada menyuarakan kebenaran berbasis fakta meski menghadapi risiko penolakan.",
+      "E": "Kerja keras karena Nada meneliti kembali seluruh berkas peserta hingga rapat pleno berakhir."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 2 Q1: Syarat Risiko Penolakan untuk Nilai Berani",
+    "decision_tree_node": "Klaster 2 Q1",
+    "trap_tags": [
+      "dua_nilai_mirip_ide_pokok",
+      "syarat_perlu_berani"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #1 | 10:06]",
+        "[Part #1 | 11:31]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas (Berani Menghadapi Risiko); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Nada tetap membela kebenaran berbasis fakta walaupun pendapatnya ditentang mayoritas rapat dan berisiko mengancam posisinya. Adanya risiko penolakan nyata mengaktifkan gerbang nilai berani.",
+      "option_analysis": {
+        "A": "Opsi ini meleset karena peninjauan ulang hanya merupakan akibat usulan, bukan inti sikap di tengah tekanan. Sorotan utama berada pada keberanian melawan arus mayoritas.",
+        "B": "Opsi ini kurang tepat karena Nada sebagai satu anggota panitia tidak memiliki kewenangan tunggal memutus hasil pleno. Ia hanya mengajukan keberatan terhadap draf.",
+        "C": "Opsi ini kurang kuat karena sikap Nada bertumpu pada perbaikan cacat prosedur objektif, bukan sekadar rasa iba. Narasi juga tidak menyoroti asal daerah peserta.",
+        "D": "Opsi ini benar karena keberanian menuntut keteguhan hati bersikap atas kebenaran saat menghadapi risiko penolakan. Syarat bahaya atau risiko sosial dalam soal terpenuhi.",
+        "E": "Opsi ini terlalu umum karena pembahasan panjang tidak menjelaskan ketegasan sikap Nada di hadapan pimpinan. Pilihan ini melewatkan faktor tekanan dan risiko."
+      },
+      "mnemonic": "Ada fakta kebenaran yang disuarakan di tengah risiko penolakan atau ancaman berarti pilih berani.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-028"
+  },
+  {
+    "id": "TWK-INT-008",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Penolakan Suap dan Kejujuran",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Arif bertugas sebagai pejabat pembuat komitmen dalam proyek pembangunan gedung pelayanan publik. Seorang perwakilan kontraktor menawari Arif sejumlah uang tunai agar perusahaannya diloloskan pada tahap evaluasi penawaran, namun Arif menolaknya secara tegas dan menilai berkas apa adanya. Tindakan Arif paling kuat mencerminkan nilai integritas...",
+    "options": {
+      "A": "Disiplin karena Arif mematuhi ketentuan jam pertemuan resmi dengan para peserta lelang proyek.",
+      "B": "Jujur karena Arif bersikap lurus hati, menolak suap, serta menjaga proses penilaian bebas kecurangan.",
+      "C": "Tanggung jawab karena Arif siap memperbaiki kerusakan gedung apabila proyek selesai dikerjakan.",
+      "D": "Peduli karena Arif memperhatikan kebutuhan gedung pelayanan publik bagi warga kecamatan setempat.",
+      "E": "Mandiri karena Arif melakukan penilaian seluruh dokumen penawaran proyek tanpa bantuan tim penguji."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 2 Q6: Penolakan Suap dan Lurus Hati (Jujur)",
+    "decision_tree_node": "Klaster 2 Q6",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #6 | 02:15]",
+        "[Part #6 | 04:27]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas (Nilai Inti: Jujur); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Arif menolak uang suap dan tetap menilai dokumen lelang sesuai kenyataan. Sikap lurus hati dan antikecurangan merupakan perwujudan langsung nilai jujur.",
+      "option_analysis": {
+        "A": "Opsi ini meleset karena soal tidak membahas kepatuhan jam pertemuan atau jadwal rapat. Ujian moral dalam cerita berpusat pada tawaran uang suap.",
+        "B": "Opsi ini tepat karena jujur berarti lurus hati, tidak berbohong, serta tidak mau berbuat curang dalam tugas. Menolak suap proyek membuktikan kejujuran tersebut.",
+        "C": "Opsi ini keliru karena pembangunan gedung belum berjalan dan bukan bentuk penanggungan akibat kesalahan Arif. Tanggung jawab tidak menguji penolakan suap.",
+        "D": "Opsi ini tidak sesuai fokus karena cerita tidak menghadirkan benturan dua kepentingan pribadi yang menuntut pengorbanan empatik. Penolakan suap lebih tepat masuk jujur.",
+        "E": "Opsi ini melenceng karena evaluasi lelang justru memiliki panitia resmi, dan tidak ada isu ketergantungan pada orang lain."
+      },
+      "mnemonic": "Menolak suap dan tidak curang dalam tugas langsung merujuk pada nilai inti jujur.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-029"
+  },
+  {
+    "id": "TWK-INT-009",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Disiplin Mematuhi Peraturan Pembatasan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Instansi pemerintah menerbitkan surat edaran pembatasan kegiatan lapangan dan pengaturan jadwal kerja bergilir selama masa siaga kesehatan. Seorang ASN mematuhi seluruh isi surat edaran tersebut secara konsisten, hadir tepat waktu sesuai jadwal piket, dan tidak menyelenggarakan pertemuan di luar ketentuan. Nilai integritas dominan pada ASN itu adalah...",
+    "options": {
+      "A": "Jujur karena ASN mengisi daftar hadir harian secara elektronik sesuai jam kedatangan di kantor.",
+      "B": "Adil karena ASN menyusun giliran piket seluruh pegawai instansi tanpa memihak rekan tertentu.",
+      "C": "Berani karena ASN bersiap menghadapi risiko kelelahan kerja selama jadwal piket darurat berlangsung.",
+      "D": "Sederhana karena ASN membatasi biaya jamuan rapat saat menyelenggarakan pertemuan terbatas kantor.",
+      "E": "Disiplin karena ASN menaati seluruh peraturan tertulis serta tata tertib pembatasan kegiatan instansi."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 2 Q7: Ketaatan pada Peraturan Tertulis (Disiplin)",
+    "decision_tree_node": "Klaster 2 Q7",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "syarat_perlu_jujur_adil_berani"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #6 | 04:42]",
+        "[Part #6 | 06:43]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas (Nilai Inti: Disiplin); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Pegawai menaati surat edaran pembatasan kegiatan, hadir sesuai jadwal piket, dan mengikuti tata tertib instansi. Fokus penuh pada ketaatan aturan tanpa godaan kecurangan menunjuk nilai disiplin.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena tidak ada isu keterbukaan fakta tersembunyi atau godaan manipulasi absensi. Kepatuhan jadwal kerja masuk ranah ketaatan aturan.",
+        "B": "Opsi ini gugur karena pegawai tersebut hanyalah pelaksana jadwal piket, bukan pejabat pembuat keputusan pembagian tugas. Syarat kewenangan untuk adil tidak terpenuhi.",
+        "C": "Opsi ini salah karena kelelahan kerja biasa bukan ancaman bahaya atau penolakan sosial saat membela kebenaran. Nilai berani tidak tepat dipakai.",
+        "D": "Opsi ini melenceng karena narasi tidak menyebut pembandingan biaya konsumsi rapat. Pembatasan kegiatan berasal dari aturan kesehatan, bukan penghematan biaya.",
+        "E": "Opsi ini benar karena disiplin berarti taat kepada peraturan tertulis maupun aturan tidak tertulis di lingkungan kerja. Seluruh indikator dalam cerita selaras dengan disiplin."
+      },
+      "mnemonic": "Patuh pada surat edaran, jam kerja, dan tata tertib kantor tanpa konflik lain berarti disiplin.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-030"
+  },
+  {
+    "id": "TWK-INT-010",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Pelanggaran Nilai Kesederhanaan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Seorang pejabat publik kerap mengunggah foto koleksi jam tangan mewah, kendaraan impor berharga miliaran rupiah, serta pesta bergaya hidup glamor melalui akun media sosial pribadinya di tengah situasi ekonomi warga yang sedang sulit. Perilaku pejabat tersebut secara paling langsung bertentangan dengan nilai integritas...",
+    "options": {
+      "A": "Mandiri karena pejabat tersebut tetap bergantung pada gaji resmi yang dibayarkan negara setiap bulan.",
+      "B": "Tanggung jawab karena pejabat tersebut lalai merampungkan pekerjaan kantor selama menghadiri acara pesta.",
+      "C": "Sederhana karena pejabat tersebut menampilkan gaya hidup berlebihan dan tidak bersahaja kepada publik.",
+      "D": "Jujur karena pejabat tersebut pasti menyembunyikan sumber kekayaan dari laporan harta resmi.",
+      "E": "Peduli karena pejabat tersebut enggan menyumbangkan seluruh koleksi barang mewahnya untuk warga."
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Stage 1 (Polaritas Negatif) + Klaster 2 Q4 (Sederhana)",
+    "decision_tree_node": "Klaster 2 Q4",
+    "trap_tags": [
+      "polaritas_pelanggaran",
+      "pengetahuan_luar_teks"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md",
+        "twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"
+      ],
+      "citations": [
+        "[Part #6 | 07:34]",
+        "[Part #6 | 08:55]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas (Pelanggaran Nilai Sederhana); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Pejabat memamerkan kekayaan dan gaya hidup glamor secara terbuka di media sosial. Perilaku bermewah-mewahan ini berlawanan langsung dengan nilai bersahaja atau sederhana.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena menerima gaji resmi atas pekerjaan bukan bentuk ketergantungan yang melanggar nilai mandiri. Narasi jelas menyoroti pamer kemewahan.",
+        "B": "Opsi ini mengarang fakta di luar teks karena cerita tidak menyebut adanya kelalaian pekerjaan kantor. Fokus persoalan ialah gaya hidup glamor pejabat.",
+        "C": "Opsi ini tepat karena sederhana menuntut sikap bersahaja dan tidak berlebihan dalam penampilan maupun belanja. Memamerkan barang mewah melanggar prinsip tersebut.",
+        "D": "Opsi ini melampaui teks karena soal tidak menyatakan pejabat tersebut menyembunyikan aset di laporan resmi. Jangan menarik asumsi kriminal di luar informasi narasi.",
+        "E": "Opsi ini tidak tepat karena integritas tidak mewajibkan pejabat menyerahkan seluruh hartanya. Hal yang dipersoalkan adalah sikap pamer kemewahan yang tidak bersahaja."
+      },
+      "mnemonic": "Pamer harta dan gaya hidup glamor di media sosial langsung melanggar nilai sederhana.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-031"
+  },
+  {
+    "id": "TWK-INT-011",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kepedulian Tokoh terhadap Pendidikan Pribumi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pada masa pemerintahan kolonial Hindia Belanda, akses pendidikan berkualitas hanya dibuka bagi anak bangsawan dan golongan Eropa. Melihat ketimpangan tersebut, Ki Hadjar Dewantara menulis kritik tajam terhadap kebijakan diskriminatif itu agar seluruh rakyat pribumi memperoleh kesempatan belajar yang layak. Nilai integritas dominan yang tercermin adalah...",
+    "options": {
+      "A": "Peduli karena beliau menaruh perhatian mendalam terhadap nasib dan hak pendidikan rakyat pribumi.",
+      "B": "Tanggung jawab karena beliau menerima penugasan resmi untuk mengawasi seluruh sekolah kolonial.",
+      "C": "Mandiri karena beliau menyusun sendiri seluruh kurikulum pengajaran tanpa berdiskusi dengan tokoh lain.",
+      "D": "Adil karena beliau memiliki kewenangan administratif menentukan kuota siswa di sekolah pemerintah.",
+      "E": "Disiplin karena beliau menaati seluruh tata tertib pengajaran yang ditetapkan oleh pemerintah kolonial."
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 6 & Klaster 2 Q3: Kepedulian Sosial pada Nasib Sesama",
+    "decision_tree_node": "Klaster 2 Q3",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "syarat_perlu_adil_tanggung_jawab"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[Part #6 | 10:30]",
+        "[Part #6 | 11:50]"
+      ],
+      "primary_ref": "Keteladanan Tokoh Bangsa (Ki Hadjar Dewantara — Peduli); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Ki Hadjar Dewantara memperjuangkan nasib pendidikan rakyat kecil yang tersisihkan oleh kebijakan kolonial. Sikap mengindahkan dan membela kebutuhan sesama merupakan ciri utama nilai peduli.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena kepedulian muncul dari kesadaran mendalam atas ketimpangan pendidikan yang menimpa masyarakat pribumi. Beliau mendahulukan kepentingan rakyat banyak.",
+        "B": "Opsi ini salah secara fakta karena Ki Hadjar Dewantara tidak bertindak sebagai pengawas resmi sekolah kolonial. Beliau justru mengkritik keras sistem tersebut.",
+        "C": "Opsi ini meleset karena perjuangan pendidikan nasional digerakkan bersama komunitas dan rekan seperjuangan. Pusat narasi ialah kepekaan sosial beliau terhadap rakyat.",
+        "D": "Opsi ini gugur karena beliau tidak memegang kewenangan memutus kebijakan kuota sekolah kolonial. Syarat kewenangan untuk nilai adil tidak terpenuhi.",
+        "E": "Opsi ini bertolak belakang dengan isi cerita karena beliau justru mengkritik aturan diskriminatif pemerintah kolonial, bukan mematuhinya secara pasif."
+      },
+      "mnemonic": "Kritik Ki Hadjar Dewantara atas ketimpangan pendidikan pribumi menonjolkan nilai peduli.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-032"
+  },
+  {
+    "id": "TWK-INT-012",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Menolak Rekayasa Laporan Keuangan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dedi bekerja sebagai staf akuntansi di sebuah badan usaha daerah yang laba bersihnya menurun tajam tahun ini. Atasannya meminta Dedi membuat laporan tahunan terlihat positif agar citra pimpinan tetap baik saat rapat evaluasi pemegang saham. Tindakan paling berintegritas yang wajib Dedi ambil adalah...",
+    "options": {
+      "A": "Menyesuaikan angka laporan agar terlihat positif demi menjaga keharmonisan kerja dengan pimpinan.",
+      "B": "Menggabungkan data laba tahun lalu pada sebagian pos anggaran supaya grafik tampak seimbang.",
+      "C": "Menyerahkan tugas penyusunan laporan akhir kepada rekan kerja lain agar terbebas dari tekanan.",
+      "D": "Menyajikan laporan keuangan secara objektif sesuai fakta pembukuan meski tidak disukai atasan.",
+      "E": "Menunda pengiriman laporan resmi hingga kondisi keuangan perusahaan kembali mencatat keuntungan."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 2 Q6: Keterbukaan Fakta meskipun Tidak Disukai Atasan",
+    "decision_tree_node": "Klaster 2 Q6",
+    "trap_tags": [
+      "kompromi_etika_parsial",
+      "penghindaran_tanggung_jawab"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[Part #6 | 16:45]",
+        "[Part #6 | 17:15]",
+        "[Part #6 | 17:54]"
+      ],
+      "primary_ref": "Prinsip Kejujuran Pelaporan (Menolak Rekayasa Data); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Pegawai berintegritas wajib menyajikan laporan sesuai fakta pembukuan meski keputusan itu tidak menyenangkan atasan. Kejujuran data mengalahkan kompromi citra atau penghindaran tugas.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena memalsukan laporan laba melanggar kejujuran dan menyesatkan pemegang saham. Kepatuhan pada perintah atasan tidak boleh melanggar kebenaran.",
+        "B": "Opsi ini termasuk jebakan kompromi karena mencampur data tahun lalu tetap membuat laporan tidak sesuai fakta. Rekayasa sebagian angka tetap merupakan kecurangan.",
+        "C": "Opsi ini gugur karena melempar tugas kepada rekan lain berarti lari dari tanggung jawab profesional. Masalah rekayasa data pun tidak terselesaikan.",
+        "D": "Opsi ini benar karena laporan keuangan harus mencerminkan kenyataan objektif tanpa manipulasi. Kejujuran profesional tetap dipegang teguh walau atasan tidak menyukainya.",
+        "E": "Opsi ini tidak tepat karena menunda laporan resmi menghambat pengawasan dan tidak memperbaiki kejujuran tata kelola perusahaan."
+      },
+      "mnemonic": "Buat laporan sesuai fakta nyata meski atasan tidak suka; tolak manipulasi penuh maupun sebagian.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-033"
+  },
+  {
+    "id": "TWK-INT-013",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kepedulian Sosial di Lingkungan Tetangga",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Ketika seorang tetangga harus menjalani isolasi mandiri di rumah akibat sakit menular dan tidak dapat keluar membeli bahan makanan, Pak Ali berinisiatif menyiapkan serta mengantarkan sarapan pagi ke pagar rumah tetangganya setiap hari tanpa pamrih. Nilai integritas yang paling tepat tercermin dari tindakan Pak Ali adalah...",
+    "options": {
+      "A": "Tanggung jawab karena Pak Ali merasa wajib mengurus warga sebagai pengurus lingkungan perumahan.",
+      "B": "Peduli karena Pak Ali berempati dan memperhatikan kebutuhan mendesak warga yang sedang sakit.",
+      "C": "Sederhana karena Pak Ali memilih menu sarapan rumahan yang murah untuk dibagikan setiap pagi.",
+      "D": "Mandiri karena Pak Ali memasak seluruh makanan sehat di dapur pribadinya tanpa bantuan warga lain.",
+      "E": "Disiplin karena Pak Ali mengantarkan bungkusan sarapan secara teratur tepat pada waktu yang sama."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 2 Q3: Empati dan Memperhatikan Kepentingan Orang Lain",
+    "decision_tree_node": "Klaster 2 Q3",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "pengetahuan_luar_teks"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[Part #40 | 06:50]",
+        "[Part #40 | 07:33]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas (Nilai Sikap: Peduli); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Pak Ali meluangkan waktu dan tenaga demi membantu tetangga yang tidak bisa keluar rumah saat sakit. Kepekaan menolong kesulitan orang lain mencerminkan nilai peduli.",
+      "option_analysis": {
+        "A": "Opsi ini menambah fakta di luar narasi karena soal tidak menyebut Pak Ali menjabat sebagai pengurus rukun tetangga. Bantuan tersebut murni lahir dari kesadaran pribadi.",
+        "B": "Opsi ini tepat karena peduli berarti mengindahkan, memperhatikan, dan membantu orang lain yang sedang menghadapi kesulitan. Tindakan mengirim sarapan membuktikan empati nyata.",
+        "C": "Opsi ini melenceng karena soal tidak membandingkan harga menu makanan atau menyoroti gaya hidup hemat. Fokus tindakan ialah menolong tetangga.",
+        "D": "Opsi ini salah sasaran karena memasak sendiri bukan inti nilai yang diuji dalam kasus solidaritas warga tersebut. Nilai utamanya terletak pada relasi sosial membantu sesama.",
+        "E": "Opsi ini terlalu kaku karena ketepatan jam pengantaran bukan wujud ketaatan pada aturan tertulis kantor. Bantuan sukarela antarwarga lebih tepat masuk kategori peduli."
+      },
+      "mnemonic": "Mengantarkan sarapan untuk tetangga yang sedang kesulitan isolasi mandiri menunjukkan empati dan nilai peduli.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-035"
+  },
+  {
+    "id": "TWK-INT-014",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kejujuran Informasi dan Bahaya Hoaks",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Seorang pembuat konten digital menyebarkan berita sensasional mengenai kebijakan pelayanan publik dengan melebih-lebihkan angka kerugian dan memotong pernyataan narasumber agar unggahannya cepat ramai diperbincangkan. Padahal, dokumen resmi menunjukkan fakta yang jauh berbeda. Perbuatan tersebut secara langsung melanggar nilai integritas...",
+    "options": {
+      "A": "Disiplin karena unggahan berita tidak mengikuti kaidah penulisan standar jurnalistik resmi.",
+      "B": "Mandiri karena pembuat konten mengambil kutipan narasumber dari rekaman wawancara media lain.",
+      "C": "Kerja keras karena pembuat konten memakai cara pintas demi menaikkan jumlah tayangan akunnya.",
+      "D": "Sederhana karena pembuat konten membanggakan lonjakan jumlah pengikut media sosial ke publik.",
+      "E": "Jujur karena pembuat konten memelintir fakta dan menyebarkan informasi yang tidak sesuai kenyataan."
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Stage 1 (Polaritas Pelanggaran) + Klaster 2 Q6 (Jujur)",
+    "decision_tree_node": "Klaster 2 Q6",
+    "trap_tags": [
+      "polaritas_pelanggaran",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "twk_skd_cpns_berasn/03_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[Part #28 | 11:16]",
+        "[Part #28 | 12:54]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas (Pelanggaran Nilai Jujur); 03_INTEGRITAS.md"
+    },
+    "rationale": {
+      "key_reason": "Pembuat konten sengaja melebih-lebihkan data dan memotong pernyataan agar publik tersesat. Pemelintiran kebenaran demi sensasi jelas melanggar nilai kejujuran.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena persoalan pokok bukan kesalahan format penulisan berita. Pelanggaran terberatnya ialah kebohongan isi informasi yang disebarkan.",
+        "B": "Opsi ini keliru karena mengutip wawancara media lain secara benar bukan masalah utama dalam narasi. Masalah sebenarnya terletak pada pemotongan konteks kutipan.",
+        "C": "Opsi ini melenceng karena mencari sensasi lewat kebohongan tidak tepat dianalisis sebagai ketiadaan usaha kerja. Inti pelanggaran ada pada manipulasi fakta.",
+        "D": "Opsi ini tidak sesuai teks karena soal tidak bercerita tentang perilaku pamer kemewahan atau jumlah pengikut. Masalah utama ialah berita bohong yang dilebih-lebihkan.",
+        "E": "Opsi ini benar karena jujur menuntut kesesuaian ucapan dengan fakta nyata tanpa rekayasa. Melebih-lebihkan angka dan memelintir kutipan langsung melanggar nilai jujur."
+      },
+      "mnemonic": "Berita heboh yang melebih-lebihkan atau memelintir fakta langsung melanggar nilai jujur.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "TWK-MAT-038"
+  }
+]
