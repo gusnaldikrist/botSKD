@@ -1,23 +1,74 @@
 # botSKD
 
-Proyek dikembangkan menggunakan Antigravity dengan integrasi context multi-agent ke Obsidian.
+**botSKD** adalah kumpulan materi belajar, bank soal, dan teman latihan interaktif untuk persiapan ujian **SKD CPNS**, khususnya bagian **TWK** (Tes Wawasan Kebangsaan) dan **TKP** (Tes Karakteristik Pribadi).
 
-## Struktur
-- `src/` — Source code aplikasi
-- `tests/` — File testing / unit test
-- `.agents/` — Konfigurasi aturan dan workflow agent
-- `AGENTS.md` — Konvensi & instruksi proyek untuk AI agent
-- `.ignore` / `.rgignore` — batas pencarian agent (data/venv/binary tidak dicari default)
+Tujuannya sederhana: membantu kamu terbiasa membedakan opsi jawaban yang tampak mirip, memahami alasan di balik jawaban benar, dan siap menghadapi batas waktu ujian CAT.
 
-## Context & Log
-Dokumentasi PRD, Session Log, Decisions, dan Changelog tersimpan di Obsidian Vault:
-`~/vault/01-Projects/botSKD/`
+## Apa Saja yang Ada di Dalamnya?
 
-- **Hub proyek**: `index.md` (BUKAN `spec.md`)
-- **Format logging kanonik**: `~/dev/_template/.agents/rules/vault-logging.md`
-- **Kontrak global / vault**: `~/AGENTS.md`, `~/dev/AGENTS.md`, `~/vault/AGENTS.md`
+- **150 soal latihan terkurasi**
+  - **75 soal TWK** (Nasionalisme, Integritas, Bela Negara, Bahasa Indonesia termasuk EYD V, dan Pilar Negara).
+  - **75 soal TKP** dengan skor 1–5 (Pelayanan Publik, Jejaring Kerja, Sosial Budaya, TIK, Profesionalisme, dan Anti-Radikalisme).
+  - Termasuk **24 pasang soal kembar (48 soal)** untuk melatih kepekaan membedakan dua situasi yang hampir sama.
+- **Materi ringkas dan kartu saku PDF**
+  - Catatan materi TWK di folder `twk_skd_cpns_berasn/` (lengkap dengan `KARTU_SAKU_TWK_CPNS.pdf`).
+  - Catatan materi TKP di folder `tkp_skd_cpns_fandiap/` (lengkap dengan `KARTU_SAKU_TKP_CPNS.pdf`).
+- **Pembahasan berbahasa sederhana**
+  - Setiap soal dibahas dengan kalimat pendek dan jelas, lengkap dengan alasan mengapa opsi lain kurang tepat dan jembatan keledai untuk mengingatnya.
+- **Latihan bertahap yang adaptif**
+  - Soal yang sudah dikuasai akan muncul kembali lebih jarang, sedangkan soal yang masih keliru atau hampir benar (Poin 4 di TKP) akan dijadwalkan ulang lebih cepat.
 
-## Memulai
-1. Buka folder ini di IDE/agent.
-2. Baca `AGENTS.md` di repo ini dan `~/vault/AGENTS.md`.
-3. Lihat hub proyek di vault untuk spesifikasi & status.
+## Cara Menggunakan
+
+### 1. Mulai Sesi Latihan
+
+Buka proyek ini di asisten AI yang sudah memasang skill `skd-twk-tkp-drill`, lalu ketik salah satu kalimat berikut:
+
+- `"/skd-twk-tkp-drill"` atau `"latihan skd"` — akan muncul pilihan mode latihan.
+- `"latihan twk"` atau `"khusus twk"` — langsung mulai soal TWK.
+- `"drill tkp"` atau `"latihan tkp"` — langsung mulai soal TKP.
+- `"minimal-pair skd"` — langsung berlatih pasangan soal yang hampir sama.
+- `"simulasi cat skd"` — latihan berwaktu dengan target **45 detik per soal**.
+
+### 2. Pilih Mode Latihan
+
+Jika tidak menyebutkan mode di awal, kamu bisa memilih salah satu dari 6 mode berikut:
+
+1. **Campuran TWK + TKP** — gabungan seimbang kedua materi.
+2. **Khusus TWK** — fokus pada 5 pilar wawasan kebangsaan.
+3. **Khusus TKP** — fokus pada 6 aspek perilaku kerja (skor 1–5).
+4. **Minimal-Pair** — pasangan soal kembar secara berurutan untuk melatih ketelitian.
+5. **Simulasi CAT Berwaktu** — tanpa pancingan petunjuk, target 45 detik per soal.
+6. **Fokus Kelemahan** — memprioritaskan jenis soal yang paling sering meleset.
+
+### 3. Jawab Soal & Pelajari Pembahasan
+
+1. Soal ditampilkan satu per satu dengan pilihan **A sampai E**.
+2. Jika jawaban TWK belum tepat atau skor TKP masih 1–3 (di luar mode simulasi berwaktu), kamu bisa mendapat **1 pertanyaan pancingan** agar sempat mencoba berpikir ulang sebelum kunci dibuka.
+3. Untuk TKP dengan skor **4 (hampir benar)**, pembahasan langsung muncul untuk menunjukkan beda tipis antara Poin 5 dan Poin 4.
+4. Di akhir sesi, akan muncul ringkasan hasil beserta **proyeksi skor CAT BKN** (ambang lulus acuan: TWK **65/150**, TKP **166/225**).
+
+### 4. Perintah Praktis Saat Latihan
+
+Kamu bisa mengetik perintah ini kapan saja di tengah sesi:
+
+| Perintah | Fungsi |
+| :--- | :--- |
+| `berhenti` | Menghentikan latihan dan menampilkan ringkasan sesi. |
+| `statistik` | Melihat akurasi per materi, jenis jebakan tersulit, dan proyeksi skor CAT. |
+| `riwayat` | Melihat daftar soal yang pernah dikerjakan dan jadwal ulangnya. |
+| `just tell me` | Melewati pancingan dan langsung membuka kunci serta pembahasan. |
+| `topik <KODE>` | Mengarahkan soal berikutnya ke materi tertentu (misalnya `TWK-NAS` atau `TKP-PP`). |
+| `reset quiz` | Menghapus progres latihan (akan diminta konfirmasi terlebih dahulu). |
+
+## Daftar Folder Utama
+
+- `twk_skd_cpns_berasn/` — catatan materi TWK dan kartu saku PDF.
+- `tkp_skd_cpns_fandiap/` — catatan materi TKP dan kartu saku PDF.
+- `bank_soal/` — kumpulan 150 soal latihan TWK dan TKP.
+- `docs/` — dokumentasi proyek.
+- `src/` dan `tests/` — berkas pendukung aplikasi latihan dan pengujian.
+
+## Catatan
+
+Proyek ini dibuat untuk kebutuhan latihan mandiri. Proyeksi skor di akhir sesi merupakan perkiraan dari latihan yang dikerjakan, bukan jaminan hasil resmi ujian CAT BKN.
