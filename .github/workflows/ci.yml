@@ -29,6 +29,9 @@ jobs:
       - name: Validate question banks
         run: python3 src/validate_bank.py bank_soal/bank_twk_v1.json bank_soal/bank_tkp_v1.json --strict
 
+      - name: Generate seed artifacts
+        run: python3 src/extract_seeds.py
+
       - name: Run Python tests
         run: pytest -q
 
