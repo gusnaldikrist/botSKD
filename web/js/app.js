@@ -1,4 +1,4 @@
-// UI controller for botSKD Web Simulation v1.1.
+// UI controller for botSKD Mobile-First Web Simulation v2.0.
 // All bank/JSON text is rendered through textContent or DOM nodes — never innerHTML.
 
 import {
@@ -24,6 +24,15 @@ import { createStorage, exportProgress, validateImport } from "./storage.js";
 
 const $ = (id) => document.getElementById(id);
 
+const MODE_SHORT_LABELS = Object.freeze({
+  mix: "Campuran",
+  twk: "Khusus TWK",
+  tkp: "Khusus TKP",
+  "minimal-pair": "Minimal-Pair",
+  "cat-timed": "CAT 45 detik",
+  "weak-axis": "Fokus kelemahan",
+});
+
 const storageWarnings = [];
 let storage = null;
 
@@ -31,7 +40,7 @@ function showStorageWarning(code) {
   if (code === "corrupt_state") {
     storageWarnings.push("Data tersimpan tidak bisa dibaca. Aplikasi memulai progres baru yang bersih.");
   } else if (code === "quota_exceeded") {
-    storageWarnings.push("Penyimpanan browser penuh. Progres hanya tersimpan selama halaman ini terbuka. Ekspor progres untuk menyimpan cadangan.");
+    storageWarnings.push("Penyimpanan browser penuh. Ekspor progres di menu Statistik untuk menyimpan cadangan.");
   } else if (code === "storage_unavailable" || code === "storage_error") {
     storageWarnings.push("Browser memblokir penyimpanan lokal. Progres hanya tersimpan sementara selama halaman terbuka.");
   } else {
@@ -57,6 +66,25 @@ function getLocalStorageAdapter() {
     return window.localStorage;
   } catch (_err) {
     return null;
+  }
+}
+
+function prefersReducedMotion() {
+  return Boolean(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+}
+
+function isCoarsePointer() {
+  return Boolean(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
+}
+
+function subtleHaptic(ms = 8) {
+  if (prefersReducedMotion()) return;
+  if (navigator && typeof navigator.vibrate === "function") {
+    try {
+      navigator.vibrate(ms);
+    } catch (_err) {
+      // ignore unsupported environments
+    }
   }
 }
 
@@ -139,12 +167,26 @@ function formatDateId(iso) {
   }).format(date);
 }
 
+function formatDurationId(sec) {
+  if (sec === null || sec === undefined || Number.isNaN(Number(sec))) return "—";
+  const num = Number(sec);
+  if (num < 1) return "< 1 detik";
+  return `${formatNumber(num, 1)} detik`;
+}
+
+function formatScoreTag(raw) {
+  if (!raw) return "";
+  const cleaned = String(raw).replaceAll("_", " ").trim();
+  if (!cleaned) return "";
+  return cleaned.charAt(0).toUpperCase() + cleaned.slice(1);
+}
+
 function formatProjectionShort(proj) {
-  if (!proj) return "Belum ada data";
+  if (!proj) return "Belum ada";
   const parts = [];
-  if (proj.twk.count > 0) parts.push(`TWK ${formatNumber(proj.twk.projected_score, 1)}/150`);
-  if (proj.tkp.count > 0) parts.push(`TKP ${formatNumber(proj.tkp.projected_score, 1)}/225`);
-  return parts.length ? parts.join(" · ") : "Belum ada data";
+  if (proj.twk.count > 0) parts.push(`TWK ${formatNumber(proj.twk.projected_score, 0)}`);
+  if (proj.tkp.count > 0) parts.push(`TKP ${formatNumber(proj.tkp.projected_score, 0)}`);
+  return parts.length ? parts.join(" · ") : "Belum ada";
 }
 
 function showMessage(boxId, message) {
@@ -168,15 +210,13 @@ function setView(view) {
   document.body.dataset.view = view;
   const examBar = $("exam-bar");
   if (examBar) examBar.hidden = view !== "quiz";
-  const navHome = $("nav-home");
-  const navStats = $("nav-stats");
-  if (navHome) {
-    if (view === "home") navHome.setAttribute("aria-current", "page");
-    else navHome.removeAttribute("aria-current");
-  }
-  if (navStats) {
-    if (view === "stats") navStats.setAttribute("aria-current", "page");
-    else navStats.removeAttribute("aria-current");
+  const progress = $("quiz-progress");
+  if (progress) progress.hidden = view !== "quiz";
+
+  for (const navEl of document.querySelectorAll("[data-nav]")) {
+    const target = navEl.getAttribute("data-nav");
+    if (target === view) navEl.setAttribute("aria-current", "page");
+    else navEl.removeAttribute("aria-current");
   }
   window.scrollTo({ top: 0, behavior: "auto" });
 }
@@ -194,11 +234,15 @@ function applyTheme(theme) {
     root.dataset.theme = "system";
     if (meta) meta.setAttribute("content", "light dark");
   }
+  const names = { system: "sistem", light: "terang", dark: "gelap" };
+  const label = names[theme] ?? "sistem";
   const themeButton = $("theme-toggle");
   if (themeButton) {
-    const names = { system: "sistem", light: "terang", dark: "gelap" };
-    themeButton.setAttribute("aria-label", `Tema tampilan: ${names[theme] ?? "sistem"}. Klik untuk ganti.`);
+    themeButton.setAttribute("aria-label", `Tema tampilan: ${label}. Ketuk untuk ganti.`);
+    themeButton.setAttribute("title", `Tema: ${label}`);
   }
+  const themeLabel = $("theme-label");
+  if (themeLabel) themeLabel.textContent = theme === "system" ? "Tema" : label[0].toUpperCase() + label.slice(1);
 }
 
 function cycleTheme() {
@@ -207,6 +251,26 @@ function cycleTheme() {
   app.prefs.theme = next;
   savePrefs();
   applyTheme(next);
+}
+
+function applyFontSize(fontSize) {
+  const isLarge = fontSize === "large";
+  document.documentElement.dataset.font = isLarge ? "large" : "normal";
+  const btn = $("font-size-toggle");
+  if (btn) {
+    btn.setAttribute("aria-pressed", isLarge ? "true" : "false");
+    btn.setAttribute("aria-label", isLarge ? "Ukuran teks besar aktif. Ketuk untuk ukuran normal." : "Perbesar ukuran teks soal");
+  }
+}
+
+function toggleFontSize() {
+  if (app.prefs.fontSize === "large") {
+    delete app.prefs.fontSize;
+  } else {
+    app.prefs.fontSize = "large";
+  }
+  savePrefs();
+  applyFontSize(app.prefs.fontSize);
 }
 
 /* ---------------- Data loading ---------------- */
@@ -254,42 +318,7 @@ async function loadBank() {
   }
 }
 
-/* ---------------- Home ---------------- */
-
-function renderHome() {
-  if (!app.bankReady) return;
-  const now = new Date();
-  const status = computeStatus(app.state, app.bank, now);
-  const stats = computeStats(app.state, app.bank);
-
-  const dueEl = $("stat-due");
-  if (dueEl) dueEl.textContent = formatNumber(status.due_now.total);
-  const seenEl = $("stat-seen");
-  if (seenEl) {
-    seenEl.textContent = `${formatNumber(Object.keys(app.state.cardStates).length)}/${formatNumber(status.bank_counts.total)}`;
-  }
-  const projEl = $("stat-projection");
-  if (projEl) projEl.textContent = formatProjectionShort(stats.cat_bkn_projection);
-
-  const banner = $("resume-banner");
-  const session = app.state.activeSession;
-  if (banner) {
-    if (session && !session.completed) {
-      banner.hidden = false;
-      const target = Number(session.target);
-      const answered = (session.answered_ids || []).length;
-      const modeLabel = MODE_LABELS[session.mode] || session.mode;
-      const resumeText = $("resume-text");
-      if (resumeText) {
-        resumeText.textContent = `Ada sesi ${modeLabel} yang belum selesai (${answered}/${target}). Lanjutkan atau mulai sesi baru.`;
-      }
-    } else {
-      banner.hidden = true;
-    }
-  }
-
-  syncStartFormControls();
-}
+/* ---------------- Home & Form Sync ---------------- */
 
 function getSelectedMode() {
   const checked = document.querySelector('#start-form input[name="mode"]:checked');
@@ -336,11 +365,11 @@ function syncStartFormControls({ modeChanged = false } = {}) {
   const subSelect = $("subskill-filter");
   const targetSelect = $("target-count");
   const summaryEl = $("selection-summary");
+  const drawerMeta = $("filter-drawer-meta");
+  const dockMeta = $("home-dock-meta");
   const startBtn = $("start-button");
 
   const prevSub = subSelect ? String(subSelect.value || "") : "";
-  const prevTarget = targetSelect ? Number(targetSelect.value || 0) : 0;
-
   const baseSummary = getSelectionSummary(app.state, app.bank, { mode, subskill: null }, now);
   const allowed = baseSummary.allowed_subskills;
   const activeSub = prevSub && allowed.includes(prevSub) ? prevSub : "";
@@ -389,6 +418,7 @@ function syncStartFormControls({ modeChanged = false } = {}) {
     now,
   );
 
+  let chosenTarget = 0;
   if (targetSelect) {
     const choices = buildTargetChoices(mode, sel.eligible_count);
     targetSelect.textContent = "";
@@ -415,11 +445,35 @@ function syncStartFormControls({ modeChanged = false } = {}) {
         nextTarget = below.length ? below[below.length - 1] : validValues[validValues.length - 1];
       }
       targetSelect.value = String(nextTarget);
+      chosenTarget = nextTarget;
     }
   }
 
   if (startBtn) {
     startBtn.disabled = sel.eligible_count === 0;
+  }
+
+  const subShort = sel.subskill
+    ? `${SUBSKILL_LABELS[sel.subskill] || sel.subskill}`
+    : mode === "twk"
+      ? "Semua TWK"
+      : mode === "tkp"
+        ? "Semua TKP"
+        : "Semua materi";
+  const countShort =
+    mode === "minimal-pair" && chosenTarget > 0
+      ? `${chosenTarget / 2} pasang (${chosenTarget} soal)`
+      : `${chosenTarget} soal`;
+
+  if (drawerMeta) {
+    drawerMeta.textContent = `${subShort} · ${countShort}`;
+  }
+
+  if (dockMeta) {
+    const modeShort = MODE_SHORT_LABELS[mode] || mode;
+    dockMeta.textContent = sel.subskill
+      ? `${modeShort} · ${subShort} · ${countShort}`
+      : `${modeShort} · ${countShort}`;
   }
 
   if (summaryEl) {
@@ -455,6 +509,41 @@ function translateEngineError(err) {
     return "Jumlah soal tidak valid. Pilih jumlah soal yang tersedia.";
   }
   return "Sesi tidak bisa dimulai. Coba pilih ulang mode dan filter materi.";
+}
+
+function renderHome() {
+  if (!app.bankReady) return;
+  const now = new Date();
+  const status = computeStatus(app.state, app.bank, now);
+  const stats = computeStats(app.state, app.bank);
+
+  const dueEl = $("stat-due");
+  if (dueEl) dueEl.textContent = formatNumber(status.due_now.total);
+  const seenEl = $("stat-seen");
+  if (seenEl) {
+    seenEl.textContent = `${formatNumber(Object.keys(app.state.cardStates).length)}/${formatNumber(status.bank_counts.total)}`;
+  }
+  const projEl = $("stat-projection");
+  if (projEl) projEl.textContent = formatProjectionShort(stats.cat_bkn_projection);
+
+  const banner = $("resume-banner");
+  const session = app.state.activeSession;
+  if (banner) {
+    if (session && !session.completed) {
+      banner.hidden = false;
+      const target = Number(session.target);
+      const answered = (session.answered_ids || []).length;
+      const modeLabel = MODE_LABELS[session.mode] || session.mode;
+      const resumeText = $("resume-text");
+      if (resumeText) {
+        resumeText.textContent = `Sesi ${modeLabel} belum selesai (${answered}/${target}). Lanjutkan sekarang?`;
+      }
+    } else {
+      banner.hidden = true;
+    }
+  }
+
+  syncStartFormControls();
 }
 
 /* ---------------- Quiz rendering ---------------- */
@@ -515,16 +604,41 @@ function elapsedSeconds() {
   return Math.round(((performance.now() - app.questionStartMs) / 1000) * 10) / 10;
 }
 
-function renderOptions(item, interactive) {
+function renderStem(container, stemText) {
+  container.textContent = "";
+  const raw = String(stemText || "").trim();
+  // Split narrative context from final question sentence for comfortable mobile scanning
+  const match = raw.match(/^(.*[.!])\s+([^.!?\n]+\?)$/);
+  if (match && match[1].length >= 40) {
+    container.appendChild(el("span", { className: "stem-context", text: match[1] }));
+    container.appendChild(el("span", { className: "stem-question", text: match[2] }));
+  } else {
+    container.appendChild(el("span", { className: "stem-context", text: raw }));
+  }
+}
+
+function renderOptions(item, interactive, result) {
   const container = $("options");
   if (!container) return;
   container.textContent = "";
   for (const key of OPTION_KEYS) {
     const isSelected = app.selectedKey === key;
+    let classes = "option";
+    if (!interactive && result) {
+      if (item.domain === "TWK") {
+        if (key === result.correct_key) classes += " is-result-correct";
+        else if (isSelected) classes += " is-result-wrong";
+      } else {
+        const sc = Number(item.scoring.scores[key]);
+        if (sc === 5) classes += " is-result-correct";
+        else if (isSelected && sc === 4) classes += " is-result-near";
+        else if (isSelected && sc <= 3) classes += " is-result-wrong";
+      }
+    }
     const button = el(
       "button",
       {
-        className: "option",
+        className: classes,
         attrs: {
           type: "button",
           role: "radio",
@@ -545,11 +659,48 @@ function renderOptions(item, interactive) {
   }
 }
 
+function updateQuizDock() {
+  const answerRow = $("dock-answer-row");
+  const nextRow = $("dock-next-row");
+  const dockSelection = $("dock-selection");
+  const submit = $("submit-answer");
+  const toggleBtn = $("toggle-full");
+  const nextBtn = $("next-question");
+
+  const interactive = ["answering", "retry"].includes(app.phase);
+  if (answerRow) answerRow.hidden = !interactive;
+  if (nextRow) nextRow.hidden = app.phase !== "explained";
+
+  if (dockSelection) {
+    if (app.selectedKey) {
+      dockSelection.textContent = `Opsi ${app.selectedKey} dipilih`;
+      dockSelection.classList.add("is-selected");
+    } else {
+      dockSelection.textContent = app.phase === "retry" ? "Pilih ulang jawabanmu" : "Pilih satu jawaban";
+      dockSelection.classList.remove("is-selected");
+    }
+  }
+  if (submit) {
+    submit.disabled = !(interactive && app.selectedKey);
+  }
+  if (app.phase === "explained" && app.lastResult) {
+    const isCompact = app.lastResult.explanation_mode === "compact";
+    if (toggleBtn) {
+      toggleBtn.hidden = !isCompact;
+      toggleBtn.textContent = app.explanationExpanded ? "Ringkas" : "Lengkap";
+    }
+    if (nextBtn) {
+      nextBtn.textContent = app.lastResult.session_complete ? "Lihat ringkasan" : "Soal berikutnya";
+    }
+  }
+}
+
 function selectOption(key) {
   if (!app.current) return;
   if (app.view !== "quiz") return;
   if (!["answering", "retry"].includes(app.phase)) return;
   if (!OPTION_KEYS.includes(key)) return;
+  subtleHaptic(8);
   app.selectedKey = key;
   const session = app.state.activeSession;
   if (session) session.selected_key = key;
@@ -558,15 +709,15 @@ function selectOption(key) {
   for (const button of buttons) {
     button.setAttribute("aria-checked", button.dataset.key === key ? "true" : "false");
   }
-  const submit = $("submit-answer");
-  if (submit) submit.disabled = false;
+  updateQuizDock();
 }
 
-function renderQuizQuestion() {
+function renderQuizQuestion({ collapseForExplanation = false } = {}) {
   const session = app.state.activeSession;
   const item = app.current;
   if (!session || !item) return;
   setView("quiz");
+  document.body.dataset.phase = app.phase;
   stopTimer();
 
   const answered = (session.answered_ids || []).length;
@@ -579,8 +730,13 @@ function renderQuizQuestion() {
   }
   const count = $("exam-count");
   if (count) count.textContent = `${displayNumber}/${target}`;
+  const domainPill = $("exam-domain-pill");
+  if (domainPill) {
+    domainPill.textContent = item.domain;
+    domainPill.dataset.domain = item.domain;
+  }
   const mode = $("exam-mode");
-  if (mode) mode.textContent = MODE_LABELS[session.mode] || session.mode;
+  if (mode) mode.textContent = MODE_SHORT_LABELS[session.mode] || session.mode;
 
   const numberEl = $("question-number");
   if (numberEl) numberEl.textContent = `Soal ${displayNumber} dari ${target}`;
@@ -590,33 +746,67 @@ function renderQuizQuestion() {
     domainBadge.dataset.domain = item.domain;
   }
   const subBadge = $("badge-subskill");
-  if (subBadge) subBadge.textContent = `${item.subskill} — ${SUBSKILL_LABELS[item.subskill] || item.subskill}`;
+  if (subBadge) subBadge.textContent = `${item.subskill} · ${SUBSKILL_LABELS[item.subskill] || item.subskill}`;
   const reviewBadge = $("badge-review");
   if (reviewBadge) reviewBadge.hidden = !session.current_is_review;
+  const pairBadge = $("badge-pair");
+  if (pairBadge) {
+    if (session.current_pair_status === "first") {
+      pairBadge.hidden = false;
+      pairBadge.textContent = "Kembar 1/2";
+    } else if (session.current_pair_status === "second") {
+      pairBadge.hidden = false;
+      pairBadge.textContent = "Kembar 2/2";
+    } else {
+      pairBadge.hidden = true;
+    }
+  }
 
   const stem = $("question-stem");
   if (stem) {
-    stem.textContent = item.stem;
+    renderStem(stem, item.stem);
     stem.setAttribute("tabindex", "-1");
   }
 
   const interactive = ["answering", "retry"].includes(app.phase);
-  renderOptions(item, interactive);
+  renderOptions(item, interactive, app.phase === "explained" ? app.lastResult : null);
 
-  const submit = $("submit-answer");
-  if (submit) {
-    submit.hidden = !interactive;
-    submit.disabled = !(interactive && app.selectedKey);
+  const hintEl = $("option-hint");
+  if (hintEl) {
+    hintEl.hidden = !interactive;
+    hintEl.textContent = isCoarsePointer()
+      ? "Ketuk satu jawaban, lalu kirim lewat tombol di bawah."
+      : "Pilih satu jawaban (A–E), lalu tekan Enter atau tombol kirim.";
   }
 
+  // Collapse question card cleanly during explanation so verdict appears immediately at top!
+  const qDrawer = $("question-review-drawer");
+  const qToggle = $("question-drawer-toggle");
+  const qTitle = $("question-drawer-title");
+  if (qDrawer && qToggle) {
+    if (app.phase === "explained") {
+      qToggle.hidden = false;
+      if (qTitle) {
+        qTitle.textContent = `Lihat ulang soal (Pilihanmu: ${app.selectedKey || "—"})`;
+      }
+      if (collapseForExplanation) qDrawer.open = false;
+    } else {
+      qToggle.hidden = true;
+      qDrawer.open = true;
+    }
+  }
+
+  const probeBackdrop = $("probe-backdrop");
   const probeBox = $("probe-box");
   if (probeBox) {
     if (app.phase === "probe") {
       probeBox.hidden = false;
+      if (probeBackdrop) probeBackdrop.hidden = false;
       const hint = $("probe-hint");
       if (hint) hint.textContent = buildProbeHint(item);
     } else {
       probeBox.hidden = true;
+      if (probeBackdrop) probeBackdrop.hidden = true;
     }
   }
 
@@ -629,6 +819,8 @@ function renderQuizQuestion() {
       explanation.hidden = true;
     }
   }
+
+  updateQuizDock();
 
   if (interactive && session.mode === "cat-timed") {
     startTimer();
@@ -648,6 +840,7 @@ function submitAnswer() {
   const item = app.current;
   if (!session) return;
 
+  subtleHaptic(10);
   const allowProbe = Boolean(session.allow_probe);
   const probeAlreadyUsed = app.phase === "retry" || Boolean(session.probe_used);
   if (shouldOfferProbe(item, app.selectedKey, allowProbe, probeAlreadyUsed)) {
@@ -657,8 +850,10 @@ function submitAnswer() {
     session.pending_probe = app.pendingProbe;
     saveState();
     renderQuizQuestion();
-    const probeTitle = $("probe-title");
-    if (probeTitle) probeTitle.focus?.();
+    const retryBtn = $("probe-retry");
+    if (retryBtn) retryBtn.focus();
+    const statusRegion = $("quiz-status");
+    if (statusRegion) statusRegion.textContent = "Petunjuk pancingan terbuka. Kamu bisa coba pilih ulang atau lihat pembahasan.";
     return;
   }
 
@@ -686,7 +881,7 @@ function finalizeAnswer(questionId, chosen, usedProbe) {
       new Date(),
     );
   } catch (err) {
-    showMessage("home-error", err && err.message ? err.message : "Jawaban tidak bisa dicatat.");
+    showMessage("home-error", translateEngineError(err));
     return;
   }
   stopTimer();
@@ -701,7 +896,9 @@ function finalizeAnswer(questionId, chosen, usedProbe) {
   session.probe_used = usedProbe || Boolean(session.probe_used);
   session.last_result = result;
   saveState();
-  renderQuizQuestion();
+  renderQuizQuestion({ collapseForExplanation: true });
+  window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? "auto" : "smooth" });
+
   const statusRegion = $("quiz-status");
   if (statusRegion) {
     const statusText =
@@ -712,10 +909,10 @@ function finalizeAnswer(questionId, chosen, usedProbe) {
         : `Skor ${result.score} poin.`;
     statusRegion.textContent = `${statusText} Pembahasan sudah terbuka.`;
   }
-  const explanationTitle = $("explanation-title");
-  if (explanationTitle) {
-    explanationTitle.setAttribute("tabindex", "-1");
-    explanationTitle.focus?.({ preventScroll: true });
+  const verdict = document.querySelector("#explanation-content .verdict-card");
+  if (verdict) {
+    verdict.setAttribute("tabindex", "-1");
+    verdict.focus({ preventScroll: true });
   }
 }
 
@@ -755,7 +952,7 @@ function nextQuestion() {
   try {
     next = selectNextQuestion(app.state, app.bank, {}, new Date());
   } catch (err) {
-    showMessage("home-error", err && err.message ? err.message : "Soal berikutnya tidak bisa dimuat.");
+    showMessage("home-error", translateEngineError(err));
     return;
   }
   if (next.done) {
@@ -785,7 +982,18 @@ function nextQuestion() {
   if (stem) stem.focus({ preventScroll: true });
 }
 
-/* ---------------- Explanation rendering ---------------- */
+/* ---------------- Explanation rendering (Progressive Disclosure) ---------------- */
+
+function makeChevronSvg() {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("class", "icon chevron");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("aria-hidden", "true");
+  const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  path.setAttribute("d", "m6 9 6 6 6-6");
+  svg.appendChild(path);
+  return svg;
+}
 
 function renderExplanationContent(item, result) {
   const container = $("explanation-content");
@@ -794,36 +1002,38 @@ function renderExplanationContent(item, result) {
 
   const isCompact = result.explanation_mode === "compact";
   const showDetails = !isCompact || app.explanationExpanded;
+  updateQuizDock();
 
-  const toggleBtn = $("toggle-full");
-  if (toggleBtn) {
-    toggleBtn.hidden = !isCompact;
-    toggleBtn.textContent = app.explanationExpanded ? "Tampilkan ringkas" : "Tampilkan lengkap";
-  }
-  const nextBtn = $("next-question");
-  if (nextBtn) nextBtn.textContent = result.session_complete ? "Lihat ringkasan" : "Soal berikutnya";
-
-  const statusLine = el("div", { className: "status-line" });
+  // 1. Verdict Card + Key Reason right at the top
+  let verdictTone = "ok";
+  let badgeText = "Benar";
+  let keyText = "";
   if (result.domain === "TWK") {
-    const ok = result.is_correct;
-    statusLine.appendChild(
-      el("span", { className: `status-badge ${ok ? "ok" : "wrong"}`, text: ok ? "Benar" : "Belum tepat" }),
-    );
-    statusLine.appendChild(el("span", { text: `Kunci jawaban: ${result.correct_key}` }));
+    verdictTone = result.is_correct ? "ok" : "wrong";
+    badgeText = result.is_correct ? "Benar" : "Belum tepat";
+    keyText = `Kunci: ${result.correct_key}`;
   } else {
-    const cls = result.score === 5 ? "ok" : result.score === 4 ? "near" : "wrong";
-    statusLine.appendChild(el("span", { className: `status-badge ${cls}`, text: `Poin ${result.score}` }));
-    statusLine.appendChild(el("span", { text: `Kunci Poin 5: ${result.point_5_key}` }));
+    verdictTone = result.score === 5 ? "ok" : result.score === 4 ? "near" : "wrong";
+    badgeText = `Poin ${result.score}`;
+    keyText = `Kunci Poin 5: ${result.point_5_key}`;
   }
-  container.appendChild(statusLine);
+
+  const verdictTop = el("div", { className: "verdict-top" }, [
+    el("span", { className: `status-badge ${verdictTone}`, text: badgeText }),
+    el("span", { className: "verdict-key", text: keyText }),
+  ]);
+  if (result.over_triage) {
+    verdictTop.appendChild(el("span", { className: "verdict-triage", text: "Lewat 45 detik" }));
+  }
 
   container.appendChild(
-    el("div", { className: "explanation-block" }, [
-      el("h3", { text: "Alasan kunci" }),
-      el("p", { text: item.rationale.key_reason }),
+    el("div", { className: `verdict-card ${verdictTone}` }, [
+      verdictTop,
+      el("p", { className: "verdict-reason", text: item.rationale.key_reason }),
     ]),
   );
 
+  // 2. Priority Learning Highlight: TKP Poin 5 vs 4
   if (result.domain === "TKP" && item.rationale.point_5_vs_4_diff) {
     container.appendChild(
       el("div", { className: "explanation-block diff-box" }, [
@@ -833,10 +1043,46 @@ function renderExplanationContent(item, result) {
     );
   }
 
-  if (showDetails) {
-    const analysisBlock = el("div", { className: "explanation-block" }, [
-      el("h3", { text: "Analisis semua opsi" }),
+  // 3. Priority Learning Highlight: Minimal-Pair Comparison (promoted above 5-option list!)
+  if (result.pair_comparison) {
+    const pc = result.pair_comparison;
+    const pairBlock = el("div", { className: "explanation-block pair-box" }, [
+      el("h3", { text: "Perbandingan soal kembar" }),
+      el("p", { className: "pair-var", text: `Variabel pembeda: ${pc.pair_variable}` }),
     ]);
+    const grid = el("div", { className: "pair-grid" });
+    for (const sibling of pc.siblings) {
+      const keyLabel =
+        sibling.correct_key !== undefined
+          ? `Kunci ${sibling.correct_key}`
+          : `Poin 5: ${sibling.point_5_key}`;
+      const col = el("div", { className: "pair-col" }, [
+        el("h4", { text: `${sibling.question_id} · ${sibling.topic_tag}` }),
+        el("p", {
+          className: "pair-col-meta",
+          text: `${keyLabel} · Pilihanmu: ${sibling.chosen ?? "—"} (skor ${sibling.score ?? "—"})`,
+        }),
+        el("p", { text: sibling.key_reason }),
+      ]);
+      grid.appendChild(col);
+    }
+    pairBlock.appendChild(grid);
+    pairBlock.appendChild(el("p", { className: "pair-var", text: pc.comparison_summary }));
+    container.appendChild(pairBlock);
+  }
+
+  // 4. Mnemonic (always quick & high-retention)
+  if (showDetails && item.rationale.mnemonic) {
+    container.appendChild(
+      el("div", { className: "explanation-block mnemonic-box" }, [
+        el("h3", { text: "Jembatan keledai" }),
+        el("p", { text: item.rationale.mnemonic }),
+      ]),
+    );
+  }
+
+  // 5. Progressive Disclosure Accordion: All 5 Options Analysis
+  if (showDetails) {
     const list = el("ul", { className: "analysis-list" });
     let keys = OPTION_KEYS.slice();
     if (item.domain === "TKP") {
@@ -846,7 +1092,7 @@ function renderExplanationContent(item, result) {
       const isChosen = result.chosen === key;
       let classes = "analysis-item";
       const head = el("div", { className: "analysis-head" }, [
-        el("span", { text: `${key}.` }),
+        el("span", { className: "analysis-letter", text: `${key}.` }),
       ]);
       if (isChosen) {
         classes += " is-chosen";
@@ -859,79 +1105,67 @@ function renderExplanationContent(item, result) {
         } else if (isChosen) {
           classes += " is-wrong";
         }
-        head.appendChild(el("span", { text: item.options[key] }));
       } else {
         const score = Number(item.scoring.scores[key]);
-        head.appendChild(el("span", { className: `mini-badge ${score === 5 ? "key" : score === 4 ? "near" : ""}`, text: `Poin ${score}` }));
-        const tag = item.scoring.score_tags ? item.scoring.score_tags[key] : "";
+        head.appendChild(
+          el("span", {
+            className: `mini-badge ${score === 5 ? "key" : score === 4 ? "near" : ""}`,
+            text: `Poin ${score}`,
+          }),
+        );
+        const tag = item.scoring.score_tags ? formatScoreTag(item.scoring.score_tags[key]) : "";
         if (tag) head.appendChild(el("span", { className: "mini-badge", text: tag }));
         if (score === 5) classes += " is-key";
         else if (score === 4) classes += " is-near";
         else if (isChosen) classes += " is-wrong";
-        head.appendChild(el("span", { text: item.options[key] }));
       }
-      const body = el("p", { text: item.rationale.option_analysis ? item.rationale.option_analysis[key] : "" });
-      list.appendChild(el("li", { className: classes }, [head, body]));
+      const optText = el("p", { className: "analysis-option-text", text: item.options[key] });
+      const reasonText = el("p", {
+        className: "analysis-reason",
+        text: item.rationale.option_analysis ? item.rationale.option_analysis[key] : "",
+      });
+      list.appendChild(el("li", { className: classes }, [head, optText, reasonText]));
     }
-    analysisBlock.appendChild(list);
-    container.appendChild(analysisBlock);
-  }
 
-  if (result.pair_comparison) {
-    const pc = result.pair_comparison;
-    const pairBlock = el("div", { className: "explanation-block pair-box" }, [
-      el("h3", { text: "Perbandingan soal kembar" }),
-      el("p", { text: `Variabel pembeda: ${pc.pair_variable}` }),
+    const analysisTitle =
+      item.domain === "TKP" ? "Lihat analisis 5 opsi (Poin 5 ke 1)" : "Lihat analisis semua 5 opsi";
+    const summary = el("summary", { className: "accordion-toggle" }, [
+      el("span", { text: analysisTitle }),
+      makeChevronSvg(),
     ]);
-    const grid = el("div", { className: "pair-grid" });
-    for (const sibling of pc.siblings) {
-      const col = el("div", { className: "pair-col" }, [
-        el("h4", { text: sibling.question_id }),
-        el("p", { text: sibling.topic_tag }),
-        el("p", { text: `Sumbu: ${sibling.discriminator_axis}` }),
-        el(
-          "p",
-          {
-            text:
-              sibling.correct_key !== undefined
-                ? `Kunci: ${sibling.correct_key}`
-                : `Kunci Poin 5: ${sibling.point_5_key}`,
-          },
-        ),
-        el("p", { text: `Pilihanmu: ${sibling.chosen ?? "—"} · Skor: ${sibling.score ?? "—"}` }),
-        el("p", { text: sibling.key_reason }),
-      ]);
-      grid.appendChild(col);
-    }
-    pairBlock.appendChild(grid);
-    pairBlock.appendChild(el("p", { text: pc.comparison_summary }));
-    container.appendChild(pairBlock);
+    const analysisDrawer = el(
+      "details",
+      { className: "accordion-card", attrs: { open: app.explanationExpanded } },
+      [summary, el("div", { className: "accordion-body" }, [list])],
+    );
+    container.appendChild(analysisDrawer);
   }
 
-  if (showDetails) {
-    if (item.rationale.mnemonic) {
-      container.appendChild(
-        el("div", { className: "explanation-block mnemonic-box" }, [
-          el("h3", { text: "Jembatan keledai" }),
-          el("p", { text: item.rationale.mnemonic }),
-        ]),
-      );
-    }
-    if (item.grounding && item.grounding.primary_ref) {
-      container.appendChild(
-        el("div", { className: "explanation-block" }, [
-          el("h3", { text: "Rujukan" }),
-          el("p", { text: item.grounding.primary_ref }),
-        ]),
-      );
-    }
+  // 6. Compact Accordion: Reference & SRS Schedule
+  const dueShort = formatDateId(result.due_at);
+  const metaBody = el("div", { className: "meta-grid" });
+  if (item.grounding && item.grounding.primary_ref) {
+    metaBody.appendChild(
+      el("div", {}, [
+        el("span", { className: "meta-row-label", text: "Rujukan materi" }),
+        el("span", { text: item.grounding.primary_ref }),
+      ]),
+    );
   }
+  metaBody.appendChild(
+    el("div", {}, [
+      el("span", { className: "meta-row-label", text: "Jadwal review berikutnya" }),
+      el("span", { text: `${dueShort} — ${result.review_note}` }),
+    ]),
+  );
 
   container.appendChild(
-    el("div", { className: "explanation-block" }, [
-      el("h3", { text: "Jadwal review" }),
-      el("p", { text: `Review berikutnya: ${formatDateId(result.due_at)}` }),
-      el("p", { text: result.review_note }),
+    el("details", { className: "accordion-card" }, [
+      el("summary", { className: "accordion-toggle" }, [
+        el("span", { text: `Rujukan dan jadwal review · ${dueShort}` }),
+        makeChevronSvg(),
+      ]),
+      el("div", { className: "accordion-body" }, [metaBody]),
     ]),
   );
 }
@@ -954,6 +1188,7 @@ function showSummary(summary) {
   const modeLabel = MODE_LABELS[s.mode] || s.mode;
   container.appendChild(
     el("p", {
+      className: "summary-meta",
       text: `Sesi ${s.session_id} · ${modeLabel} · ${s.answered}/${s.target} soal dijawab.`,
     }),
   );
@@ -962,32 +1197,28 @@ function showSummary(summary) {
   const proj = s.cat_bkn_projection;
   for (const domain of ["twk", "tkp"]) {
     const d = proj[domain];
+    if (d.count === 0) continue; // Hide empty domain card for cleaner mobile summary
     const title = domain === "twk" ? "Proyeksi TWK" : "Proyeksi TKP";
-    const max = d.max_score;
     const tile = el("div", { className: "summary-tile" }, [
       el("span", { className: "label", text: title }),
       el("span", {
         className: "value",
-        text: d.count > 0 ? `${formatNumber(d.projected_score, 1)}/${max}` : "—",
+        text: `${formatNumber(d.projected_score, 1)}/${d.max_score}`,
+      }),
+      el("span", {
+        className: `pass-text ${d.passed ? "ok" : "not-yet"}`,
+        text: d.passed
+          ? `Lulus acuan (≥ ${d.passing_grade})`
+          : `Belum lulus acuan (≥ ${d.passing_grade})`,
+      }),
+      el("span", {
+        className: "history-meta",
+        text:
+          domain === "twk"
+            ? ` · ${d.correct}/${d.count} benar`
+            : ` · rata-rata ${formatNumber(d.avg_score, 2)}`,
       }),
     ]);
-    if (d.count > 0) {
-      tile.appendChild(
-        el("span", {
-          className: `pass-text ${d.passed ? "ok" : "not-yet"}`,
-          text: d.passed
-            ? `Lulus acuan (≥ ${d.passing_grade})`
-            : `Belum lulus acuan (≥ ${d.passing_grade})`,
-        }),
-      );
-      const detail =
-        domain === "twk"
-          ? `${d.correct}/${d.count} benar`
-          : `rata-rata ${formatNumber(d.avg_score, 2)}`;
-      tile.appendChild(el("span", { className: "history-meta", text: ` · ${detail}` }));
-    } else {
-      tile.appendChild(el("span", { className: "history-meta", text: "Belum ada data" }));
-    }
     grid.appendChild(tile);
   }
 
@@ -996,16 +1227,14 @@ function showSummary(summary) {
       el("span", { className: "label", text: "Rata-rata waktu jawab" }),
       el("span", {
         className: "value",
-        text: s.avg_latency_sec !== null && s.avg_latency_sec !== undefined
-          ? `${formatNumber(s.avg_latency_sec, 2)} detik`
-          : "—",
+        text: formatDurationId(s.avg_latency_sec),
       }),
     ]),
   );
   if (s.mode === "cat-timed") {
     grid.appendChild(
       el("div", { className: "summary-tile" }, [
-        el("span", { className: "label", text: "Soal lewat batas waktu" }),
+        el("span", { className: "label", text: "Soal lewat batas 45 detik" }),
         el("span", { className: "value", text: formatNumber(s.over_triage_count) }),
       ]),
     );
@@ -1109,7 +1338,7 @@ function resumeActiveSession() {
     app.lastResult = session.last_result ?? null;
     app.explanationExpanded = false;
     app.questionStartMs = performance.now();
-    renderQuizQuestion();
+    renderQuizQuestion({ collapseForExplanation: session.phase === "explained" });
     return;
   }
   loadNextQuestion();
@@ -1130,7 +1359,7 @@ function renderStats() {
     projBox.appendChild(el("h2", { text: "Proyeksi CAT BKN" }));
     const proj = stats.cat_bkn_projection;
     if (proj.twk.count === 0 && proj.tkp.count === 0) {
-      projBox.appendChild(el("p", { className: "empty-state", text: "Belum ada data latihan." }));
+      projBox.appendChild(el("p", { className: "empty-state", text: "Belum ada data latihan. Kerjakan satu sesi untuk melihat proyeksi skor." }));
     } else {
       const grid = el("div", { className: "summary-grid" });
       for (const domain of ["twk", "tkp"]) {
@@ -1151,6 +1380,8 @@ function renderStats() {
                 : `Belum lulus acuan (≥ ${d.passing_grade})`,
             }),
           );
+        } else {
+          tile.appendChild(el("span", { className: "history-meta", text: "Belum dikerjakan" }));
         }
         grid.appendChild(tile);
       }
@@ -1165,22 +1396,28 @@ function renderStats() {
       const entry = status.subskill_mastery[sub];
       const total = entry.total_items || 0;
       const mastered = entry.mastered_items || 0;
+      const domain = sub.startsWith("TWK") ? "TWK" : "TKP";
+      const nameNode = el("span", { className: "mastery-name" }, [
+        el("span", { className: "mastery-code", text: sub }),
+        SUBSKILL_LABELS[sub] || sub,
+      ]);
       const row = el("div", { className: "mastery-row" }, [
-        el("span", {
-          className: "mastery-name",
-          text: `${sub} — ${SUBSKILL_LABELS[sub] || sub}`,
-        }),
-        el("span", {
-          className: "mastery-count",
-          text: `${mastered}/${total} dikuasai · ${entry.seen_items} dilihat`,
-        }),
+        el("div", { className: "mastery-top" }, [
+          nameNode,
+          el("span", { className: "mastery-count", text: `${mastered}/${total}` }),
+        ]),
         el("progress", {
           className: "mastery-progress",
           attrs: {
             max: String(total),
             value: String(mastered),
+            "data-domain": domain,
             "aria-label": `Penguasaan ${SUBSKILL_LABELS[sub] || sub}`,
           },
+        }),
+        el("span", {
+          className: "mastery-sub",
+          text: `${entry.seen_items} dilihat · ${entry.due_items} jatuh tempo`,
         }),
       ]);
       masteryList.appendChild(row);
@@ -1197,7 +1434,7 @@ function renderStats() {
       for (const tag of stats.weakest_trap_tags) {
         list.appendChild(
           el("li", {
-            text: `${tag.trap_tag} — ${tag.miss_count}/${tag.attempts} meleset (${Math.round(tag.miss_rate * 100)}%)`,
+            text: `${formatScoreTag(tag.trap_tag)} — ${tag.miss_count}/${tag.attempts} meleset (${Math.round(tag.miss_rate * 100)}%)`,
           }),
         );
       }
@@ -1214,14 +1451,14 @@ function renderStats() {
       const list = el("ul", { className: "plain-list" });
       for (const row of history.items) {
         const left = el("span", {
-          text: `${row.question_id} · ${row.subskill} · ${row.domain}`,
+          text: `${row.question_id} · ${SUBSKILL_LABELS[row.subskill] || row.subskill}`,
         });
         const right = el("span", {
-          text: `Pilihan ${row.last_chosen ?? "—"} · skor ${row.last_score ?? "—"} · reps ${row.reps}${row.near_miss_count ? ` · near-miss ${row.near_miss_count}` : ""}`,
+          text: `Pilih ${row.last_chosen ?? "—"} · skor ${row.last_score ?? "—"}`,
         });
         const meta = el("div", {
           className: "history-meta",
-          text: `Terakhir dijawab ${formatDateId(row.last_answered_at)} · review ${formatDateId(row.due_at)}`,
+          text: `Dijawab ${formatDateId(row.last_answered_at)} · review ${formatDateId(row.due_at)}${row.near_miss_count ? ` · near-miss ${row.near_miss_count}` : ""}`,
         });
         list.appendChild(
           el("li", {}, [el("div", { className: "history-item" }, [left, right]), meta]),
@@ -1310,19 +1547,27 @@ function setupDialogs() {
   });
 }
 
-function setupEventHandlers() {
-  $("theme-toggle")?.addEventListener("click", cycleTheme);
-  $("nav-home")?.addEventListener("click", () => {
-    stopTimer();
-    setView("home");
-    renderHome();
-  });
-  $("nav-stats")?.addEventListener("click", () => {
-    stopTimer();
+function navigateTo(target) {
+  stopTimer();
+  if (target === "stats") {
     setView("stats");
     renderStats();
-  });
+  } else {
+    setView("home");
+    renderHome();
+  }
+}
+
+function setupEventHandlers() {
+  $("theme-toggle")?.addEventListener("click", cycleTheme);
+  $("font-size-toggle")?.addEventListener("click", toggleFontSize);
   $("open-help")?.addEventListener("click", () => openDialog("dialog-help"));
+
+  for (const navEl of document.querySelectorAll("[data-nav]")) {
+    navEl.addEventListener("click", () => {
+      navigateTo(navEl.getAttribute("data-nav"));
+    });
+  }
 
   $("resume-session")?.addEventListener("click", () => {
     resumeActiveSession();
@@ -1352,6 +1597,7 @@ function setupEventHandlers() {
     const val = Number(event.currentTarget.value);
     app.preferredTarget = Number.isFinite(val) && val > 0 ? val : null;
     showMessage("home-error", "");
+    syncStartFormControls();
   });
 
   $("start-form")?.addEventListener("submit", (event) => {
@@ -1389,9 +1635,7 @@ function setupEventHandlers() {
   $("summary-home")?.addEventListener("click", () => {
     app.state.activeSession = null;
     saveState();
-    stopTimer();
-    setView("home");
-    renderHome();
+    navigateTo("home");
   });
   $("summary-weakness")?.addEventListener("click", startWeaknessSessionFromSummary);
 
@@ -1457,7 +1701,7 @@ function setupEventHandlers() {
     } else if (app.phase === "explained") {
       if (key === "Enter") {
         const active = document.activeElement;
-        if (active && active.tagName === "BUTTON" && active.id !== "toggle-full") {
+        if (active && ["BUTTON", "SUMMARY"].includes(active.tagName) && active.id !== "toggle-full") {
           return;
         }
         event.preventDefault();
@@ -1491,6 +1735,7 @@ async function init() {
   app.prefs = storage.loadPrefs();
   app.state = storage.loadState();
   applyTheme(app.prefs.theme);
+  applyFontSize(app.prefs.fontSize);
   renderStorageWarnings();
   setupDialogs();
   setupEventHandlers();

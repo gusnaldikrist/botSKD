@@ -1,47 +1,72 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="system">
+<html lang="id" data-theme="system" data-font="normal">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#1D4ED8">
-  <meta name="description" content="Simulasi latihan SKD CPNS: 150 soal TWK dan TKP dengan pembahasan, jadwal review, dan proyeksi skor CAT BKN.">
+  <meta name="theme-color" content="#F6F8FB" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Simulasi latihan SKD CPNS mobile-first: 150 soal TWK dan TKP dengan pembahasan, jadwal review, dan proyeksi skor CAT BKN.">
   <title>Simulasi SKD — botSKD</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body data-view="home">
+<body data-view="home" data-phase="answering">
   <a class="skip-link" href="#main">Lewati ke konten utama</a>
 
   <header class="site-header">
     <div class="header-inner">
       <div class="brand" aria-label="botSKD Simulasi SKD">
         <span class="brand-mark" aria-hidden="true">S</span>
-        <span class="brand-text">Simulasi SKD</span>
+        <span class="brand-text">botSKD</span>
       </div>
 
       <nav class="home-nav" aria-label="Navigasi utama">
-        <button type="button" class="nav-btn" id="nav-home" data-nav="home">Latihan</button>
-        <button type="button" class="nav-btn" id="nav-stats" data-nav="stats">Statistik</button>
-        <button type="button" class="nav-btn" id="theme-toggle" aria-label="Ganti tema tampilan">Tema</button>
-        <button type="button" class="nav-btn" id="open-help">Pintasan</button>
+        <button type="button" class="nav-btn nav-desktop-only" id="nav-home" data-nav="home">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Latihan</span>
+        </button>
+        <button type="button" class="nav-btn nav-desktop-only" id="nav-stats" data-nav="stats">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16v-5"/><path d="M12 16V8"/><path d="M17 16v-8"/></svg>
+          <span>Statistik</span>
+        </button>
+        <button type="button" class="nav-btn nav-pointer-fine" id="open-help" aria-label="Lihat pintasan keyboard">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/></svg>
+          <span class="nav-label">Pintasan</span>
+        </button>
+        <button type="button" class="nav-btn nav-icon-btn" id="theme-toggle" aria-label="Ganti tema tampilan">
+          <svg class="icon" id="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <span class="nav-label nav-desktop-only" id="theme-label">Tema</span>
+        </button>
       </nav>
 
       <div class="exam-bar" id="exam-bar" hidden>
-        <button type="button" class="btn btn-quiet btn-small" id="exit-session">Keluar sesi</button>
-        <div class="exam-progress">
+        <button type="button" class="icon-action" id="exit-session" aria-label="Keluar dari sesi">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          <span class="exam-exit-label">Keluar</span>
+        </button>
+
+        <div class="exam-meta-center">
+          <span class="exam-count" id="exam-count">1/10</span>
+          <span class="exam-dot" aria-hidden="true">·</span>
+          <span class="exam-domain-pill" id="exam-domain-pill">TWK</span>
           <span class="exam-mode" id="exam-mode">Latihan</span>
-          <progress id="quiz-progress" max="10" value="0" aria-label="Progres sesi"></progress>
-          <span class="exam-count" id="exam-count">0/10</span>
         </div>
-        <div class="timer" id="timer-wrap" hidden>
-          <span class="timer-label">Waktu</span>
-          <span class="timer-value" id="timer-value">00:00</span>
-          <span class="timer-status" id="timer-status">Tempo aman</span>
+
+        <div class="exam-tools">
+          <button type="button" class="icon-action font-toggle" id="font-size-toggle" aria-label="Perbesar ukuran teks soal" title="Ubah ukuran teks">
+            <span aria-hidden="true">Aa</span>
+          </button>
+          <div class="timer" id="timer-wrap" hidden aria-live="off">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
+            <span class="timer-value" id="timer-value">00:00</span>
+            <span class="timer-status sr-only-mobile" id="timer-status">Tempo aman</span>
+          </div>
         </div>
       </div>
     </div>
+    <progress id="quiz-progress" class="exam-progress-bar" max="10" value="0" aria-label="Progres sesi" hidden></progress>
   </header>
 
   <main id="main" class="page">
@@ -49,32 +74,31 @@
 
     <section id="view-home" class="view" aria-labelledby="home-title">
       <div class="reading">
-        <h1 id="home-title">Latihan soal SKD</h1>
-        <p class="lead">Pilih mode, kerjakan soal, lalu pelajari pembahasannya.</p>
+        <div class="home-head">
+          <h1 id="home-title">Latihan SKD</h1>
+          <p class="lead">TWK dan TKP terkurasi dengan jadwal review adaptif.</p>
+        </div>
 
         <div id="resume-banner" class="notice notice-info resume-banner" hidden>
           <p id="resume-text">Ada sesi yang belum selesai. Lanjutkan atau mulai sesi baru.</p>
           <div class="button-row">
-            <button type="button" class="btn primary" id="resume-session">Lanjutkan sesi</button>
-            <button type="button" class="btn" id="new-session">Mulai sesi baru</button>
+            <button type="button" class="btn primary btn-small" id="resume-session">Lanjutkan sesi</button>
+            <button type="button" class="btn btn-small" id="new-session">Mulai baru</button>
           </div>
         </div>
 
-        <section class="status-card" aria-labelledby="status-title">
-          <h2 id="status-title">Status belajar hari ini</h2>
-          <div class="stat-grid">
-            <div class="stat-tile">
-              <span class="stat-label">Jatuh tempo hari ini</span>
-              <strong class="stat-value" id="stat-due">0</strong>
-            </div>
-            <div class="stat-tile">
-              <span class="stat-label">Soal sudah dilihat</span>
-              <strong class="stat-value" id="stat-seen">0/150</strong>
-            </div>
-            <div class="stat-tile">
-              <span class="stat-label">Proyeksi CAT terakhir</span>
-              <strong class="stat-value stat-value-small" id="stat-projection">Belum ada data</strong>
-            </div>
+        <section class="metric-strip" aria-label="Status belajar hari ini">
+          <div class="metric-cell">
+            <strong class="metric-value" id="stat-due">0</strong>
+            <span class="metric-label">Jatuh tempo</span>
+          </div>
+          <div class="metric-cell">
+            <strong class="metric-value" id="stat-seen">0/150</strong>
+            <span class="metric-label">Dilihat</span>
+          </div>
+          <div class="metric-cell metric-cell-wide">
+            <strong class="metric-value metric-value-compact" id="stat-projection">Belum ada</strong>
+            <span class="metric-label">Proyeksi CAT</span>
           </div>
         </section>
 
@@ -85,70 +109,88 @@
               <label class="mode-card">
                 <input type="radio" name="mode" value="mix" checked>
                 <span class="mode-body">
-                  <span class="mode-name">Campuran TWK + TKP</span>
-                  <span class="mode-desc">Campuran seimbang TWK dan TKP.</span>
+                  <span class="mode-name">Campuran</span>
+                  <span class="mode-desc">TWK dan TKP seimbang</span>
                 </span>
               </label>
               <label class="mode-card">
                 <input type="radio" name="mode" value="twk">
                 <span class="mode-body">
                   <span class="mode-name">Khusus TWK</span>
-                  <span class="mode-desc">Fokus pada 5 pilar wawasan kebangsaan.</span>
+                  <span class="mode-desc">5 pilar kebangsaan</span>
                 </span>
               </label>
               <label class="mode-card">
                 <input type="radio" name="mode" value="tkp">
                 <span class="mode-body">
                   <span class="mode-name">Khusus TKP</span>
-                  <span class="mode-desc">Fokus pada 6 aspek perilaku kerja dengan skor 1–5.</span>
+                  <span class="mode-desc">6 aspek, skor 1–5</span>
                 </span>
               </label>
               <label class="mode-card">
                 <input type="radio" name="mode" value="minimal-pair">
                 <span class="mode-body">
                   <span class="mode-name">Minimal-Pair</span>
-                  <span class="mode-desc">Pasangan soal kembar berurutan untuk melatih ketelitian.</span>
+                  <span class="mode-desc">Soal kembar berurutan</span>
                 </span>
               </label>
               <label class="mode-card">
                 <input type="radio" name="mode" value="cat-timed">
                 <span class="mode-body">
-                  <span class="mode-name">Simulasi CAT Berwaktu</span>
-                  <span class="mode-desc">Simulasi berwaktu 45 detik per soal tanpa pancingan.</span>
+                  <span class="mode-name">CAT 45 detik</span>
+                  <span class="mode-desc">Berwaktu, tanpa pancingan</span>
                 </span>
               </label>
               <label class="mode-card">
                 <input type="radio" name="mode" value="weak-axis">
                 <span class="mode-body">
-                  <span class="mode-name">Fokus Kelemahan</span>
-                  <span class="mode-desc">Prioritaskan soal dari materi yang paling sering meleset.</span>
+                  <span class="mode-name">Fokus kelemahan</span>
+                  <span class="mode-desc">Prioritas materi tersulit</span>
                 </span>
               </label>
             </div>
           </fieldset>
 
-          <div class="form-row">
-            <div class="field">
-              <label for="subskill-filter">Filter materi (opsional)</label>
-              <select id="subskill-filter">
-                <option value="">Semua materi</option>
-              </select>
+          <details id="filter-drawer" class="filter-drawer">
+            <summary class="filter-drawer-toggle">
+              <span class="filter-drawer-text">
+                <span class="filter-drawer-title">Filter materi dan jumlah soal</span>
+                <span class="filter-drawer-meta" id="filter-drawer-meta">Semua materi · 10 soal</span>
+              </span>
+              <svg class="icon chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+
+            <div class="filter-drawer-body">
+              <div class="form-row">
+                <div class="field">
+                  <label for="subskill-filter">Filter materi (opsional)</label>
+                  <select id="subskill-filter">
+                    <option value="">Semua materi</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="target-count">Jumlah soal</label>
+                  <select id="target-count">
+                    <option value="5">5 soal</option>
+                    <option value="10" selected>10 soal</option>
+                    <option value="12">12 soal</option>
+                    <option value="20">20 soal</option>
+                    <option value="30">30 soal</option>
+                  </select>
+                </div>
+              </div>
+              <p id="selection-summary" class="selection-summary" aria-live="polite"></p>
             </div>
-            <div class="field">
-              <label for="target-count">Jumlah soal</label>
-              <select id="target-count">
-                <option value="5">5 soal</option>
-                <option value="10" selected>10 soal</option>
-                <option value="12">12 soal</option>
-                <option value="20">20 soal</option>
-                <option value="30">30 soal</option>
-              </select>
+          </details>
+
+          <p id="home-error" class="form-error" role="alert" hidden></p>
+
+          <div class="action-dock action-dock-home" id="home-dock">
+            <div class="action-dock-inner">
+              <p class="dock-meta" id="home-dock-meta">Campuran · 10 soal</p>
+              <button type="submit" class="btn primary btn-wide" id="start-button">Mulai latihan</button>
             </div>
           </div>
-
-          <p id="selection-summary" class="selection-summary" aria-live="polite"></p>
-          <p id="home-error" class="form-error" role="alert" hidden></p>
-          <button type="submit" class="btn primary btn-wide" id="start-button">Mulai latihan</button>
         </form>
       </div>
     </section>
@@ -156,38 +198,61 @@
     <section id="view-quiz" class="view" aria-labelledby="quiz-heading" hidden>
       <div class="reading">
         <h1 id="quiz-heading" class="sr-only">Ruang ujian</h1>
-        <article class="question-card" aria-labelledby="question-stem">
-          <div class="question-meta">
-            <span class="question-number" id="question-number">Soal 1</span>
-            <span class="badge badge-domain" id="badge-domain">TWK</span>
-            <span class="badge" id="badge-subskill">TWK-NAS</span>
-            <span class="badge badge-review" id="badge-review" hidden>Review</span>
-          </div>
-          <h2 class="stem" id="question-stem"></h2>
-          <div class="options" id="options" role="radiogroup" aria-labelledby="question-stem"></div>
-          <p class="option-hint">Pilih satu jawaban, lalu tekan Enter atau tombol kirim.</p>
-          <div class="answer-actions">
-            <button type="button" class="btn primary btn-wide" id="submit-answer" disabled>Kirim jawaban</button>
-          </div>
-        </article>
 
-        <section id="probe-box" class="probe-box" aria-labelledby="probe-title" hidden>
-          <h2 id="probe-title">Coba periksa sekali lagi</h2>
+        <details id="question-review-drawer" class="question-drawer" open>
+          <summary class="question-drawer-toggle" id="question-drawer-toggle" hidden>
+            <span class="question-drawer-label">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+              <span id="question-drawer-title">Lihat ulang soal dan pilihanmu</span>
+            </span>
+            <svg class="icon chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+
+          <article class="question-card" aria-labelledby="question-stem">
+            <div class="question-meta">
+              <span class="question-number sr-only" id="question-number">Soal 1</span>
+              <span class="badge badge-domain" id="badge-domain">TWK</span>
+              <span class="meta-topic" id="badge-subskill">TWK-NAS — Nasionalisme</span>
+              <span class="badge badge-review" id="badge-review" hidden>Review</span>
+              <span class="badge badge-pair" id="badge-pair" hidden>Soal kembar</span>
+            </div>
+            <div class="stem" id="question-stem"></div>
+            <div class="options" id="options" role="radiogroup" aria-labelledby="question-stem"></div>
+            <p class="option-hint" id="option-hint">Ketuk satu jawaban, lalu kirim.</p>
+          </article>
+        </details>
+
+        <div id="probe-backdrop" class="probe-backdrop" hidden></div>
+        <section id="probe-box" class="probe-box" aria-labelledby="probe-title" role="region" hidden>
+          <div class="probe-handle" aria-hidden="true"></div>
+          <div class="probe-head">
+            <svg class="icon probe-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2A7 7 0 0 0 12 2Z"/></svg>
+            <h2 id="probe-title">Coba periksa sekali lagi</h2>
+          </div>
           <p id="probe-hint"></p>
-          <div class="button-row">
-            <button type="button" class="btn primary" id="probe-retry">Coba pilih lagi</button>
-            <button type="button" class="btn" id="probe-skip">Langsung lihat pembahasan</button>
+          <div class="probe-actions">
+            <button type="button" class="btn primary btn-wide" id="probe-retry">Coba pilih lagi</button>
+            <button type="button" class="btn btn-wide" id="probe-skip">Langsung lihat pembahasan</button>
           </div>
         </section>
 
         <section id="explanation" class="explanation" aria-labelledby="explanation-title" hidden>
-          <h2 id="explanation-title">Pembahasan</h2>
+          <h2 id="explanation-title" class="sr-only">Pembahasan</h2>
           <div id="explanation-content"></div>
-          <div class="explanation-actions">
-            <button type="button" class="btn" id="toggle-full" hidden>Tampilkan lengkap</button>
-            <button type="button" class="btn primary" id="next-question">Soal berikutnya</button>
-          </div>
         </section>
+
+        <div class="action-dock action-dock-quiz" id="quiz-dock">
+          <div class="action-dock-inner">
+            <div class="dock-answer-row" id="dock-answer-row">
+              <span class="dock-status" id="dock-selection">Pilih satu jawaban</span>
+              <button type="button" class="btn primary dock-primary-btn" id="submit-answer" disabled>Kirim jawaban</button>
+            </div>
+            <div class="dock-next-row" id="dock-next-row" hidden>
+              <button type="button" class="btn dock-secondary-btn" id="toggle-full" hidden>Lengkap</button>
+              <button type="button" class="btn primary dock-primary-btn" id="next-question">Soal berikutnya</button>
+            </div>
+          </div>
+        </div>
 
         <div id="quiz-status" class="sr-only" role="status" aria-live="polite"></div>
       </div>
@@ -197,9 +262,9 @@
       <div class="reading">
         <h1 id="summary-title">Ringkasan sesi</h1>
         <div id="summary-content" class="summary-content"></div>
-        <div class="button-row summary-actions">
-          <button type="button" class="btn primary" id="summary-weakness">Latih kelemahan dari sesi ini</button>
-          <button type="button" class="btn" id="summary-home">Kembali ke beranda</button>
+        <div class="summary-actions">
+          <button type="button" class="btn primary btn-wide" id="summary-weakness">Latih kelemahan dari sesi ini</button>
+          <button type="button" class="btn btn-wide" id="summary-home">Kembali ke beranda</button>
         </div>
       </div>
     </section>
@@ -210,7 +275,7 @@
         <div id="stats-projection" class="card"></div>
 
         <section class="card" aria-labelledby="mastery-title">
-          <h2 id="mastery-title">Penguasaan per subskill</h2>
+          <h2 id="mastery-title">Penguasaan per materi</h2>
           <div id="mastery-list" class="mastery-list"></div>
         </section>
 
@@ -224,16 +289,40 @@
           <div id="history-list"></div>
         </section>
 
-        <div class="data-actions">
-          <button type="button" class="btn" id="export-progress">Ekspor progres</button>
-          <button type="button" class="btn" id="import-progress">Impor progres</button>
-          <button type="button" class="btn danger" id="reset-progress">Hapus progres</button>
-          <input type="file" id="import-file" accept=".json,application/json" hidden>
-        </div>
-        <p id="stats-message" class="notice" role="status" aria-live="polite" hidden></p>
+        <section class="card" aria-labelledby="data-title">
+          <h2 id="data-title">Cadangan data</h2>
+          <p class="card-helper">Progres tersimpan di browser perangkat ini. Ekspor berkas JSON jika ingin memindahkan ke perangkat lain.</p>
+          <div class="data-actions">
+            <button type="button" class="btn" id="export-progress">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+              <span>Ekspor</span>
+            </button>
+            <button type="button" class="btn" id="import-progress">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg>
+              <span>Impor</span>
+            </button>
+            <button type="button" class="btn danger" id="reset-progress">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+              <span>Hapus</span>
+            </button>
+            <input type="file" id="import-file" accept=".json,application/json" hidden>
+          </div>
+          <p id="stats-message" class="notice" role="status" aria-live="polite" hidden></p>
+        </section>
       </div>
     </section>
   </main>
+
+  <nav class="bottom-nav" aria-label="Navigasi bawah">
+    <button type="button" class="bottom-tab" id="tab-home" data-nav="home">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span>Latihan</span>
+    </button>
+    <button type="button" class="bottom-tab" id="tab-stats" data-nav="stats">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16v-5"/><path d="M12 16V8"/><path d="M17 16v-8"/></svg>
+      <span>Statistik</span>
+    </button>
+  </nav>
 
   <footer class="site-footer">
     <div class="reading">
@@ -243,9 +332,9 @@
 
   <dialog id="dialog-exit" aria-labelledby="dialog-exit-title">
     <h2 id="dialog-exit-title">Keluar dari sesi?</h2>
-    <p>Sesi masih berjalan. Progres tersimpan otomatis. Keluar sekarang?</p>
+    <p>Sesi masih berjalan. Progres tersimpan otomatis dan bisa kamu lanjutkan nanti.</p>
     <form method="dialog" class="dialog-actions">
-      <button value="stay" class="btn" autofocus>Lanjut mengerjakan</button>
+      <button value="stay" class="btn primary" autofocus>Lanjut mengerjakan</button>
       <button value="exit" class="btn danger">Keluar ke beranda</button>
     </form>
   </dialog>
@@ -271,8 +360,8 @@
   <dialog id="dialog-help" aria-labelledby="dialog-help-title">
     <h2 id="dialog-help-title">Pintasan keyboard</h2>
     <ul class="shortcut-list">
-      <li><kbd>A</kbd>–<kbd>E</kbd> atau <kbd>1</kbd>–<kbd>5</kbd>: pilih opsi</li>
-      <li><kbd>Enter</kbd>: kirim jawaban atau lanjut</li>
+      <li><kbd>A</kbd>–<kbd>E</kbd> atau <kbd>1</kbd>–<kbd>5</kbd>: pilih opsi jawaban</li>
+      <li><kbd>Enter</kbd>: kirim jawaban atau lanjut soal berikutnya</li>
       <li><kbd>Esc</kbd>: tutup dialog</li>
     </ul>
     <form method="dialog" class="dialog-actions">

@@ -17,6 +17,7 @@ function normalizePrefs(raw) {
   if (!raw || typeof raw !== "object") return prefs;
   if (["system", "light", "dark"].includes(raw.theme)) prefs.theme = raw.theme;
   if (typeof raw.fullExplanation === "boolean") prefs.fullExplanation = raw.fullExplanation;
+  if (raw.fontSize === "large") prefs.fontSize = "large";
   return prefs;
 }
 
