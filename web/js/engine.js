@@ -426,6 +426,75 @@ function createSessionInternal(state, nowDate, mode, domain, target, subskill, a
   return session;
 }
 
+export function getModeDomain(mode) {
+  if (mode === "twk") return "twk";
+  if (mode === "tkp") return "tkp";
+  return "mix";
+}
+
+export function getAllowedSubskills(mode) {
+  if (mode === "twk") return TWK_SUBSKILLS.slice();
+  if (mode === "tkp") return TKP_SUBSKILLS.slice();
+  return [...TWK_SUBSKILLS, ...TKP_SUBSKILLS];
+}
+
+export function getSelectionSummary(state, bank, options = {}, now = new Date()) {
+  const nowDate = toDate(now);
+  const mode = options.mode ?? "mix";
+  const domain = getModeDomain(mode);
+  const allowed = getAllowedSubskills(mode);
+  const rawSub = options.subskill ? String(options.subskill).trim().toUpperCase() : null;
+  const subskill = rawSub && allowed.includes(rawSub) ? rawSub : null;
+
+  const eligible = eligibleItems(bank, domain, subskill, new Set());
+  const cardStates = state && state.cardStates ? state.cardStates : {};
+  let eligibleCount = 0;
+  let pairCount = 0;
+  let dueCount = 0;
+
+  if (mode === "minimal-pair") {
+    const byPair = new Map();
+    for (const item of eligible) {
+      if (item.item_type === "minimal_pair" && item.pair_id) {
+        const pid = String(item.pair_id);
+        if (!byPair.has(pid)) byPair.set(pid, []);
+        byPair.get(pid).push(item);
+      }
+    }
+    for (const grp of byPair.values()) {
+      if (grp.length === 2) {
+        pairCount += 1;
+        eligibleCount += 2;
+        const hasDue = grp.some(
+          (item) => hasOwn(cardStates, item.id) && parseIso(cardStates[item.id].due_at) <= nowDate,
+        );
+        if (hasDue) dueCount += 2;
+      }
+    }
+  } else {
+    eligibleCount = eligible.length;
+    for (const item of eligible) {
+      if (hasOwn(cardStates, item.id) && parseIso(cardStates[item.id].due_at) <= nowDate) {
+        dueCount += 1;
+      }
+    }
+  }
+
+  const defaultTarget =
+    mode === "minimal-pair" ? Math.min(12, eligibleCount) : Math.min(10, eligibleCount);
+
+  return {
+    mode,
+    domain,
+    subskill,
+    allowed_subskills: allowed,
+    eligible_count: eligibleCount,
+    pair_count: pairCount,
+    due_count: dueCount,
+    default_target: defaultTarget,
+  };
+}
+
 export function startSession(state, bank, options = {}, now = new Date()) {
   const nowDate = toDate(now);
   const mode = options.mode ?? "mix";

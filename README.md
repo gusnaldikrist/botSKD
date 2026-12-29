@@ -20,7 +20,11 @@ Tujuannya sederhana: membantu kamu terbiasa membedakan opsi jawaban yang tampak 
 
 ## Cara Menggunakan Lewat Browser (Web Simulasi)
 
-Selain lewat asisten AI, kamu bisa membuka simulasi SKD langsung di browser tanpa memasang apa pun:
+Selain lewat asisten AI, kamu bisa langsung berlatih di web publik gratis tanpa memasang apa pun:
+
+- **Situs live:** [https://botskd.pages.dev](https://botskd.pages.dev)
+
+Atau jalankan secara lokal di perangkatmu:
 
 ```bash
 python3 src/build_web_assets.py

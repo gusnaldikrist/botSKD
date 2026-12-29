@@ -11,6 +11,7 @@ import {
   computeStatus,
   computeStats,
   getHistory,
+  getSelectionSummary,
   SUBSKILL_LABELS,
   MODE_LABELS,
   TWK_SUBSKILLS,
@@ -80,6 +81,7 @@ const app = {
   importCandidate: null,
   loadError: false,
   bankReady: false,
+  preferredTarget: null,
 };
 
 function saveState() {
@@ -285,6 +287,174 @@ function renderHome() {
       banner.hidden = true;
     }
   }
+
+  syncStartFormControls();
+}
+
+function getSelectedMode() {
+  const checked = document.querySelector('#start-form input[name="mode"]:checked');
+  return checked ? String(checked.value) : "mix";
+}
+
+function buildTargetChoices(mode, eligibleCount) {
+  if (eligibleCount <= 0) return [];
+  if (mode === "minimal-pair") {
+    const presets = [2, 4, 6, 10, 12, 20, 24, 48];
+    const values = presets.filter((n) => n <= eligibleCount);
+    const maxEven = eligibleCount - (eligibleCount % 2);
+    if (maxEven >= 2 && !values.includes(maxEven)) values.push(maxEven);
+    values.sort((a, b) => a - b);
+    return values.map((n) => ({
+      value: n,
+      label: `${n} soal (${n / 2} pasang)`,
+    }));
+  }
+  const presets = [5, 10, 15, 20, 30];
+  const values = presets.filter((n) => n <= eligibleCount);
+  if (eligibleCount > 0 && !values.includes(eligibleCount) && (eligibleCount < 30 || values.length === 0)) {
+    values.push(eligibleCount);
+  }
+  values.sort((a, b) => a - b);
+  return values.map((n) => ({
+    value: n,
+    label: n === eligibleCount && !presets.includes(n) ? `${n} soal (semua)` : `${n} soal`,
+  }));
+}
+
+function formatSubskillOptionLabel(sub, mode, summary) {
+  const name = SUBSKILL_LABELS[sub] || sub;
+  if (mode === "minimal-pair") {
+    return `${sub} — ${name} (${summary.pair_count} pasang · ${summary.eligible_count} soal)`;
+  }
+  return `${sub} — ${name} (${summary.eligible_count} soal)`;
+}
+
+function syncStartFormControls({ modeChanged = false } = {}) {
+  if (!app.bankReady) return;
+  const now = new Date();
+  const mode = getSelectedMode();
+  const subSelect = $("subskill-filter");
+  const targetSelect = $("target-count");
+  const summaryEl = $("selection-summary");
+  const startBtn = $("start-button");
+
+  const prevSub = subSelect ? String(subSelect.value || "") : "";
+  const prevTarget = targetSelect ? Number(targetSelect.value || 0) : 0;
+
+  const baseSummary = getSelectionSummary(app.state, app.bank, { mode, subskill: null }, now);
+  const allowed = baseSummary.allowed_subskills;
+  const activeSub = prevSub && allowed.includes(prevSub) ? prevSub : "";
+
+  if (subSelect) {
+    subSelect.textContent = "";
+    let allLabel = `Semua materi TWK & TKP (${baseSummary.eligible_count} soal)`;
+    if (mode === "twk") allLabel = `Semua pilar TWK (${baseSummary.eligible_count} soal)`;
+    else if (mode === "tkp") allLabel = `Semua aspek TKP (${baseSummary.eligible_count} soal)`;
+    else if (mode === "minimal-pair") {
+      allLabel = `Semua pasangan kembar (${baseSummary.pair_count} pasang · ${baseSummary.eligible_count} soal)`;
+    }
+    subSelect.appendChild(el("option", { attrs: { value: "" }, text: allLabel }));
+
+    const appendGroup = (parent, subskills) => {
+      for (const sub of subskills) {
+        const subSummary = getSelectionSummary(app.state, app.bank, { mode, subskill: sub }, now);
+        parent.appendChild(
+          el("option", {
+            attrs: { value: sub, disabled: subSummary.eligible_count === 0 },
+            text: formatSubskillOptionLabel(sub, mode, subSummary),
+          }),
+        );
+      }
+    };
+
+    if (mode === "twk") {
+      appendGroup(subSelect, TWK_SUBSKILLS);
+    } else if (mode === "tkp") {
+      appendGroup(subSelect, TKP_SUBSKILLS);
+    } else {
+      const twkGroup = el("optgroup", { attrs: { label: "TWK — 5 pilar" } });
+      appendGroup(twkGroup, TWK_SUBSKILLS);
+      const tkpGroup = el("optgroup", { attrs: { label: "TKP — 6 aspek" } });
+      appendGroup(tkpGroup, TKP_SUBSKILLS);
+      subSelect.appendChild(twkGroup);
+      subSelect.appendChild(tkpGroup);
+    }
+    subSelect.value = activeSub;
+  }
+
+  const sel = getSelectionSummary(
+    app.state,
+    app.bank,
+    { mode, subskill: activeSub || null },
+    now,
+  );
+
+  if (targetSelect) {
+    const choices = buildTargetChoices(mode, sel.eligible_count);
+    targetSelect.textContent = "";
+    if (!choices.length) {
+      targetSelect.appendChild(el("option", { attrs: { value: "0" }, text: "Tidak tersedia" }));
+      targetSelect.disabled = true;
+    } else {
+      targetSelect.disabled = false;
+      for (const choice of choices) {
+        targetSelect.appendChild(
+          el("option", { attrs: { value: String(choice.value) }, text: choice.label }),
+        );
+      }
+      const validValues = choices.map((c) => c.value);
+      const desired =
+        modeChanged && mode === "minimal-pair"
+          ? sel.default_target
+          : app.preferredTarget ?? sel.default_target;
+      let nextTarget;
+      if (validValues.includes(desired)) {
+        nextTarget = desired;
+      } else {
+        const below = validValues.filter((v) => v <= desired);
+        nextTarget = below.length ? below[below.length - 1] : validValues[validValues.length - 1];
+      }
+      targetSelect.value = String(nextTarget);
+    }
+  }
+
+  if (startBtn) {
+    startBtn.disabled = sel.eligible_count === 0;
+  }
+
+  if (summaryEl) {
+    if (sel.eligible_count === 0) {
+      summaryEl.textContent = "Belum ada soal yang cocok dengan pilihan ini. Coba ganti mode atau filter materi.";
+    } else {
+      const subText = sel.subskill ? `${sel.subskill} — ${SUBSKILL_LABELS[sel.subskill] || sel.subskill}` : null;
+      if (mode === "minimal-pair") {
+        summaryEl.textContent = subText
+          ? `Tersedia ${sel.pair_count} pasang (${sel.eligible_count} soal kembar) untuk ${subText}.`
+          : `Tersedia ${sel.pair_count} pasang (${sel.eligible_count} soal kembar). Setiap pasangan muncul berurutan.`;
+      } else if (mode === "cat-timed") {
+        summaryEl.textContent = subText
+          ? `Filter aktif: ${subText} (${sel.eligible_count} soal) · target 45 detik per soal tanpa pancingan.`
+          : `Tersedia ${sel.eligible_count} soal · target 45 detik per soal tanpa pancingan.`;
+      } else if (mode === "mix" && subText) {
+        summaryEl.textContent = `Filter aktif: hanya ${subText} (${sel.eligible_count} soal tersedia, ${sel.due_count} jatuh tempo hari ini).`;
+      } else {
+        summaryEl.textContent = subText
+          ? `Tersedia ${sel.eligible_count} soal untuk ${subText} · ${sel.due_count} jatuh tempo hari ini.`
+          : `Tersedia ${sel.eligible_count} soal · ${sel.due_count} jatuh tempo hari ini.`;
+      }
+    }
+  }
+}
+
+function translateEngineError(err) {
+  const raw = err && err.message ? String(err.message) : "";
+  if (raw.includes("does not belong to domain")) {
+    return "Materi yang dipilih tidak cocok dengan mode latihan. Pilih materi lain atau pilih semua materi.";
+  }
+  if (raw.includes("target must be a positive integer")) {
+    return "Jumlah soal tidak valid. Pilih jumlah soal yang tersedia.";
+  }
+  return "Sesi tidak bisa dimulai. Coba pilih ulang mode dan filter materi.";
 }
 
 /* ---------------- Quiz rendering ---------------- */
@@ -349,11 +519,7 @@ function renderOptions(item, interactive) {
   const container = $("options");
   if (!container) return;
   container.textContent = "";
-  const sortedKeys =
-    item.domain === "TKP"
-      ? OPTION_KEYS.slice().sort((a, b) => Number(item.scoring.scores[b]) - Number(item.scoring.scores[a]))
-      : OPTION_KEYS.slice();
-  for (const key of sortedKeys) {
+  for (const key of OPTION_KEYS) {
     const isSelected = app.selectedKey === key;
     const button = el(
       "button",
@@ -1171,12 +1337,30 @@ function setupEventHandlers() {
     if (form) form.querySelector('input[name="mode"]')?.focus();
   });
 
+  for (const radio of document.querySelectorAll('#start-form input[name="mode"]')) {
+    radio.addEventListener("change", () => {
+      showMessage("home-error", "");
+      if (getSelectedMode() === "minimal-pair") app.preferredTarget = null;
+      syncStartFormControls({ modeChanged: true });
+    });
+  }
+  $("subskill-filter")?.addEventListener("change", () => {
+    showMessage("home-error", "");
+    syncStartFormControls();
+  });
+  $("target-count")?.addEventListener("change", (event) => {
+    const val = Number(event.currentTarget.value);
+    app.preferredTarget = Number.isFinite(val) && val > 0 ? val : null;
+    showMessage("home-error", "");
+  });
+
   $("start-form")?.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!app.bankReady) {
       loadBank();
       return;
     }
+    syncStartFormControls();
     const formData = new FormData(event.currentTarget);
     const mode = String(formData.get("mode") || "mix");
     const subskillRaw = $("subskill-filter")?.value || "";
@@ -1188,7 +1372,7 @@ function setupEventHandlers() {
       saveState();
       loadNextQuestion();
     } catch (err) {
-      showMessage("home-error", err && err.message ? err.message : "Sesi tidak bisa dimulai.");
+      showMessage("home-error", translateEngineError(err));
     }
   });
 

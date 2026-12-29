@@ -16,6 +16,7 @@ import {
   computeStatus,
   computeStats,
   getHistory,
+  getSelectionSummary,
   OPTION_KEYS,
   EngineError,
 } from "../web/js/engine.js";
@@ -706,4 +707,32 @@ test("storage: ekspor/impor JSON tervalidasi, file rusak tidak menimpa data", ()
     assert.equal(typeof res.message, "string");
     assert.ok(res.message.length > 5);
   }
+});
+
+test("getSelectionSummary menyinkronkan mode, subskill diizinkan, dan jumlah soal/pasang", () => {
+  const state = createEmptyState();
+
+  const twk = getSelectionSummary(state, BANK, { mode: "twk", subskill: "TKP-PP" }, T0);
+  assert.equal(twk.domain, "twk");
+  assert.equal(twk.subskill, null);
+  assert.equal(twk.allowed_subskills.length, 5);
+  assert.equal(twk.eligible_count, 75);
+  assert.equal(twk.default_target, 10);
+
+  const tkp = getSelectionSummary(state, BANK, { mode: "tkp", subskill: "TWK-NAS" }, T0);
+  assert.equal(tkp.domain, "tkp");
+  assert.equal(tkp.subskill, null);
+  assert.equal(tkp.allowed_subskills.length, 6);
+  assert.equal(tkp.eligible_count, 75);
+
+  const mpAll = getSelectionSummary(state, BANK, { mode: "minimal-pair" }, T0);
+  assert.equal(mpAll.pair_count, 24);
+  assert.equal(mpAll.eligible_count, 48);
+  assert.equal(mpAll.default_target, 12);
+
+  const mpBin = getSelectionSummary(state, BANK, { mode: "minimal-pair", subskill: "TWK-BIN" }, T0);
+  assert.equal(mpBin.subskill, "TWK-BIN");
+  assert.equal(mpBin.pair_count, 1);
+  assert.equal(mpBin.eligible_count, 2);
+  assert.equal(mpBin.default_target, 2);
 });

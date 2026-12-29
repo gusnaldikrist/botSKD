@@ -129,34 +129,24 @@
 
           <div class="form-row">
             <div class="field">
-              <label for="subskill-filter">Filter subskill (opsional)</label>
+              <label for="subskill-filter">Filter materi (opsional)</label>
               <select id="subskill-filter">
-                <option value="">Semua subskill</option>
-                <option value="TWK-NAS">TWK-NAS — Nasionalisme</option>
-                <option value="TWK-INT">TWK-INT — Integritas</option>
-                <option value="TWK-BEL">TWK-BEL — Bela Negara</option>
-                <option value="TWK-BIN">TWK-BIN — Bahasa Indonesia</option>
-                <option value="TWK-PIL">TWK-PIL — Pilar Negara</option>
-                <option value="TKP-PP">TKP-PP — Pelayanan Publik</option>
-                <option value="TKP-JK">TKP-JK — Jejaring Kerja</option>
-                <option value="TKP-SB">TKP-SB — Sosial Budaya</option>
-                <option value="TKP-TIK">TKP-TIK — TIK</option>
-                <option value="TKP-PRO">TKP-PRO — Profesionalisme</option>
-                <option value="TKP-AR">TKP-AR — Anti-Radikalisme</option>
+                <option value="">Semua materi</option>
               </select>
             </div>
             <div class="field">
               <label for="target-count">Jumlah soal</label>
               <select id="target-count">
-                <option value="5">5</option>
-                <option value="10" selected>10</option>
-                <option value="12">12</option>
-                <option value="20">20</option>
-                <option value="30">30</option>
+                <option value="5">5 soal</option>
+                <option value="10" selected>10 soal</option>
+                <option value="12">12 soal</option>
+                <option value="20">20 soal</option>
+                <option value="30">30 soal</option>
               </select>
             </div>
           </div>
 
+          <p id="selection-summary" class="selection-summary" aria-live="polite"></p>
           <p id="home-error" class="form-error" role="alert" hidden></p>
           <button type="submit" class="btn primary btn-wide" id="start-button">Mulai latihan</button>
         </form>
