@@ -18,6 +18,24 @@ Tujuannya sederhana: membantu kamu terbiasa membedakan opsi jawaban yang tampak 
 - **Latihan bertahap yang adaptif**
   - Soal yang sudah dikuasai akan muncul kembali lebih jarang, sedangkan soal yang masih keliru atau hampir benar (Poin 4 di TKP) akan dijadwalkan ulang lebih cepat.
 
+## Cara Menggunakan Lewat Browser (Web Simulasi)
+
+Selain lewat asisten AI, kamu bisa membuka simulasi SKD langsung di browser tanpa memasang apa pun:
+
+```bash
+python3 src/build_web_assets.py
+python3 -m http.server --directory web
+```
+
+Lalu buka `http://localhost:8000`. Situs web ini berisi:
+
+- **6 mode latihan** (campuran, TWK, TKP, minimal-pair, simulasi CAT berwaktu, fokus kelemahan).
+- **Pembahasan lengkap** dengan analisis semua opsi, beda Poin 5 vs Poin 4 untuk TKP, perbandingan soal kembar, dan jembatan keledai.
+- **Progres tersimpan di browser** lengkap dengan ekspor dan impor berkas JSON.
+- **Dukungan offline** lewat service worker dan tampilan yang nyaman di HP maupun desktop.
+
+Panduan menerbitkannya secara gratis di Cloudflare Pages ada di `docs/DEPLOY_CLOUDFLARE.md`.
+
 ## Cara Menggunakan
 
 ### 1. Mulai Sesi Latihan
@@ -66,7 +84,8 @@ Kamu bisa mengetik perintah ini kapan saja di tengah sesi:
 - `twk_skd_cpns_berasn/` — catatan materi TWK dan kartu saku PDF.
 - `tkp_skd_cpns_fandiap/` — catatan materi TKP dan kartu saku PDF.
 - `bank_soal/` — kumpulan 150 soal latihan TWK dan TKP.
-- `docs/` — dokumentasi proyek.
+- `web/` — aplikasi web simulasi SKD (HTML, CSS, modul JavaScript, dan berkas PWA).
+- `docs/` — dokumentasi proyek, termasuk panduan deploy web.
 - `src/` dan `tests/` — berkas pendukung aplikasi latihan dan pengujian.
 
 ## Catatan

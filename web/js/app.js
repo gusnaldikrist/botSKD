@@ -1,0 +1,1322 @@
+// UI controller for botSKD Web Simulation v1.1.
+// All bank/JSON text is rendered through textContent or DOM nodes — never innerHTML.
+
+import {
+  createEmptyState,
+  startSession,
+  selectNextQuestion,
+  shouldOfferProbe,
+  buildProbeHint,
+  recordAnswer,
+  computeStatus,
+  computeStats,
+  getHistory,
+  SUBSKILL_LABELS,
+  MODE_LABELS,
+  TWK_SUBSKILLS,
+  TKP_SUBSKILLS,
+  OPTION_KEYS,
+  CAT_TRIAGE_SEC,
+} from "./engine.js";
+
+import { createStorage, exportProgress, validateImport } from "./storage.js";
+
+const $ = (id) => document.getElementById(id);
+
+const storageWarnings = [];
+let storage = null;
+
+function showStorageWarning(code) {
+  if (code === "corrupt_state") {
+    storageWarnings.push("Data tersimpan tidak bisa dibaca. Aplikasi memulai progres baru yang bersih.");
+  } else if (code === "quota_exceeded") {
+    storageWarnings.push("Penyimpanan browser penuh. Progres hanya tersimpan selama halaman ini terbuka. Ekspor progres untuk menyimpan cadangan.");
+  } else if (code === "storage_unavailable" || code === "storage_error") {
+    storageWarnings.push("Browser memblokir penyimpanan lokal. Progres hanya tersimpan sementara selama halaman terbuka.");
+  } else {
+    storageWarnings.push("Penyimpanan lokal bermasalah. Ekspor progres untuk menyimpan cadangan.");
+  }
+  renderStorageWarnings();
+}
+
+function renderStorageWarnings() {
+  const box = $("storage-warning");
+  if (!box) return;
+  if (!storageWarnings.length) {
+    box.hidden = true;
+    box.textContent = "";
+    return;
+  }
+  box.hidden = false;
+  box.textContent = [...new Set(storageWarnings)].join(" ");
+}
+
+function getLocalStorageAdapter() {
+  try {
+    return window.localStorage;
+  } catch (_err) {
+    return null;
+  }
+}
+
+const app = {
+  bank: [],
+  byId: new Map(),
+  meta: null,
+  state: createEmptyState(),
+  prefs: { theme: "system", fullExplanation: false },
+  view: "home",
+  current: null,
+  phase: "answering",
+  selectedKey: null,
+  probeUsed: false,
+  pendingProbe: null,
+  lastResult: null,
+  explanationExpanded: false,
+  questionStartMs: 0,
+  timerRaf: 0,
+  timerActive: false,
+  summary: null,
+  importCandidate: null,
+  loadError: false,
+  bankReady: false,
+};
+
+function saveState() {
+  if (!storage) return;
+  storage.saveState(app.state);
+}
+
+function savePrefs() {
+  if (!storage) return;
+  storage.savePrefs(app.prefs);
+}
+
+function el(tag, options = {}, children = []) {
+  const node = document.createElement(tag);
+  if (options.className) node.className = options.className;
+  if (options.text !== undefined && options.text !== null) node.textContent = String(options.text);
+  if (options.attrs) {
+    for (const [key, value] of Object.entries(options.attrs)) {
+      if (value === false || value === null || value === undefined) continue;
+      if (value === true) node.setAttribute(key, "");
+      else node.setAttribute(key, String(value));
+    }
+  }
+  if (options.on) {
+    for (const [event, handler] of Object.entries(options.on)) {
+      node.addEventListener(event, handler);
+    }
+  }
+  const list = Array.isArray(children) ? children : [children];
+  for (const child of list) {
+    if (child === null || child === undefined || child === false) continue;
+    if (typeof child === "string") node.appendChild(document.createTextNode(child));
+    else node.appendChild(child);
+  }
+  return node;
+}
+
+function formatNumber(value, digits = 0) {
+  if (value === null || value === undefined || Number.isNaN(Number(value))) return "—";
+  return new Intl.NumberFormat("id-ID", {
+    minimumFractionDigits: digits,
+    maximumFractionDigits: digits,
+  }).format(Number(value));
+}
+
+function formatDateId(iso) {
+  if (!iso) return "—";
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return "—";
+  return new Intl.DateTimeFormat("id-ID", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(date);
+}
+
+function formatProjectionShort(proj) {
+  if (!proj) return "Belum ada data";
+  const parts = [];
+  if (proj.twk.count > 0) parts.push(`TWK ${formatNumber(proj.twk.projected_score, 1)}/150`);
+  if (proj.tkp.count > 0) parts.push(`TKP ${formatNumber(proj.tkp.projected_score, 1)}/225`);
+  return parts.length ? parts.join(" · ") : "Belum ada data";
+}
+
+function showMessage(boxId, message) {
+  const box = $(boxId);
+  if (!box) return;
+  if (!message) {
+    box.hidden = true;
+    box.textContent = "";
+    return;
+  }
+  box.hidden = false;
+  box.textContent = message;
+}
+
+function setView(view) {
+  app.view = view;
+  for (const name of ["home", "quiz", "summary", "stats"]) {
+    const section = $(`view-${name}`);
+    if (section) section.hidden = name !== view;
+  }
+  document.body.dataset.view = view;
+  const examBar = $("exam-bar");
+  if (examBar) examBar.hidden = view !== "quiz";
+  const navHome = $("nav-home");
+  const navStats = $("nav-stats");
+  if (navHome) {
+    if (view === "home") navHome.setAttribute("aria-current", "page");
+    else navHome.removeAttribute("aria-current");
+  }
+  if (navStats) {
+    if (view === "stats") navStats.setAttribute("aria-current", "page");
+    else navStats.removeAttribute("aria-current");
+  }
+  window.scrollTo({ top: 0, behavior: "auto" });
+}
+
+function applyTheme(theme) {
+  const root = document.documentElement;
+  const meta = document.querySelector('meta[name="color-scheme"]');
+  if (theme === "dark") {
+    root.dataset.theme = "dark";
+    if (meta) meta.setAttribute("content", "dark");
+  } else if (theme === "light") {
+    root.dataset.theme = "light";
+    if (meta) meta.setAttribute("content", "light");
+  } else {
+    root.dataset.theme = "system";
+    if (meta) meta.setAttribute("content", "light dark");
+  }
+  const themeButton = $("theme-toggle");
+  if (themeButton) {
+    const names = { system: "sistem", light: "terang", dark: "gelap" };
+    themeButton.setAttribute("aria-label", `Tema tampilan: ${names[theme] ?? "sistem"}. Klik untuk ganti.`);
+  }
+}
+
+function cycleTheme() {
+  const order = ["system", "light", "dark"];
+  const next = order[(order.indexOf(app.prefs.theme) + 1) % order.length];
+  app.prefs.theme = next;
+  savePrefs();
+  applyTheme(next);
+}
+
+/* ---------------- Data loading ---------------- */
+
+async function fetchJson(path) {
+  const response = await fetch(path, { cache: "no-cache" });
+  if (!response.ok) throw new Error(`HTTP ${response.status} for ${path}`);
+  return response.json();
+}
+
+async function loadBank() {
+  app.loadError = false;
+  app.bankReady = false;
+  const startBtn = $("start-button");
+  if (startBtn) {
+    startBtn.disabled = true;
+    startBtn.textContent = "Memuat bank soal...";
+  }
+  showMessage("home-error", "");
+  try {
+    const [twk, tkp, meta] = await Promise.all([
+      fetchJson("data/bank_twk_v1.json"),
+      fetchJson("data/bank_tkp_v1.json"),
+      fetchJson("data/web_meta.json"),
+    ]);
+    if (!Array.isArray(twk) || !Array.isArray(tkp)) throw new Error("format bank tidak valid");
+    app.bank = [...twk, ...tkp];
+    app.byId = new Map(app.bank.map((item) => [item.id, item]));
+    app.meta = meta;
+    app.bankReady = true;
+    if (startBtn) {
+      startBtn.disabled = false;
+      startBtn.textContent = "Mulai latihan";
+    }
+    renderHome();
+    if (app.view === "stats") renderStats();
+  } catch (_err) {
+    app.loadError = true;
+    app.bankReady = false;
+    if (startBtn) {
+      startBtn.disabled = false;
+      startBtn.textContent = "Coba lagi";
+    }
+    showMessage("home-error", "Gagal memuat bank soal. Periksa koneksi internet lalu coba lagi.");
+  }
+}
+
+/* ---------------- Home ---------------- */
+
+function renderHome() {
+  if (!app.bankReady) return;
+  const now = new Date();
+  const status = computeStatus(app.state, app.bank, now);
+  const stats = computeStats(app.state, app.bank);
+
+  const dueEl = $("stat-due");
+  if (dueEl) dueEl.textContent = formatNumber(status.due_now.total);
+  const seenEl = $("stat-seen");
+  if (seenEl) {
+    seenEl.textContent = `${formatNumber(Object.keys(app.state.cardStates).length)}/${formatNumber(status.bank_counts.total)}`;
+  }
+  const projEl = $("stat-projection");
+  if (projEl) projEl.textContent = formatProjectionShort(stats.cat_bkn_projection);
+
+  const banner = $("resume-banner");
+  const session = app.state.activeSession;
+  if (banner) {
+    if (session && !session.completed) {
+      banner.hidden = false;
+      const target = Number(session.target);
+      const answered = (session.answered_ids || []).length;
+      const modeLabel = MODE_LABELS[session.mode] || session.mode;
+      const resumeText = $("resume-text");
+      if (resumeText) {
+        resumeText.textContent = `Ada sesi ${modeLabel} yang belum selesai (${answered}/${target}). Lanjutkan atau mulai sesi baru.`;
+      }
+    } else {
+      banner.hidden = true;
+    }
+  }
+}
+
+/* ---------------- Quiz rendering ---------------- */
+
+function stopTimer() {
+  app.timerActive = false;
+  if (app.timerRaf) {
+    cancelAnimationFrame(app.timerRaf);
+    app.timerRaf = 0;
+  }
+}
+
+function updateTimerDisplay(elapsedSec) {
+  const timerWrap = $("timer-wrap");
+  const timerValue = $("timer-value");
+  const timerStatus = $("timer-status");
+  if (!timerWrap || !timerValue || !timerStatus) return;
+  const whole = Math.floor(elapsedSec);
+  const mm = String(Math.floor(whole / 60)).padStart(2, "0");
+  const ss = String(whole % 60).padStart(2, "0");
+  timerValue.textContent = `${mm}:${ss}`;
+  timerWrap.classList.remove("amber", "red");
+  if (elapsedSec > CAT_TRIAGE_SEC) {
+    timerWrap.classList.add("red");
+    timerStatus.textContent = "Lewat batas 45 detik";
+  } else if (elapsedSec >= 35) {
+    timerWrap.classList.add("amber");
+    timerStatus.textContent = "Waktu rawan";
+  } else {
+    timerStatus.textContent = "Tempo aman";
+  }
+}
+
+function startTimer() {
+  stopTimer();
+  const timerWrap = $("timer-wrap");
+  const session = app.state.activeSession;
+  if (!timerWrap) return;
+  if (!session || session.mode !== "cat-timed" || app.phase === "explained") {
+    timerWrap.hidden = true;
+    return;
+  }
+  timerWrap.hidden = false;
+  app.questionStartMs = performance.now();
+  app.timerActive = true;
+  updateTimerDisplay(0);
+  const tick = () => {
+    if (!app.timerActive) return;
+    const elapsed = (performance.now() - app.questionStartMs) / 1000;
+    updateTimerDisplay(elapsed);
+    app.timerRaf = requestAnimationFrame(tick);
+  };
+  app.timerRaf = requestAnimationFrame(tick);
+}
+
+function elapsedSeconds() {
+  if (!app.questionStartMs) return 0;
+  return Math.round(((performance.now() - app.questionStartMs) / 1000) * 10) / 10;
+}
+
+function renderOptions(item, interactive) {
+  const container = $("options");
+  if (!container) return;
+  container.textContent = "";
+  const sortedKeys =
+    item.domain === "TKP"
+      ? OPTION_KEYS.slice().sort((a, b) => Number(item.scoring.scores[b]) - Number(item.scoring.scores[a]))
+      : OPTION_KEYS.slice();
+  for (const key of sortedKeys) {
+    const isSelected = app.selectedKey === key;
+    const button = el(
+      "button",
+      {
+        className: "option",
+        attrs: {
+          type: "button",
+          role: "radio",
+          "aria-checked": isSelected ? "true" : "false",
+          "data-key": key,
+          disabled: !interactive,
+        },
+        on: {
+          click: () => selectOption(key),
+        },
+      },
+      [
+        el("span", { className: "option-key", text: key }),
+        el("span", { className: "option-text", text: item.options[key] }),
+      ],
+    );
+    container.appendChild(button);
+  }
+}
+
+function selectOption(key) {
+  if (!app.current) return;
+  if (app.view !== "quiz") return;
+  if (!["answering", "retry"].includes(app.phase)) return;
+  if (!OPTION_KEYS.includes(key)) return;
+  app.selectedKey = key;
+  const session = app.state.activeSession;
+  if (session) session.selected_key = key;
+  saveState();
+  const buttons = document.querySelectorAll("#options .option");
+  for (const button of buttons) {
+    button.setAttribute("aria-checked", button.dataset.key === key ? "true" : "false");
+  }
+  const submit = $("submit-answer");
+  if (submit) submit.disabled = false;
+}
+
+function renderQuizQuestion() {
+  const session = app.state.activeSession;
+  const item = app.current;
+  if (!session || !item) return;
+  setView("quiz");
+  stopTimer();
+
+  const answered = (session.answered_ids || []).length;
+  const displayNumber = app.phase === "explained" ? answered : answered + 1;
+  const target = Number(session.target);
+  const progress = $("quiz-progress");
+  if (progress) {
+    progress.max = target;
+    progress.value = displayNumber;
+  }
+  const count = $("exam-count");
+  if (count) count.textContent = `${displayNumber}/${target}`;
+  const mode = $("exam-mode");
+  if (mode) mode.textContent = MODE_LABELS[session.mode] || session.mode;
+
+  const numberEl = $("question-number");
+  if (numberEl) numberEl.textContent = `Soal ${displayNumber} dari ${target}`;
+  const domainBadge = $("badge-domain");
+  if (domainBadge) {
+    domainBadge.textContent = item.domain;
+    domainBadge.dataset.domain = item.domain;
+  }
+  const subBadge = $("badge-subskill");
+  if (subBadge) subBadge.textContent = `${item.subskill} — ${SUBSKILL_LABELS[item.subskill] || item.subskill}`;
+  const reviewBadge = $("badge-review");
+  if (reviewBadge) reviewBadge.hidden = !session.current_is_review;
+
+  const stem = $("question-stem");
+  if (stem) {
+    stem.textContent = item.stem;
+    stem.setAttribute("tabindex", "-1");
+  }
+
+  const interactive = ["answering", "retry"].includes(app.phase);
+  renderOptions(item, interactive);
+
+  const submit = $("submit-answer");
+  if (submit) {
+    submit.hidden = !interactive;
+    submit.disabled = !(interactive && app.selectedKey);
+  }
+
+  const probeBox = $("probe-box");
+  if (probeBox) {
+    if (app.phase === "probe") {
+      probeBox.hidden = false;
+      const hint = $("probe-hint");
+      if (hint) hint.textContent = buildProbeHint(item);
+    } else {
+      probeBox.hidden = true;
+    }
+  }
+
+  const explanation = $("explanation");
+  if (explanation) {
+    if (app.phase === "explained" && app.lastResult) {
+      explanation.hidden = false;
+      renderExplanationContent(item, app.lastResult);
+    } else {
+      explanation.hidden = true;
+    }
+  }
+
+  if (interactive && session.mode === "cat-timed") {
+    startTimer();
+  } else {
+    const timerWrap = $("timer-wrap");
+    if (timerWrap) timerWrap.hidden = true;
+  }
+}
+
+/* ---------------- Answer flow ---------------- */
+
+function submitAnswer() {
+  if (!app.current) return;
+  if (!["answering", "retry"].includes(app.phase)) return;
+  if (!app.selectedKey) return;
+  const session = app.state.activeSession;
+  const item = app.current;
+  if (!session) return;
+
+  const allowProbe = Boolean(session.allow_probe);
+  const probeAlreadyUsed = app.phase === "retry" || Boolean(session.probe_used);
+  if (shouldOfferProbe(item, app.selectedKey, allowProbe, probeAlreadyUsed)) {
+    app.phase = "probe";
+    app.pendingProbe = { question_id: item.id, chosen: app.selectedKey };
+    session.phase = "probe";
+    session.pending_probe = app.pendingProbe;
+    saveState();
+    renderQuizQuestion();
+    const probeTitle = $("probe-title");
+    if (probeTitle) probeTitle.focus?.();
+    return;
+  }
+
+  const usedProbe = app.phase === "retry" || Boolean(session.probe_used);
+  finalizeAnswer(item.id, app.selectedKey, usedProbe);
+}
+
+function finalizeAnswer(questionId, chosen, usedProbe) {
+  const item = app.byId.get(questionId) || app.current;
+  const session = app.state.activeSession;
+  if (!item || !session) return;
+  const latencySec = elapsedSeconds();
+  let result;
+  try {
+    result = recordAnswer(
+      app.state,
+      app.bank,
+      {
+        questionId,
+        chosen,
+        usedProbe,
+        latencySec,
+        full: Boolean(app.prefs.fullExplanation),
+      },
+      new Date(),
+    );
+  } catch (err) {
+    showMessage("home-error", err && err.message ? err.message : "Jawaban tidak bisa dicatat.");
+    return;
+  }
+  stopTimer();
+  app.lastResult = result;
+  app.phase = "explained";
+  app.selectedKey = chosen;
+  app.pendingProbe = null;
+  app.explanationExpanded = false;
+  session.phase = "explained";
+  session.selected_key = chosen;
+  session.pending_probe = null;
+  session.probe_used = usedProbe || Boolean(session.probe_used);
+  session.last_result = result;
+  saveState();
+  renderQuizQuestion();
+  const statusRegion = $("quiz-status");
+  if (statusRegion) {
+    const statusText =
+      result.domain === "TWK"
+        ? result.is_correct
+          ? "Jawaban benar."
+          : "Jawaban belum tepat."
+        : `Skor ${result.score} poin.`;
+    statusRegion.textContent = `${statusText} Pembahasan sudah terbuka.`;
+  }
+  const explanationTitle = $("explanation-title");
+  if (explanationTitle) {
+    explanationTitle.setAttribute("tabindex", "-1");
+    explanationTitle.focus?.({ preventScroll: true });
+  }
+}
+
+function handleProbeRetry() {
+  const session = app.state.activeSession;
+  if (!session) return;
+  app.phase = "retry";
+  app.probeUsed = true;
+  app.pendingProbe = null;
+  app.selectedKey = null;
+  session.phase = "retry";
+  session.probe_used = true;
+  session.pending_probe = null;
+  session.selected_key = null;
+  saveState();
+  renderQuizQuestion();
+  const firstOption = document.querySelector("#options .option");
+  if (firstOption) firstOption.focus({ preventScroll: true });
+  const statusRegion = $("quiz-status");
+  if (statusRegion) statusRegion.textContent = "Silakan pilih ulang jawabanmu.";
+}
+
+function handleProbeSkip() {
+  const pending = app.pendingProbe;
+  if (!pending) return;
+  finalizeAnswer(pending.question_id, pending.chosen, true);
+}
+
+function nextQuestion() {
+  const session = app.state.activeSession;
+  if (!session) return;
+  if (app.phase === "explained" && app.lastResult && app.lastResult.session_complete) {
+    showSummary(app.lastResult.session_summary);
+    return;
+  }
+  let next;
+  try {
+    next = selectNextQuestion(app.state, app.bank, {}, new Date());
+  } catch (err) {
+    showMessage("home-error", err && err.message ? err.message : "Soal berikutnya tidak bisa dimuat.");
+    return;
+  }
+  if (next.done) {
+    showSummary(next.session_summary);
+    return;
+  }
+  session.current_question_id = next.question_id;
+  session.current_is_review = Boolean(next.is_review);
+  session.current_pair_status = next.pair_status ?? null;
+  session.selected_key = null;
+  session.phase = "answering";
+  session.probe_used = false;
+  session.pending_probe = null;
+  session.last_result = null;
+  saveState();
+
+  app.current = app.byId.get(next.question_id);
+  app.phase = "answering";
+  app.selectedKey = null;
+  app.probeUsed = false;
+  app.pendingProbe = null;
+  app.lastResult = null;
+  app.explanationExpanded = false;
+  app.questionStartMs = performance.now();
+  renderQuizQuestion();
+  const stem = $("question-stem");
+  if (stem) stem.focus({ preventScroll: true });
+}
+
+/* ---------------- Explanation rendering ---------------- */
+
+function renderExplanationContent(item, result) {
+  const container = $("explanation-content");
+  if (!container) return;
+  container.textContent = "";
+
+  const isCompact = result.explanation_mode === "compact";
+  const showDetails = !isCompact || app.explanationExpanded;
+
+  const toggleBtn = $("toggle-full");
+  if (toggleBtn) {
+    toggleBtn.hidden = !isCompact;
+    toggleBtn.textContent = app.explanationExpanded ? "Tampilkan ringkas" : "Tampilkan lengkap";
+  }
+  const nextBtn = $("next-question");
+  if (nextBtn) nextBtn.textContent = result.session_complete ? "Lihat ringkasan" : "Soal berikutnya";
+
+  const statusLine = el("div", { className: "status-line" });
+  if (result.domain === "TWK") {
+    const ok = result.is_correct;
+    statusLine.appendChild(
+      el("span", { className: `status-badge ${ok ? "ok" : "wrong"}`, text: ok ? "Benar" : "Belum tepat" }),
+    );
+    statusLine.appendChild(el("span", { text: `Kunci jawaban: ${result.correct_key}` }));
+  } else {
+    const cls = result.score === 5 ? "ok" : result.score === 4 ? "near" : "wrong";
+    statusLine.appendChild(el("span", { className: `status-badge ${cls}`, text: `Poin ${result.score}` }));
+    statusLine.appendChild(el("span", { text: `Kunci Poin 5: ${result.point_5_key}` }));
+  }
+  container.appendChild(statusLine);
+
+  container.appendChild(
+    el("div", { className: "explanation-block" }, [
+      el("h3", { text: "Alasan kunci" }),
+      el("p", { text: item.rationale.key_reason }),
+    ]),
+  );
+
+  if (result.domain === "TKP" && item.rationale.point_5_vs_4_diff) {
+    container.appendChild(
+      el("div", { className: "explanation-block diff-box" }, [
+        el("h3", { text: "Beda Poin 5 vs Poin 4" }),
+        el("p", { text: item.rationale.point_5_vs_4_diff }),
+      ]),
+    );
+  }
+
+  if (showDetails) {
+    const analysisBlock = el("div", { className: "explanation-block" }, [
+      el("h3", { text: "Analisis semua opsi" }),
+    ]);
+    const list = el("ul", { className: "analysis-list" });
+    let keys = OPTION_KEYS.slice();
+    if (item.domain === "TKP") {
+      keys = keys.sort((a, b) => Number(item.scoring.scores[b]) - Number(item.scoring.scores[a]));
+    }
+    for (const key of keys) {
+      const isChosen = result.chosen === key;
+      let classes = "analysis-item";
+      const head = el("div", { className: "analysis-head" }, [
+        el("span", { text: `${key}.` }),
+      ]);
+      if (isChosen) {
+        classes += " is-chosen";
+        head.appendChild(el("span", { className: "mini-badge chosen", text: "Pilihanmu" }));
+      }
+      if (item.domain === "TWK") {
+        if (key === result.correct_key) {
+          classes += " is-key";
+          head.appendChild(el("span", { className: "mini-badge key", text: "Kunci" }));
+        } else if (isChosen) {
+          classes += " is-wrong";
+        }
+        head.appendChild(el("span", { text: item.options[key] }));
+      } else {
+        const score = Number(item.scoring.scores[key]);
+        head.appendChild(el("span", { className: `mini-badge ${score === 5 ? "key" : score === 4 ? "near" : ""}`, text: `Poin ${score}` }));
+        const tag = item.scoring.score_tags ? item.scoring.score_tags[key] : "";
+        if (tag) head.appendChild(el("span", { className: "mini-badge", text: tag }));
+        if (score === 5) classes += " is-key";
+        else if (score === 4) classes += " is-near";
+        else if (isChosen) classes += " is-wrong";
+        head.appendChild(el("span", { text: item.options[key] }));
+      }
+      const body = el("p", { text: item.rationale.option_analysis ? item.rationale.option_analysis[key] : "" });
+      list.appendChild(el("li", { className: classes }, [head, body]));
+    }
+    analysisBlock.appendChild(list);
+    container.appendChild(analysisBlock);
+  }
+
+  if (result.pair_comparison) {
+    const pc = result.pair_comparison;
+    const pairBlock = el("div", { className: "explanation-block pair-box" }, [
+      el("h3", { text: "Perbandingan soal kembar" }),
+      el("p", { text: `Variabel pembeda: ${pc.pair_variable}` }),
+    ]);
+    const grid = el("div", { className: "pair-grid" });
+    for (const sibling of pc.siblings) {
+      const col = el("div", { className: "pair-col" }, [
+        el("h4", { text: sibling.question_id }),
+        el("p", { text: sibling.topic_tag }),
+        el("p", { text: `Sumbu: ${sibling.discriminator_axis}` }),
+        el(
+          "p",
+          {
+            text:
+              sibling.correct_key !== undefined
+                ? `Kunci: ${sibling.correct_key}`
+                : `Kunci Poin 5: ${sibling.point_5_key}`,
+          },
+        ),
+        el("p", { text: `Pilihanmu: ${sibling.chosen ?? "—"} · Skor: ${sibling.score ?? "—"}` }),
+        el("p", { text: sibling.key_reason }),
+      ]);
+      grid.appendChild(col);
+    }
+    pairBlock.appendChild(grid);
+    pairBlock.appendChild(el("p", { text: pc.comparison_summary }));
+    container.appendChild(pairBlock);
+  }
+
+  if (showDetails) {
+    if (item.rationale.mnemonic) {
+      container.appendChild(
+        el("div", { className: "explanation-block mnemonic-box" }, [
+          el("h3", { text: "Jembatan keledai" }),
+          el("p", { text: item.rationale.mnemonic }),
+        ]),
+      );
+    }
+    if (item.grounding && item.grounding.primary_ref) {
+      container.appendChild(
+        el("div", { className: "explanation-block" }, [
+          el("h3", { text: "Rujukan" }),
+          el("p", { text: item.grounding.primary_ref }),
+        ]),
+      );
+    }
+  }
+
+  container.appendChild(
+    el("div", { className: "explanation-block" }, [
+      el("h3", { text: "Jadwal review" }),
+      el("p", { text: `Review berikutnya: ${formatDateId(result.due_at)}` }),
+      el("p", { text: result.review_note }),
+    ]),
+  );
+}
+
+/* ---------------- Summary ---------------- */
+
+function showSummary(summary) {
+  stopTimer();
+  app.summary = summary || null;
+  setView("summary");
+  const container = $("summary-content");
+  if (!container) return;
+  container.textContent = "";
+  const s = app.summary;
+  if (!s) {
+    container.appendChild(el("p", { text: "Belum ada ringkasan sesi." }));
+    return;
+  }
+
+  const modeLabel = MODE_LABELS[s.mode] || s.mode;
+  container.appendChild(
+    el("p", {
+      text: `Sesi ${s.session_id} · ${modeLabel} · ${s.answered}/${s.target} soal dijawab.`,
+    }),
+  );
+
+  const grid = el("div", { className: "summary-grid" });
+  const proj = s.cat_bkn_projection;
+  for (const domain of ["twk", "tkp"]) {
+    const d = proj[domain];
+    const title = domain === "twk" ? "Proyeksi TWK" : "Proyeksi TKP";
+    const max = d.max_score;
+    const tile = el("div", { className: "summary-tile" }, [
+      el("span", { className: "label", text: title }),
+      el("span", {
+        className: "value",
+        text: d.count > 0 ? `${formatNumber(d.projected_score, 1)}/${max}` : "—",
+      }),
+    ]);
+    if (d.count > 0) {
+      tile.appendChild(
+        el("span", {
+          className: `pass-text ${d.passed ? "ok" : "not-yet"}`,
+          text: d.passed
+            ? `Lulus acuan (≥ ${d.passing_grade})`
+            : `Belum lulus acuan (≥ ${d.passing_grade})`,
+        }),
+      );
+      const detail =
+        domain === "twk"
+          ? `${d.correct}/${d.count} benar`
+          : `rata-rata ${formatNumber(d.avg_score, 2)}`;
+      tile.appendChild(el("span", { className: "history-meta", text: ` · ${detail}` }));
+    } else {
+      tile.appendChild(el("span", { className: "history-meta", text: "Belum ada data" }));
+    }
+    grid.appendChild(tile);
+  }
+
+  grid.appendChild(
+    el("div", { className: "summary-tile" }, [
+      el("span", { className: "label", text: "Rata-rata waktu jawab" }),
+      el("span", {
+        className: "value",
+        text: s.avg_latency_sec !== null && s.avg_latency_sec !== undefined
+          ? `${formatNumber(s.avg_latency_sec, 2)} detik`
+          : "—",
+      }),
+    ]),
+  );
+  if (s.mode === "cat-timed") {
+    grid.appendChild(
+      el("div", { className: "summary-tile" }, [
+        el("span", { className: "label", text: "Soal lewat batas waktu" }),
+        el("span", { className: "value", text: formatNumber(s.over_triage_count) }),
+      ]),
+    );
+  }
+  container.appendChild(grid);
+}
+
+function startWeaknessSessionFromSummary() {
+  const s = app.summary;
+  let weakestSub = null;
+  if (s) {
+    const attempts = app.state.attemptLog.filter((row) => row.session_id === s.session_id);
+    const perf = new Map();
+    for (const row of attempts) {
+      const item = app.byId.get(row.question_id);
+      if (!item) continue;
+      let value;
+      if (item.domain === "TWK") value = Number(row.is_correct) ? 1 : 0;
+      else value = Number(row.score) / 5;
+      if (Number(row.used_probe)) value = Math.min(value, 0.4);
+      if (!perf.has(item.subskill)) perf.set(item.subskill, []);
+      perf.get(item.subskill).push(value);
+    }
+    let lowest = Infinity;
+    for (const [sub, values] of perf.entries()) {
+      const avg = values.reduce((sum, v) => sum + v, 0) / values.length;
+      if (avg < lowest) {
+        lowest = avg;
+        weakestSub = sub;
+      }
+    }
+  }
+  const domain = weakestSub
+    ? weakestSub.startsWith("TWK")
+      ? "twk"
+      : "tkp"
+    : "mix";
+  try {
+    startSession(
+      app.state,
+      app.bank,
+      { mode: "weak-axis", domain, target: 10 },
+      new Date(),
+    );
+  } catch (_err) {
+    return;
+  }
+  loadNextQuestion();
+}
+
+function loadNextQuestion() {
+  const session = app.state.activeSession;
+  if (!session) return;
+  let next;
+  try {
+    next = selectNextQuestion(app.state, app.bank, {}, new Date());
+  } catch (_err) {
+    return;
+  }
+  if (next.done) {
+    showSummary(next.session_summary);
+    return;
+  }
+  session.current_question_id = next.question_id;
+  session.current_is_review = Boolean(next.is_review);
+  session.current_pair_status = next.pair_status ?? null;
+  session.selected_key = null;
+  session.phase = "answering";
+  session.probe_used = false;
+  session.pending_probe = null;
+  session.last_result = null;
+  saveState();
+
+  app.current = app.byId.get(next.question_id);
+  app.phase = "answering";
+  app.selectedKey = null;
+  app.probeUsed = false;
+  app.pendingProbe = null;
+  app.lastResult = null;
+  app.explanationExpanded = false;
+  app.questionStartMs = performance.now();
+  renderQuizQuestion();
+  const stem = $("question-stem");
+  if (stem) stem.focus({ preventScroll: true });
+}
+
+function resumeActiveSession() {
+  const session = app.state.activeSession;
+  if (!session) return;
+  if (session.completed && session.last_result && session.last_result.session_summary) {
+    showSummary(session.last_result.session_summary);
+    return;
+  }
+  const item = app.byId.get(session.current_question_id);
+  if (item && session.phase && session.phase !== "answering") {
+    app.current = item;
+    app.phase = session.phase;
+    app.selectedKey = session.selected_key ?? null;
+    app.probeUsed = Boolean(session.probe_used);
+    app.pendingProbe = session.pending_probe ?? null;
+    app.lastResult = session.last_result ?? null;
+    app.explanationExpanded = false;
+    app.questionStartMs = performance.now();
+    renderQuizQuestion();
+    return;
+  }
+  loadNextQuestion();
+}
+
+/* ---------------- Stats ---------------- */
+
+function renderStats() {
+  if (!app.bankReady) return;
+  const now = new Date();
+  const status = computeStatus(app.state, app.bank, now);
+  const stats = computeStats(app.state, app.bank);
+  const history = getHistory(app.state, 20);
+
+  const projBox = $("stats-projection");
+  if (projBox) {
+    projBox.textContent = "";
+    projBox.appendChild(el("h2", { text: "Proyeksi CAT BKN" }));
+    const proj = stats.cat_bkn_projection;
+    if (proj.twk.count === 0 && proj.tkp.count === 0) {
+      projBox.appendChild(el("p", { className: "empty-state", text: "Belum ada data latihan." }));
+    } else {
+      const grid = el("div", { className: "summary-grid" });
+      for (const domain of ["twk", "tkp"]) {
+        const d = proj[domain];
+        const tile = el("div", { className: "summary-tile" }, [
+          el("span", { className: "label", text: domain === "twk" ? "Proyeksi TWK" : "Proyeksi TKP" }),
+          el("span", {
+            className: "value",
+            text: d.count > 0 ? `${formatNumber(d.projected_score, 1)}/${d.max_score}` : "—",
+          }),
+        ]);
+        if (d.count > 0) {
+          tile.appendChild(
+            el("span", {
+              className: `pass-text ${d.passed ? "ok" : "not-yet"}`,
+              text: d.passed
+                ? `Lulus acuan (≥ ${d.passing_grade})`
+                : `Belum lulus acuan (≥ ${d.passing_grade})`,
+            }),
+          );
+        }
+        grid.appendChild(tile);
+      }
+      projBox.appendChild(grid);
+    }
+  }
+
+  const masteryList = $("mastery-list");
+  if (masteryList) {
+    masteryList.textContent = "";
+    for (const sub of [...TWK_SUBSKILLS, ...TKP_SUBSKILLS]) {
+      const entry = status.subskill_mastery[sub];
+      const total = entry.total_items || 0;
+      const mastered = entry.mastered_items || 0;
+      const row = el("div", { className: "mastery-row" }, [
+        el("span", {
+          className: "mastery-name",
+          text: `${sub} — ${SUBSKILL_LABELS[sub] || sub}`,
+        }),
+        el("span", {
+          className: "mastery-count",
+          text: `${mastered}/${total} dikuasai · ${entry.seen_items} dilihat`,
+        }),
+        el("progress", {
+          className: "mastery-progress",
+          attrs: {
+            max: String(total),
+            value: String(mastered),
+            "aria-label": `Penguasaan ${SUBSKILL_LABELS[sub] || sub}`,
+          },
+        }),
+      ]);
+      masteryList.appendChild(row);
+    }
+  }
+
+  const weakBox = $("weakest-tags");
+  if (weakBox) {
+    weakBox.textContent = "";
+    if (!stats.weakest_trap_tags.length) {
+      weakBox.appendChild(el("p", { className: "empty-state", text: "Belum ada pola jebakan yang tercatat." }));
+    } else {
+      const list = el("ul", { className: "plain-list" });
+      for (const tag of stats.weakest_trap_tags) {
+        list.appendChild(
+          el("li", {
+            text: `${tag.trap_tag} — ${tag.miss_count}/${tag.attempts} meleset (${Math.round(tag.miss_rate * 100)}%)`,
+          }),
+        );
+      }
+      weakBox.appendChild(list);
+    }
+  }
+
+  const historyBox = $("history-list");
+  if (historyBox) {
+    historyBox.textContent = "";
+    if (!history.items.length) {
+      historyBox.appendChild(el("p", { className: "empty-state", text: "Belum ada soal yang dikerjakan." }));
+    } else {
+      const list = el("ul", { className: "plain-list" });
+      for (const row of history.items) {
+        const left = el("span", {
+          text: `${row.question_id} · ${row.subskill} · ${row.domain}`,
+        });
+        const right = el("span", {
+          text: `Pilihan ${row.last_chosen ?? "—"} · skor ${row.last_score ?? "—"} · reps ${row.reps}${row.near_miss_count ? ` · near-miss ${row.near_miss_count}` : ""}`,
+        });
+        const meta = el("div", {
+          className: "history-meta",
+          text: `Terakhir dijawab ${formatDateId(row.last_answered_at)} · review ${formatDateId(row.due_at)}`,
+        });
+        list.appendChild(
+          el("li", {}, [el("div", { className: "history-item" }, [left, right]), meta]),
+        );
+      }
+      historyBox.appendChild(list);
+    }
+  }
+}
+
+function exportCurrentProgress() {
+  const exported = exportProgress(app.state, new Date());
+  const blob = new Blob([JSON.stringify(exported.payload, null, 2)], {
+    type: "application/json",
+  });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = exported.filename;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  URL.revokeObjectURL(url);
+  showMessage("stats-message", `Progres diekspor ke ${exported.filename}.`);
+}
+
+/* ---------------- Dialogs & events ---------------- */
+
+function openDialog(id) {
+  const dialog = $(id);
+  if (dialog && typeof dialog.showModal === "function" && !dialog.open) dialog.showModal();
+}
+
+function setupDialogs() {
+  const exitDialog = $("dialog-exit");
+  exitDialog?.addEventListener("close", () => {
+    const value = exitDialog.returnValue;
+    exitDialog.returnValue = "";
+    if (value === "exit") {
+      stopTimer();
+      setView("home");
+      renderHome();
+    }
+  });
+
+  const resetDialog = $("dialog-reset");
+  resetDialog?.addEventListener("close", () => {
+    const value = resetDialog.returnValue;
+    resetDialog.returnValue = "";
+    if (value === "confirm") {
+      app.state = createEmptyState();
+      app.current = null;
+      app.phase = "answering";
+      app.lastResult = null;
+      app.summary = null;
+      saveState();
+      renderStats();
+      renderHome();
+      showMessage("stats-message", "Progres sudah dihapus.");
+    }
+  });
+
+  const importDialog = $("dialog-import");
+  importDialog?.addEventListener("close", () => {
+    const value = importDialog.returnValue;
+    importDialog.returnValue = "";
+    if (value === "confirm" && app.importCandidate) {
+      app.state = app.importCandidate;
+      app.importCandidate = null;
+      app.current = null;
+      app.phase = "answering";
+      app.lastResult = null;
+      app.summary = null;
+      saveState();
+      renderStats();
+      renderHome();
+      showMessage("stats-message", "Progres berhasil diimpor.");
+    } else {
+      app.importCandidate = null;
+    }
+  });
+
+  const helpDialog = $("dialog-help");
+  helpDialog?.addEventListener("close", () => {
+    helpDialog.returnValue = "";
+  });
+}
+
+function setupEventHandlers() {
+  $("theme-toggle")?.addEventListener("click", cycleTheme);
+  $("nav-home")?.addEventListener("click", () => {
+    stopTimer();
+    setView("home");
+    renderHome();
+  });
+  $("nav-stats")?.addEventListener("click", () => {
+    stopTimer();
+    setView("stats");
+    renderStats();
+  });
+  $("open-help")?.addEventListener("click", () => openDialog("dialog-help"));
+
+  $("resume-session")?.addEventListener("click", () => {
+    resumeActiveSession();
+  });
+  $("new-session")?.addEventListener("click", () => {
+    if (app.state.activeSession) {
+      app.state.activeSession = null;
+      saveState();
+    }
+    renderHome();
+    const form = $("start-form");
+    if (form) form.querySelector('input[name="mode"]')?.focus();
+  });
+
+  $("start-form")?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!app.bankReady) {
+      loadBank();
+      return;
+    }
+    const formData = new FormData(event.currentTarget);
+    const mode = String(formData.get("mode") || "mix");
+    const subskillRaw = $("subskill-filter")?.value || "";
+    const subskill = subskillRaw || null;
+    const target = Number($("target-count")?.value || 10);
+    showMessage("home-error", "");
+    try {
+      startSession(app.state, app.bank, { mode, subskill, target }, new Date());
+      saveState();
+      loadNextQuestion();
+    } catch (err) {
+      showMessage("home-error", err && err.message ? err.message : "Sesi tidak bisa dimulai.");
+    }
+  });
+
+  $("submit-answer")?.addEventListener("click", submitAnswer);
+  $("probe-retry")?.addEventListener("click", handleProbeRetry);
+  $("probe-skip")?.addEventListener("click", handleProbeSkip);
+  $("next-question")?.addEventListener("click", nextQuestion);
+  $("toggle-full")?.addEventListener("click", () => {
+    app.explanationExpanded = !app.explanationExpanded;
+    if (app.current && app.lastResult) renderExplanationContent(app.current, app.lastResult);
+  });
+
+  $("exit-session")?.addEventListener("click", () => openDialog("dialog-exit"));
+  $("summary-home")?.addEventListener("click", () => {
+    app.state.activeSession = null;
+    saveState();
+    stopTimer();
+    setView("home");
+    renderHome();
+  });
+  $("summary-weakness")?.addEventListener("click", startWeaknessSessionFromSummary);
+
+  $("export-progress")?.addEventListener("click", exportCurrentProgress);
+  $("import-progress")?.addEventListener("click", () => {
+    const input = $("import-file");
+    if (input) {
+      input.value = "";
+      input.click();
+    }
+  });
+  $("import-file")?.addEventListener("change", async (event) => {
+    const file = event.target.files && event.target.files[0];
+    if (!file) return;
+    let text = "";
+    try {
+      text = await file.text();
+    } catch (_err) {
+      text = "";
+    }
+    const result = validateImport(text);
+    const messageEl = $("import-message");
+    const confirmBtn = $("import-confirm-btn");
+    if (result.ok) {
+      app.importCandidate = result.state;
+      if (messageEl) {
+        messageEl.textContent = "File progres valid. Ganti data saat ini dengan data dari file?";
+      }
+      if (confirmBtn) confirmBtn.disabled = false;
+    } else {
+      app.importCandidate = null;
+      if (messageEl) messageEl.textContent = result.message;
+      if (confirmBtn) confirmBtn.disabled = true;
+    }
+    openDialog("dialog-import");
+    event.target.value = "";
+  });
+  $("reset-progress")?.addEventListener("click", () => openDialog("dialog-reset"));
+
+  document.addEventListener("keydown", (event) => {
+    const openDialogEl = document.querySelector("dialog[open]");
+    if (openDialogEl) return;
+    const target = event.target;
+    if (target && ["INPUT", "SELECT", "TEXTAREA"].includes(target.tagName)) return;
+    if (app.view !== "quiz") return;
+    const key = event.key;
+    if (["answering", "retry"].includes(app.phase)) {
+      const upper = key.length === 1 ? key.toUpperCase() : "";
+      if (OPTION_KEYS.includes(upper)) {
+        event.preventDefault();
+        selectOption(upper);
+        return;
+      }
+      if (/^[1-5]$/.test(key)) {
+        event.preventDefault();
+        selectOption(OPTION_KEYS[Number(key) - 1]);
+        return;
+      }
+      if (key === "Enter" && app.selectedKey) {
+        event.preventDefault();
+        submitAnswer();
+      }
+    } else if (app.phase === "explained") {
+      if (key === "Enter") {
+        const active = document.activeElement;
+        if (active && active.tagName === "BUTTON" && active.id !== "toggle-full") {
+          return;
+        }
+        event.preventDefault();
+        nextQuestion();
+      }
+    }
+  });
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && app.timerActive) {
+      const elapsed = (performance.now() - app.questionStartMs) / 1000;
+      updateTimerDisplay(elapsed);
+    }
+  });
+}
+
+function registerServiceWorker() {
+  if (!("serviceWorker" in navigator)) return;
+  const secure =
+    location.protocol === "https:" ||
+    location.hostname === "localhost" ||
+    location.hostname === "127.0.0.1";
+  if (!secure) return;
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  });
+}
+
+async function init() {
+  storage = createStorage(getLocalStorageAdapter(), showStorageWarning);
+  app.prefs = storage.loadPrefs();
+  app.state = storage.loadState();
+  applyTheme(app.prefs.theme);
+  renderStorageWarnings();
+  setupDialogs();
+  setupEventHandlers();
+  registerServiceWorker();
+  setView("home");
+  renderHome();
+  await loadBank();
+  if (app.state.activeSession && app.state.activeSession.completed) {
+    renderHome();
+  }
+}
+
+init();

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Simulasi SKD botSKD</title>
+  <desc id="desc">Huruf S putih di atas latar cobalt dengan garis aksen teal.</desc>
+  <rect width="512" height="512" rx="112" fill="#1D4ED8"/>
+  <rect x="56" y="56" width="400" height="400" rx="84" fill="none" stroke="#5EEAD4" stroke-width="18" opacity="0.85"/>
+  <path d="M348 184c-18-34-54-52-96-52-52 0-88 28-88 68 0 38 30 54 86 66l24 5c26 6 36 14 36 28 0 18-20 30-52 30-34 0-58-14-70-38l-44 24c20 40 64 64 116 64 64 0 104-32 104-78 0-42-30-60-92-73l-24-5c-22-5-32-11-32-24 0-16 18-26 44-26 26 0 44 10 56 30z" fill="#FFFFFF"/>
+</svg>

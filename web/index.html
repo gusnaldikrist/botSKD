@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#1D4ED8">
+  <meta name="description" content="Simulasi latihan SKD CPNS: 150 soal TWK dan TKP dengan pembahasan, jadwal review, dan proyeksi skor CAT BKN.">
+  <title>Simulasi SKD — botSKD</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-view="home">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand" aria-label="botSKD Simulasi SKD">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-text">Simulasi SKD</span>
+      </div>
+
+      <nav class="home-nav" aria-label="Navigasi utama">
+        <button type="button" class="nav-btn" id="nav-home" data-nav="home">Latihan</button>
+        <button type="button" class="nav-btn" id="nav-stats" data-nav="stats">Statistik</button>
+        <button type="button" class="nav-btn" id="theme-toggle" aria-label="Ganti tema tampilan">Tema</button>
+        <button type="button" class="nav-btn" id="open-help">Pintasan</button>
+      </nav>
+
+      <div class="exam-bar" id="exam-bar" hidden>
+        <button type="button" class="btn btn-quiet btn-small" id="exit-session">Keluar sesi</button>
+        <div class="exam-progress">
+          <span class="exam-mode" id="exam-mode">Latihan</span>
+          <progress id="quiz-progress" max="10" value="0" aria-label="Progres sesi"></progress>
+          <span class="exam-count" id="exam-count">0/10</span>
+        </div>
+        <div class="timer" id="timer-wrap" hidden>
+          <span class="timer-label">Waktu</span>
+          <span class="timer-value" id="timer-value">00:00</span>
+          <span class="timer-status" id="timer-status">Tempo aman</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div id="storage-warning" class="notice notice-warn" role="status" aria-live="polite" hidden></div>
+
+    <section id="view-home" class="view" aria-labelledby="home-title">
+      <div class="reading">
+        <h1 id="home-title">Latihan soal SKD</h1>
+        <p class="lead">Pilih mode, kerjakan soal, lalu pelajari pembahasannya.</p>
+
+        <div id="resume-banner" class="notice notice-info resume-banner" hidden>
+          <p id="resume-text">Ada sesi yang belum selesai. Lanjutkan atau mulai sesi baru.</p>
+          <div class="button-row">
+            <button type="button" class="btn primary" id="resume-session">Lanjutkan sesi</button>
+            <button type="button" class="btn" id="new-session">Mulai sesi baru</button>
+          </div>
+        </div>
+
+        <section class="status-card" aria-labelledby="status-title">
+          <h2 id="status-title">Status belajar hari ini</h2>
+          <div class="stat-grid">
+            <div class="stat-tile">
+              <span class="stat-label">Jatuh tempo hari ini</span>
+              <strong class="stat-value" id="stat-due">0</strong>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-label">Soal sudah dilihat</span>
+              <strong class="stat-value" id="stat-seen">0/150</strong>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-label">Proyeksi CAT terakhir</span>
+              <strong class="stat-value stat-value-small" id="stat-projection">Belum ada data</strong>
+            </div>
+          </div>
+        </section>
+
+        <form id="start-form" class="start-form" novalidate>
+          <fieldset class="mode-set">
+            <legend>Pilih mode latihan</legend>
+            <div class="mode-grid">
+              <label class="mode-card">
+                <input type="radio" name="mode" value="mix" checked>
+                <span class="mode-body">
+                  <span class="mode-name">Campuran TWK + TKP</span>
+                  <span class="mode-desc">Campuran seimbang TWK dan TKP.</span>
+                </span>
+              </label>
+              <label class="mode-card">
+                <input type="radio" name="mode" value="twk">
+                <span class="mode-body">
+                  <span class="mode-name">Khusus TWK</span>
+                  <span class="mode-desc">Fokus pada 5 pilar wawasan kebangsaan.</span>
+                </span>
+              </label>
+              <label class="mode-card">
+                <input type="radio" name="mode" value="tkp">
+                <span class="mode-body">
+                  <span class="mode-name">Khusus TKP</span>
+                  <span class="mode-desc">Fokus pada 6 aspek perilaku kerja dengan skor 1–5.</span>
+                </span>
+              </label>
+              <label class="mode-card">
+                <input type="radio" name="mode" value="minimal-pair">
+                <span class="mode-body">
+                  <span class="mode-name">Minimal-Pair</span>
+                  <span class="mode-desc">Pasangan soal kembar berurutan untuk melatih ketelitian.</span>
+                </span>
+              </label>
+              <label class="mode-card">
+                <input type="radio" name="mode" value="cat-timed">
+                <span class="mode-body">
+                  <span class="mode-name">Simulasi CAT Berwaktu</span>
+                  <span class="mode-desc">Simulasi berwaktu 45 detik per soal tanpa pancingan.</span>
+                </span>
+              </label>
+              <label class="mode-card">
+                <input type="radio" name="mode" value="weak-axis">
+                <span class="mode-body">
+                  <span class="mode-name">Fokus Kelemahan</span>
+                  <span class="mode-desc">Prioritaskan soal dari materi yang paling sering meleset.</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="subskill-filter">Filter subskill (opsional)</label>
+              <select id="subskill-filter">
+                <option value="">Semua subskill</option>
+                <option value="TWK-NAS">TWK-NAS — Nasionalisme</option>
+                <option value="TWK-INT">TWK-INT — Integritas</option>
+                <option value="TWK-BEL">TWK-BEL — Bela Negara</option>
+                <option value="TWK-BIN">TWK-BIN — Bahasa Indonesia</option>
+                <option value="TWK-PIL">TWK-PIL — Pilar Negara</option>
+                <option value="TKP-PP">TKP-PP — Pelayanan Publik</option>
+                <option value="TKP-JK">TKP-JK — Jejaring Kerja</option>
+                <option value="TKP-SB">TKP-SB — Sosial Budaya</option>
+                <option value="TKP-TIK">TKP-TIK — TIK</option>
+                <option value="TKP-PRO">TKP-PRO — Profesionalisme</option>
+                <option value="TKP-AR">TKP-AR — Anti-Radikalisme</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="target-count">Jumlah soal</label>
+              <select id="target-count">
+                <option value="5">5</option>
+                <option value="10" selected>10</option>
+                <option value="12">12</option>
+                <option value="20">20</option>
+                <option value="30">30</option>
+              </select>
+            </div>
+          </div>
+
+          <p id="home-error" class="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn primary btn-wide" id="start-button">Mulai latihan</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="view-quiz" class="view" aria-labelledby="quiz-heading" hidden>
+      <div class="reading">
+        <h1 id="quiz-heading" class="sr-only">Ruang ujian</h1>
+        <article class="question-card" aria-labelledby="question-stem">
+          <div class="question-meta">
+            <span class="question-number" id="question-number">Soal 1</span>
+            <span class="badge badge-domain" id="badge-domain">TWK</span>
+            <span class="badge" id="badge-subskill">TWK-NAS</span>
+            <span class="badge badge-review" id="badge-review" hidden>Review</span>
+          </div>
+          <h2 class="stem" id="question-stem"></h2>
+          <div class="options" id="options" role="radiogroup" aria-labelledby="question-stem"></div>
+          <p class="option-hint">Pilih satu jawaban, lalu tekan Enter atau tombol kirim.</p>
+          <div class="answer-actions">
+            <button type="button" class="btn primary btn-wide" id="submit-answer" disabled>Kirim jawaban</button>
+          </div>
+        </article>
+
+        <section id="probe-box" class="probe-box" aria-labelledby="probe-title" hidden>
+          <h2 id="probe-title">Coba periksa sekali lagi</h2>
+          <p id="probe-hint"></p>
+          <div class="button-row">
+            <button type="button" class="btn primary" id="probe-retry">Coba pilih lagi</button>
+            <button type="button" class="btn" id="probe-skip">Langsung lihat pembahasan</button>
+          </div>
+        </section>
+
+        <section id="explanation" class="explanation" aria-labelledby="explanation-title" hidden>
+          <h2 id="explanation-title">Pembahasan</h2>
+          <div id="explanation-content"></div>
+          <div class="explanation-actions">
+            <button type="button" class="btn" id="toggle-full" hidden>Tampilkan lengkap</button>
+            <button type="button" class="btn primary" id="next-question">Soal berikutnya</button>
+          </div>
+        </section>
+
+        <div id="quiz-status" class="sr-only" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="view-summary" class="view" aria-labelledby="summary-title" hidden>
+      <div class="reading">
+        <h1 id="summary-title">Ringkasan sesi</h1>
+        <div id="summary-content" class="summary-content"></div>
+        <div class="button-row summary-actions">
+          <button type="button" class="btn primary" id="summary-weakness">Latih kelemahan dari sesi ini</button>
+          <button type="button" class="btn" id="summary-home">Kembali ke beranda</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-stats" class="view" aria-labelledby="stats-title" hidden>
+      <div class="reading">
+        <h1 id="stats-title">Statistik belajar</h1>
+        <div id="stats-projection" class="card"></div>
+
+        <section class="card" aria-labelledby="mastery-title">
+          <h2 id="mastery-title">Penguasaan per subskill</h2>
+          <div id="mastery-list" class="mastery-list"></div>
+        </section>
+
+        <section class="card" aria-labelledby="weakest-title">
+          <h2 id="weakest-title">Jebakan tersering</h2>
+          <div id="weakest-tags"></div>
+        </section>
+
+        <section class="card" aria-labelledby="history-title">
+          <h2 id="history-title">Riwayat 20 soal terakhir</h2>
+          <div id="history-list"></div>
+        </section>
+
+        <div class="data-actions">
+          <button type="button" class="btn" id="export-progress">Ekspor progres</button>
+          <button type="button" class="btn" id="import-progress">Impor progres</button>
+          <button type="button" class="btn danger" id="reset-progress">Hapus progres</button>
+          <input type="file" id="import-file" accept=".json,application/json" hidden>
+        </div>
+        <p id="stats-message" class="notice" role="status" aria-live="polite" hidden></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="reading">
+      <p>Proyeksi skor adalah perkiraan dari latihan mandiri, bukan jaminan hasil resmi ujian CAT BKN.</p>
+    </div>
+  </footer>
+
+  <dialog id="dialog-exit" aria-labelledby="dialog-exit-title">
+    <h2 id="dialog-exit-title">Keluar dari sesi?</h2>
+    <p>Sesi masih berjalan. Progres tersimpan otomatis. Keluar sekarang?</p>
+    <form method="dialog" class="dialog-actions">
+      <button value="stay" class="btn" autofocus>Lanjut mengerjakan</button>
+      <button value="exit" class="btn danger">Keluar ke beranda</button>
+    </form>
+  </dialog>
+
+  <dialog id="dialog-reset" aria-labelledby="dialog-reset-title">
+    <h2 id="dialog-reset-title">Hapus semua progres?</h2>
+    <p>Semua riwayat jawaban, jadwal review, dan statistik akan hilang dari perangkat ini. Tindakan ini tidak bisa dibatalkan.</p>
+    <form method="dialog" class="dialog-actions">
+      <button value="cancel" class="btn" autofocus>Batal</button>
+      <button value="confirm" class="btn danger">Hapus progres</button>
+    </form>
+  </dialog>
+
+  <dialog id="dialog-import" aria-labelledby="dialog-import-title">
+    <h2 id="dialog-import-title">Impor progres</h2>
+    <p id="import-message"></p>
+    <form method="dialog" class="dialog-actions">
+      <button value="cancel" class="btn">Batal</button>
+      <button value="confirm" class="btn primary" id="import-confirm-btn" disabled>Pakai data ini</button>
+    </form>
+  </dialog>
+
+  <dialog id="dialog-help" aria-labelledby="dialog-help-title">
+    <h2 id="dialog-help-title">Pintasan keyboard</h2>
+    <ul class="shortcut-list">
+      <li><kbd>A</kbd>–<kbd>E</kbd> atau <kbd>1</kbd>–<kbd>5</kbd>: pilih opsi</li>
+      <li><kbd>Enter</kbd>: kirim jawaban atau lanjut</li>
+      <li><kbd>Esc</kbd>: tutup dialog</li>
+    </ul>
+    <form method="dialog" class="dialog-actions">
+      <button value="close" class="btn primary" autofocus>Tutup</button>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

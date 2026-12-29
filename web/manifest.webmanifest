@@ -1,0 +1,19 @@
+{
+  "name": "Simulasi SKD — botSKD",
+  "short_name": "botSKD",
+  "description": "Simulasi latihan SKD CPNS: 150 soal TWK dan TKP dengan pembahasan, jadwal review, dan proyeksi skor CAT BKN.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F8FA",
+  "theme_color": "#1D4ED8",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -16,6 +16,7 @@ build/
 .cache/
 *.log
 data/
+web/data/
 artifacts/
 .scratch/
 

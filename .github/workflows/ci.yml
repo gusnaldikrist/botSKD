@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install pytest
+        run: python3 -m pip install --quiet pytest
+
+      - name: Validate question banks
+        run: python3 src/validate_bank.py bank_soal/bank_twk_v1.json bank_soal/bank_tkp_v1.json --strict
+
+      - name: Run Python tests
+        run: pytest -q
+
+      - name: Build web assets
+        run: python3 src/build_web_assets.py
+
+      - name: Run JS engine parity tests
+        run: node --test tests/test_web_engine.mjs
