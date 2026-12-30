@@ -12,6 +12,7 @@ import {
   computeStats,
   getHistory,
   getSelectionSummary,
+  getItemSource,
   SUBSKILL_LABELS,
   MODE_LABELS,
   TWK_SUBSKILLS,
@@ -32,6 +33,17 @@ const MODE_SHORT_LABELS = Object.freeze({
   "cat-timed": "CAT 45 detik",
   "weak-axis": "Fokus kelemahan",
 });
+
+const SOURCE_SHORT_LABELS = Object.freeze({
+  all: "Semua sumber",
+  berasn: "berASN & Fandi AP",
+  dhedi: "Dhedi R Ghazali",
+});
+
+function getSourceBadgeLabel(item) {
+  if (getItemSource(item) === "dhedi") return "Dhedi R Ghazali";
+  return item.domain === "TWK" ? "berASN" : "Fandi AP";
+}
 
 const storageWarnings = [];
 let storage = null;
@@ -362,6 +374,7 @@ function syncStartFormControls({ modeChanged = false } = {}) {
   if (!app.bankReady) return;
   const now = new Date();
   const mode = getSelectedMode();
+  const sourceSelect = $("source-filter");
   const subSelect = $("subskill-filter");
   const targetSelect = $("target-count");
   const summaryEl = $("selection-summary");
@@ -369,10 +382,19 @@ function syncStartFormControls({ modeChanged = false } = {}) {
   const dockMeta = $("home-dock-meta");
   const startBtn = $("start-button");
 
+  const source = sourceSelect ? String(sourceSelect.value || "all") : "all";
   const prevSub = subSelect ? String(subSelect.value || "") : "";
-  const baseSummary = getSelectionSummary(app.state, app.bank, { mode, subskill: null }, now);
+  const baseSummary = getSelectionSummary(app.state, app.bank, { mode, subskill: null, source }, now);
   const allowed = baseSummary.allowed_subskills;
-  const activeSub = prevSub && allowed.includes(prevSub) ? prevSub : "";
+  const subSummaries = new Map();
+  for (const sub of [...TWK_SUBSKILLS, ...TKP_SUBSKILLS]) {
+    subSummaries.set(sub, getSelectionSummary(app.state, app.bank, { mode, subskill: sub, source }, now));
+  }
+  const prevSubSummary = prevSub ? subSummaries.get(prevSub) : null;
+  const activeSub =
+    prevSub && allowed.includes(prevSub) && prevSubSummary && prevSubSummary.eligible_count > 0
+      ? prevSub
+      : "";
 
   if (subSelect) {
     subSelect.textContent = "";
@@ -386,7 +408,7 @@ function syncStartFormControls({ modeChanged = false } = {}) {
 
     const appendGroup = (parent, subskills) => {
       for (const sub of subskills) {
-        const subSummary = getSelectionSummary(app.state, app.bank, { mode, subskill: sub }, now);
+        const subSummary = subSummaries.get(sub);
         parent.appendChild(
           el("option", {
             attrs: { value: sub, disabled: subSummary.eligible_count === 0 },
@@ -414,7 +436,7 @@ function syncStartFormControls({ modeChanged = false } = {}) {
   const sel = getSelectionSummary(
     app.state,
     app.bank,
-    { mode, subskill: activeSub || null },
+    { mode, subskill: activeSub || null, source },
     now,
   );
 
@@ -464,21 +486,38 @@ function syncStartFormControls({ modeChanged = false } = {}) {
     mode === "minimal-pair" && chosenTarget > 0
       ? `${chosenTarget / 2} pasang (${chosenTarget} soal)`
       : `${chosenTarget} soal`;
+  const sourceShort = source !== "all" ? SOURCE_SHORT_LABELS[source] || source : null;
 
   if (drawerMeta) {
-    drawerMeta.textContent = `${subShort} · ${countShort}`;
+    drawerMeta.textContent = sourceShort
+      ? `${subShort} · ${sourceShort} · ${countShort}`
+      : `${subShort} · ${countShort}`;
   }
 
   if (dockMeta) {
     const modeShort = MODE_SHORT_LABELS[mode] || mode;
-    dockMeta.textContent = sel.subskill
-      ? `${modeShort} · ${subShort} · ${countShort}`
-      : `${modeShort} · ${countShort}`;
+    const parts = [modeShort];
+    if (sel.subskill) parts.push(subShort);
+    if (sourceShort) parts.push(sourceShort);
+    parts.push(countShort);
+    dockMeta.textContent = parts.join(" · ");
   }
 
   if (summaryEl) {
     if (sel.eligible_count === 0) {
-      summaryEl.textContent = "Belum ada soal yang cocok dengan pilihan ini. Coba ganti mode atau filter materi.";
+      if (source === "dhedi" && mode === "tkp") {
+        summaryEl.textContent =
+          "Sumber Dhedi R Ghazali hanya berisi soal TWK (0 soal TKP). Pilih mode TWK/Campuran atau ganti sumber soal.";
+      } else if (source === "dhedi" && mode === "minimal-pair") {
+        summaryEl.textContent =
+          "Belum ada soal Minimal-Pair pada sumber Dhedi R Ghazali. Pilih mode lain atau ganti ke Semua sumber.";
+      } else if (source !== "all") {
+        summaryEl.textContent =
+          "Belum ada soal yang cocok dengan kombinasi mode, materi, dan sumber ini. Coba ganti mode atau sumber soal.";
+      } else {
+        summaryEl.textContent =
+          "Belum ada soal yang cocok dengan pilihan ini. Coba ganti mode atau filter materi.";
+      }
     } else {
       const subText = sel.subskill ? `${sel.subskill} — ${SUBSKILL_LABELS[sel.subskill] || sel.subskill}` : null;
       if (mode === "minimal-pair") {
@@ -1018,6 +1057,7 @@ function renderExplanationContent(item, result) {
     keyText = `Kunci Poin 5: ${result.point_5_key}`;
   }
 
+  const sourceKey = getItemSource(item);
   const verdictTop = el("div", { className: "verdict-top" }, [
     el("span", { className: `status-badge ${verdictTone}`, text: badgeText }),
     el("span", { className: "verdict-key", text: keyText }),
@@ -1025,6 +1065,13 @@ function renderExplanationContent(item, result) {
   if (result.over_triage) {
     verdictTop.appendChild(el("span", { className: "verdict-triage", text: "Lewat 45 detik" }));
   }
+  verdictTop.appendChild(
+    el("span", {
+      className: "badge badge-source",
+      attrs: { "data-source": sourceKey },
+      text: getSourceBadgeLabel(item),
+    }),
+  );
 
   container.appendChild(
     el("div", { className: `verdict-card ${verdictTone}` }, [
@@ -1589,6 +1636,10 @@ function setupEventHandlers() {
       syncStartFormControls({ modeChanged: true });
     });
   }
+  $("source-filter")?.addEventListener("change", () => {
+    showMessage("home-error", "");
+    syncStartFormControls();
+  });
   $("subskill-filter")?.addEventListener("change", () => {
     showMessage("home-error", "");
     syncStartFormControls();
@@ -1609,12 +1660,13 @@ function setupEventHandlers() {
     syncStartFormControls();
     const formData = new FormData(event.currentTarget);
     const mode = String(formData.get("mode") || "mix");
+    const source = String($("source-filter")?.value || "all");
     const subskillRaw = $("subskill-filter")?.value || "";
     const subskill = subskillRaw || null;
     const target = Number($("target-count")?.value || 10);
     showMessage("home-error", "");
     try {
-      startSession(app.state, app.bank, { mode, subskill, target }, new Date());
+      startSession(app.state, app.bank, { mode, subskill, source, target }, new Date());
       saveState();
       loadNextQuestion();
     } catch (err) {

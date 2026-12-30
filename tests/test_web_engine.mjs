@@ -17,6 +17,7 @@ import {
   computeStats,
   getHistory,
   getSelectionSummary,
+  getItemSource,
   OPTION_KEYS,
   EngineError,
 } from "../web/js/engine.js";
@@ -113,9 +114,10 @@ test("default start & eligible count 6 mode", () => {
   const st = startSession(state, BANK, { mode: "twk" }, T0);
   assert.equal(st.mode, "twk");
   assert.equal(st.domain, "twk");
+  assert.equal(st.source, "all");
   assert.equal(st.target, 10);
   assert.equal(st.allow_probe, true);
-  assert.equal(st.eligible_count, 75);
+  assert.equal(st.eligible_count, 484);
   assert.equal(st.started_at, T0);
 
   const st2 = startSession(state, BANK, { mode: "minimal-pair", domain: "twk", subskill: "TWK-NAS" }, T0);
@@ -455,8 +457,11 @@ test("computeStatus, computeStats, dan getHistory konsisten dengan state", () =>
 
   startSession(state, BANK, { mode: "weak-axis", domain: "twk", target: 2 }, T0);
   const status = computeStatus(state, BANK, T0);
-  assert.equal(status.bank_counts.total, 150);
+  assert.equal(status.bank_counts.total, 559);
+  assert.equal(status.bank_counts.twk, 484);
+  assert.equal(status.bank_counts.tkp, 75);
   assert.equal(status.active_session.mode, "weak-axis");
+  assert.equal(status.active_session.source, "all");
   assert.equal(status.subskill_mastery["TWK-NAS"].mastered_items, 0);
   assert.equal(status.subskill_mastery["TKP-PP"].seen_items, 1);
 
@@ -714,13 +719,15 @@ test("getSelectionSummary menyinkronkan mode, subskill diizinkan, dan jumlah soa
 
   const twk = getSelectionSummary(state, BANK, { mode: "twk", subskill: "TKP-PP" }, T0);
   assert.equal(twk.domain, "twk");
+  assert.equal(twk.source, "all");
   assert.equal(twk.subskill, null);
   assert.equal(twk.allowed_subskills.length, 5);
-  assert.equal(twk.eligible_count, 75);
+  assert.equal(twk.eligible_count, 484);
   assert.equal(twk.default_target, 10);
 
   const tkp = getSelectionSummary(state, BANK, { mode: "tkp", subskill: "TWK-NAS" }, T0);
   assert.equal(tkp.domain, "tkp");
+  assert.equal(tkp.source, "all");
   assert.equal(tkp.subskill, null);
   assert.equal(tkp.allowed_subskills.length, 6);
   assert.equal(tkp.eligible_count, 75);
@@ -735,4 +742,270 @@ test("getSelectionSummary menyinkronkan mode, subskill diizinkan, dan jumlah soa
   assert.equal(mpBin.pair_count, 1);
   assert.equal(mpBin.eligible_count, 2);
   assert.equal(mpBin.default_target, 2);
+});
+
+test("getItemSource, source filtering (all/berasn/dhedi), dan DG-* items (TWK-NAS-101+)", () => {
+  assert.equal(getItemSource(BY_ID.get("TWK-NAS-001")), "berasn");
+  assert.equal(getItemSource(BY_ID.get("TKP-PP-001")), "berasn");
+  const dgNas = BY_ID.get("TWK-NAS-101");
+  assert.ok(dgNas, "TWK-NAS-101 harus ada di bank v2.0");
+  assert.ok(String(dgNas.seed_id || "").startsWith("DG-"));
+  assert.equal(getItemSource(dgNas), "dhedi");
+  assert.equal(
+    getItemSource({
+      id: "TWK-SYN-999",
+      seed_id: "CUSTOM-1",
+      grounding: { source_files: ["bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"] },
+    }),
+    "dhedi",
+  );
+
+  const state = createEmptyState();
+  // source = "all"
+  assert.equal(getSelectionSummary(state, BANK, { mode: "mix", source: "all" }, T0).eligible_count, 559);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "twk", source: "all" }, T0).eligible_count, 484);
+
+  // source = "berasn" -> 150 total, 75 TWK, 75 TKP, 24 minimal-pair
+  assert.equal(getSelectionSummary(state, BANK, { mode: "mix", source: "berasn" }, T0).eligible_count, 150);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "twk", source: "berasn" }, T0).eligible_count, 75);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "tkp", source: "berasn" }, T0).eligible_count, 75);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "minimal-pair", source: "berasn" }, T0).eligible_count, 48);
+
+  // source = "dhedi" -> 409 TWK, 0 TKP, 0 minimal-pair
+  assert.equal(getSelectionSummary(state, BANK, { mode: "mix", source: "dhedi" }, T0).eligible_count, 409);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "twk", source: "dhedi" }, T0).eligible_count, 409);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "tkp", source: "dhedi" }, T0).eligible_count, 0);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "minimal-pair", source: "dhedi" }, T0).eligible_count, 0);
+
+  // Invalid source -> EngineError
+  assert.throws(() => getSelectionSummary(state, BANK, { mode: "twk", source: "invalid" }, T0), EngineError);
+  assert.throws(() => startSession(state, BANK, { mode: "twk", source: "bkn" }, T0), EngineError);
+  assert.throws(() => selectNextQuestion(state, BANK, { source: "nope" }, T0), EngineError);
+
+  // Select DG-* item in dhedi mode without leaking forbidden keys
+  const stDhedi = startSession(state, BANK, { mode: "twk", source: "dhedi", target: 3 }, T0);
+  assert.equal(stDhedi.source, "dhedi");
+  assert.equal(stDhedi.eligible_count, 409);
+
+  const q1 = selectNextQuestion(state, BANK, {}, T0);
+  assert.equal(q1.done, false);
+  assert.equal(q1.question_id, "TWK-NAS-101");
+  for (const forbidden of FORBIDDEN_NEXT_FIELDS) {
+    assert.equal(Object.hasOwn(q1, forbidden), false, `bocor: ${forbidden}`);
+  }
+  const item1 = BY_ID.get(q1.question_id);
+  assert.equal(getItemSource(item1), "dhedi");
+  const rec1 = recordAnswer(state, BANK, { questionId: q1.question_id, chosen: item1.scoring.correct_key }, T0);
+  assert.equal(rec1.is_correct, true);
+  assert.equal(rec1.reps, 1);
+
+  // Empty TKP under source=dhedi returns done=true safely
+  const emptyState = createEmptyState();
+  startSession(emptyState, BANK, { mode: "tkp", source: "dhedi", target: 5 }, T0);
+  const doneEmpty = selectNextQuestion(emptyState, BANK, {}, T0);
+  assert.equal(doneEmpty.done, true);
+});
+
+test("storage & engine: kompatibilitas mundur state v1.0 (activeSession tanpa .source)", () => {
+  const adapter = mockAdapter();
+  const v1State = {
+    cardStates: {
+      "TWK-NAS-001": {
+        question_id: "TWK-NAS-001",
+        domain: "TWK",
+        subskill: "TWK-NAS",
+        reps: 1,
+        lapses: 0,
+        near_miss_count: 0,
+        interval_days: 1,
+        due_at: addMinutesIso(T0, 1440),
+        last_chosen: BY_ID.get("TWK-NAS-001").scoring.correct_key,
+        last_score: 5,
+        last_answered_at: T0,
+      },
+      "TKP-PP-001": {
+        question_id: "TKP-PP-001",
+        domain: "TKP",
+        subskill: "TKP-PP",
+        reps: 1,
+        lapses: 0,
+        near_miss_count: 0,
+        interval_days: 1,
+        due_at: addMinutesIso(T0, 1440),
+        last_chosen: keyForScore(BY_ID.get("TKP-PP-001"), 5),
+        last_score: 5,
+        last_answered_at: T0,
+      },
+    },
+    attemptLog: [
+      {
+        id: 1,
+        session_id: "S0001",
+        question_id: "TWK-NAS-001",
+        domain: "TWK",
+        subskill: "TWK-NAS",
+        mode: "mix",
+        chosen: BY_ID.get("TWK-NAS-001").scoring.correct_key,
+        is_correct: 1,
+        score: 5,
+        used_probe: 0,
+        was_review: 0,
+        latency_sec: 12.4,
+        answered_at: T0,
+      },
+      {
+        id: 2,
+        session_id: "S0001",
+        question_id: "TKP-PP-001",
+        domain: "TKP",
+        subskill: "TKP-PP",
+        mode: "mix",
+        chosen: keyForScore(BY_ID.get("TKP-PP-001"), 5),
+        is_correct: 1,
+        score: 5,
+        used_probe: 0,
+        was_review: 0,
+        latency_sec: 18.0,
+        answered_at: T0,
+      },
+    ],
+    rotationCursor: { TWK_cursor: 1, TKP_cursor: 1, last_domain: "TKP" },
+    activeSession: {
+      session_id: "S0002",
+      mode: "twk",
+      domain: "twk",
+      target: 5,
+      subskill: null,
+      always_full: false,
+      allow_probe: true,
+      started_at: T0,
+      answered_ids: ["TWK-NAS-001"],
+      active_pair: null,
+      completed: false,
+    },
+    sessionCounter: 2,
+  };
+  adapter.setItem(STATE_KEY, JSON.stringify(v1State));
+
+  const warnings = [];
+  const store = createStorage(adapter, (code) => warnings.push(code));
+  const loaded = store.loadState();
+  assert.deepEqual(warnings, []);
+  assert.equal(Object.keys(loaded.cardStates).length, 2);
+  assert.equal(loaded.attemptLog.length, 2);
+  assert.equal(Object.hasOwn(loaded.activeSession, "source"), false);
+
+  const status = computeStatus(loaded, BANK, T0);
+  assert.equal(status.bank_counts.total, 559);
+  assert.equal(status.active_session.source, "all");
+  assert.equal(status.active_session.answered, 1);
+
+  const next = selectNextQuestion(loaded, BANK, {}, T0);
+  assert.equal(next.done, false);
+  const nextItem = BY_ID.get(next.question_id);
+  const rec = recordAnswer(
+    loaded,
+    BANK,
+    { questionId: nextItem.id, chosen: nextItem.scoring.correct_key },
+    T0,
+  );
+  assert.equal(rec.is_correct, true);
+  assert.equal(loaded.attemptLog.length, 3);
+  assert.ok(loaded.cardStates["TWK-NAS-001"]);
+  assert.ok(loaded.cardStates["TKP-PP-001"]);
+});
+
+test("golden parity v2.0: --source dhedi, DG-* items, status, record, & stats (0 selisih)", () => {
+  const tmp = mkdtempSync(join(tmpdir(), "botskd-parity-v2-"));
+  const statePath = join(tmp, "state.sqlite");
+  try {
+    const py = (args, now) => {
+      const proc = spawnSync(
+        "python3",
+        [ENGINE_PY, "--state", statePath, "--now", now, "--data-dir", BANK_DIR, ...args],
+        { encoding: "utf8" },
+      );
+      assert.equal(proc.status, 0, `Python gagal: ${proc.stderr}`);
+      return JSON.parse(proc.stdout);
+    };
+
+    const jsState = createEmptyState();
+    const t0 = T0;
+    const pyStart = py(["start", "--mode", "twk", "--source", "dhedi", "--target", "6"], t0);
+    const jsStart = startSession(jsState, BANK, { mode: "twk", source: "dhedi", target: 6 }, t0);
+    assert.equal(jsStart.session_id, pyStart.session_id);
+    assert.equal(jsStart.source, "dhedi");
+    assert.equal(pyStart.source, "dhedi");
+    assert.equal(jsStart.eligible_count, 409);
+    assert.equal(jsStart.eligible_count, pyStart.eligible_count);
+
+    const seenQids = [];
+    for (let turn = 0; turn < 6; turn += 1) {
+      const now = addMinutesIso(t0, turn * 4);
+      const pyNext = py(["next"], now);
+      const jsNext = selectNextQuestion(jsState, BANK, {}, now);
+      assert.equal(jsNext.question_id, pyNext.question_id, `qid beda di turn ${turn}`);
+      assert.equal(jsNext.is_review, pyNext.is_review);
+      assert.deepEqual(jsNext.session_progress, pyNext.session_progress);
+
+      const item = BY_ID.get(pyNext.question_id);
+      assert.equal(getItemSource(item), "dhedi");
+      assert.ok(String(item.seed_id || "").startsWith("DG-"));
+      seenQids.push(item.id);
+
+      let chosen = item.scoring.correct_key;
+      let usedProbe = false;
+      if (turn === 0) chosen = wrongTwkKey(item);
+      if (turn === 3) usedProbe = true;
+
+      const pyArgs = ["record", "--id", item.id, "--chosen", chosen, "--latency-sec", String(12 + turn * 2)];
+      if (usedProbe) pyArgs.push("--used-probe");
+      const pyRec = py(pyArgs, now);
+      const jsRec = recordAnswer(
+        jsState,
+        BANK,
+        { questionId: item.id, chosen, usedProbe, latencySec: 12 + turn * 2 },
+        now,
+      );
+      for (const field of [
+        "question_id",
+        "status",
+        "srs_outcome",
+        "chosen",
+        "score",
+        "is_correct",
+        "used_probe",
+        "was_review",
+        "reps",
+        "lapses",
+        "interval_days",
+        "due_at",
+        "explanation_mode",
+        "session_progress",
+        "session_complete",
+      ]) {
+        assert.deepEqual(jsRec[field], pyRec[field], `field ${field} beda di turn ${turn}`);
+      }
+
+      if (turn === 2) {
+        const pyMidStatus = py(["status"], now);
+        const jsMidStatus = computeStatus(jsState, BANK, now);
+        assert.deepEqual(jsMidStatus, pyMidStatus);
+        assert.equal(jsMidStatus.active_session.source, "dhedi");
+      }
+    }
+
+    assert.ok(seenQids.every((id) => Number(id.split("-")[2]) >= 101));
+
+    const endNow = addMinutesIso(t0, 40);
+    const pyDone = py(["next"], endNow);
+    const jsDone = selectNextQuestion(jsState, BANK, {}, endNow);
+    assert.deepEqual(jsDone, pyDone);
+
+    assert.deepEqual(computeStats(jsState, BANK), py(["stats"], endNow));
+    assert.deepEqual(computeStatus(jsState, BANK, endNow), py(["status"], endNow));
+    assert.deepEqual(getHistory(jsState, 10), py(["history", "--limit", "10"], endNow));
+  } finally {
+    rmSync(tmp, { recursive: true, force: true });
+  }
 });

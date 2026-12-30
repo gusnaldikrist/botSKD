@@ -90,10 +90,11 @@ def test_start_defaults_and_flags_after_subcommand(tmp_path: Path) -> None:
     _, res = run_cli(["start", "--mode", "twk"], state)
     assert res["mode"] == "twk"
     assert res["domain"] == "twk"
+    assert res["source"] == "all"
     assert res["target"] == 10
     assert res["allow_probe"] is True
     assert res["always_full"] is False
-    assert res["eligible_count"] == 75
+    assert res["eligible_count"] == 484
 
     # Flags placed after subcommand work too
     proc = subprocess.run(
@@ -172,7 +173,7 @@ def test_next_autostarts_mix_no_leaks_and_balanced_rotation(tmp_path: Path) -> N
     assert done["progress"] == {"answered": 10, "target": 10}
     assert done["next_due"] is not None
     assert done["session_summary"]["answered"] == 10
-    assert len(all_bank) == 150
+    assert len(all_bank) == 559
 
 
 def test_seed_determinism_and_due_first_ordering(tmp_path: Path) -> None:
@@ -454,8 +455,9 @@ def test_weak_axis_targeting_stats_history_status_and_reset(tmp_path: Path) -> N
 
     # Status & History check
     _, status = run_cli(["status"], state)
-    assert status["bank_counts"]["total"] == 150
+    assert status["bank_counts"]["total"] == 559
     assert status["active_session"]["mode"] == "weak-axis"
+    assert status["active_session"]["source"] == "all"
 
     _, hist = run_cli(["history", "--limit", "2"], state)
     assert len(hist["items"]) == 2
@@ -528,7 +530,7 @@ def test_question_overrides_merge_skip_and_deployed_layout(tmp_path: Path) -> No
 
     # Missing default references/question_overrides.json silently yields {}
     _, st_no_ov = run_cli(["status"], state, script_path=deployed_engine)
-    assert st_no_ov["bank_counts"]["total"] == 150
+    assert st_no_ov["bank_counts"]["total"] == 559
     assert st_no_ov["bank_counts"]["skipped"] == 0
 
     # Missing explicit --overrides exits non-zero
@@ -565,7 +567,7 @@ def test_question_overrides_merge_skip_and_deployed_layout(tmp_path: Path) -> No
 
     # Skipped item excluded from bank_counts and minimal-pair selection (pair MP-TWK-NAS-01 incomplete)
     _, st_ov = run_cli(["status"], state, script_path=deployed_engine)
-    assert st_ov["bank_counts"]["total"] == 149
+    assert st_ov["bank_counts"]["total"] == 558
     assert st_ov["bank_counts"]["skipped"] == 1
 
     # Record attempt on TWK-NAS-001 before skip shouldn't appear in stats when skipped,
@@ -638,4 +640,160 @@ def test_env_seams_and_bank_exhaustion(tmp_path: Path) -> None:
     assert n3["progress"] == {"answered": 2, "target": 10}
     assert n3["next_due"] == "2026-12-30T12:00:00+00:00"
     assert state_file.is_file()
+
+
+def test_search_and_lookup_multi_corpus_dhedi_and_nested(tmp_path: Path) -> None:
+    state = tmp_path / "dhedi_corpus.sqlite"
+
+    # Search hits bank_soal_twk_dhedi_ghazali/
+    _, sr_dhedi = run_cli(["search", "Staatsfundamentalnorm", "--domain", "twk", "--limit", "5"], state)
+    assert len(sr_dhedi["results"]) >= 1
+    assert any(r["doc"].startswith("bank_soal_twk_dhedi_ghazali/") for r in sr_dhedi["results"])
+    assert any("staatsfundamentalnorm" in r["snippet"].lower() for r in sr_dhedi["results"])
+
+    # Recursive search hits nested 05_BANK_SOAL_PILAR_NEGARA/*.md
+    _, sr_nested = run_cli(["search", "TWK-UUD-001", "--domain", "twk", "--limit", "5"], state)
+    assert len(sr_nested["results"]) >= 1
+    assert any(
+        r["doc"] == "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05b_uud_1945.md"
+        for r in sr_nested["results"]
+    )
+
+    # Lookup on DG- items returns verbatim excerpts from bank_soal_twk_dhedi_ghazali/
+    _, lk_nas = run_cli(["lookup", "--id", "TWK-NAS-101"], state)
+    assert lk_nas["question_id"] == "TWK-NAS-101"
+    assert len(lk_nas["excerpts"]) >= 1
+    assert any(
+        ex["source_file"] == "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+        and ex["match_type"] == "citation"
+        and ex["snippet"]
+        for ex in lk_nas["excerpts"]
+    )
+
+    _, lk_pil = run_cli(["lookup", "--id", "TWK-PIL-101"], state)
+    assert lk_pil["question_id"] == "TWK-PIL-101"
+    assert len(lk_pil["excerpts"]) >= 1
+    assert any(
+        ex["source_file"] == "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05a_pancasila.md"
+        and ex["match_type"] == "citation"
+        and ex["snippet"]
+        for ex in lk_pil["excerpts"]
+    )
+
+    # Deployed skill directory layout resolves data/bank_soal_twk_dhedi_ghazali/ cleanly
+    skill_dir = tmp_path / "skill_pkg"
+    scripts_dir = skill_dir / "scripts"
+    data_dir = skill_dir / "data"
+    scripts_dir.mkdir(parents=True)
+    data_dir.mkdir(parents=True)
+    deployed_engine = scripts_dir / "quiz_engine.py"
+    shutil.copy2(ENGINE_PATH, deployed_engine)
+    shutil.copy2(REAL_DATA_DIR / "bank_twk_v1.json", data_dir / "bank_twk_v1.json")
+    shutil.copy2(REAL_DATA_DIR / "bank_tkp_v1.json", data_dir / "bank_tkp_v1.json")
+    shutil.copytree(REPO_ROOT / "bank_soal_twk_dhedi_ghazali", data_dir / "bank_soal_twk_dhedi_ghazali")
+
+    dep_state = tmp_path / "dep_corpus.sqlite"
+    _, dep_sr = run_cli(
+        ["search", "Staatsfundamentalnorm", "--domain", "twk", "--limit", "3"],
+        dep_state,
+        script_path=deployed_engine,
+    )
+    assert any(r["doc"].startswith("bank_soal_twk_dhedi_ghazali/") for r in dep_sr["results"])
+    _, dep_lk = run_cli(["lookup", "--id", "TWK-PIL-101"], dep_state, script_path=deployed_engine)
+    assert any(
+        ex["source_file"] == "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05a_pancasila.md"
+        for ex in dep_lk["excerpts"]
+    )
+
+
+def test_source_filtering_and_mix_balance(tmp_path: Path) -> None:
+    twk_bank, tkp_bank = _load_real_banks()
+    all_bank = {**twk_bank, **tkp_bank}
+
+    # --source dhedi (409 TWK) & --source berasn (75 TWK, 150 mix)
+    state_dhedi = tmp_path / "dhedi.sqlite"
+    _, st_dhedi = run_cli(["start", "--mode", "twk", "--source", "dhedi", "--target", "5"], state_dhedi)
+    assert st_dhedi["source"] == "dhedi"
+    assert st_dhedi["eligible_count"] == 409
+
+    _, st_dhedi_status = run_cli(["status"], state_dhedi)
+    assert st_dhedi_status["active_session"]["source"] == "dhedi"
+
+    for _ in range(5):
+        _, nxt = run_cli(["next"], state_dhedi)
+        assert nxt["done"] is False
+        assert FORBIDDEN_NEXT_FIELDS.isdisjoint(nxt.keys())
+        item = twk_bank[nxt["question_id"]]
+        assert str(item.get("seed_id") or "").startswith("DG-")
+        run_cli(["record", "--id", item["id"], "--chosen", item["scoring"]["correct_key"]], state_dhedi)
+
+    # --source berasn counts
+    state_berasn = tmp_path / "berasn.sqlite"
+    _, st_b_twk = run_cli(["start", "--mode", "twk", "--source", "berasn"], state_berasn)
+    assert st_b_twk["source"] == "berasn"
+    assert st_b_twk["eligible_count"] == 75
+
+    _, st_b_mix = run_cli(["start", "--mode", "mix", "--source", "berasn"], state_berasn)
+    assert st_b_mix["source"] == "berasn"
+    assert st_b_mix["eligible_count"] == 150
+
+    # --mode tkp --source dhedi yields 0 eligible items
+    _, st_d_tkp = run_cli(["start", "--mode", "tkp", "--source", "dhedi"], state_berasn)
+    assert st_d_tkp["eligible_count"] == 0
+    _, done_d_tkp = run_cli(["next"], state_berasn)
+    assert done_d_tkp["done"] is True
+
+    # next --source dhedi overrides session source (without leaking forbidden keys)
+    _, st_all = run_cli(["start", "--mode", "twk", "--source", "all", "--target", "3"], state_berasn)
+    assert st_all["eligible_count"] == 484
+    _, nxt_override = run_cli(["next", "--source", "dhedi"], state_berasn)
+    assert nxt_override["done"] is False
+    assert FORBIDDEN_NEXT_FIELDS.isdisjoint(nxt_override.keys())
+    assert str(twk_bank[nxt_override["question_id"]].get("seed_id") or "").startswith("DG-")
+
+    # mix alternation remains strictly TWK <-> TKP across 484 TWK vs 75 TKP
+    state_mix = tmp_path / "mix_balance.sqlite"
+    run_cli(["start", "--mode", "mix", "--target", "14"], state_mix)
+    domains: list[str] = []
+    for _ in range(14):
+        _, nxt_m = run_cli(["next"], state_mix)
+        assert nxt_m["done"] is False
+        assert FORBIDDEN_NEXT_FIELDS.isdisjoint(nxt_m.keys())
+        qid = nxt_m["question_id"]
+        domains.append(nxt_m["domain"])
+        if nxt_m["domain"] == "TWK":
+            ans = all_bank[qid]["scoring"]["correct_key"]
+        else:
+            ans = _best_tkp_key(all_bank[qid])
+        run_cli(["record", "--id", qid, "--chosen", ans], state_mix)
+    assert domains == ["TWK", "TKP"] * 7
+
+
+def test_legacy_sqlite_session_without_source_compat(tmp_path: Path) -> None:
+    state = tmp_path / "legacy.sqlite"
+    run_cli(["start", "--mode", "twk", "--target", "5"], state)
+    run_cli(["record", "--id", "TWK-NAS-001", "--chosen", "B"], state)
+
+    # Simulate v1.0 SQLite active_session JSON missing the "source" key
+    conn = sqlite3.connect(str(state))
+    row = conn.execute("SELECT value FROM meta WHERE key = 'active_session'").fetchone()
+    assert row is not None
+    legacy_session = json.loads(row[0])
+    legacy_session.pop("source", None)
+    conn.execute(
+        "UPDATE meta SET value = ? WHERE key = 'active_session'",
+        (json.dumps(legacy_session, ensure_ascii=False),),
+    )
+    conn.commit()
+    conn.close()
+
+    _, status = run_cli(["status"], state)
+    assert status["active_session"]["source"] == "all"
+    assert status["subskill_mastery"]["TWK-NAS"]["seen_items"] == 1
+
+    _, nxt = run_cli(["next"], state)
+    assert nxt["done"] is False
+    assert FORBIDDEN_NEXT_FIELDS.isdisjoint(nxt.keys())
+    assert nxt["question_id"] != "TWK-NAS-001"
+
 

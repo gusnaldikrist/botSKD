@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic SKD (TWK & TKP) Quiz Engine for botSKD MVP v1.0.
+"""Deterministic SKD (TWK & TKP) Quiz Engine for botSKD v2.0.
 
 Python 3.12 standard library only — runs standalone both from ~/dev/botSKD/src/
 and when deployed to ~/.gemini/config/skills/skd-twk-tkp-drill/scripts/.
@@ -34,9 +34,9 @@ TKP_PASSING_GRADE = 166
 TKP_MAX_SCORE = 225
 CAT_TRIAGE_SEC = 45
 
-CORPUS_FOLDERS: dict[str, str] = {
-    "twk": "twk_skd_cpns_berasn",
-    "tkp": "tkp_skd_cpns_fandiap",
+CORPUS_FOLDERS: dict[str, tuple[str, ...]] = {
+    "twk": ("twk_skd_cpns_berasn", "bank_soal_twk_dhedi_ghazali"),
+    "tkp": ("tkp_skd_cpns_fandiap",),
 }
 
 FORBIDDEN_NEXT_KEYS: frozenset[str] = frozenset(
@@ -327,16 +327,16 @@ def _discover_corpus_files(
     base_probes.append(SCRIPT_DIR.parent)
 
     for dk in keys:
-        folder_name = CORPUS_FOLDERS[dk]
-        for base in base_probes:
-            folder = base / folder_name
-            if folder.is_dir():
-                for md_path in sorted(folder.glob("*.md")):
-                    rel = f"{folder_name}/{md_path.name}"
-                    if rel not in seen_rel:
-                        seen_rel.add(rel)
-                        discovered.append((rel, md_path))
-                break
+        for folder_name in CORPUS_FOLDERS[dk]:
+            for base in base_probes:
+                folder = base / folder_name
+                if folder.is_dir():
+                    for md_path in sorted(folder.rglob("*.md")):
+                        rel = f"{folder_name}/{md_path.relative_to(folder).as_posix()}"
+                        if rel not in seen_rel:
+                            seen_rel.add(rel)
+                            discovered.append((rel, md_path))
+                    break
     return discovered
 
 
@@ -438,11 +438,21 @@ def _next_due_after(
     return None
 
 
+def _item_source(item: dict[str, Any]) -> str:
+    if str(item.get("seed_id") or "").startswith("DG-"):
+        return "dhedi"
+    source_files = item.get("grounding", {}).get("source_files", [])
+    if any(str(sf).startswith("bank_soal_twk_dhedi_ghazali/") for sf in source_files):
+        return "dhedi"
+    return "berasn"
+
+
 def _eligible_items(
     active_items: list[dict[str, Any]],
     domain: str,
     subskill: str | None,
     answered_ids: set[str],
+    source: str = "all",
 ) -> list[dict[str, Any]]:
     out: list[dict[str, Any]] = []
     for item in active_items:
@@ -453,6 +463,8 @@ def _eligible_items(
         if domain == "tkp" and item["domain"] != "TKP":
             continue
         if subskill and item["subskill"] != subskill:
+            continue
+        if source != "all" and _item_source(item) != source:
             continue
         out.append(item)
     return out
@@ -621,11 +633,13 @@ def _create_session(
     target: int,
     subskill: str | None,
     always_full: bool,
+    source: str = "all",
 ) -> dict[str, Any]:
     session = {
         "session_id": _next_session_id(conn),
         "mode": mode,
         "domain": domain,
+        "source": source,
         "target": target,
         "subskill": subskill,
         "always_full": always_full,
@@ -649,6 +663,7 @@ def cmd_start(
 ) -> dict[str, Any]:
     mode = args.mode
     domain = args.domain.lower()
+    source = args.source
     subskill = args.subskill.upper() if args.subskill else None
 
     if subskill is not None and subskill not in ALL_SUBSKILLS:
@@ -678,7 +693,7 @@ def cmd_start(
     else:
         target = 10
 
-    eligible = _eligible_items(active_items, domain, subskill, set())
+    eligible = _eligible_items(active_items, domain, subskill, set(), source=source)
     if mode == "minimal-pair":
         by_pair: dict[str, list[dict[str, Any]]] = defaultdict(list)
         for it in eligible:
@@ -696,12 +711,14 @@ def cmd_start(
         target=target,
         subskill=subskill,
         always_full=bool(args.full),
+        source=source,
     )
 
     out: dict[str, Any] = {
         "session_id": session["session_id"],
         "mode": session["mode"],
         "domain": session["domain"],
+        "source": session["source"],
         "target": session["target"],
         "subskill": session["subskill"],
         "always_full": session["always_full"],
@@ -724,6 +741,7 @@ def cmd_next(
 ) -> dict[str, Any]:
     session = _get_meta(conn, "active_session")
     if session is None:
+        init_source = args.source if args.source is not None else "all"
         session = _create_session(
             conn=conn,
             now=now,
@@ -732,6 +750,7 @@ def cmd_next(
             target=10,
             subskill=None,
             always_full=False,
+            source=init_source,
         )
 
     subskill_override = args.subskill.upper() if args.subskill else None
@@ -739,6 +758,7 @@ def cmd_next(
         raise EngineError(f"Unknown subskill code: {subskill_override!r}")
 
     effective_subskill = subskill_override if subskill_override is not None else session.get("subskill")
+    effective_source = args.source if args.source is not None else session.get("source", "all")
     answered_ids = set(session.get("answered_ids", []))
     target = int(session["target"])
     mode = session["mode"]
@@ -757,7 +777,9 @@ def cmd_next(
     if len(answered_ids) >= target:
         return _done_payload()
 
-    candidates = _eligible_items(active_items, domain, effective_subskill, answered_ids)
+    candidates = _eligible_items(
+        active_items, domain, effective_subskill, answered_ids, source=effective_source
+    )
     if not candidates:
         return _done_payload()
 
@@ -778,7 +800,11 @@ def cmd_next(
         if active_pair:
             first_id = active_pair["first_id"]
             second_id = active_pair["second_id"]
-            if first_id not in skipped_ids and second_id not in skipped_ids:
+            if (
+                first_id not in skipped_ids
+                and second_id not in skipped_ids
+                and (effective_source == "all" or _item_source(all_by_id[first_id]) == effective_source)
+            ):
                 if first_id not in answered_ids:
                     chosen_item = all_by_id[first_id]
                     pair_status = "first"
@@ -985,6 +1011,7 @@ def cmd_record(
             target=10,
             subskill=None,
             always_full=False,
+            source="all",
         )
 
     pre_row = conn.execute(
@@ -1540,6 +1567,7 @@ def cmd_status(
             "session_id": session["session_id"],
             "mode": session["mode"],
             "domain": session["domain"],
+            "source": session.get("source", "all"),
             "subskill": session.get("subskill"),
             "answered": len(session.get("answered_ids", [])),
             "target": session["target"],
@@ -1739,12 +1767,14 @@ def _build_parser() -> argparse.ArgumentParser:
         default="mix",
     )
     p_start.add_argument("--domain", choices=["twk", "tkp", "mix"], default="mix")
+    p_start.add_argument("--source", choices=["all", "berasn", "dhedi"], default="all")
     p_start.add_argument("--target", type=int, default=None)
     p_start.add_argument("--subskill", default=None)
     p_start.add_argument("--full", action="store_true")
 
     p_next = subparsers.add_parser("next", parents=[common_sub], help="Select next question")
     p_next.add_argument("--subskill", default=None)
+    p_next.add_argument("--source", choices=["all", "berasn", "dhedi"], default=None)
     p_next.add_argument("--seed", type=int, default=None)
 
     p_rec = subparsers.add_parser("record", parents=[common_sub], help="Record user answer")

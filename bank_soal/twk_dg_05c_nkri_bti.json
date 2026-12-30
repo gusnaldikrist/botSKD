@@ -1,0 +1,1304 @@
+[
+  {
+    "id": "TWK-PIL-296",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Keadilan Sosial Atasi Disintegrasi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Kesenjangan pembangunan yang ada di wilayah NKRI dapat memicu terjadinya gerakan separatisme di daerah. Berikut ini yang merupakan salah satu upaya untuk menyelesaikan masalah gerakan separatisme di Indonesia sesuai dengan Pancasila, khususnya sila kelima, adalah...",
+    "options": {
+      "A": "Menumpas segala bentuk gerakan separatis yang mengancam kehidupan masyarakat, bangsa, dan negara",
+      "B": "Menjalankan pembangunan secara sentralisasi agar tercipta keadilan sosial di seluruh wilayah Indonesia",
+      "C": "Melaksanakan pembangunan secara bertahap di daerah terpencil dan tertinggal",
+      "D": "Memprioritaskan pembangunan di daerah terpencil yang rawan konflik dan gerakan separatis",
+      "E": "Melaksanakan pembangunan yang merata di seluruh wilayah Indonesia"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 4 Q4 (Keadilan Sosial Sila 5 Pemerataan dibandingkan Sentralisasi)",
+    "decision_tree_node": "Klaster 4 Q4",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "sentralisasi_bias",
+      "penanganan_represif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #52 | 31:02–33:48]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Butir Sila ke-5); UUD NRI Tahun 1945 Pasal 18"
+    },
+    "rationale": {
+      "key_reason": "Akar kesenjangan pembangunan antarwilayah hanya dapat diselesaikan dengan prinsip pemerataan sesuai sila kelima Pancasila. Melaksanakan pembangunan yang merata di seluruh wilayah Indonesia menghilangkan kecemburuan sosial pemicu separatisme.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena penumpasan militer berfokus pada pendekatan keamanan sila ketiga, bukan keadilan sosial. Tindakan represif tidak menyelesaikan akar masalah ketimpangan ekonomi daerah.",
+        "B": "Opsi ini salah karena pembangunan secara sentralisasi memusatkan keputusan di pusat dan bertentangan dengan otonomi daerah. Sentralisasi justru berisiko memperlebar ketimpangan wilayah terpencil.",
+        "C": "Opsi ini kurang tepat dibandingkan opsi E karena penahapan tanpa jaminan pemerataan menyeluruh tetap menyisakan ketimpangan. Sila kelima menuntut pemerataan keadilan bagi seluruh rakyat.",
+        "D": "Opsi ini membatasi fokus pembangunan hanya pada daerah rawan konflik, sehingga mengabaikan prinsip keadilan menyeluruh. Pendekatan tersebut berpotensi menimbulkan kecemburuan di daerah tertinggal yang damai.",
+        "E": "Opsi ini tepat karena frasa pembangunan merata di seluruh wilayah merupakan inti sila kelima keadilan sosial. Pemerataan kesejahteraan menghilangkan alasan ketidakpuasan pemicu gerakan separatisme."
+      },
+      "mnemonic": "Atasi kesenjangan pemicu separatisme dengan Sila 5 lewat pembangunan yang merata di seluruh wilayah.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-001"
+  },
+  {
+    "id": "TWK-PIL-297",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Bhinneka Tunggal Ika: Makna Kosakata Bacaan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Keberagaman suku, bahasa daerah, dan adat istiadat di Indonesia memerlukan fondasi persatuan yang kokoh agar tidak mudah retak oleh gesekan sosial. Semboyan Bhinneka Tunggal Ika hadir sebagai prinsip fundamental yang menyatukan perbedaan tanpa menghapus jati diri tiap daerah. Dalam kehidupan sehari-hari, sikap saling menghormati antarwarga menjadi kunci utama terciptanya kerukunan sosial di lingkungan majemuk. Pendidikan karakter di sekolah juga perlu menanamkan kesadaran bahwa perbedaan budaya adalah kekayaan bersama bangsa. Dengan komitmen kebangsaan yang inklusif, masyarakat dapat merawat harmoni sekaligus memperkuat ketahanan sosial nasional. Kata yang tepat untuk menggantikan kata \"fundamental\" dalam bacaan tersebut adalah...",
+    "options": {
+      "A": "Primer",
+      "B": "Komplementer",
+      "C": "Sekunder",
+      "D": "Penting",
+      "E": "Mendasar"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 8 & Klaster 7 (Ketepatan Makna Leksikal Konteks Bhinneka Tunggal Ika)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "sinonim_kurang_tepat",
+      "antonim_pelengkap"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #45 | 13:12–17:03]"
+      ],
+      "primary_ref": "KBBI VI Daring (Lema: fundamental); PP No. 66 Tahun 1951"
+    },
+    "rationale": {
+      "key_reason": "Dalam KBBI VI, kata fundamental bermakna bersifat dasar, pokok, atau asas yang paling utama. Kata mendasar menggantikan kata fundamental secara tepat dalam konteks prinsip pemersatu Bhinneka Tunggal Ika.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena primer lebih merujuk pada urutan pertama atau kebutuhan utama ekonomi. Kata tersebut tidak sepadan secara nuansa dengan asas dasar persatuan bangsa.",
+        "B": "Opsi ini keliru karena komplementer berarti bersifat melengkapi atau tambahan. Makna pelengkap bertolak belakang dengan sifat fundamental yang menjadi fondasi utama.",
+        "C": "Opsi ini salah karena sekunder berarti tingkatan kedua atau bukan yang utama. Penggantian dengan sekunder akan melemahkan kedudukan pokok semboyan Bhinneka Tunggal Ika.",
+        "D": "Opsi ini terlalu umum karena penting hanya menyatakan nilai guna, belum menyentuh makna asas atau fondasi. Kata mendasar jauh lebih presisi memadani fundamental.",
+        "E": "Opsi ini tepat karena mendasar merupakan padanan kata baku untuk fundamental dalam bahasa Indonesia. Konteks kalimat menuntut makna prinsip pokok yang menjadi fondasi persatuan."
+      },
+      "mnemonic": "Fundamental dalam KBBI berarti bersifat dasar atau pokok, padanan tepatnya adalah mendasar.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-002"
+  },
+  {
+    "id": "TWK-PIL-298",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Bhinneka Tunggal Ika: Keadilan Sosial dalam Keberagaman",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan pernyataan berikut! 1) Meningkatkan toleransi beragama. 2) Menghargai setiap kebudayaan. 3) Menciptakan perdamaian sosial. 4) Meningkatkan kepedulian antarsesama. 5) Memberi bantuan secara merata. Berdasarkan pernyataan tersebut, implementasi nilai keadilan sosial dalam mewujudkan harmoni keberagaman adalah...",
+    "options": {
+      "A": "1 dan 2",
+      "B": "3 dan 5",
+      "C": "3 dan 4",
+      "D": "2 dan 3",
+      "E": "1 dan 3"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 4 Q4 (Keadilan Sosial Sila 5 dibandingkan Sila 1, 2, dan 3)",
+    "decision_tree_node": "Klaster 4 Q4",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "terkecoh_harmoni_agama"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #41 | 08:15–11:18]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Butir Sila ke-5); Prinsip Bhinneka Tunggal Ika"
+    },
+    "rationale": {
+      "key_reason": "Pertanyaan mengunci aspek keadilan sosial pada sila kelima dalam bingkai harmoni masyarakat majemuk. Menciptakan perdamaian sosial yang berkeadilan dan memberi bantuan secara merata mewakili prinsip tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena poin (1) toleransi beragama merupakan sila pertama dan poin (2) menghargai budaya merupakan sila ketiga. Keduanya belum menyentuh aspek keadilan sosial sila kelima.",
+        "B": "Opsi ini tepat karena poin (5) memberi bantuan secara merata merupakan ciri khas sila kelima bersama poin (3) perdamaian sosial. Pemerataan bantuan mencegah ketimpangan antarkelompok.",
+        "C": "Opsi ini salah karena memasukkan poin (4) kepedulian antarsesama yang berfokus pada empati antarpribadi sila kedua. Kepedulian personal berbeda dari distribusi bantuan merata.",
+        "D": "Opsi ini meleset karena poin (2) menghargai kebudayaan lebih tepat masuk sila ketiga persatuan Indonesia. Opsi ini tidak menyertakan unsur pemerataan bantuan pada poin (5).",
+        "E": "Opsi ini gugur karena poin (1) berfokus pada hubungan antarumat beragama pada sila pertama. Unsur pemerataan keadilan sosial tidak muncul dalam kombinasi ini."
+      },
+      "mnemonic": "Keadilan sosial selalu membawa kata kunci pemerataan bantuan dan perdamaian sosial bersama.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-003"
+  },
+  {
+    "id": "TWK-PIL-299",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Penyelarasan Perda dengan Kebijakan Nasional",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pada tahun 2021, sebuah daerah di Indonesia mengeluarkan peraturan daerah (Perda) yang mengatur pembatasan aktivitas usaha kecil di wilayahnya. Perda tersebut ternyata bertentangan dengan kebijakan nasional yang mendukung pengembangan usaha mikro, kecil, dan menengah (UMKM). Dalam menghadapi situasi ini, pemerintah daerah (Pemda) harus mengambil langkah tepat untuk menyelaraskan kebijakan lokal dengan peraturan pusat. Langkah paling tepat yang harus diambil oleh Pemda adalah...",
+    "options": {
+      "A": "Melakukan musyawarah dengan pemerintah pusat untuk mencari solusi terbaik bagi Pemda maupun pemerintah pusat",
+      "B": "Perda tersebut tetap dapat dijalankan setelah mendapatkan izin dari pemerintah pusat",
+      "C": "Mengusulkan revisi Perda agar selaras dengan kebijakan nasional dan melakukan sosialisasi kepada masyarakat",
+      "D": "Melakukan dialog dengan masyarakat untuk mencari solusi alternatif tanpa melibatkan pemerintah pusat",
+      "E": "Perda tersebut tetap dapat dijalankan karena merupakan bagian dari otonomi daerah"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 6 & Sumbu 4 (Hierarki Peraturan UU 12/2011 dibandingkan Otonomi Absolut)",
+    "decision_tree_node": "Sumbu 4",
+    "trap_tags": [
+      "absolutisme_otonomi_daerah",
+      "salah_prosedur_hukum"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #38 | 70:32–74:12]"
+      ],
+      "primary_ref": "UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan; UU No. 23 Tahun 2014"
+    },
+    "rationale": {
+      "key_reason": "Menurut asas hierarki peraturan perundang-undangan, Perda tidak boleh bertentangan dengan peraturan dan kebijakan nasional di atasnya. Pemda wajib mengusulkan revisi Perda agar selaras serta menyosialisasikannya kepada warga.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena aturan hukum yang bertentangan dengan regulasi lebih tinggi harus diubah secara yuridis, bukan dinegosiasikan. Musyawarah tidak dapat melegalkan Perda yang menyalahi aturan pusat.",
+        "B": "Opsi ini salah karena pemerintah pusat tidak dapat memberi izin pelaksanaan Perda yang bertentangan dengan kebijakan nasional. Ketentuan yang menyalahi aturan di atasnya batal secara hukum.",
+        "C": "Opsi ini tepat karena revisi Perda memperbaiki cacat hukum dan menyelaraskannya dengan dukungan UMKM nasional. Sosialisasi kepada masyarakat memastikan pelaku usaha memahami aturan baru.",
+        "D": "Opsi ini melanggar tata kelola NKRI karena Pemda berjalan sendiri tanpa koordinasi dengan pemerintah pusat. Daerah merupakan subsistem dalam negara kesatuan, bukan negara bagian terpisah.",
+        "E": "Opsi ini terjebak paham otonomi absolut yang keliru. Otonomi daerah tetap berada dalam koridor hukum nasional dan pengawasan pemerintah pusat."
+      },
+      "mnemonic": "Perda bertentangan dengan aturan pusat wajib direvisi dan disosialisasikan, tidak boleh tetap berjalan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-004"
+  },
+  {
+    "id": "TWK-PIL-300",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Bhinneka Tunggal Ika: Fungsi Toleransi Beragama",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dewasa ini sering terjadi kekerasan yang mengatasnamakan kepentingan agama. Tindakan tersebut tentu bertentangan dengan Pancasila, terutama sila pertama. Oleh sebab itu, perlu adanya sikap toleransi antarumat beragama. Mengapa toleransi antarumat beragama penting ditumbuhkan dalam kehidupan masyarakat?",
+    "options": {
+      "A": "Toleransi akan menyatukan agama yang berbeda",
+      "B": "Toleransi akan menghilangkan segala perbedaan agama dalam bingkai persatuan",
+      "C": "Toleransi akan menyamakan semua agama yang ada di Indonesia",
+      "D": "Toleransi akan menciptakan kerukunan antarumat seagama",
+      "E": "Toleransi akan mempererat persaudaraan antarpemeluk agama"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 7 & Sumbu 4 (Menjaga Perbedaan dalam Persaudaraan dibandingkan Penyeragaman)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "penyeragaman_keyakinan",
+      "eksklusif_seagama"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #36 | 24:16–27:36]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 29; Prinsip Bhinneka Tunggal Ika"
+    },
+    "rationale": {
+      "key_reason": "Bhinneka Tunggal Ika menghormati kemajemukan keyakinan tanpa melebur atau menghapus perbedaan ajaran agama. Toleransi mempererat persaudaraan antarpemeluk agama yang berbeda dalam kehidupan bermasyarakat.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena toleransi tidak mencampuradukkan atau menyatukan ajaran agama yang berbeda. Setiap pemeluk berhak menjalankan akidah masing-masing secara murni.",
+        "B": "Opsi ini bertentangan dengan hakikat Bhinneka Tunggal Ika yang mengakui keberagaman sebagai kenyataan. Perbedaan keyakinan tidak boleh dihilangkan demi persatuan.",
+        "C": "Opsi ini salah karena menyamakan semua agama mencederai kemandirian iman tiap umat beragama. Toleransi berarti saling menghormati perbedaan, bukan menyeragamkan keyakinan.",
+        "D": "Opsi ini terlalu sempit karena hanya menyasar kerukunan di dalam satu kelompok agama yang sama. Soal menekankan pentingnya toleransi antarumat beragama yang berbeda.",
+        "E": "Opsi ini tepat karena mempererat persaudaraan antarpemeluk agama menjaga harmoni tanpa menghapus identitas iman masing-masing. Rasa persaudaraan mencegah konflik berlatar agama."
+      },
+      "mnemonic": "Toleransi tidak menyamakan atau menghilangkan agama, melainkan mempererat persaudaraan antarpemeluk.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-005"
+  },
+  {
+    "id": "TWK-PIL-301",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Makna Kalimat Dibagi Atas dalam Otonomi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Kalimat \"dibagi atas\" dalam konteks negara kesatuan Indonesia pada Pasal 18 ayat (1) UUD NRI Tahun 1945 menunjukkan bahwa negara adalah satu kesatuan utuh yang dibagi menjadi daerah administratif. Apa implikasi dari pengertian tersebut bagi pelaksanaan otonomi daerah?",
+    "options": {
+      "A": "Daerah diberikan otonomi tanpa adanya campur tangan pemerintah pusat",
+      "B": "Daerah berhak membuat kebijakan administratif tanpa perlu berkoordinasi dengan pemerintah pusat",
+      "C": "Daerah hanya diberi otonomi secara terbatas dalam batas yang tidak mengancam keutuhan negara",
+      "D": "Daerah dapat memisahkan diri apabila merasa tidak puas dengan kebijakan pemerintah pusat",
+      "E": "Otonomi daerah membuat negara menganut prinsip sentralisasi yang terbatas"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 6 & Sumbu 4 (Desentralisasi NKRI Terbatas dibandingkan Negara Federal)",
+    "decision_tree_node": "Klaster 6",
+    "trap_tags": [
+      "absolutisme_otonomi",
+      "konsep_negara_federal"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #35 | 01:13–06:25]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 1 ayat (1) dan Pasal 18 ayat (1)"
+    },
+    "rationale": {
+      "key_reason": "Frasa dibagi atas menegaskan kedaulatan tertinggi berada di tingkat negara kesatuan, bukan pada daerah bagian. Oleh karena itu, kewenangan otonomi daerah bersifat terbatas agar tidak mengancam keutuhan NKRI.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena pemerintah pusat tetap memiliki kewenangan pengawasan dan urusan pemerintahan absolut seperti pertahanan serta moneter. Otonomi tidak berarti bebas total dari pusat.",
+        "B": "Opsi ini salah karena pelaksanaan otonomi daerah wajib berkoordinasi dengan pemerintah pusat dalam sistem NKRI. Kebijakan daerah tidak boleh bertentangan dengan hukum nasional.",
+        "C": "Opsi ini tepat karena otonomi dalam negara kesatuan diselenggarakan secara luas namun tetap terbatas oleh keutuhan NKRI. Daerah tidak memiliki kedaulatan terpisah dari negara induk.",
+        "D": "Opsi ini bertentangan dengan prinsip negara kesatuan yang tidak mengakui hak memisahkan diri. Kemerdekaan daerah terpisah hanya dikenal dalam wacana konfederasi longgar.",
+        "E": "Opsi ini terbalik karena otonomi daerah menerapkan asas desentralisasi, bukan sentralisasi. Kewenangan urusan tertentu diserahkan kepada daerah dalam bingkai NKRI."
+      },
+      "mnemonic": "Negara kesatuan dibagi atas daerah berarti otonomi tetap berkoordinasi dan tidak mengancam keutuhan NKRI.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-006"
+  },
+  {
+    "id": "TWK-PIL-302",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Alasan Bentuk Negara Kesatuan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pasal 1 ayat (1) UUD NRI Tahun 1945 menegaskan bahwa Indonesia adalah negara kesatuan. Mengapa bentuk negara kesatuan dianggap paling ideal untuk Indonesia dibandingkan dengan sistem federal?",
+    "options": {
+      "A": "Karena bentuk negara kesatuan menjamin setiap daerah dapat menjadi negara merdeka sendiri",
+      "B": "Karena negara kesatuan memperkuat persatuan dan mencegah potensi perpecahan bangsa",
+      "C": "Karena bentuk negara kesatuan sesuai dengan Pancasila sebagai falsafah bangsa",
+      "D": "Karena sistem federal lebih mengutamakan kesejahteraan daerah dibandingkan persatuan bangsa",
+      "E": "Karena sistem federal menghilangkan otonomi daerah"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 6 & Sumbu 5 (Keunggulan Persatuan NKRI dibandingkan Sistem Federal)",
+    "decision_tree_node": "Klaster 6",
+    "trap_tags": [
+      "pemahaman_terbalik_federal",
+      "terlalu_umum"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #35 | 06:34–11:16]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 1 ayat (1); Sejarah RIS 1949 menuju NKRI 1950"
+    },
+    "rationale": {
+      "key_reason": "Indonesia memiliki wilayah kepulauan luas serta masyarakat yang sangat majemuk dari segi suku dan budaya. Bentuk negara kesatuan mengikat seluruh wilayah dalam satu kedaulatan agar terhindar dari perpecahan.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena negara kesatuan justru menolak berdirinya negara-negara bagian yang berdaulat sendiri. Setiap daerah merupakan bagian tak terpisahkan dari satu negara induk.",
+        "B": "Opsi ini tepat karena negara kesatuan memusatkan kedaulatan untuk menjaga persatuan bangsa yang majemuk. Pengalaman sejarah RIS membuktikan federalisme rawan memicu perpecahan di Indonesia.",
+        "C": "Opsi ini terlalu normatif dan belum menjelaskan alasan strategis mengapa kesatuan lebih unggul daripada federal. Soal menanyakan perbandingan fungsional kedua bentuk negara.",
+        "D": "Opsi ini tidak akurat karena sistem federal tidak otomatis menjamin kesejahteraan lebih baik dibanding negara kesatuan. Kemakmuran rakyat bergantung pada pemerataan tata kelola.",
+        "E": "Opsi ini terbalik karena negara bagian dalam sistem federal justru memiliki kekuasaan otonom sangat besar. Sistem federal bukan menghilangkan otonomi, melainkan membagi kedaulatan negara bagian."
+      },
+      "mnemonic": "NKRI dipilih di Indonesia untuk mengikat kemajemukan dan mencegah perpecahan antardaerah.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-007"
+  },
+  {
+    "id": "TWK-PIL-303",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Wujud Bela NKRI Pelajar",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan poin-poin berikut ini! 1. Mengikuti upacara bendera. 2. Menolong teman. 3. Membantu orang tua. 4. Rajin belajar untuk meraih nilai ujian pribadi. 5. Mengikuti kepramukaan. Yang merupakan wujud bela NKRI melalui pembinaan kebangsaan di lingkungan sekolah terdapat pada nomor...",
+    "options": {
+      "A": "2 dan 3",
+      "B": "2 dan 5",
+      "C": "1 dan 2",
+      "D": "1 dan 4",
+      "E": "1 dan 5"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Sumbu 5 & Klaster 3 (Skala Kebangsaan Sekolah dibandingkan Relasi Keluarga/Teman)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "salah_skala_objek",
+      "perilaku_privat_keluarga"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #34 | 06:23–10:12]"
+      ],
+      "primary_ref": "UU No. 12 Tahun 2010 tentang Gerakan Pramuka; Pembinaan Bela Negara Pelajar"
+    },
+    "rationale": {
+      "key_reason": "Wujud bela NKRI di sekolah ditandai oleh aktivitas kebangsaan yang melatih disiplin, cinta tanah air, dan pengabdian negara. Mengikuti upacara bendera dan kepramukaan menanamkan kedua unsur tersebut secara terstruktur.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena menolong teman dan membantu orang tua berada pada lingkup relasi antarpribadi serta keluarga. Keduanya baik secara moral, namun belum langsung menyasar kebangsaan.",
+        "B": "Opsi ini salah karena mencampur kepramukaan dengan tindakan menolong teman. Menolong teman lebih merupakan empati pergaulan sehari-hari daripada pembinaan bela negara.",
+        "C": "Opsi ini kurang tepat karena poin (2) tidak memuat pembinaan kesadaran bernegara secara khusus. Upacara bendera perlu dipasangkan dengan kegiatan kebangsaan sejenis seperti pramuka.",
+        "D": "Opsi ini tidak tepat karena poin (4) berfokus pada pencapaian nilai ujian pribadi sebagai siswa. Kegiatan pramuka secara resmi berfungsi membina karakter cinta tanah air dan bela negara bersama.",
+        "E": "Opsi ini tepat karena upacara bendera menghormati simbol negara dan kepramukaan melatih kedisiplinan serta kesiapan bela negara. Keduanya langsung berorientasi pada kepentingan bangsa dan negara."
+      },
+      "mnemonic": "Wujud bela NKRI pelajar yang langsung mengarah ke negara adalah upacara bendera dan pramuka.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-008"
+  },
+  {
+    "id": "TWK-PIL-304",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Kewenangan DPD pada RUU Otonomi Daerah",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "DPD memiliki kewenangan menyampaikan pertimbangan dalam perumusan undang-undang yang berkaitan dengan otonomi daerah. Apa dampak utama jika Dewan Perwakilan Daerah (DPD) tidak menjalankan fungsinya dengan baik dalam memberikan pertimbangan atas RUU yang berkaitan dengan otonomi daerah?",
+    "options": {
+      "A": "RUU otonomi daerah akan berjalan lancar tanpa hambatan",
+      "B": "RUU otonomi daerah menjadi kurang berkualitas dan tidak sesuai dengan kebutuhan daerah",
+      "C": "Terjadinya konflik antara pemerintah pusat dan daerah dalam perumusan RUU otonomi daerah",
+      "D": "Pemerintah pusat akan sepenuhnya mengambil alih semua keputusan mengenai daerah",
+      "E": "Meningkatnya ketidakpuasan masyarakat terhadap pemerintah daerah"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 1 & Sumbu 6 (Dampak Spesifik pada RUU dibandingkan Dampak Politik Umum)",
+    "decision_tree_node": "Sumbu 6",
+    "trap_tags": [
+      "dampak_terlalu_umum",
+      "dampak_positif_terbalik"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #31 | 13:27–16:21]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 22D ayat (2)"
+    },
+    "rationale": {
+      "key_reason": "DPD bertugas menyalurkan aspirasi dan kepentingan khas setiap provinsi dalam proses legislasi otonomi daerah. Jika fungsi pertimbangan itu lemah, substansi RUU otonomi daerah kehilangan relevansi dengan kebutuhan nyata daerah.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena soal menanyakan dampak negatif akibat tidak berjalannya fungsi konstitusional DPD. Kelancaran proses tanpa masukan daerah bukan jawaban yang logis.",
+        "B": "Opsi ini tepat karena secara spesifik menunjuk akibat langsung terhadap kualitas RUU otonomi daerah. Tanpa pertimbangan DPD, rancangan undang-undang berisiko tidak menjawab kebutuhan riil daerah.",
+        "C": "Opsi ini belum tentu terjadi secara otomatis hanya karena lemahnya pertimbangan DPD. Pembahasan RUU di DPR dan Presiden tetap berjalan sesuai mekanisme legislasi nasional.",
+        "D": "Opsi ini bertentangan dengan pembagian kewenangan otonomi daerah dalam konstitusi. Pemerintah pusat tidak serta-merta menghapus seluruh kewenangan daerah akibat lemahnya fungsi DPD.",
+        "E": "Opsi ini melenceng karena menyasar ketidakpuasan warga terhadap pemerintah daerah, padahal fokus pertanyaan ada pada kualitas RUU otonomi daerah di tingkat pusat."
+      },
+      "mnemonic": "Fungsi DPD lemah berdampak langsung pada kualitas RUU otonomi daerah yang jauh dari kebutuhan daerah.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-009"
+  },
+  {
+    "id": "TWK-PIL-305",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Bhinneka Tunggal Ika: Strategi Pendidikan Kebinekaan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Bhinneka Tunggal Ika, semboyan bangsa Indonesia yang berarti \"Berbeda-beda tetapi tetap satu\", sering menghadapi berbagai ancaman yang dapat merusak kesatuan dan persatuan bangsa. Di antara langkah-langkah berikut, manakah yang paling efektif untuk mengatasi ancaman terhadap Bhinneka Tunggal Ika?",
+    "options": {
+      "A": "Mengadakan lomba-lomba antarsekolah yang menampilkan keragaman budaya daerah untuk meningkatkan penghargaan terhadap kebinekaan",
+      "B": "Melibatkan pemengaruh dan tokoh masyarakat dalam kampanye media sosial untuk mempromosikan nilai kebinekaan dan persatuan",
+      "C": "Menyusun dan mengimplementasikan program pendidikan yang berfokus pada pemahaman dan penghargaan kebinekaan di sekolah",
+      "D": "Mengembangkan program pertukaran pelajar antardaerah untuk mempererat hubungan antargenerasi muda dari berbagai budaya",
+      "E": "Mengadakan seminar dan lokakarya mengenai pentingnya toleransi serta kerukunan antarumat beragama di berbagai daerah"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 1 & Klaster 7 (Program Kurikulum Berkelanjutan dibandingkan Acara Insidental)",
+    "decision_tree_node": "Sumbu 1",
+    "trap_tags": [
+      "kegiatan_insidental_jangka_pendek",
+      "jangkauan_terbatas"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #31 | 16:28–19:09]"
+      ],
+      "primary_ref": "UU No. 20 Tahun 2003 tentang Sisdiknas; Penguatan Pendidikan Kebinekaan"
+    },
+    "rationale": {
+      "key_reason": "Ancaman perpecahan membutuhkan solusi yang terstruktur, merata, dan berkelanjutan bagi seluruh generasi muda. Program pendidikan kebinekaan di sekolah menjangkau siswa secara sistematis dibandingkan acara yang bersifat sementara.",
+      "option_analysis": {
+        "A": "Opsi ini berupa perlombaan budaya yang bersifat insidental dan hanya diikuti sebagian peserta. Efek pemahamannya tidak sekuat pembinaan sistematis dalam program pembelajaran.",
+        "B": "Opsi ini bergantung pada jangkauan kampanye media sosial yang mudah berlalu seiring tren digital. Kampanye daring tidak menggantikan pendidikan karakter yang terstruktur.",
+        "C": "Opsi ini tepat karena kurikulum dan program pendidikan di sekolah membentuk karakter toleransi secara menyeluruh dan berkelanjutan. Sekolah menjangkau generasi muda lintas daerah.",
+        "D": "Opsi ini memiliki jangkauan peserta yang terbatas karena hanya diikuti sejumlah pelajar terpilih. Program pertukaran tidak merata menyentuh seluruh siswa di tanah air.",
+        "E": "Opsi ini bersifat kegiatan seremonial berkala yang pesertanya terbatas pada kalangan tertentu. Seminar sesaat kurang efektif menanamkan nilai jangka panjang dibandingkan program sekolah."
+      },
+      "mnemonic": "Atasi ancaman Bhinneka Tunggal Ika paling efektif lewat program pendidikan berkelanjutan di sekolah.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-010"
+  },
+  {
+    "id": "TWK-PIL-306",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Dampak Ketimpangan Sumber Daya Alam",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Salah satu hambatan dan tantangan yang dihadapi Indonesia adalah ketidaksetaraan distribusi kekayaan alam di setiap daerah. Hal tersebut dapat berdampak buruk terhadap keutuhan NKRI. Bagaimana dampak dari ketidaksetaraan ini terhadap stabilitas negara?",
+    "options": {
+      "A": "Memperburuk kerusakan lingkungan dan alam di Indonesia",
+      "B": "Meningkatkan tingkat kebahagiaan masyarakat",
+      "C": "Mengurangi ketegangan sosial",
+      "D": "Memperburuk ketidakpuasan politik dan ekonomi",
+      "E": "Lunturnya nilai-nilai luhur di tengah masyarakat"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 1 & Klaster 7 (Ketimpangan Distribusi Kekayaan Alam terhadap Stabilitas)",
+    "decision_tree_node": "Sumbu 1",
+    "trap_tags": [
+      "dampak_eksploitasi_berbeda",
+      "dampak_positif_mustahil"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #29 | 08:50–12:26]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 33 ayat (3); UU No. 1 Tahun 2022 tentang HKPD"
+    },
+    "rationale": {
+      "key_reason": "Ketika daerah penghasil maupun daerah tertinggal merasa distribusi hasil kekayaan alam tidak adil, muncul rasa ketidakadilan struktural. Kondisi tersebut memicu ketidakpuasan politik dan ekonomi yang mengancam stabilitas negara.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena kerusakan lingkungan merupakan akibat dari eksploitasi alam berlebihan tanpa kendali. Soal secara spesifik menanyakan dampak dari ketimpangan distribusi kekayaan alam.",
+        "B": "Opsi ini salah secara logika karena ketimpangan pembagian hasil alam justru menurunkan kesejahteraan warga. Ketidakadilan ekonomi tidak mungkin menaikkan kebahagiaan masyarakat.",
+        "C": "Opsi ini bertolak belakang dengan kenyataan bahwa ketimpangan ekonomi memperuncing konflik antarwilayah. Ketidaksetaraan distribusi memicu gesekan, bukan meredakannya.",
+        "D": "Opsi ini tepat karena rasa tidak adil atas pembagian sumber daya memunculkan gejolak politik dan keresahan ekonomi daerah. Ketidakpuasan tersebut menjadi pemicu utama gangguan stabilitas NKRI.",
+        "E": "Opsi ini terlalu abstrak dan lebih dekat dengan dampak arus globalisasi sosial budaya. Ketimpangan distribusi sumber daya terutama memengaruhi relasi ekonomi dan politik antardaerah."
+      },
+      "mnemonic": "Ketimpangan distribusi kekayaan alam langsung memperburuk ketidakpuasan politik dan ekonomi daerah.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-011"
+  },
+  {
+    "id": "TWK-PIL-307",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Peran Warga Atasi Separatisme",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Salah satu gangguan terhadap keutuhan NKRI yang masih terjadi di Indonesia adalah gerakan separatisme dan radikalisme. Kedua hal tersebut dapat mengancam kedaulatan NKRI. Bagaimana peran masyarakat dalam menanggulangi gangguan ini?",
+    "options": {
+      "A": "Dengan memperkuat identitas daerah masing-masing",
+      "B": "Dengan mendorong penerapan otonomi daerah secara progresif",
+      "C": "Dengan melarang seluruh kegiatan politik di tingkat lokal maupun nasional",
+      "D": "Dengan menindak langsung kegiatan yang mengarah kepada radikalisme dan separatisme",
+      "E": "Dengan menggalang kesepahaman dan dialog antarwarga"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Sumbu 3 & Sumbu 4 (Peran Warga Sipil dibandingkan Wewenang Aparat dan Pemda)",
+    "decision_tree_node": "Sumbu 4",
+    "trap_tags": [
+      "melampaui_kewenangan_warga",
+      "primordialisme_daerah"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #29 | 12:35–15:46]"
+      ],
+      "primary_ref": "Perpres No. 7 Tahun 2021 tentang RAN PE; Ketahanan Sosial Masyarakat"
+    },
+    "rationale": {
+      "key_reason": "Pertanyaan berfokus pada peran warga masyarakat sipil sesuai batas kewenangannya di lingkungan sosial. Menggalang kesepahaman dan dialog antarwarga meredam paham ekstrem secara damai tanpa melanggar hukum.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena penonjolan identitas daerah secara sempit justru menyuburkan primordialisme. Sikap kedaerahan berlebihan melemahkan semangat persatuan nasional.",
+        "B": "Opsi ini menggeser fokus dari peran masyarakat menjadi kebijakan tata kelola pemerintahan daerah. Pengaturan otonomi progresif merupakan ranah pembentuk undang-undang dan pemerintah.",
+        "C": "Opsi ini salah karena pelarangan seluruh kegiatan politik melanggar hak konstitusional warga dalam negara demokrasi. Selain itu, masyarakat tidak berwenang mengeluarkan larangan politik.",
+        "D": "Opsi ini berbahaya karena penindakan langsung secara paksa hanya menjadi kewenangan aparat penegak hukum TNI dan Polri. Tindakan warga sendiri berisiko menjadi aksi main hakim sendiri.",
+        "E": "Opsi ini tepat karena dialog dan kesepahaman antarwarga menumbuhkan ketahanan sosial dari tingkat akar rumput. Cara persuasif itu efektif mencegah masuknya paham radikal di masyarakat."
+      },
+      "mnemonic": "Peran warga hadapi radikalisme selalu jalur persuasif: dialog dan kesepahaman antarwarga.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-012"
+  },
+  {
+    "id": "TWK-PIL-308",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Peran Pemerintah Kelola Politik Ekstrem",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Tantangan terhadap keutuhan Negara Kesatuan Republik Indonesia (NKRI) sering kali muncul dari perbedaan pandangan politik yang ekstrem di antara masyarakat. Perbedaan pandangan ini, jika tidak dikelola dengan baik, dapat memicu ketegangan dan konflik yang lebih besar di dalam masyarakat. Dalam situasi seperti ini, peran pemerintah sangat penting untuk menciptakan suasana kondusif dan mencegah terjadinya perpecahan. Bagaimana sebaiknya pemerintah mengelola tantangan ini untuk menjaga stabilitas dan mencegah konflik?",
+    "options": {
+      "A": "Dengan membubarkan kelompok politik yang memiliki pandangan ekstrem",
+      "B": "Dengan menggerakkan TNI dan Polri untuk melakukan tindakan tegas bagi kelompok politik yang berkonflik",
+      "C": "Dengan melarang seluruh kegiatan politik di media sosial",
+      "D": "Dengan memfasilitasi serta mendorong dialog terbuka antara kelompok-kelompok politik yang berbeda",
+      "E": "Dengan membuat kebijakan yang tegas bagi kelompok politik di masyarakat"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 4 (Pendekatan Dialog Demokratis dibandingkan Tindakan Represif Otoriter)",
+    "decision_tree_node": "Sumbu 4",
+    "trap_tags": [
+      "absolutisme_larangan",
+      "pendekatan_represif_awal"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #29 | 20:03–23:01]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 28E ayat (3); Prinsip Demokrasi Pancasila"
+    },
+    "rationale": {
+      "key_reason": "Dalam negara demokrasi Pancasila, perbedaan pandangan politik harus dikelola terlebih dahulu melalui ruang komunikasi yang sehat. Pemerintah berperan sebagai fasilitator dialog terbuka agar ketegangan mereda sebelum berkembang menjadi konflik.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena pembubaran langsung tanpa proses dialog dan prosedur hukum bertentangan dengan prinsip negara hukum demokratis. Langkah terburu-buru justru memicu perlawanan keras.",
+        "B": "Opsi ini salah karena pengerahan kekuatan bersenjata hanya relevan saat terjadi kerusuhan fisik atau pelanggaran hukum berat. Perbedaan pandangan politik diselesaikan melalui pendekatan sipil demokratis.",
+        "C": "Opsi ini terjebak absolutisme karena melarang seluruh aktivitas politik di media sosial. Kebijakan semacam itu membungkam kebebasan berpendapat warga yang sah menurut konstitusi.",
+        "D": "Opsi ini tepat karena dialog terbuka menjembatani perbedaan antarkelompok politik secara damai. Pemerintah menjaga stabilitas tanpa mengorbankan kebebasan berserikat dan berpendapat.",
+        "E": "Opsi ini terlalu menekankan tindakan keras sepihak tanpa mekanisme musyawarah. Sikap kaku berpotensi memperlebar jurang polarisasi antarkelompok di masyarakat."
+      },
+      "mnemonic": "Kelola polarisasi politik demokratis dengan dialog terbuka sebagai langkah utama, bukan larangan mutlak.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-013"
+  },
+  {
+    "id": "TWK-PIL-309",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Pemerataan Pembangunan dan Keadilan Sosial",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Ketidakmerataan hasil pembangunan ekonomi dan infrastruktur antarwilayah sering memunculkan rasa ketidakadilan yang berujung pada gejolak separatisme di daerah. Langkah penyelesaian gejolak tersebut yang paling sesuai dengan nilai keadilan sosial dalam Pancasila adalah...",
+    "options": {
+      "A": "Menanamkan cinta tanah air terutama di daerah-daerah rawan gerakan separatisme",
+      "B": "Melaksanakan pemerataan pembangunan dan hasil-hasilnya di seluruh wilayah Indonesia",
+      "C": "Menumpas segala bentuk gerakan yang ingin melepaskan diri dari Indonesia",
+      "D": "Menjalankan kekuasaan secara sentralisasi agar tercipta keadilan sosial bagi seluruh rakyat Indonesia",
+      "E": "Mengedepankan dialog dengan kelompok separatis agar memahami bahwa mereka bagian dari NKRI"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 4 Q4 (Keadilan Sosial Sila 5 dibandingkan Sila 3 dan Sila 4)",
+    "decision_tree_node": "Klaster 4 Q4",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "sentralisasi_kekuasaan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #28 | 20:42–23:56]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Sila ke-5); UUD NRI Tahun 1945 Pasal 33"
+    },
+    "rationale": {
+      "key_reason": "Soal mengarahkan penyelesaian konflik pada nilai keadilan sosial sila kelima Pancasila. Pemerataan pembangunan beserta hasil-hasilnya di seluruh wilayah menghilangkan ketimpangan yang memicu gejolak daerah.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena penanaman cinta tanah air berfokus pada penguatan semangat persatuan sila ketiga. Kampanye kebangsaan tidak menjawab tuntutan keadilan ekonomi di daerah tertinggal.",
+        "B": "Opsi ini tepat karena pemerataan pembangunan dan hasil-hasilnya merupakan wujud langsung keadilan sosial sila kelima. Kesejahteraan yang adil meredam akar ketidakpuasan daerah.",
+        "C": "Opsi ini salah karena penumpasan bersenjata merupakan langkah keamanan sila ketiga terhadap ancaman kedaulatan. Kekerasan militer tidak menuntaskan kesenjangan ekonomi dan infrastruktur.",
+        "D": "Opsi ini gugur karena sentralisasi kekuasaan bertentangan dengan semangat desentralisasi dan keadilan daerah. Pemusatan kewenangan di ibu kota sering memperparah ketimpangan wilayah.",
+        "E": "Opsi ini lebih mencerminkan pendekatan musyawarah sila keempat dan persatuan sila ketiga. Meski dialog penting, soal secara khusus menuntut solusi berbasis nilai keadilan sosial."
+      },
+      "mnemonic": "Keadilan sosial atasi ketimpangan daerah lewat pemerataan pembangunan dan hasil-hasilnya.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-014"
+  },
+  {
+    "id": "TWK-PIL-310",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Kesadaran Berbangsa dan Bernegara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan sikap berikut ini! 1) Menghargai dan menggunakan karya anak bangsa. 2) Menjaga nama baik bangsa dan negara. 3) Menghargai dan menghormati keanekaragaman suku, agama, ras, dan antargolongan. 4) Membela bangsa dan negara sesuai profesi dan kemampuan masing-masing. 5) Rukun dan berjiwa gotong royong. Sikap sadar berbangsa dan bernegara dalam merawat kerukunan serta keberagaman masyarakat terdapat pada nomor...",
+    "options": {
+      "A": "3 dan 5",
+      "B": "1 dan 2",
+      "C": "4 dan 5",
+      "D": "3 dan 4",
+      "E": "2 dan 3"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 3 A Q5 (Kesadaran Berbangsa Kebersamaan SARA dibandingkan Cinta Tanah Air)",
+    "decision_tree_node": "Klaster 3 A",
+    "trap_tags": [
+      "tukar_5_nilai_dasar",
+      "tertukar_cinta_tanah_air"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #26 | 45:53–48:14]"
+      ],
+      "primary_ref": "UU No. 23 Tahun 2019 (Indikator Sadar Berbangsa dan Bernegara)"
+    },
+    "rationale": {
+      "key_reason": "Indikator sadar berbangsa dan bernegara menekankan kerukunan serta penghormatan terhadap keberagaman warga negara dalam satu ikatan NKRI. Menghormati keberagaman SARA dan menjaga kerukunan gotong royong mencerminkan sikap tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena poin (3) menghormati keragaman SARA dan poin (5) hidup rukun bergotong royong merawat persatuan warga negara. Keduanya menjadi ciri khas kesadaran berbangsa dalam kemajemukan.",
+        "B": "Opsi ini keliru karena poin (1) memakai karya anak bangsa dan poin (2) menjaga nama baik negara lebih mencerminkan indikator cinta tanah air. Keduanya menonjolkan rasa bangga atas produk dan citra bangsa.",
+        "C": "Opsi ini kurang tepat karena poin (4) membela negara sesuai profesi merupakan wujud pengamalan keikutsertaan bela negara secara umum. Pilihan nomor (3) lebih kuat mengikat kesadaran hidup bersama dalam keberagaman.",
+        "D": "Opsi ini salah karena memisahkan pasangan kerukunan gotong royong dari penghormatan keberagaman SARA. Hidup rukun bergotong royong berpasangan langsung dengan sikap hormat pada perbedaan.",
+        "E": "Opsi ini tidak tepat karena menyertakan poin (2) yang merupakan indikator rasa bangga cinta tanah air. Kebanggaan citra bangsa berbeda dengan kesadaran menjaga kerukunan antarwarga majemuk."
+      },
+      "mnemonic": "Sadar berbangsa dalam kemajemukan ditandai oleh hormat keragaman SARA dan kerukunan gotong royong.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-015"
+  },
+  {
+    "id": "TWK-PIL-311",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Bhinneka Tunggal Ika: Sikap Kritis Masyarakat Multikultural",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan pernyataan berikut ini! 1) Menegakkan supremasi hukum dan demokrasi Pancasila. 2) Meninggalkan sikap primordialisme yang berlebihan. 3) Menyelesaikan semua konflik yang ada dengan cara represif dan voting. 4) Mengembangkan sikap chauvinisme melalui penghayatan wawasan berbangsa dan bernegara. 5) Mengembangkan sikap toleransi. Sikap kritis yang harus ditumbuhkan untuk menjaga persatuan dan kesatuan dalam masyarakat multikultural terdapat pada nomor...",
+    "options": {
+      "A": "2 dan 5",
+      "B": "1 dan 4",
+      "C": "4 dan 5",
+      "D": "3 dan 4",
+      "E": "1 dan 3"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 1 B & Klaster 7 (Menolak Primordialisme dan Toleransi dibandingkan Chauvinisme)",
+    "decision_tree_node": "Klaster 1 B",
+    "trap_tags": [
+      "paham_penghambat_nasionalisme",
+      "cara_represif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #23 | 42:48–47:15]"
+      ],
+      "primary_ref": "Prinsip Bhinneka Tunggal Ika; Klaster 1 B Playbook Diskriminator TWK"
+    },
+    "rationale": {
+      "key_reason": "Masyarakat multikultural hanya tetap bersatu jika warganya meninggalkan fanatisme golongan sempit dan merawat sikap saling menghargai. Meninggalkan primordialisme berlebihan dan mengembangkan toleransi menjawab tuntutan soal.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena poin (2) menolak ikatan primordial sempit dan poin (5) menumbuhkan toleransi antarkelompok. Keduanya menjadi syarat utama harmoni masyarakat multikultural.",
+        "B": "Opsi ini keliru karena menyertakan poin (4) chauvinisme. Chauvinisme adalah paham mengagungkan bangsa sendiri secara berlebihan dan merendahkan bangsa lain sehingga bertentangan dengan Pancasila.",
+        "C": "Opsi ini salah karena juga memasukkan poin (4) yang menganjurkan chauvinisme. Sikap chauvinistis merusak nilai kemanusiaan yang adil dan beradab.",
+        "D": "Opsi ini gugur karena poin (3) memilih cara represif dalam konflik dan poin (4) mendukung chauvinisme. Keduanya tidak sesuai dengan prinsip demokrasi Pancasila dan multikulturalisme.",
+        "E": "Opsi ini tertolak karena poin (3) mengutamakan kekerasan represif dan pemungutan suara untuk semua konflik. Konflik sosial di Indonesia mengedepankan dialog serta musyawarah mufakat."
+      },
+      "mnemonic": "Tolak chauvinisme dan cara represif; rawat multikulturalisme dengan tinggalkan primordialisme dan tingkatkan toleransi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-016"
+  },
+  {
+    "id": "TWK-PIL-312",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Pengendalian Sosial Konflik SARA",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Konflik sosial yang dilatarbelakangi isu SARA pernah terjadi di suatu daerah. Selain membawa kerugian harta benda, trauma yang ditimbulkan akibat konflik juga sangat mendalam. Untuk itu diperlukan kesadaran bersama untuk mencegah terulangnya konflik serupa. Cara pengendalian sosial yang tepat untuk mengatasi konflik tersebut adalah...",
+    "options": {
+      "A": "Toleransi dengan memberikan pemahaman dan menghargai perbedaan suku, agama, dan ras yang ada",
+      "B": "Arbitrasi dengan melibatkan lembaga internasional dalam mengatasi konflik antarumat beragama",
+      "C": "Eliminasi yang terjadi setelah salah satu pihak mengundurkan diri dan mengalah pada pihak lain",
+      "D": "Ajudikasi melalui jalur pendidikan untuk menyelesaikan konflik sosial yang terjadi dalam masyarakat",
+      "E": "Koersi melalui upaya penghentian secara paksa setiap kali terjadi konflik dengan latar belakang SARA"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 7 & Sumbu 4 (Pengendalian Persuasif Toleransi dibandingkan Koersi dan Ajudikasi)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "salah_definisi_sosiologi",
+      "campur_tangan_asing"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #18 | 03:36–06:49]"
+      ],
+      "primary_ref": "Sosiologi Pengendalian Sosial; Prinsip Bhinneka Tunggal Ika"
+    },
+    "rationale": {
+      "key_reason": "Pencegahan konflik SARA secara berkesinambungan menuntut kesadaran bersama masyarakat dalam menyikapi kemajemukan. Pengendalian sosial melalui toleransi dan pemahaman perbedaan membangun harmoni sosial dari dalam masyarakat.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena toleransi menanamkan kesadaran saling menghargai perbedaan suku, agama, dan ras secara damai. Pendekatan persuasif ini mencegah konflik terulang tanpa menimbulkan trauma baru.",
+        "B": "Opsi ini keliru karena konflik sosial domestik diselesaikan melalui mekanisme internal nasional, bukan arbitrasi lembaga internasional. Keterlibatan asing dapat mengintervensi urusan dalam negeri.",
+        "C": "Opsi ini tidak tepat karena eliminasi memaksa salah satu pihak mundur atau tersingkir dari lingkungan sosial. Penyelesaian tersebut tidak menyentuh rekonsiliasi serta keadilan bersama.",
+        "D": "Opsi ini salah secara istilah karena ajudikasi berarti penyelesaian sengketa melalui jalur pengadilan resmi, bukan jalur pendidikan. Definisi yang keliru menggugurkan pilihan ini.",
+        "E": "Opsi ini kurang tepat untuk pencegahan jangka panjang karena koersi mengandalkan paksaan fisik. Penghentian paksa hanya meredam permukaan tanpa menumbuhkan kesadaran bersama warga."
+      },
+      "mnemonic": "Ajudikasi itu jalur pengadilan; cegah konflik SARA secara berkelanjutan melalui toleransi dan pemahaman.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-017"
+  },
+  {
+    "id": "TWK-PIL-313",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Bhinneka Tunggal Ika: Merawat Persatuan Masyarakat Majemuk",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Dalam masyarakat yang majemuk, persatuan adalah hal yang penting untuk menciptakan lingkungan yang harmonis di tengah keberagaman. Berikut ini yang bukan merupakan sikap merawat persatuan dalam kemajemukan sosial masyarakat adalah...",
+    "options": {
+      "A": "Menyeragamkan seluruh budaya daerah untuk menghapus perbedaan",
+      "B": "Menjunjung tinggi toleransi dalam kehidupan masyarakat",
+      "C": "Menghargai keberagaman yang ada",
+      "D": "Tidak membeda-bedakan suku, agama, dan ras",
+      "E": "Mendorong terbentuknya integrasi nasional"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 7 & Klaster 1 A (Identitas Nasional Simbolik dibandingkan Pengelolaan Kemajemukan)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "lupa_kata_bukan",
+      "penyeragaman_budaya"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #16 | 18:16–22:45]"
+      ],
+      "primary_ref": "Prinsip Bhinneka Tunggal Ika; Klaster 1 & Klaster 7 Playbook TWK"
+    },
+    "rationale": {
+      "key_reason": "Bhinneka Tunggal Ika merawat persatuan dengan menghormati keberagaman, bukan menghapus perbedaan budaya daerah. Menyeragamkan seluruh budaya justru merusak kekayaan kemajemukan sosial bangsa.",
+      "option_analysis": {
+        "A": "Opsi ini tepat sebagai pengecualian karena penyeragaman budaya menolak kemajemukan suku dan adat di Indonesia. Sikap memaksa keseragaman bertentangan langsung dengan prinsip Bhinneka Tunggal Ika.",
+        "B": "Opsi ini termasuk sikap merawat persatuan majemuk karena toleransi mencegah gesekan antarumat dan antargolongan. Sikap saling menghargai menjaga kerukunan lingkungan.",
+        "C": "Opsi ini secara langsung menggambarkan penerimaan terhadap perbedaan adat, bahasa, dan budaya di tengah masyarakat. Menghargai keberagaman adalah fondasi Bhinneka Tunggal Ika.",
+        "D": "Opsi ini merupakan syarat penting harmoni sosial karena menolak perlakuan diskriminatif berdasarkan suku, agama, maupun ras. Kesetaraan warga memperkuat ikatan persatuan.",
+        "E": "Opsi ini merupakan tujuan nyata pengelolaan kemajemukan agar seluruh kelompok sosial menyatu dalam kesatuan bangsa. Integrasi nasional memelihara keutuhan sosial masyarakat."
+      },
+      "mnemonic": "Merawat kemajemukan menolak penyeragaman budaya; toleransi, hormat keberagaman, dan integrasi wajib dijaga.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-018"
+  },
+  {
+    "id": "TWK-PIL-314",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Contoh Nyata Integrasi Nasional",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pembangunan Taman Mini Indonesia Indah (TMII) di Jakarta oleh Pemerintah Indonesia pada tahun 1975 bertujuan menyatukan beragam unsur kebudayaan dan identitas daerah dari seluruh provinsi ke dalam satu wadah kesatuan bangsa. Upaya penyatuan berbagai unsur budaya daerah ke dalam satu kesatuan nasional tersebut merupakan contoh terwujudnya...",
+    "options": {
+      "A": "Ideologi Pancasila",
+      "B": "Bhinneka Tunggal Ika",
+      "C": "Persatuan dan Kesatuan",
+      "D": "Integrasi nasional",
+      "E": "Nasionalisme kenegaraan"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 7 & Sumbu 5 (Integrasi Nasional Wadah Penyatuan dibandingkan Sikap Individual)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "tertukar_konsep_bti_dan_integrasi",
+      "terlalu_umum"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #15 | 01:10–04:38]"
+      ],
+      "primary_ref": "Konsep Integrasi Nasional (PPKn Kemendikbud); Klaster 7 Playbook TWK"
+    },
+    "rationale": {
+      "key_reason": "Integrasi nasional adalah penyatuan berbagai unsur budaya dan wilayah yang berbeda ke dalam satu kesatuan identitas bangsa. Menghadirkan rumah adat seluruh provinsi dalam satu kawasan TMII mewujudkan integrasi tersebut secara fisik.",
+      "option_analysis": {
+        "A": "Opsi ini terlalu luas karena Pancasila merupakan keseluruhan sistem nilai dan dasar negara. TMII secara spesifik memperlihatkan penyatuan ragam budaya daerah dalam satu wadah nasional.",
+        "B": "Opsi ini berfokus pada semboyan dan sikap batin menghargai perbedaan dalam pergaulan. Proyek fisik pembangunan TMII lebih tepat disebut sebagai wujud nyata integrasi nasional.",
+        "C": "Opsi ini masih bersifat nilai umum yang tidak menunjuk konsep sosiopolitik penyatuan unsur daerah. Integrasi nasional secara tepat menggambarkan proses menyatukan perbedaan dalam satu bingkai negara.",
+        "D": "Opsi ini tepat karena TMII memadukan kekayaan rumah adat dan budaya tiap provinsi menjadi satu kesatuan budaya Indonesia. Penyatuan unsur wilayah dan budaya merupakan inti integrasi nasional.",
+        "E": "Opsi ini menekankan kesadaran dan kesetiaan politik warga terhadap negara. Pembangunan taman budaya lintas provinsi merupakan hasil nyata integrasi kebudayaan nasional."
+      },
+      "mnemonic": "Wadah nyata penyatuan aneka budaya daerah menjadi satu kesatuan Indonesia seperti TMII adalah integrasi nasional.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-019"
+  },
+  {
+    "id": "TWK-PIL-315",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Peran Warga Jaga Integrasi Nasional",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Masyarakat memiliki peran penting dalam menjaga serta mengatasi ancaman terhadap integrasi nasional. Salah satu peran tersebut misalnya...",
+    "options": {
+      "A": "Menghargai dan menghormati keberagaman yang ada",
+      "B": "Rajin dan tekun belajar untuk mengisi kemerdekaan dan mewujudkan tujuan nasional",
+      "C": "Berwawasan luas dalam setiap menyelesaikan konflik dan perpecahan",
+      "D": "Memiliki sikap dan kepatuhan yang tinggi sebagai warga negara",
+      "E": "Memiliki kecerdasan dalam memanfaatkan teknologi dan digitalisasi"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 7 & Sumbu 1 (Menghargai Keberagaman untuk Integrasi dibandingkan Kebajikan Umum)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "kualitas_positif_umum",
+      "tidak_menyentuh_akar_integrasi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #10 | 09:09–14:21]"
+      ],
+      "primary_ref": "Konsep Integrasi Nasional; Prinsip Bhinneka Tunggal Ika"
+    },
+    "rationale": {
+      "key_reason": "Integrasi nasional terancam apabila masyarakat gagal mengelola perbedaan suku, agama, budaya, dan bahasa. Sikap menghargai serta menghormati keberagaman langsung menjaga keutuhan bangsa dari gesekan perpecahan.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena penghormatan terhadap keberagaman mencegah munculnya konflik horizontal di masyarakat. Tanpa penghargaan perbedaan, integrasi nasional mudah goyah dari dalam.",
+        "B": "Opsi ini merupakan sikap positif pelajar atau warga dalam memajukan kualitas diri. Belajar tekun belum secara langsung menyinggung cara merawat penyatuan kelompok masyarakat yang majemuk.",
+        "C": "Opsi ini masih bersifat reaktif karena menunggu konflik dan perpecahan muncul lebih dahulu. Menghormati keberagaman bekerja lebih mendasar untuk mencegah konflik sejak awal.",
+        "D": "Opsi ini menyoroti kepatuhan umum warga terhadap hukum dan kebijakan negara. Kepatuhan prosedural belum tentu mencerminkan toleransi antarbudaya dan antargolongan.",
+        "E": "Opsi ini berfokus pada literasi digital individu di era modern. Penguasaan teknologi tidak otomatis menjaga kerukunan sosial jika tidak disertai sikap menghargai perbedaan."
+      },
+      "mnemonic": "Benteng utama masyarakat menjaga integrasi nasional adalah menghargai dan menghormati keberagaman.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-020"
+  },
+  {
+    "id": "TWK-PIL-316",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Peran Pemerintah Redam Konflik Politik",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Tantangan terhadap keutuhan NKRI dapat muncul dari perbedaan pandangan politik yang ekstrem di antara masyarakat. Peran pemerintah dalam mengelola tantangan ini agar tidak timbul konflik yang lebih besar adalah...",
+    "options": {
+      "A": "Memperketat kontrol media massa dan media sosial untuk mencegah penyebaran propaganda politik",
+      "B": "Membubarkan kegiatan kelompok-kelompok politik yang dicurigai memiliki pandangan ekstrem",
+      "C": "Mendorong dialog dan komunikasi antara kelompok-kelompok politik yang berbeda",
+      "D": "Menekan dan memberikan sanksi kelompok-kelompok politik yang memiliki pandangan ekstrem",
+      "E": "Melarang kegiatan politik ekstrem di media sosial"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 4 & Klaster 7 (Fasilitasi Dialog dibandingkan Pembubaran dan Sensor)",
+    "decision_tree_node": "Sumbu 4",
+    "trap_tags": [
+      "pendekatan_represif",
+      "absolutisme_sensor"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #10 | 24:19–28:46]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 28E ayat (3); Prinsip Demokrasi Pancasila"
+    },
+    "rationale": {
+      "key_reason": "Perbedaan pandangan politik yang tajam sebaiknya diredam melalui ruang komunikasi yang sehat dan setara. Pemerintah mendorong dialog antarkelompok politik agar potensi konflik tidak membesar menjadi perpecahan.",
+      "option_analysis": {
+        "A": "Opsi ini berisiko membatasi kebebasan pers dan ekspresi publik secara sepihak. Kontrol ketat media tidak menyelesaikan perbedaan ide atau aspirasi antarwarga.",
+        "B": "Opsi ini keliru karena pembubaran berdasar kecurigaan melanggar asas praduga tak bersalah dan proses hukum. Tindakan otoriter justru memicu ketegangan baru di masyarakat.",
+        "C": "Opsi ini tepat karena dialog dan komunikasi membuka ruang saling memahami di tengah perbedaan politik. Pendekatan persuasif meredam polarisasi secara demokratis dan damai.",
+        "D": "Opsi ini menekankan tekanan dan sanksi langsung sebelum upaya mediasi ditempuh. Sikap represif terhadap perbedaan pendapat bertentangan dengan nilai musyawarah Pancasila.",
+        "E": "Opsi ini hanya membatasi ruang ekspresi daring tanpa menyentuh akar perbedaan politik di dunia nyata. Larangan sepihak tidak membangun kesepahaman antarwarga."
+      },
+      "mnemonic": "Pemerintah redam gesekan pandangan politik melalui dialog dan komunikasi antarkelompok.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-021"
+  },
+  {
+    "id": "TWK-PIL-317",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Cara Pandang Wawasan Nusantara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Bangsa Indonesia harus memandang semua aspek kehidupan bangsa mengenai diri dan lingkungannya yang serba beragam dan bernilai strategis. Sikap yang harus dikembangkan oleh bangsa Indonesia di tengah keanekaragaman bangsa yaitu...",
+    "options": {
+      "A": "Mengikuti ajaran Wawasan Nusantara untuk menciptakan bangsa yang lebih homogen",
+      "B": "Meneladani para pembuat konsep Wawasan Nusantara yang berhasil menciptakan keanekaragaman bangsa",
+      "C": "Mengupayakan bangsa Indonesia lebih homogen untuk memperkukuh persatuan dan kesatuan bangsa",
+      "D": "Memandang keanekaragaman berlandaskan persatuan demi mencapai cita-cita bangsa",
+      "E": "Mengutamakan kepentingan bersama untuk mewujudkan pembangunan yang adil dan merata"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 7 Q1 (Wawasan Nusantara Kemajemukan Persatuan dibandingkan Homogenisasi)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "jebakan_homogenisasi",
+      "salah_konsep_wawasan_nusantara"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #28 | 00:58–04:52]",
+        "[FOKUS TWK #8 | 07:03–11:51]"
+      ],
+      "primary_ref": "Konsep Wawasan Nusantara (Lemhannas RI); Tap MPR IV/MPR/1973"
+    },
+    "rationale": {
+      "key_reason": "Wawasan Nusantara merupakan cara pandang bangsa Indonesia terhadap diri dan lingkungannya yang serba beragam namun bernilai strategis. Sikap yang tepat adalah memandang keragaman tersebut berlandaskan persatuan dan kesatuan.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena kata homogen berarti menyeragamkan seluruh perbedaan budaya bangsa. Wawasan Nusantara justru menghormati keanekaragaman dalam kesatuan, bukan menyeragamkannya.",
+        "B": "Opsi ini salah secara fakta karena keanekaragaman bangsa Indonesia adalah karunia sejarah dan geografi, bukan ciptaan penyusun konsep Wawasan Nusantara. Konsep tersebut merumuskan cara pandangnya.",
+        "C": "Opsi ini juga terjebak istilah homogen yang meniadakan kemajemukan suku dan budaya Indonesia. Usaha menyeragamkan bangsa bertentangan dengan Bhinneka Tunggal Ika.",
+        "D": "Opsi ini tepat karena selaras langsung dengan definisi Wawasan Nusantara tentang pengelolaan keanekaragaman. Persatuan dan kesatuan menjadi landasan bersama untuk mencapai cita-cita nasional.",
+        "E": "Opsi ini lebih berfokus pada hasil pembangunan ekonomi yang adil dan merata pada sila kelima. Narasi soal menekankan sikap bangsa memandang keanekaragaman dan lingkungannya."
+      },
+      "mnemonic": "Wawasan Nusantara menolak homogenisasi dan memandang keanekaragaman berlandaskan persatuan nasional.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-022"
+  },
+  {
+    "id": "TWK-PIL-318",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "Bhinneka Tunggal Ika: Indikator Sikap Toleransi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan poin-poin berikut ini! 1. Tidak memaksakan agama. 2. Saling menghormati dan mengerti satu sama lain. 3. Ikut serta dalam kegiatan gotong royong. 4. Bersikap tenggang rasa dan tepa selira. 5. Mengedepankan musyawarah mufakat. 6. Tidak melanggar hak orang lain. Sikap toleransi terdapat pada poin...",
+    "options": {
+      "A": "2, 5, dan 6",
+      "B": "1, 2, dan 6",
+      "C": "2, 3, dan 5",
+      "D": "3, 4, dan 6",
+      "E": "1, 2, dan 3"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 7 & Sumbu 6 (Unsur Inti Toleransi dibandingkan Musyawarah dan Kerja Bakti)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "campur_sila_4_musyawarah",
+      "kerja_bakti_umum"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #3 | 12:54–15:48]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Sila ke-1 & Sila ke-2); Konsep Toleransi"
+    },
+    "rationale": {
+      "key_reason": "Inti sikap toleransi terletak pada penghormatan kebebasan beragama, saling mengerti di tengah perbedaan, dan menjaga batas agar tidak melanggar hak orang lain. Poin (1), (2), dan (6) merangkum ketiganya.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena memasukkan poin (5) mengedepankan musyawarah mufakat. Musyawarah merupakan mekanisme pengambilan keputusan bersama pada sila keempat, bukan unsur inti toleransi.",
+        "B": "Opsi ini tepat karena tidak memaksakan agama, saling menghormati dan mengerti, serta tidak melanggar hak orang lain adalah tiga pilar sikap toleransi. Ketiganya menjaga kebebasan setara antarwarga.",
+        "C": "Opsi ini salah karena menggabungkan kegiatan gotong royong pada poin (3) dan musyawarah pada poin (5). Keduanya lebih berfokus pada kerja bersama serta pengambilan keputusan kolektif.",
+        "D": "Opsi ini kurang tepat karena menyertakan poin (3) gotong royong dan melewatkan poin (1) kebebasan beragama. Tidak memaksakan agama merupakan contoh paling tegas dari sikap toleransi.",
+        "E": "Opsi ini meleset karena memilih poin (3) gotong royong dan meninggalkan poin (6) tidak melanggar hak orang lain. Menghormati hak orang lain menjadi batas kunci toleransi sosial."
+      },
+      "mnemonic": "Toleransi berpusat pada tiga poin: bebas agama, saling mengerti, dan hormati hak orang lain.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-024"
+  },
+  {
+    "id": "TWK-PIL-319",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Keadilan Sosial Pemerintah Daerah",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pemerintah daerah dalam membuat peraturan harus mampu mengakomodasi kepentingan rakyat sehingga menimbulkan rasa keadilan sosial. Salah satu contoh perwujudan keadilan sosial oleh pemerintah daerah adalah...",
+    "options": {
+      "A": "Jaminan kebebasan dalam memberikan hak suara di pilkada",
+      "B": "Menghargai kebebasan untuk menyalurkan bakat dan minat diri",
+      "C": "Membangun penyediaan fasilitas kesehatan di setiap daerah",
+      "D": "Kebebasan menentukan cara dalam memilih kebutuhan kehidupan",
+      "E": "Memperoleh kesempatan sama untuk mengembangkan agama"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 4 Q4 (Fasilitas Publik Sila 5 dibandingkan Sila 1, Sila 2, dan Sila 4)",
+    "decision_tree_node": "Klaster 4 Q4",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "kebebasan_ham_vs_keadilan_publik"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #2 | 01:03–04:18]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 34 ayat (3); Tap MPR No. I/MPR/2003 (Sila ke-5)"
+    },
+    "rationale": {
+      "key_reason": "Keadilan sosial pada sila kelima berwujud penyediaan akses pelayanan publik dan fasilitas dasar yang merata bagi masyarakat. Pembangunan fasilitas kesehatan di setiap daerah memenuhi tanggung jawab publik pemerintah tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena kebebasan memilih dalam pilkada merupakan hak politik warga pada sila keempat kerakyatan. Pelaksanaan pemilu tidak langsung menggambarkan pemerataan fasilitas layanan publik.",
+        "B": "Opsi ini lebih mengarah pada hak asasi dan pengembangan potensi pribadi manusia pada sila kedua. Kebebasan bakat individu berbeda dengan kewajiban penyediaan layanan publik merata.",
+        "C": "Opsi ini tepat karena membangun fasilitas kesehatan merata di setiap daerah mewujudkan keadilan sosial bagi rakyat. Pasal 34 ayat (3) UUD 1945 mewajibkan negara menyediakan fasilitas kesehatan layak.",
+        "D": "Opsi ini merujuk pada kebebasan individu menentukan pilihan hidup dalam lingkup hak asasi sila kedua. Pilihan pribadi tersebut tidak mencerminkan pemerataan pelayanan publik oleh Pemda.",
+        "E": "Opsi ini merupakan jaminan kebebasan beribadah dan berkeyakinan yang diatur pada sila pertama. Topik keagamaan tidak menjawab aspek pemerataan kesejahteraan sila kelima."
+      },
+      "mnemonic": "Wujud keadilan sosial Pemda tampak pada pemerataan fasilitas publik seperti layanan kesehatan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-025"
+  },
+  {
+    "id": "TWK-PIL-320",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Ketahanan Ideologi Generasi Muda",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Mempelajari, memahami, dan mengamalkan ideologi bangsa, yaitu Pancasila yang diwujudkan dengan memperkuat keimanan dan ketakwaan kepada Tuhan YME serta memperbaiki kualitas diri secara utuh melalui pendidikan, merupakan cara tepat bagi generasi muda dalam hal...",
+    "options": {
+      "A": "Memperkaya wawasan kebangsaan dan Wawasan Nusantara untuk mencegah segala hal yang dapat mengancam",
+      "B": "Menghadapi ancaman nonmiliter berupa serangan ideologi bertentangan dengan Pancasila demi menjaga integrasi",
+      "C": "Mempertahankan integrasi nasional dengan melestarikan semua nilai, tradisi, dan adat istiadat yang mulai luntur",
+      "D": "Membela bangsa dari serangan militer, ekonomi, dan politik bangsa asing",
+      "E": "Menolak semua kebiasaan, perilaku, budaya, dan peradaban yang berasal dari luar negeri yang dapat mengancam integrasi nasional"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 3 B & Sumbu 6 (Ancaman Nonmiliter Ideologi dibandingkan Militer dan Sikap Mutlak)",
+    "decision_tree_node": "Klaster 3 B",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "salah_jenis_ancaman"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #2 | 04:25–07:57]"
+      ],
+      "primary_ref": "UU No. 3 Tahun 2002; Klaster 3 & Klaster 5 Playbook Diskriminator TWK"
+    },
+    "rationale": {
+      "key_reason": "Narasi menekankan pendalaman ideologi Pancasila, iman, takwa, dan kualitas diri melalui pendidikan. Bekal ideologis tersebut berfungsi langsung membentengi generasi muda dari ancaman nonmiliter berupa penyusupan ideologi asing.",
+      "option_analysis": {
+        "A": "Opsi ini kurang presisi karena wawasan wilayah Nusantara bukan fokus utama pendalaman ideologi Pancasila dan ketakwaan. Narasi secara khusus membangun ketahanan ideologis menghadapi penyimpangan nilai.",
+        "B": "Opsi ini tepat karena pengamalan Pancasila melalui pendidikan langsung menangkal ancaman nonmiliter di bidang ideologi. Ketahanan ideologis menjaga keutuhan integrasi nasional dari paham bertentangan.",
+        "C": "Opsi ini menggeser fokus ke pelestarian tradisi dan adat istiadat di bidang sosial budaya. Soal menyoroti penguatan ideologi Pancasila dan keimanan, bukan semata adat daerah.",
+        "D": "Opsi ini keliru karena serangan militer, ekonomi, dan politik lebih tertuju pada pertahanan keamanan fisik maupun kebijakan negara. Pendalaman Pancasila via pendidikan menyasar ranah ancaman ideologi nonmiliter.",
+        "E": "Opsi ini gugur karena memakai kata mutlak menolak semua budaya dan peradaban luar negeri. Indonesia bersikap selektif menerima kemajuan positif dari luar sesuai jati diri Pancasila."
+      },
+      "mnemonic": "Pahami Pancasila via pendidikan bertujuan menangkal ancaman nonmiliter ideologi, bukan menolak semua budaya asing.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-026"
+  },
+  {
+    "id": "TWK-PIL-321",
+    "domain": "TWK",
+    "subskill": "TWK-PIL",
+    "topic_tag": "NKRI: Wawasan Nusantara dalam Pemerataan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Indonesia adalah negara dengan kekayaan alam yang berlimpah. Kekayaan alam Nusantara ini, baik secara efektif maupun potensial, adalah modal dan milik bersama untuk membangun kesejahteraan rakyat secara serasi dan seimbang di seluruh wilayah Indonesia. Implementasi Wawasan Nusantara bidang ekonomi berdasarkan pernyataan di atas adalah...",
+    "options": {
+      "A": "Operasi pasar untuk menstabilkan kebutuhan pokok agar masyarakat menengah ke bawah mendapatkan kesejahteraan",
+      "B": "Terciptanya tatanan ekonomi yang benar-benar menciptakan persaingan pasar yang sehat",
+      "C": "Melaksanakan pembangunan yang merata di seluruh daerah tanpa membedakan wilayah",
+      "D": "Cabang-cabang produksi yang penting harus dikuasai negara dan digunakan untuk keperluan rakyat",
+      "E": "Terselenggaranya kehidupan sosial yang tetap menjaga kelestarian lingkungan sekitar"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 7 Q1 & Sumbu 1 (Kesatuan Ekonomi Nusantara Merata dibandingkan Kebijakan Pasar)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "kebijakan_pasar_teknis",
+      "salah_fokus_pasal_33"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/05_BANK_SOAL_PILAR_NEGARA/05c_nkri_dan_bti.md"
+      ],
+      "citations": [
+        "[10 SOAL TWK TERBARU FULL PENALARAN, YAKIN BISA BENAR SEMUA? | 06:07–10:39]"
+      ],
+      "primary_ref": "Wawasan Nusantara Aspek Ekonomi (Tap MPR IV/MPR/1973); UUD 1945 Pasal 33"
+    },
+    "rationale": {
+      "key_reason": "Dalam Wawasan Nusantara bidang ekonomi, kekayaan alam Nusantara merupakan modal bersama untuk kesejahteraan rakyat secara serasi dan seimbang antardaerah. Implikasinya, pembangunan wajib dilaksanakan merata di seluruh wilayah.",
+      "option_analysis": {
+        "A": "Opsi ini merupakan instrumen kebijakan stabilisasi harga pangan jangka pendek oleh pemerintah. Operasi pasar tidak secara langsung menggambarkan prinsip milik bersama dalam Wawasan Nusantara.",
+        "B": "Opsi ini berfokus pada regulasi persaingan usaha dan mekanisme pasar ekonomi. Persaingan pasar sehat tidak menjawab pemerataan hasil kekayaan alam antarwilayah Nusantara.",
+        "C": "Opsi ini tepat karena menjadikan kekayaan alam sebagai modal bersama menuntut pembangunan merata lintas wilayah. Tidak boleh ada daerah tertinggal dalam menikmati hasil kekayaan Nusantara.",
+        "D": "Opsi ini mengutip sebagian bunyi Pasal 33 ayat (2) tentang penguasaan negara atas cabang produksi penting. Namun, implementasi Wawasan Nusantara pada narasi menekankan pemerataan pembangunan antarwilayah.",
+        "E": "Opsi ini mengarah pada aspek pelestarian lingkungan hidup dan kehidupan sosial warga. Fokus teks soal berada pada pengelolaan kekayaan alam sebagai modal pembangunan kesejahteraan seluruh rakyat."
+      },
+      "mnemonic": "Kekayaan alam sebagai modal milik bersama dalam Wawasan Nusantara menuntut pembangunan merata tanpa beda wilayah.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NKRI-027"
+  }
+]

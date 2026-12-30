@@ -1,8 +1,8 @@
-/* Service Worker — botSKD web simulation v1.1
+/* Service Worker — botSKD web simulation v2.1
    Static shell: cache-first + background revalidate.
    Data JSON: network-first with bank_hash-keyed cache versioning. */
 
-const CACHE_VERSION = "botskd-v2.0";
+const CACHE_VERSION = "botskd-v2.1";
 const SHELL_CACHE = `botskd-shell-${CACHE_VERSION}`;
 const DATA_CACHE_PREFIX = "botskd-data-";
 let activeDataCache = `${DATA_CACHE_PREFIX}v1`;

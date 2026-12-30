@@ -53,7 +53,9 @@ TWK_ID_RE = re.compile(r"\ATWK-(NAS|INT|BEL|PIL|BIN)-\d{3}\Z")
 TKP_ID_RE = re.compile(r"\ATKP-(PP|JK|SB|TIK|PRO|AR)-\d{3}\Z")
 TWK_PAIR_ID_RE = re.compile(r"\AMP-TWK-(NAS|INT|BEL|PIL|BIN)-\d{2}\Z")
 TKP_PAIR_ID_RE = re.compile(r"\AMP-TKP-(PP|JK|SB|TIK|PRO|AR)-\d{2}\Z")
-TWK_CITATION_RE = re.compile(r"\A\[Part #\d+ \| \d{2}:\d{2}\]\Z")
+TWK_CITATION_RE = re.compile(
+    r"\A(?:\[Part #\d+ \| \d{2}:\d{2}\]|\[[^\[\]|]+ \| \d{2,3}:\d{2}[–-]\d{2,3}:\d{2}\])\Z"
+)
 TKP_CITATION_RE = re.compile(r"\A\[V\d{3} \| \d{4} \| \d{2}:\d{2}\]\Z")
 
 EYD_PREFIX = "EYD-V/KBBI-VI"
@@ -82,6 +84,16 @@ FORBIDDEN_TOKEN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("utk", re.compile(r"\butk\b", re.IGNORECASE)),
     ("dll", re.compile(r"\bdll(?:\.|\b)", re.IGNORECASE)),
     ("dsb", re.compile(r"\bdsb(?:\.|\b)", re.IGNORECASE)),
+)
+
+RATIONALE_PLACEHOLDER_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("tidak dibahas eksplisit", re.compile(r"tidak dibahas eksplisit", re.IGNORECASE)),
+    ("direenshot/screenshot", re.compile(r"direenshot|\bscreenshot\b", re.IGNORECASE)),
+    ("soal nomor", re.compile(r"\bsoal nomor\b", re.IGNORECASE)),
+    ("bos", re.compile(r"\bbos\b", re.IGNORECASE)),
+    ("dalam transkrip/oleh pemateri", re.compile(r"dalam transkrip|oleh pemateri", re.IGNORECASE)),
+    ("kata kunci pembahasan di atas", re.compile(r"kata kunci pembahasan di atas", re.IGNORECASE)),
+    ("kita lanjut/next soal", re.compile(r"\bkita lanjut\b|\bnext soal\b", re.IGNORECASE)),
 )
 
 
@@ -336,6 +348,7 @@ def validate_item_schema(
         _check_exact_keys(options, OPTION_KEYS, "options", file_label, item_id, result)
         norm_opt_values: set[str] = set()
         valid_opt_strings = True
+        is_twk_bin = item.get("subskill") == "TWK-BIN"
         for k in OPTION_KEYS:
             if k in options:
                 val = options[k]
@@ -348,13 +361,15 @@ def validate_item_schema(
                     )
                     valid_opt_strings = False
                 else:
-                    norm_opt_values.add(_normalize_text(val))
+                    norm_val = " ".join(val.strip().split()) if is_twk_bin else _normalize_text(val)
+                    norm_opt_values.add(norm_val)
         if valid_opt_strings and all(k in options for k in OPTION_KEYS) and len(norm_opt_values) != 5:
+            case_mode = "case-sensitive stripped" if is_twk_bin else "case-insensitive stripped"
             result.add_error(
                 "OPTION_DUPLICATE",
                 file_label,
                 item_id,
-                "options A..E must have 5 mutually distinct values (case-insensitive stripped)",
+                f"options A..E must have 5 mutually distinct values ({case_mode})",
             )
 
     # scoring
@@ -675,6 +690,14 @@ def _validate_plain_language(
                     file_label,
                     item_id,
                     f"{field_name} contains forbidden token '{token_label}'",
+                )
+        for placeholder_label, pat in RATIONALE_PLACEHOLDER_PATTERNS:
+            if pat.search(text):
+                result.add_error(
+                    "RATIONALE_PLACEHOLDER",
+                    file_label,
+                    item_id,
+                    f"{field_name} contains transcript/placeholder phrase '{placeholder_label}'",
                 )
 
 

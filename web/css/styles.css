@@ -1456,6 +1456,20 @@ body[data-view="quiz"] .bottom-nav {
   border: 1px solid var(--wrong-border);
 }
 
+.badge-source {
+  margin-left: auto;
+  background: var(--bg-surface);
+  border-color: var(--border);
+  color: var(--ink-secondary);
+  font-weight: 600;
+}
+
+.badge-source[data-source="dhedi"] {
+  background: var(--accent-primary-soft);
+  border-color: color-mix(in srgb, var(--accent-primary) 28%, var(--border));
+  color: var(--accent-primary);
+}
+
 .verdict-reason {
   font-size: 0.95rem;
   line-height: 1.6;
@@ -1968,6 +1982,10 @@ kbd {
 
   .form-row {
     grid-template-columns: minmax(0, 1fr) minmax(0, 210px);
+  }
+
+  .form-row.form-row-single {
+    grid-template-columns: 1fr;
   }
 
   .mode-grid {

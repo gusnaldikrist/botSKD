@@ -1,0 +1,1559 @@
+[
+  {
+    "id": "TWK-BIN-101",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Gagasan Utama Paragraf",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pelestarian kebudayaan daerah di tengah derasnya arus globalisasi bukan sekadar upaya romantisme masa lalu, melainkan strategi ketahanan nasional yang fundamental. Di era digital, nilai-nilai kearifan lokal sering kali terpinggirkan oleh budaya populer yang cenderung seragam dan konsumtif. Padahal, kekayaan budaya Nusantara merupakan modal sosial yang kuat dalam mempererat persatuan dan kesatuan bangsa di bawah payung Bhinneka Tunggal Ika. Pemerintah berupaya mengintegrasikan nilai-nilai tersebut ke dalam sistem pendidikan dan ruang publik digital agar tetap relevan. Namun, tantangan terbesarnya adalah menumbuhkan rasa kepemilikan dan kebanggaan pada generasi muda terhadap identitas budayanya sendiri tanpa harus menutup diri dari kemajuan teknologi. Oleh karena itu, diperlukan sinergi antara pelestarian nilai luhur dan inovasi kreatif agar budaya lokal tetap berdaya saing di kancah global. (Adaptasi dari tajuk rencana Kompas.id edisi Maret 2026 mengenai \"Tantangan Budaya Lokal di Era Kecerdasan Buatan\") Gagasan utama dari paragraf di atas adalah...",
+    "options": {
+      "A": "Peran Bhinneka Tunggal Ika dalam menghadapi arus globalisasi",
+      "B": "Pelestarian budaya daerah sebagai strategi ketahanan nasional",
+      "C": "Pentingnya inovasi kreatif bagi generasi muda di era digital",
+      "D": "Strategi pemerintah dalam mengintegrasikan budaya dalam arus global",
+      "E": "Pengaruh negatif budaya populer terhadap kearifan lokal Nusantara"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 6 (Kalimat Utama Deduktif Dibandingkan Penjelas)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "kalimat_penjelas_bukan_utama",
+      "simpulan_akhir_paragraf"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #45 | 01:14–07:28]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Penalaran Teks: Identifikasi Gagasan Utama Paragraf Deduktif"
+    },
+    "rationale": {
+      "key_reason": "Kalimat pertama menegaskan inti paragraf bahwa pelestarian budaya daerah merupakan strategi ketahanan nasional, bukan sekadar romantisme. Seluruh kalimat berikutnya menjabarkan tantangan dan upaya mendukung gagasan awal tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini hanya merujuk pada kalimat ketiga yang berfungsi sebagai argumen penguat. Bhinneka Tunggal Ika menjadi payung pemersatu, bukan gagasan pokok seluruh paragraf.",
+        "B": "Opsi ini tepat karena merangkum langsung pernyataan inti pada kalimat pertama paragraf. Kalimat penjelas selanjutnya membahas ancaman digital dan cara menjaga kelestariannya.",
+        "C": "Opsi ini mengambil bagian akhir tentang inovasi kreatif bagi generasi muda. Kalimat penutup berfungsi sebagai ajakan solusi, bukan topik induk paragraf deduktif.",
+        "D": "Opsi ini hanya mengambil rincian kalimat keempat tentang langkah integrasi pemerintah ke sistem pendidikan. Peran pemerintah hanyalah salah satu kalimat penjelas.",
+        "E": "Opsi ini mengutip kalimat kedua yang menjelaskan kondisi terpinggirkannya kearifan lokal. Informasi tersebut menjadi latar masalah, bukan gagasan utama teks."
+      },
+      "mnemonic": "Cek kalimat pertama sebelum simpulan akhir; jika kalimat lain menjelaskannya, itulah gagasan utama.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-001"
+  },
+  {
+    "id": "TWK-BIN-102",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Simpulan Paragraf",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Arus informasi global dan kecerdasan buatan membuat gaya hidup masyarakat modern semakin seragam serta berorientasi konsumsi. Kondisi ini kerap menggeser minat generasi muda dari seni tradisi dan kearifan lokal Nusantara ke hiburan populer lintas negara. Meski demikian, nilai luhur daerah tetap menjadi perekat sosial yang menjaga persatuan bangsa dalam keberagaman. Berbagai komunitas kreatif dan lembaga pendidikan mulai mengemas ulang warisan budaya melalui platform digital agar dekat dengan keseharian anak muda. Tantangan utamanya ialah menumbuhkan kebanggaan generasi penerus terhadap jati diri budaya sendiri tanpa menutup diri dari inovasi teknologi. Dengan memadukan pelestarian nilai tradisional dan kreativitas modern, budaya lokal dapat bertahan sekaligus berdaya saing di panggung dunia. (Adaptasi dari tajuk rencana Kompas.id edisi Maret 2026 tentang \"Tantangan Budaya Lokal di Era Kecerdasan Buatan\") Berdasarkan teks tersebut, simpulan yang paling tepat mengenai posisi budaya lokal di era modern adalah...",
+    "options": {
+      "A": "Budaya lokal berlanjut bila mampu menyinergikan nilai luhur dan inovasi terkini",
+      "B": "Globalisasi merupakan tantangan besar dalam mempererat persatuan dan kesatuan",
+      "C": "Kebanggaan generasi muda terhadap identitas budayanya semakin memudar",
+      "D": "Budaya lokal akan hilang sepenuhnya oleh budaya populer yang cenderung seragam dan konsumtif",
+      "E": "Kearifan lokal Nusantara sudah tidak relevan lagi dengan kemajuan teknologi"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 6 & Pola 10 (Simpulan Setia pada Teks Tanpa Opini Ekstrem)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "klaim_ekstrem_di_luar_teks",
+      "bertentangan_dengan_teks"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #45 | 07:36–13:05]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Penalaran Teks: Penarikan Simpulan Paragraf"
+    },
+    "rationale": {
+      "key_reason": "Simpulan yang sah harus merangkum keseluruhan isi teks tanpa melebih-lebihkan atau beropini di luar bacaan. Kalimat penutup teks menegaskan daya tahan budaya lokal bergantung pada perpaduan nilai luhur dan inovasi.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menyimpulkan hubungan syarat antara pelestarian nilai luhur, inovasi kreatif, dan keberlanjutan budaya lokal. Pernyataan tersebut setia pada gagasan akhir bacaan.",
+        "B": "Opsi ini keliru karena teks menyebut tantangan terbesarnya adalah menumbuhkan kebanggaan generasi muda, bukan ancaman globalisasi semata. Pernyataan menyimpang dari fokus teks.",
+        "C": "Opsi ini hanya menyoroti sebagian masalah tentang tantangan kebanggaan generasi muda. Simpulan utuh harus mencakup arah solusi dan masa depan budaya lokal.",
+        "D": "Opsi ini salah karena menggunakan kata ekstrem hilang sepenuhnya yang bertentangan dengan isi teks. Bacaan justru menyatakan budaya lokal tetap dapat bertahan.",
+        "E": "Opsi ini bertolak belakang dengan fakta teks yang menyebut kearifan lokal tetap menjadi perekat sosial. Pengemasan digital justru menjaga relevansi budaya daerah."
+      },
+      "mnemonic": "Simpulan wajib merangkum inti teks secara utuh dan menolak kata ekstrem di luar bacaan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-002"
+  },
+  {
+    "id": "TWK-BIN-103",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Huruf Kapital, Sapaan, dan Bilangan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "\"Sudah tiga minggu bang Dhedi dirawat di rumah sakit sumber waras, Yogyakarta.\" Penggunaan ejaan yang tepat pada teks tersebut adalah...",
+    "options": {
+      "A": "Sudah 3 minggu Bang Dhedi dirawat di rumah sakit Sumber Waras, Yogyakarta.",
+      "B": "Sudah tiga Minggu bang Dhedi dirawat di Rumah Sakit Sumber Waras, Yogyakarta.",
+      "C": "Sudah 3 minggu Bang Dhedi dirawat di Rumah Sakit Sumber Waras, Yogyakarta.",
+      "D": "Sudah tiga minggu Bang Dhedi dirawat di Rumah Sakit Sumber Waras, Yogyakarta.",
+      "E": "Sudah tiga Minggu Bang Dhedi dirawat di Rumah Sakit Sumber Waras, Yogyakarta."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "EYD-V: Kata Sapaan, Nama Lembaga, dan Bilangan Satu Kata",
+    "decision_tree_node": "EYD-V: Huruf Kapital",
+    "trap_tags": [
+      "huruf_kapital_sapaan",
+      "penulisan_bilangan_teks",
+      "nama_lembaga_tidak_kapital"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #45 | 17:10–22:02]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Penulisan Huruf Kapital (Sapaan, Nama Geografi/Lembaga) dan Bilangan"
+    },
+    "rationale": {
+      "key_reason": "Bilangan satu kata ditulis dengan huruf (tiga), dan kata minggu sebagai satuan durasi memakai huruf kecil. Kata sapaan Bang dan nama resmi rumah sakit memakai huruf awal kapital.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena bilangan satu kata ditulis memakai angka 3 dan kata rumah sakit memakai huruf kecil. Menurut EYD V, nama resmi lembaga wajib berkapital penuh.",
+        "B": "Opsi ini salah karena menulis Minggu dengan huruf kapital padahal merujuk satuan durasi, bukan nama hari. Selain itu, kata sapaan bang seharusnya diawali huruf kapital.",
+        "C": "Opsi ini tidak tepat karena bilangan yang dapat dinyatakan dengan satu kata seharusnya ditulis tiga, bukan angka 3. Penulisan angka hanya dipakai untuk perincian atau dua kata lebih.",
+        "D": "Opsi ini tepat karena tiga ditulis huruf, minggu sebagai durasi berhuruf kecil, sapaan Bang berkapital, dan Rumah Sakit Sumber Waras berkapital penuh. Semua kaidah EYD V terpenuhi.",
+        "E": "Opsi ini gugur karena kata Minggu diawali huruf kapital meskipun bermakna durasi waktu tiga pekan. Huruf kapital hanya berlaku saat menunjuk nama hari Minggu."
+      },
+      "mnemonic": "Bilangan satu kata pakai huruf, durasi minggu kecil, sapaan Bang besar, nama rumah sakit besar.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-003"
+  },
+  {
+    "id": "TWK-BIN-104",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Tanda Baca Perincian dan Kapitalisasi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Ibu membeli buah jeruk, apel dan melon. Perbaikan yang tepat pada kalimat di atas adalah...",
+    "options": {
+      "A": "Ibu membeli buah: jeruk, apel, dan melon.",
+      "B": "Ibu membeli buah: Jeruk, Apel, dan Melon",
+      "C": "Ibu membeli buah: Jeruk, Apel dan Melon.",
+      "D": "Ibu membeli buah: jeruk, apel dan melon",
+      "E": "Ibu membeli buah Jeruk, Apel dan Melon"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "EYD-V: Tanda Titik Dua Perincian, Koma Sebelum Dan, dan Kapitalisasi Kata Umum",
+    "decision_tree_node": "EYD-V: Tanda Baca",
+    "trap_tags": [
+      "koma_perincian_hilang",
+      "kapital_bukan_nama_diri",
+      "titik_dua_hilang"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #45 | 22:10–27:40]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Tanda Titik Dua, Tanda Koma pada Perincian, dan Huruf Kapital"
+    },
+    "rationale": {
+      "key_reason": "Pernyataan lengkap yang diikuti pemerian jenis buah memakai tanda titik dua. Unsur perincian nama buah ditulis huruf kecil semua dan dipisahkan tanda koma sebelum kata dan.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menempatkan tanda titik dua setelah frasa lengkap, memakai koma sebelum dan, serta menulis nama buah dengan huruf kecil. Kalimat juga diakhiri tanda titik.",
+        "B": "Opsi ini keliru karena menulis Jeruk, Apel, dan Melon dengan huruf awal kapital di tengah kalimat. Nama buah termasuk kata benda umum sehingga harus memakai huruf kecil.",
+        "C": "Opsi ini salah ganda karena mengapitalkan ketiga nama buah sekaligus menghilangkan tanda koma sebelum konjungsi dan. Perincian lebih dari dua unsur wajib memakai koma sebelum dan.",
+        "D": "Opsi ini kurang tepat karena tidak mencantumkan tanda koma sebelum kata dan serta kehilangan tanda titik penutup kalimat. Perincian tiga jenis buah memerlukan koma pemisah sebelum dan.",
+        "E": "Opsi ini gugur karena menghilangkan tanda titik dua, mengapitalkan nama buah, menghapus koma sebelum dan, serta tidak memakai tanda titik akhir. Empat kaidah EYD V dilanggar sekaligus."
+      },
+      "mnemonic": "Perincian setelah pernyataan lengkap pakai titik dua, nama buah huruf kecil, dan koma sebelum dan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-004"
+  },
+  {
+    "id": "TWK-BIN-105",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Simpulan Paragraf",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Menjaga kesehatan mental sama pentingnya dengan menjaga kesehatan fisik. Dalam kehidupan yang serba cepat dan penuh tekanan saat ini, banyak orang menghadapi tantangan yang dapat mengganggu kesehatan mental mereka. Stres akibat pekerjaan, masalah hubungan, dan tuntutan sosial dapat menyebabkan perasaan cemas dan depresi. Oleh karena itu, penting untuk menyadari tanda-tanda bahwa kita mungkin memerlukan waktu untuk merawat diri sendiri. Aktivitas sederhana seperti meditasi, olahraga, dan berbicara dengan teman atau profesional dapat sangat membantu. Selain itu, menjadwalkan waktu untuk bersantai dan melakukan hobi yang kita nikmati juga dapat memberikan dampak positif pada kesehatan mental. Dengan menciptakan rutinitas yang seimbang dan memperhatikan kebutuhan emosional kita, kita dapat meningkatkan kualitas hidup dan menghadapi tantangan dengan lebih baik. Kesimpulan yang tepat dari bacaan di atas adalah...",
+    "options": {
+      "A": "Menjaga kesehatan mental dan fisik sama pentingnya untuk meningkatkan kualitas hidup",
+      "B": "Hanya aktivitas fisik yang bisa membantu menjaga kesehatan mental",
+      "C": "Kesehatan mental dan fisik sama-sama penting bagi ketenangan hidup manusia",
+      "D": "Kesehatan mental sangat penting untuk menjaga dan meningkatkan kualitas hidup manusia",
+      "E": "Pentingnya menjaga kesehatan mental serta fisik dalam kehidupan modern"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 6 (Simpulan Menyeluruh Paragraf Campuran)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "klaim_ekstrem_di_luar_teks",
+      "simpulan_parsial"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #25 | 06:11–06:54]",
+        "[FOKUS TWK #25 | 07:03–12:52]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Penalaran Teks: Simpulan Bacaan"
+    },
+    "rationale": {
+      "key_reason": "Bacaan dibuka dengan kesetaraan kesehatan mental dan fisik lalu ditutup dengan manfaat menjaga keseimbangan demi kualitas hidup. Simpulan yang tepat memadukan kedua gagasan pokok tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menggabungkan kalimat pembuka tentang pentingnya kesehatan mental dan fisik dengan tujuan akhir meningkatkan kualitas hidup. Seluruh isi bacaan terwakili utuh.",
+        "B": "Opsi ini salah karena menggunakan kata pembatas hanya untuk aktivitas fisik. Teks justru menyebut meditasi, berbicara dengan profesional, dan melakukan hobi.",
+        "C": "Opsi ini kurang akurat karena mengganti tujuan peningkatan kualitas hidup dengan istilah ketenangan hidup. Istilah tersebut menggeser maksud kalimat penutup bacaan.",
+        "D": "Opsi ini hanya menyoroti kesehatan mental dan melupakan kesehatan fisik pada kalimat pertama. Simpulan bacaan tidak boleh menghilangkan separuh gagasan utama teks.",
+        "E": "Opsi ini masih berupa frasa singkat gagasan topik, bukan kalimat simpulan lengkap. Pernyataan belum memuat dampak terhadap peningkatan kualitas hidup."
+      },
+      "mnemonic": "Simpulan paragraf campuran menggabungkan gagasan kalimat awal dengan hasil pada kalimat penutup.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-005"
+  },
+  {
+    "id": "TWK-BIN-106",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Simpulan Paragraf",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Di tengah perkembangan teknologi yang pesat, banyak orang mulai beralih ke gaya hidup yang lebih praktis dan efisien. Misalnya, penggunaan aplikasi untuk belanja online semakin populer, memungkinkan konsumen untuk membeli barang tanpa harus pergi ke toko fisik. Selain itu, layanan pengantaran makanan juga mengalami lonjakan permintaan, terutama di kalangan pekerja yang sibuk dan mahasiswa. Dengan adanya teknologi, orang dapat menghemat waktu dan tenaga, serta mendapatkan akses yang lebih luas terhadap berbagai produk dan layanan. Namun, di balik kemudahan ini, ada juga tantangan yang perlu dihadapi, seperti masalah keamanan data dan ketergantungan pada teknologi. Oleh karena itu, meskipun teknologi memberikan banyak kemudahan, penting untuk tetap bijak dalam menggunakannya agar tidak mengabaikan aspek-aspek penting lainnya dalam kehidupan. Kesimpulan yang tepat dari teks di atas adalah...",
+    "options": {
+      "A": "Penggunaan aplikasi belanja online semakin diminati oleh Masyarakat",
+      "B": "Perkembangan teknologi hanya memberikan kemudahan sehingga harus dimanfaatkan secara maksimal",
+      "C": "Teknologi memberikan banyak kemudahan, tetapi juga menimbulkan tantangan yang harus dihadapi",
+      "D": "Perubahan gaya hidup akibat perkembangan teknologi membawa dampak buruk bagi kehidupan manusia",
+      "E": "Ketergantungan pada teknologi memberikan dampak positif dan negatif bagi masyarakat"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 6 (Simpulan Menampung Dua Sisi Kontras Teks)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "simpulan_parsial",
+      "bertentangan_dengan_teks"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #25 | 12:59–17:04]",
+        "[FOKUS TWK #25 | 17:13–19:52]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Penalaran Teks: Simpulan Teks Argumentatif"
+    },
+    "rationale": {
+      "key_reason": "Teks memaparkan sisi positif berupa kepraktisan hidup sekaligus sisi tantangan seperti keamanan data dan ketergantungan. Simpulan utuh wajib merangkum kedua unsur yang disatukan kalimat penutup.",
+      "option_analysis": {
+        "A": "Opsi ini hanya mengutip satu contoh pendukung mengenai aplikasi belanja daring. Contoh penjelas tidak dapat dijadikan simpulan utama seluruh bacaan.",
+        "B": "Opsi ini salah karena menggunakan kata hanya yang mengabaikan sisi tantangan keamanan data dan ketergantungan. Simpulan menjadi berat sebelah terhadap isi bacaan.",
+        "C": "Opsi ini tepat karena memuat dua gagasan inti paragraf, yakni kemudahan teknologi dan tantangan yang menyertainya. Kalimat akhir bacaan secara langsung merangkum dua sisi tersebut.",
+        "D": "Opsi ini terlalu sepihak karena hanya menyimpulkan dampak buruk bagi manusia. Teks secara jelas mengakui teknologi juga menghemat waktu serta memperluas akses layanan.",
+        "E": "Opsi ini keliru menyebut ketergantungan pada teknologi membawa dampak positif. Dalam bacaan, ketergantungan justru dikelompokkan sebagai tantangan yang perlu diwaspadai."
+      },
+      "mnemonic": "Bila paragraf memakai konjungsi namun dan meskipun, simpulan wajib memuat kedua sisi kontrasnya.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-006"
+  },
+  {
+    "id": "TWK-BIN-107",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Gagasan Utama Paragraf",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Dalam beberapa tahun terakhir, kesadaran akan pentingnya keberlanjutan lingkungan semakin meningkat di kalangan masyarakat. Hal tersebut dapat dilihat dari semakin banyaknya individu yang menerapkan praktik ramah lingkungan, seperti mengurangi penggunaan plastik, mendaur ulang, dan memilih produk yang berkelanjutan. Selain itu, berbagai kampanye dan program pendidikan tentang lingkungan juga semakin banyak dilakukan untuk meningkatkan pemahaman masyarakat tentang isu-isu lingkungan. Masyarakat kini lebih sadar akan dampak dari tindakan mereka terhadap planet ini, dan banyak yang berusaha untuk membuat perubahan positif. Namun, meskipun ada kemajuan, masih banyak tantangan yang harus dihadapi, seperti kurangnya dukungan dari pemerintah dan industri. Oleh karena itu, penting bagi setiap orang untuk berkontribusi dalam menjaga lingkungan demi masa depan yang lebih baik. Gagasan utama paragraf di atas adalah...",
+    "options": {
+      "A": "Pentingnya menjaga keberlanjutan lingkungan untuk masa depan",
+      "B": "Kesadaran masyarakat tentang keberlanjutan lingkungan semakin meningkat",
+      "C": "Masyarakat semakin sadar akan masa depan lingkungan",
+      "D": "Kampanye dan program pendidikan tentang isu lingkungan semakin banyak dilakukan",
+      "E": "Meningkatnya praktik ramah lingkungan"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 6 (Gagasan Utama Paragraf Campuran)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "kalimat_penjelas_bukan_utama",
+      "simpulan_parsial"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #25 | 19:58–23:55]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Penalaran Teks: Gagasan Utama Paragraf Deduktif"
+    },
+    "rationale": {
+      "key_reason": "Kalimat pertama secara deduktif menegaskan meningkatnya kesadaran masyarakat terhadap keberlanjutan lingkungan. Kalimat kedua hingga keempat langsung membuktikan pernyataan awal tersebut, sedangkan kalimat penutup berisi ajakan.",
+      "option_analysis": {
+        "A": "Opsi ini merujuk pada kalimat ajakan penutup di akhir teks, bukan gagasan induk paragraf. Seluruh bukti awal paragraf menjabarkan meningkatnya kesadaran masyarakat.",
+        "B": "Opsi ini tepat karena merangkum langsung kalimat utama deduktif di awal paragraf. Kata rujukan 'hal tersebut' dan 'selain itu' mengikat seluruh rincian ke gagasan ini.",
+        "C": "Opsi ini hanya memparafrase sebagian kalimat keempat mengenai kesadaran atas dampak tindakan. Pernyataan tersebut menjadi penjelas bagi kalimat pertama.",
+        "D": "Opsi ini mengambil rincian kalimat ketiga tentang kampanye dan program edukasi lingkungan. Kegiatan tersebut berfungsi sebagai bukti pendukung meningkatnya kesadaran.",
+        "E": "Opsi ini terlalu sempit karena hanya mengutip contoh perilaku ramah lingkungan di kalimat kedua. Praktik daur ulang hanyalah tanda bukti dari gagasan utama."
+      },
+      "mnemonic": "Bila kalimat kedua diawali 'Hal tersebut dilihat dari...', gagasan utama berada di kalimat pertama.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-007"
+  },
+  {
+    "id": "TWK-BIN-108",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Simpulan Paragraf",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatian publik terhadap isu kelestarian alam dan pengurangan sampah terus bertumbuh sepanjang satu dekade terakhir. Banyak warga kini membiasakan diri memilah limbah rumah tangga, membawa wadah guna ulang, serta memilih produk ramah lingkungan. Sejumlah komunitas dan sekolah turut aktif menggerakkan edukasi ekologi untuk menumbuhkan kepedulian generasi muda terhadap krisis iklim. Perubahan perilaku tersebut lahir dari pemahaman bahwa setiap aktivitas manusia membawa konsekuensi langsung bagi daya dukung bumi. Walau langkah positif bermunculan, upaya ini masih terhambat oleh minimnya regulasi yang tegas serta kurangnya dukungan pelaku industri. Oleh sebab itu, kolaborasi warga, pemerintah, dan dunia usaha tetap mendesak demi menjaga masa depan lingkungan yang lestari. Kesimpulan yang tepat dari paragraf di atas adalah...",
+    "options": {
+      "A": "Meski kesadaran lingkungan maju, tantangan tetap harus dihadapi demi masa depan lebih baik",
+      "B": "Pentingnya kesadaran dalam menjaga keberlanjutan lingkungan untuk masa depan",
+      "C": "Banyak warga dan komunitas telah membiasakan diri memilah limbah serta membawa wadah guna ulang",
+      "D": "Masyarakat kini memahami bahwa setiap aktivitas manusia memberi konsekuensi langsung bagi bumi",
+      "E": "Penting bagi setiap orang untuk berkontribusi dalam menjaga lingkungan demi masa depan yang lebih baik"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 6 (Simpulan Menyeluruh Dibandingkan Gagasan Parsial)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "simpulan_parsial",
+      "kalimat_penjelas_bukan_utama"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #25 | 24:05–28:33]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Penalaran Teks: Penarikan Simpulan Paragraf"
+    },
+    "rationale": {
+      "key_reason": "Paragraf mencatat kemajuan perilaku warga sekaligus hambatan dari minimnya dukungan regulasi dan industri. Simpulan yang lengkap harus menyatukan capaian kesadaran dengan tantangan yang masih menghadang.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menyatukan kemajuan kesadaran lingkungan dengan tantangan nyata yang masih perlu diatasi demi masa depan. Unsur positif dan hambatan teks terangkum seimbang.",
+        "B": "Opsi ini hanya merangkum gagasan topik di kalimat awal tanpa menyertakan masalah hambatan yang dibahas paragraf. Simpulan menjadi kurang utuh.",
+        "C": "Opsi ini hanya mengulang contoh kebiasaan warga memilah limbah dan memakai wadah guna ulang pada kalimat kedua. Contoh konkret bukan simpulan menyeluruh teks.",
+        "D": "Opsi ini sekadar mengulang kalimat penjelas keempat tentang pemahaman konsekuensi aktivitas manusia bagi bumi. Kalimat tunggal di tengah paragraf bukan simpulan bacaan.",
+        "E": "Opsi ini hanya menyalin ajakan penutup tanpa merangkum keseluruhan isi teks sebelumnya. Simpulan yang baik memadukan kemajuan dan tantangan yang telah dipaparkan."
+      },
+      "mnemonic": "Simpulan harus merangkum kemajuan sekaligus tantangan paragraf, bukan sekadar menyalin satu kalimat.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-008"
+  },
+  {
+    "id": "TWK-BIN-109",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Gagasan Pokok Paragraf",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Bacalah teks berikut dengan cermat! Asam urat dapat terjadi karena kadar asam urat yang mengalir di dalam darah yang kadarnya melebihi batas normal. Asam urat sering kali memengaruhi persendian dan sewaktu-waktu dapat menyerang tangan. Pembengkakan akibat kondisi ini dapat berlangsung hingga dua minggu, tetapi gejalanya dapat berkembang dengan cepat secara tiba-tiba. Begitu pula dengan penyembuhannya, proses pemulihan dari asam urat dapat terjadi dengan sendirinya walau tidak diobati. Orang yang terkena asam urat biasanya memasuki periode remisi selama berminggu-minggu atau bertahun-tahun. Selama periode remisi tersebut, mereka mungkin saja tidak merasakan tanda-tanda asam urat, tetapi kondisi ini dapat berlangsung lama jika tidak diobati. Apabila asam urat menyerang tangan, muncul beberapa tanda yang kerap dirasakan, yakni pembengkakan, perubahan warna kulit, terasa panas, dan rasa sakit yang luar biasa. Gagasan pokok pada teks di atas adalah...",
+    "options": {
+      "A": "Proses pemulihan asam urat",
+      "B": "Periode remisi asam urat",
+      "C": "Penyebab asam urat",
+      "D": "Komplikasi asam urat pada ginjal",
+      "E": "Cara mencegah asam urat di tangan"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 6 (Gagasan Pokok Kalimat Pertama Deduktif)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "kalimat_penjelas_bukan_utama",
+      "detail_akhir_paragraf"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #25 | 28:42–31:56]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Penalaran Teks: Gagasan Pokok Paragraf"
+    },
+    "rationale": {
+      "key_reason": "Teks diawali kalimat utama yang menjelaskan pemicu terjadinya penyakit asam urat akibat kadar berlebih dalam darah. Kalimat selanjutnya hanya memerinci lokasi serangan, pemulihan, masa remisi, dan gejala.",
+      "option_analysis": {
+        "A": "Opsi ini hanya mengambil bagian kalimat keempat mengenai proses pemulihan. Informasi tersebut merupakan rincian penjelas di tengah paragraf.",
+        "B": "Opsi ini merujuk pada kalimat kelima dan keenam mengenai masa jeda tanpa gejala. Bagian remisi bukanlah topik pembuka atau induk paragraf.",
+        "C": "Opsi ini tepat karena secara langsung merangkum kalimat pertama tentang penyebab munculnya asam urat. Paragraf bersifat deduktif tanpa kata penyimpul di bagian akhir.",
+        "D": "Opsi ini keliru karena bacaan sama sekali tidak membahas gangguan atau komplikasi pada organ ginjal. Paragraf hanya membahas pemicu awal, masa remisi, serta gejala di persendian.",
+        "E": "Opsi ini keliru karena teks tidak membahas langkah pencegahan serangan asam urat di tangan. Bagian akhir bacaan hanya menyebut gejala fisik saat serangan terjadi."
+      },
+      "mnemonic": "Paragraf tanpa konjungsi simpulan di akhir mengunci gagasan pokok pada kalimat pertama.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-009"
+  },
+  {
+    "id": "TWK-BIN-110",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Gagasan Utama Paragraf",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Bacalah teks berikut dengan cermat! Perubahan iklim semakin menjadi perhatian global, dengan dampak yang dirasakan di berbagai belahan dunia. Fenomena cuaca ekstrem, seperti banjir, kekeringan, dan badai yang lebih sering dan intens, menjadi contoh nyata dari perubahan yang terjadi akibat pemanasan global. Para ilmuwan memperingatkan bahwa tanpa tindakan yang segera dan efektif, dampak ini akan semakin parah dan mengancam kehidupan di bumi. Negara-negara di seluruh dunia kini diharapkan untuk bekerja sama dalam mengurangi emisi karbon dan beralih ke sumber energi terbarukan. Jadi, dengan upaya bersama, diharapkan kita dapat mengurangi dampak negatif dari perubahan iklim dan menjaga keberlanjutan planet ini untuk generasi mendatang. Gagasan pokok pada teks di atas adalah...",
+    "options": {
+      "A": "Dampak perubahan iklim dapat memengaruhi kehidupan dunia internasional",
+      "B": "Pemanasan global harus diatasi dengan kerja sama internasional",
+      "C": "Perubahan iklim mengancam negara-negara di berbagai belahan dunia",
+      "D": "Perubahan iklim menyebabkan cuaca ekstrem yang lebih sering terjadi",
+      "E": "Perubahan iklim menjadi perhatian global yang harus diatasi bersama"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 6 (Gagasan Pokok Paragraf Campuran Awal-Akhir)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "kalimat_penjelas_bukan_utama",
+      "simpulan_parsial"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #25 | 32:06–39:41]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Penalaran Teks: Gagasan Pokok Campuran"
+    },
+    "rationale": {
+      "key_reason": "Kalimat pembuka menyoroti perubahan iklim sebagai perhatian global, sementara kalimat penutup menegaskan perlunya upaya bersama antarnegara. Gagasan pokok paragraf campuran ini menyatukan kedua inti tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini mengutip kalimat ketiga tentang risiko ancaman terhadap kehidupan bumi secara parsial. Pernyataan tersebut tidak memuat solusi kerja sama global.",
+        "B": "Opsi ini hanya mengambil bagian penutup mengenai kerja sama internasional dan menggeser istilah perubahan iklim menjadi pemanasan global. Unsur perhatian global di awal tidak terbawa.",
+        "C": "Opsi ini hanya merangkum bagian awal teks tanpa memasukkan keharusan upaya bersama dari kalimat akhir. Gagasan menjadi tidak utuh.",
+        "D": "Opsi ini merujuk pada kalimat kedua yang memberi contoh banjir, kekeringan, dan badai. Cuaca ekstrem berfungsi sebagai ilustrasi penjelas.",
+        "E": "Opsi ini tepat karena memadukan topik perubahan iklim sebagai isu global dengan solusi upaya bersama pada kalimat terakhir. Kedua poros paragraf campuran hadir lengkap."
+      },
+      "mnemonic": "Paragraf berkonjungsi 'jadi' di akhir yang mengulang topik awal berarti gagasan pokok campuran.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-010"
+  },
+  {
+    "id": "TWK-BIN-111",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Kalimat Efektif Tanpa Konjungsi Mubazir",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "\"Guru menjelaskan bahwa pentingnya menjaga kebersihan lingkungan untuk kesehatan.\" Kalimat efektif yang tepat adalah...",
+    "options": {
+      "A": "Guru menjelaskan menjaga kebersihan lingkungan penting untuk kesehatan",
+      "B": "Guru menjelaskan pentingnya menjaga kebersihan lingkungan untuk kesehatan",
+      "C": "Guru menjelaskan bahwa pentingnya menjaga kebersihan lingkungan bagi kesehatan",
+      "D": "Guru mengatakan pentingnya kebersihan lingkungan untuk kesehatan",
+      "E": "Pentingnya menjaga kebersihan lingkungan dijelaskan oleh guru"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 8 B & EYD-V: Penghilangan Kata Tugas Mubazir (bahwa)",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "konjungsi_mubazir",
+      "perubahan_makna_kalimat"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #24 | 06:09–09:33]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Kalimat Efektif (Kejelasan Struktur Predikat-Objek)"
+    },
+    "rationale": {
+      "key_reason": "Kata penghubung bahwa di depan frasa nomina pentingnya mengaburkan fungsi objek setelah verba transitif menjelaskan. Menghapus kata bahwa membuat struktur Subjek–Predikat–Objek langsung padu dan efektif.",
+      "option_analysis": {
+        "A": "Opsi ini mengubah susunan frasa pentingnya menjaga menjadi klausa terpisah penting untuk kesehatan. Pergeseran struktur membuat kesatuan objek kalimat melemah.",
+        "B": "Opsi ini tepat karena langsung menghapus kata bahwa tanpa mengubah makna asli kalimat. Frasa pentingnya menjaga kebersihan lingkungan menjadi objek yang jelas bagi predikat menjelaskan.",
+        "C": "Opsi ini masih mempertahankan kata bahwa di depan frasa pentingnya. Kehadiran konjungsi bahwa membuat kalimat tetap tidak efektif seperti kalimat soal.",
+        "D": "Opsi ini mengganti verba menjelaskan dengan mengatakan sehingga nuansa maknanya berubah. Mengatakan lebih bermakna menyatakan ujaran singkat, bukan memaparkan alasan.",
+        "E": "Opsi ini mengubah kalimat aktif menjadi pasif sekaligus menghapus kata keterangan tujuan untuk kesehatan. Penghilangan unsur penting tersebut mengurangi keutuhan makna kalimat."
+      },
+      "mnemonic": "Setelah verba menjelaskan, langsung tulis frasa objeknya tanpa menyelipkan kata bahwa.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-011"
+  },
+  {
+    "id": "TWK-BIN-112",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Kehematan dan Keutuhan Kalimat Efektif",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "\"Para mahasiswa, setelah menghadiri kuliah umum yang disampaikan oleh dosen tamu dari universitas ternama di luar negeri merasa sangat termotivasi untuk melakukan penelitian lebih mendalam terkait dengan topik yang dibahas, yaitu tentang perubahan iklim dan dampaknya terhadap kehidupan manusia di masa depan.\" Kalimat yang efektif dari kalimat di atas adalah...",
+    "options": {
+      "A": "Para mahasiswa merasa termotivasi untuk melakukan penelitian mendalam tentang perubahan iklim setelah menghadiri kuliah umum yang disampaikan oleh dosen tamu dari universitas ternama di luar negeri",
+      "B": "Para mahasiswa merasa termotivasi untuk meneliti lebih dalam setelah menghadiri kuliah umum oleh dosen tamu dari universitas luar negeri tentang perubahan iklim dan dampaknya",
+      "C": "Para mahasiswa, setelah kuliah umum yang disampaikan oleh dosen tamu dari universitas ternama di luar negeri, merasa sangat termotivasi untuk penelitian lebih dalam tentang perubahan iklim dan dampaknya terhadap masa depan",
+      "D": "Setelah menghadiri kuliah umum yang disampaikan oleh dosen tamu dari universitas ternama di luar negeri, para mahasiswa merasa termotivasi untuk melakukan penelitian lebih mendalam terkait perubahan iklim dan dampaknya terhadap kehidupan manusia di masa depan",
+      "E": "Para mahasiswa termotivasi setelah menghadiri kuliah umum oleh dosen tamu dari universitas ternama di luar negeri tentang perubahan iklim dan dampaknya"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 8 B & EYD-V: Kehematan Kata dan Keutuhan Makna Kalimat",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "pemborosan_kata",
+      "penghilangan_makna_penting",
+      "tanda_koma_pemisah_subjek"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #24 | 09:41–14:25]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Kalimat Efektif (Kehematan Kata, Tanda Koma Keterangan Awal, dan Keutuhan Makna)"
+    },
+    "rationale": {
+      "key_reason": "Kalimat efektif harus membuang pemborosan kata seperti sangat di depan termotivasi serta frasa ganda yaitu tentang tanpa menghilangkan isi informasi penting. Penempatan keterangan waktu di awal diikuti tanda koma menjaga kejelasan subjek dan predikat.",
+      "option_analysis": {
+        "A": "Opsi ini membuang informasi dampak terhadap kehidupan manusia di masa depan. Penyederhanaan kalimat tidak boleh menghilangkan keterangan tujuan dan objek penting dalam teks.",
+        "B": "Opsi ini juga memangkas keterangan dampak bagi kehidupan manusia di masa depan serta menghapus frasa universitas ternama. Makna asli kalimat menjadi menyempit.",
+        "C": "Opsi ini keliru karena tetap mempertahankan kata mubazir sangat di depan termotivasi serta memisahkan subjek dan predikat memakai dua tanda koma.",
+        "D": "Opsi ini tepat karena membuang kata mubazir sangat dan yaitu tentang, menaruh koma tepat setelah keterangan awal, serta menjaga seluruh informasi penting. Struktur kalimat menjadi jernih.",
+        "E": "Opsi ini menghapus objek penelitian mendalam sehingga makna kalimat berubah drastis. Pembaca tidak lagi mengetahui apa yang memicu kegiatan riset mahasiswa."
+      },
+      "mnemonic": "Ringkas kalimat dengan membuang kata mubazir, tetapi jangan potong informasi penting kalimat.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-012"
+  },
+  {
+    "id": "TWK-BIN-113",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Konjungsi Urutan Waktu Kalimat Efektif",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "\"Dia sedang membaca buku di ruang tamu. Kemudian, dia melihat film.\" Kalimat efektif yang tepat dari kalimat di atas adalah...",
+    "options": {
+      "A": "Dia membaca buku setelah melihat film di ruang tamu",
+      "B": "Dia membaca buku di ruang tamu kemudian melihat film",
+      "C": "Dia sedang membaca buku di ruang tamu lalu melihat film",
+      "D": "Dia membaca buku dan melihat film di ruang tamu",
+      "E": "Setelah membaca buku di ruang tamu, dia melihat film"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 8 B & EYD-V: Penggabungan Kalimat Berurutan Waktu",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "konjungsi_urutan_terbalik",
+      "konjungsi_bersamaan_keliru"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #24 | 14:34–17:35]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Kalimat Efektif dan Konjungsi Temporal Berurutan"
+    },
+    "rationale": {
+      "key_reason": "Dua kalimat asal menggambarkan dua kejadian berurutan: membaca buku lebih dulu, lalu menonton film. Penggabungan dengan konjungsi setelah di awal klausa bawahan plus tanda koma menghasilkan kalimat paling ringkas dan akurat.",
+      "option_analysis": {
+        "A": "Opsi ini membalik urutan peristiwa menjadi membaca buku setelah menonton film. Perubahan urutan waktu tersebut bertentangan dengan makna dua kalimat asal.",
+        "B": "Opsi ini kurang efektif dibanding opsi E karena hanya merangkai dua predikat tanpa tanda koma pemisah yang tegas. Selain itu, pola keterangan waktu di awal lebih ringkas dan jelas.",
+        "C": "Opsi ini memakai kata sedang untuk kegiatan yang sudah beralih ke kegiatan berikutnya serta tidak memakai tanda koma. Kata sedang membuat alur urutan waktu terasa janggal.",
+        "D": "Opsi ini keliru karena memakai konjungsi dan yang bermakna dua kegiatan dilakukan bersamaan. Dalam teks asal, kedua kegiatan terjadi bergantian secara berurutan.",
+        "E": "Opsi ini tepat karena menandai urutan kegiatan secara logis dengan setelah serta memisahkan anak kalimat keterangan memakai koma. Makna asli tetap terjaga dalam satu kalimat padat."
+      },
+      "mnemonic": "Dua peristiwa berurutan paling efektif digabung dengan 'Setelah [aksi 1], [aksi 2]'.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-013"
+  },
+  {
+    "id": "TWK-BIN-114",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Kelogisan Urutan dan Keparalelan Kalimat",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "\"Setelah menyelesaikan tugas-tugas kantor yang menumpuk sepanjang hari, dia pergi ke gym untuk berolahraga dan kemudian pulang ke rumah untuk makan malam bersama keluarganya, sebelum akhirnya tidur nyenyak.\" Kalimat efektif yang tepat adalah...",
+    "options": {
+      "A": "Setelah menyelesaikan tugas kantor, dia pergi ke gym untuk berolahraga, pulang ke rumah untuk makan malam dengan keluarganya sambil tidur nyenyak",
+      "B": "Setelah menyelesaikan tugas kantor sepanjang hari, dia pergi ke gym untuk berolahraga, kemudian pulang ke rumah untuk makan malam bersama keluarga sebelum tidur nyenyak",
+      "C": "Setelah menyelesaikan tugas kantor, lalu dia pergi ke gym untuk berolahraga sebelum pulang ke rumah untuk makan malam bersama keluarga dan tidur nyenyak",
+      "D": "Setelah menyelesaikan tugas kantor sepanjang hari, dia pergi ke gym untuk berolahraga, pulang ke rumah untuk makan malam dengan keluarganya sekaligus tidur nyenyak",
+      "E": "Setelah menyelesaikan tugas kantor, dia pergi ke gym, pulang ke rumah untuk makan malam bersama keluarganya agar bisa tidur nyenyak"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 8 B & EYD-V: Kelogisan Makna dan Penghematan Kata",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "ketidaklogisan_konjungsi",
+      "konjungsi_ganda"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #24 | 17:40–20:49]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Kalimat Efektif (Kelogisan dan Kehematan)"
+    },
+    "rationale": {
+      "key_reason": "Kalimat efektif harus membuang pengulangan mubazir seperti dan kemudian sekaligus menjaga urutan logis kegiatan dari bekerja, olahraga, makan malam, hingga tidur. Opsi benar menjaga seluruh urutan secara wajar.",
+      "option_analysis": {
+        "A": "Opsi ini tidak logis karena memakai kata sambil tidur nyenyak ketika makan malam. Secara nalar, seseorang tidak mungkin makan malam sambil tertidur pulas.",
+        "B": "Opsi ini tepat karena memangkas frasa mubazir tanpa mengubah urutan waktu olahraga, makan malam, dan tidur. Semua kejadian tersusun logis dan mudah dipahami.",
+        "C": "Opsi ini tidak efektif karena menumpuk konjungsi setelah dan lalu dalam satu kalimat. Kehadiran lalu setelah tanda koma merusak struktur induk kalimat.",
+        "D": "Opsi ini juga tidak logis karena memakai kata sekaligus yang berarti makan malam dilakukan bersamaan dengan tidur nyenyak. Pilihan kata tersebut merusak akal sehat kalimat.",
+        "E": "Opsi ini menggeser hubungan waktu sebelum tidur menjadi tujuan agar bisa tidur nyenyak. Pergeseran konjungsi tersebut mengubah maksud kalimat asal."
+      },
+      "mnemonic": "Cek kelogisan konjungsi waktu: hindari makan malam 'sambil' atau 'sekaligus' tidur, dan hindari 'setelah..., lalu'.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-014"
+  },
+  {
+    "id": "TWK-BIN-115",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Konjungsi Kausal-Akibat Baku",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "\"Rina sangat menyukai matematika jadi dia selalu mendapatkan nilai tinggi dalam ujian.\" Kalimat efektif yang benar adalah...",
+    "options": {
+      "A": "Rina sangat menyukai matematika jadi dia selalu mendapatkan nilai tinggi dalam ujian",
+      "B": "Rina sangat menyukai matematika oleh karena itu dia selalu mendapatkan nilai tinggi dalam ujian",
+      "C": "Rina sangat menyukai matematika sebab dia selalu mendapatkan nilai tinggi dalam ujian",
+      "D": "Rina sangat menyukai matematika sehingga dia selalu mendapatkan nilai tinggi dalam ujian",
+      "E": "Rina sangat menyukai matematika karena itu dia selalu mendapatkan nilai tinggi dalam ujian"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 8 B & EYD-V: Konjungsi Intrakalimat Akibat (sehingga)",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "konjungsi_tidak_baku",
+      "konjungsi_antarkalimat_salah_posisi",
+      "hubungan_sebab_terbalik"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #24 | 20:58–24:24]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Pemakaian Konjungsi Intrakalimat dan Antarkalimat"
+    },
+    "rationale": {
+      "key_reason": "Kata jadi termasuk ragam percakapan nonbaku sebagai penghubung akibat di tengah kalimat. Konjungsi intrakalimat yang baku untuk menyatakan hubungan sebab menuju akibat ialah sehingga.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena masih memakai kata tidak baku jadi sebagai penghubung akibat di tengah kalimat. Kata tersebut tidak sesuai ragam tulis resmi.",
+        "B": "Opsi ini salah tempat karena oleh karena itu merupakan konjungsi antarkalimat yang wajib didahului titik dan diikuti koma. Pemakaiannya di tengah satu kalimat tanpa titik melanggar kaidah.",
+        "C": "Opsi ini membalik logika sebab-akibat dengan memakai kata sebab. Kalimat menjadi bermakna Rina suka matematika karena mendapat nilai tinggi, padahal teks asal bermakna sebaliknya.",
+        "D": "Opsi ini tepat karena memakai konjungsi intrakalimat baku sehingga untuk menghubungkan kesukaan pada matematika dengan akibat nilai tinggi. Struktur dan maknanya utuh.",
+        "E": "Opsi ini juga salah karena karena itu adalah ungkapan penghubung antarkalimat, bukan penghubung dalam satu kalimat majemuk tanpa tanda titik."
+      },
+      "mnemonic": "Penghubung akibat di dalam satu kalimat pakai 'sehingga', bukan 'jadi' atau 'oleh karena itu'.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-015"
+  },
+  {
+    "id": "TWK-BIN-116",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Kata Baku (antre) dan Kehematan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "\"Banyak orang yang sedang mengantri untuk membeli tiket konser karena konser tersebut sangat populer dan dinanti nanti oleh banyak penggemar.\" Kalimat efektif yang tepat adalah...",
+    "options": {
+      "A": "Banyak orang sedang mengantre untuk membeli tiket konser karena konser tersebut sangat populer dan sangat dinantikan oleh banyak penggemar",
+      "B": "Banyak orang sedang antre untuk beli tiket konser karena konser itu sangat populer dan diantisipasi banyak penggemar",
+      "C": "Banyak orang sedang mengantre untuk membeli tiket konser karena konser tersebut sangat populer dan dinantikan oleh banyak penggemar",
+      "D": "Banyak orang sedang mengantri untuk membeli tiket konser karena konser tersebut sangat populer dan diantisipasi oleh banyak penggemar",
+      "E": "Banyak orang sedang mengantri untuk membeli tiket konser karena konser itu sangat populer dan ditunggu banyak penggemar"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "EYD-V/KBBI-VI: Kata Baku mengantre dan Penghindaran Redundansi",
+    "decision_tree_node": "EYD-V: Kata Baku",
+    "trap_tags": [
+      "kata_tidak_baku",
+      "pemborosan_kata"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #24 | 24:34–27:48]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Kata Baku (antre/mengantre) dan Kalimat Efektif"
+    },
+    "rationale": {
+      "key_reason": "Bentuk baku dalam KBBI VI berasal dari kata dasar antre sehingga turunannya menjadi mengantre, bukan mengantri. Selain itu, bentuk dinanti nanti yang tidak baku dibenahi menjadi dinantikan tanpa mengulang kata sangat.",
+      "option_analysis": {
+        "A": "Opsi ini tidak efektif karena mengulang kata sangat dua kali secara mubazir dalam satu klausa. Pengulangan kata penguat tersebut membuat kalimat bertele-tele.",
+        "B": "Opsi ini menggunakan ragam informal beli alih-alih membeli serta mengganti dinantikan menjadi diantisipasi. Kata diantisipasi menggeser makna dari ditunggu penggemar menjadi dicegah.",
+        "C": "Opsi ini tepat karena memakai kata baku mengantre, menulis bentuk baku dinantikan, dan tidak mengulang kata sangat. Seluruh makna kalimat awal tersampaikan jernih.",
+        "D": "Opsi ini gugur ganda karena memakai bentuk tidak baku mengantri dan kata diantisipasi yang keliru maknanya. Penonton konser menantikan acara, bukan mengantisipasi bahaya.",
+        "E": "Opsi ini salah karena tetap menggunakan kata tidak baku mengantri yang menyimpang dari lema resmi antre di KBBI VI."
+      },
+      "mnemonic": "Baku KBBI adalah 'antre' sehingga 'mengantre', dan hindari pengulangan kata 'sangat' dua kali.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-016"
+  },
+  {
+    "id": "TWK-BIN-117",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Konjungsi Peristiwa Bersamaan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "\"Anita sedang menulis laporan di taman bersamaan dengan hujan deras turun.\" Kalimat efektif yang tepat adalah...",
+    "options": {
+      "A": "Anita sedang menulis laporan di taman setelah hujan deras turun",
+      "B": "Hujan deras turun di taman sampai Anita selesai menulis laporan",
+      "C": "Hujan deras turun di taman setelah Anita selesai menulis laporan",
+      "D": "Anita sedang menulis laporan di taman lalu kemudian hujan deras turun",
+      "E": "Anita sedang menulis laporan di taman ketika hujan deras turun"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 8 B & EYD-V: Konjungsi Keserentakan (ketika) Tanpa Ubah Makna",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "perubahan_makna_kalimat",
+      "konjungsi_ganda"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #24 | 27:55–30:37]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Kalimat Efektif dan Konjungsi Waktu Bersamaan"
+    },
+    "rationale": {
+      "key_reason": "Frasa bersamaan dengan menuntut konjungsi waktu yang menyatakan dua peristiwa berlangsung serentak. Kata penghubung ketika paling hemat dan menjaga keserentakan waktu tanpa mengubah makna.",
+      "option_analysis": {
+        "A": "Opsi ini salah karena konjungsi setelah mengubah kejadian serentak menjadi peristiwa berurutan. Perubahan makna itu bertentangan dengan frasa bersamaan dengan pada soal.",
+        "B": "Opsi ini keliru karena kata sampai menggeser makna menjadi hujan turun terus hingga Anita selesai menulis. Kalimat asal hanya menyebut kedua peristiwa berlangsung bersamaan.",
+        "C": "Opsi ini mengubah makna karena kata setelah menyatakan hujan baru turun sesudah Anita selesai menulis. Hal itu bertentangan dengan frasa bersamaan dengan pada soal.",
+        "D": "Opsi ini tidak efektif karena menggunakan konjungsi ganda lalu kemudian secara bersamaan. Pemakaian kata penghubung bersinonim dalam satu tempat bersifat mubazir.",
+        "E": "Opsi ini tepat karena konjungsi ketika menandai dua peristiwa berlangsung pada saat yang sama secara ringkas. Makna kalimat tetap setia pada pernyataan awal."
+      },
+      "mnemonic": "Dua kejadian serentak diringkas memakai 'ketika', bukan 'lalu kemudian', 'setelah', atau 'sampai'.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-017"
+  },
+  {
+    "id": "TWK-BIN-118",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Jamak Ganda dan Sinonim Mubazir",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "\"Para siswa-siswi sudah pasti akan membawa buku catatan dan pena serta alat tulis lainnya setiap kali berangkat pergi ke sekolah.\" Kalimat efektif yang tepat adalah...",
+    "options": {
+      "A": "Para siswa selalu membawa buku catatan, pena dan alat tulis lainnya setiap kali pergi ke sekolah",
+      "B": "Para siswa sudah pasti akan membawa buku, pena dan alat tulis setiap pergi ke sekolah",
+      "C": "Siswa selalu membawa buku catatan, pena, dan alat tulis lainnya setiap kali pergi ke sekolah",
+      "D": "Siswa-siswi selalu membawa buku catatan dan pena serta alat tulis lainnya ke sekolah",
+      "E": "Siswa sudah pasti membawa buku catatan, pena, dan alat tulis lainnya setiap ke sekolah"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 8 B & EYD-V: Penghilangan Jamak Ganda dan Pleonasme",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "jamak_ganda",
+      "pemborosan_kata"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #24 | 30:46–40:03]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Kalimat Efektif (Kehematan dan Bentuk Jamak)"
+    },
+    "rationale": {
+      "key_reason": "Frasa para siswa-siswi mengandung jamak ganda karena kata para sudah bermakna jamak dan siswa bermakna netral gender. Selain itu, gabungan sudah pasti akan serta berangkat pergi harus diringkas.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena masih mempertahankan jamak ganda para siswa. Selain itu, kalimat tersebut menghilangkan tanda koma sebelum kata dan.",
+        "B": "Opsi ini masih menyisakan jamak ganda para siswa dan pleonasme sudah pasti akan. Pengulangan makna kepastian tersebut membuat kalimat tidak hemat.",
+        "C": "Opsi ini tepat karena mengganti para siswa-siswi menjadi siswa, membuang sudah pasti akan menjadi selalu, serta merampingkan berangkat pergi menjadi pergi. Kaidah kehematan terpenuhi utuh.",
+        "D": "Opsi ini tetap mempertahankan bentuk siswa-siswi dan mengulang konjungsi dan serta secara mubazir. Kata siswa sudah mencakup murid laki-laki maupun perempuan.",
+        "E": "Opsi ini tidak tepat karena masih memakai frasa sudah pasti dan menghilangkan verba pergi sebelum ke sekolah. Kejelasan predikat dan kehematan kata belum optimal."
+      },
+      "mnemonic": "Hindari jamak ganda 'para siswa-siswi'; pakai 'siswa' saja karena sudah bermakna umum.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-018"
+  },
+  {
+    "id": "TWK-BIN-119",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Deteksi Kalimat Tidak Efektif",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pilihlah kalimat yang tidak efektif dari pilihan berikut...",
+    "options": {
+      "A": "Kami berharap agar Anda dapat hadir pada rapat penting yang akan diadakan pada hari Senin mendatang di ruang rapat utama kantor pusat untuk membahas strategi pemasaran",
+      "B": "Dia tidak hanya menunjukkan kemampuan akademis yang luar biasa, tetapi juga memiliki keterampilan sosial yang sangat baik, yang membuatnya menjadi salah satu siswa yang dihormati di sekolah",
+      "C": "Kami telah menyusun rencana kerja yang terperinci untuk memastikan bahwa semua tugas dapat diselesaikan tepat waktu dan sesuai dengan standar yang telah ditetapkan",
+      "D": "Karena hujan deras yang turun tanpa henti sejak pagi hari, maka pertandingan sepak bola yang seharusnya diadakan di lapangan utama sekolah pada sore hari ini terpaksa dibatalkan oleh panitia penyelenggara",
+      "E": "Para siswa yang sedang belajar di perpustakaan sekolah tersebut tampak sangat serius dan fokus dalam mengerjakan tugas-tugas yang diberikan oleh guru mereka"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 8 B & EYD-V: Konjungsi Ganda (Karena ... maka ...)",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "konjungsi_ganda",
+      "polaritas_negatif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #9 | 22:25–26:18]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Kalimat Efektif (Larangan Konjungsi Ganda Sebab-Akibat)"
+    },
+    "rationale": {
+      "key_reason": "Soal meminta kalimat yang tidak efektif karena kesalahan struktur. Pemakaian konjungsi karena di awal anak kalimat sekaligus maka di awal induk kalimat merupakan pasangan konjungsi ganda yang mubazir.",
+      "option_analysis": {
+        "A": "Opsi ini merupakan kalimat efektif karena memuat subjek kami, predikat berharap, dan keterangan tujuan yang jelas. Tidak ada pemborosan konjungsi yang merusak struktur.",
+        "B": "Opsi ini efektif karena menggunakan pasangan konjungsi korelatif tidak hanya... tetapi juga... secara sejajar. Struktur klausa berimbang dan mudah dipahami.",
+        "C": "Opsi ini efektif karena memiliki susunan subjek, predikat, objek, serta tujuan yang utuh dan jelas. Pemilihan kosakata sesuai ragam kalimat resmi.",
+        "D": "Opsi ini tepat sebagai kalimat tidak efektif karena menumpuk konjungsi karena dan maka dalam satu kalimat. Penghapusan kata maka membuat hubungan anak dan induk kalimat baku.",
+        "E": "Opsi ini efektif karena setiap unsur subjek para siswa dan predikat tampak serius tersusun runtut. Tidak terdapat pengulangan kata atau konjungsi ganda."
+      },
+      "mnemonic": "Jangan pasangkan 'karena' dengan 'maka' atau 'meskipun' dengan 'tetapi' dalam satu kalimat.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-019"
+  },
+  {
+    "id": "TWK-BIN-120",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Kepaduan Paragraf Eksposisi (Melengkapi)",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan kutipan berikut! Dampak paling nyata dari bencana asap adalah masalah kesehatan. Lebih dari tiga bulan terpapar udara bercampur asap membuat daya tahan masyarakat kian menurun. (................) Beberapa bantuan yang akan didistribusikan meliputi 125 ribu masker ke 97 kabupaten/kota terdampak, makanan tambahan 11 ton, alat penjernih air, serta 4.482 oximetry dan sontheimer. Selain itu, 70 unit alat penjernih udara untuk rumah sakit, oksigen konsentrat, dan 500 unit kit penanggulangan asap ke puskesmas-puskesmas. Kalimat yang tepat untuk melengkapi paragraf eksposisi di atas adalah...",
+    "options": {
+      "A": "Keadaan makin parah, pemerintah tidak bisa berdiam diri melihat daerah-daerah terdampak kabut asap",
+      "B": "Kondisi semakin memprihatinkan, pemerintah mendorong Masyarakat untuk merekap bantuan apa saja",
+      "C": "Melihat kondisi kian mengkhawatirkan, pemerintah menginstruksikan pengiriman bantuan tambahan ke daerah asap",
+      "D": "Banyak masyarakat yang mengharapkan tambahan bantuan kesehatan dari pemerintah terutama bantuan peralatan medis",
+      "E": "Bantuan-bantuan tambahan dari pemerintah sangat bermanfaat bagi masyarakat yang tinggal di daerah terdampak kabut asap"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 6 (Kohesi Kalimat Rumpang dengan Kalimat Sebelum dan Sesudah)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "kohesi_kalimat_putus",
+      "simpulan_bukan_transisi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[NGERI SEKALI SOAL TWK BAHASA INDONESIA! | 01:40–05:59]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Paragraf: Kepaduan dan Kohesi Paragraf Eksposisi"
+    },
+    "rationale": {
+      "key_reason": "Kalimat sesudah rumpang merinci jenis barang yang akan didistribusikan kepada korban bencana asap. Kalimat pengisi yang padu harus menjembatani turunnya daya tahan warga dengan instruksi pengiriman bantuan tambahan tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini tidak menyambung ke kalimat rincian bantuan karena belum menyebut tindakan pengiriman bantuan apa pun. Peralihan ke daftar barang bantuan menjadi melompat.",
+        "B": "Opsi ini tidak logis karena justru menyuruh masyarakat merekap bantuan, padahal kalimat sesudahnya merinci pasokan yang dikirim pemerintah. Arah pelaku terbalik.",
+        "C": "Opsi ini tepat karena merespons penurunan daya tahan warga dengan perintah pengiriman bantuan tambahan. Kata bantuan tambahan langsung tersambung ke kalimat perincian berikutnya.",
+        "D": "Opsi ini hanya menyatakan harapan warga tanpa adanya keputusan pengiriman dari pemerintah. Kalimat berikutnya tidak mungkin merinci barang yang akan didistribusikan bila baru sebatas harapan.",
+        "E": "Opsi ini lebih cocok sebagai kalimat penutup atau evaluasi setelah bantuan diterima warga. Pernyataan tersebut tidak padu diletakkan sebelum daftar bantuan yang baru akan dikirim."
+      },
+      "mnemonic": "Kalimat rumpang wajib mengikat kalimat sebelum (masalah) dengan kalimat sesudah (rincian bantuan).",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-023"
+  },
+  {
+    "id": "TWK-BIN-121",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Konjungsi Korelatif (baik... maupun...)",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan teks berikut. INDONESIA baru saja tersingkir dari semifinal Piala Asia U-23 melalui kekalahan dari Uzbekistan. Namun, banyak pelajaran berharga dari kebangkitan Timnas Indonesia dalam beberapa tahun belakangan ini. Semenjak dilatih Shin Tae Yong, timnas Indonesia banyak mengalami perubahan secara signifikan, ..... dari segi permainan ..... prestasi. Jika sebelumnya untuk level kompetisi Asia Tenggara Indonesia sering mengalami kegagalan, saat ini Indonesia mampu banyak berbicara di level yang lebih tinggi yaitu Asia. (mediaindonesia.com) Konjungsi yang tepat untuk melengkapi paragraf tersebut adalah...",
+    "options": {
+      "A": "yaitu ..., dan",
+      "B": "baik ..., serta",
+      "C": "baik ..., maupun",
+      "D": "baik ..., ataupun",
+      "E": "yaitu ..., juga"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "EYD-V: Pasangan Konjungsi Korelatif Baku",
+    "decision_tree_node": "EYD-V: Konjungsi",
+    "trap_tags": [
+      "pasangan_konjungsi_keliru",
+      "ragam_tidak_baku"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[NGERI SEKALI SOAL TWK BAHASA INDONESIA! | 10:56–13:40]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Konjungsi Korelatif Baku (baik... maupun...)"
+    },
+    "rationale": {
+      "key_reason": "Kalimat membandingkan dua aspek kemajuan secara setara, yaitu segi permainan dan prestasi. Dalam tata bahasa baku Indonesia, pasangan konjungsi korelatif yang tetap dan tidak terpisahkan ialah baik ... maupun ....",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena kata yaitu dipakai untuk merinci penjelasan, sedangkan kata penghubung setara dan tidak berpasangan dengan yaitu.",
+        "B": "Opsi ini tidak baku karena kata baik tidak boleh dipasangkan dengan serta. Pasangan baku kata baik untuk kesetaraan ialah maupun.",
+        "C": "Opsi ini tepat karena baik ... maupun ... merupakan pasangan konjungsi korelatif baku untuk menyatakan dua unsur setara. Susunan kalimat menjadi padu dan sesuai kaidah.",
+        "D": "Opsi ini salah karena kata ataupun berpasangan dengan baik hanya dalam ragam tidak baku; pasangan korelatif resmi untuk ataupun tidak berlaku dengan baik.",
+        "E": "Opsi ini gugur karena yaitu ... juga bukan pasangan konjungsi yang baku dalam bahasa Indonesia. Hubungan kesetaraan antara permainan dan prestasi tidak terbentuk."
+      },
+      "mnemonic": "Pasangan korelatif baku tak terpisahkan: 'baik... maupun...', 'tidak hanya... tetapi juga...'.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-025"
+  },
+  {
+    "id": "TWK-BIN-122",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Nilai Sosial dalam Kutipan Sastra",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Dari sebuah kantong di dalam keranjang besarnya, Wak Katok mengeluarkan daun ramu-ramuan. Mereka membersihkan luka-luka Pak Balam dengan air panas dan Wak Katok menutup luka besar di betis dengan ramuan daun-daunan. Lalu, mereka membungkus luka tersebut dengan sobekan sarung Pak Balam. Kemudian Wak Katok merebus ramuan obat-obatan sambil membaca mantra-mantra dan setelah air mendidih, air obat dituangkan ke dalam mangkok dan batok kelapa. Setelah air agak dingin, Wak Katok meminumkannya pada Pak Balam sedikit demi sedikit. (Dikutip dari buku teks pelajaran Mahir Berbahasa Indonesia SMA Kelas XII Program IPA/IPS) Nilai sosial yang terdapat dalam kutipan tersebut adalah...",
+    "options": {
+      "A": "memikirkan teman yang kesusahan",
+      "B": "membantu teman dengan tulus hati",
+      "C": "memiliki rasa kasihan terhadap teman",
+      "D": "menolong teman yang kesusahan",
+      "E": "mendoakan teman yang kesusahan"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 5 (Nilai Sosial Tindakan Nyata Dibandingkan Perasaan Batin)",
+    "decision_tree_node": "Stage 3 Sumbu 5",
+    "trap_tags": [
+      "tertukar_nilai_sosial_moral",
+      "tindakan_bukan_perasaan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[NGERI SEKALI SOAL TWK BAHASA INDONESIA! | 17:09–20:44]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Sastra: Nilai Sosial dalam Karya Prosa"
+    },
+    "rationale": {
+      "key_reason": "Nilai sosial dalam karya sastra tercermin lewat tindakan nyata antarmanusia dalam membantu sesama. Wak Katok dan rekan-rekannya membersihkan, membalut luka, serta memberi obat kepada Pak Balam yang kesakitan.",
+      "option_analysis": {
+        "A": "Opsi ini hanya menggambarkan proses berpikir di dalam batin tanpa aksi nyata. Teks justru menampilkan serangkaian tindakan fisik merawat luka Pak Balam.",
+        "B": "Opsi ini menambahkan penilaian sikap batin tulus hati yang mengarah pada nilai moral. Kutipan teks berfokus pada tindakan pertolongan langsung bersama-sama.",
+        "C": "Opsi ini merujuk pada perasaan iba atau kasihan secara emosional. Rasa batin tanpa tindakan fisik lebih dekat pada nilai moral daripada nilai sosial.",
+        "D": "Opsi ini tepat karena menggambarkan aksi nyata menolong rekan yang terluka parah dan kesulitan. Tindakan langsung antaranggota kelompok menunjukkan nilai sosial.",
+        "E": "Opsi ini tidak sesuai isi teks karena Wak Katok meramu obat dan mengobati luka fisik, bukan sekadar berdoa. Mantra hanya mengiringi proses pengobatan tradisional."
+      },
+      "mnemonic": "Nilai sosial ditandai tindakan nyata membantu sesama, sedangkan nilai moral berfokus pada perasaan batin.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-027"
+  },
+  {
+    "id": "TWK-BIN-123",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Penulisan Gelar Akademik dan Tanda Koma",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Berikut ini penulisan gelar yang benar adalah...",
+    "options": {
+      "A": "Prof. Dr Edward Omar Sharif Hiariej, S.H., M.Hum.",
+      "B": "Prof. Dr. Edward Omar Sharif Hiariej, S.H., M.Hum.",
+      "C": "Prof. Dr. Edward Omar Sharif Hiariej S.H., M.Hum.",
+      "D": "Prof. Dr. Edward Omar Sharif Hiariej, S.H. M.Hum.",
+      "E": "prof. Dr. Edward Omar Sharif Hiariej, S.H., M.Hum."
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "EYD-V: Huruf Kapital Gelar, Tanda Titik Singkatan, dan Koma Pemisah",
+    "decision_tree_node": "EYD-V: Tanda Baca",
+    "trap_tags": [
+      "titik_singkatan_gelar_hilang",
+      "koma_sebelum_gelar_hilang",
+      "huruf_kapital_gelar"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[TWK INTEGRITAS DAN BAHASA INDONESIA FULL LATIHAN SOAL | 39:28–41:50]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Pemakaian Tanda Titik, Tanda Koma, dan Huruf Kapital pada Gelar Akademik"
+    },
+    "rationale": {
+      "key_reason": "Gelar di depan nama ditulis dengan huruf awal kapital dan diakhiri titik (Prof. Dr.). Antara nama diri dan gelar di belakangnya wajib dipisahkan tanda koma serta antargelar juga dipisahkan tanda koma.",
+      "option_analysis": {
+        "A": "Opsi ini salah karena singkatan Dr tidak diberi tanda titik setelah huruf r. Dalam EYD V, setiap singkatan gelar akademik di depan maupun belakang nama wajib memakai titik.",
+        "B": "Opsi ini tepat di antara kelima pilihan karena memakai Prof. Dr. berkapital dan bertitik, koma setelah nama, serta koma pemisah antara S.H. dan M.Hum. Aturan pemisah nama dan gelar terpenuhi.",
+        "C": "Opsi ini keliru karena menghilangkan tanda koma antara nama Hiariej dan gelar pertama di belakangnya. Tanpa koma, batas nama orang dan gelar menjadi kabur.",
+        "D": "Opsi ini salah karena tidak menaruh tanda koma pemisah di antara gelar S.H. dan M.Hum. Setiap gelar akademik yang berderet di belakang nama wajib dipisahkan tanda koma.",
+        "E": "Opsi ini gugur karena menulis gelar prof. dengan huruf p kecil di awal penulisan. Gelar kehormatan atau akademik di depan nama wajib diawali huruf kapital."
+      },
+      "mnemonic": "Cek tiga syarat gelar: huruf awal kapital, titik di akhir singkatan, dan koma setelah nama serta antargelar.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-029"
+  },
+  {
+    "id": "TWK-BIN-124",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Gagasan Utama Paragraf Deduktif",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Zaki seorang atlet yang multitalenta. Dia adalah atlet tunarungu yang sudah mengukir berbagai prestasi di kancah internasional. Selain menjadi atlet olahraga voli, Zaki juga seorang fotografer yang sering pergi ke berbagai tempat yang indah untuk mengambil foto. Dia pernah mewakili Indonesia dan memenangkan Paralympic Game. Selain voli Zaki juga masih sering bermain sepak bola dengan teman sekampungnya. Dia juga mahir di bidang olahraga yang lainnya, seperti lari, basket, renang dan lain sebagainya. Ide pokok atau gagasan utama paragraf di atas adalah...",
+    "options": {
+      "A": "Hobi Zaki selain olahraga",
+      "B": "Semangat pantang menyerah seorang Zaki",
+      "C": "Zaki seorang tunarungu",
+      "D": "Zaki adalah atlet bola voli berprestasi",
+      "E": "Zaki adalah atlet multitalenta"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 6 (Gagasan Utama Deduktif Diikuti Rincian Bakat)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "kalimat_penjelas_bukan_utama",
+      "detail_parsial_paragraf"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[TWK INTEGRITAS DAN BAHASA INDONESIA FULL LATIHAN SOAL | 41:58–43:50]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Penalaran Teks: Gagasan Utama Paragraf Deduktif"
+    },
+    "rationale": {
+      "key_reason": "Kalimat pertama menegaskan bahwa Zaki adalah atlet multitalenta, tanpa ada kalimat penyimpul di akhir paragraf. Keenam kalimat berikutnya hanya memerinci bukti keahliannya di voli, fotografi, sepak bola, lari, basket, dan renang.",
+      "option_analysis": {
+        "A": "Opsi ini hanya mengambil sebagian informasi tentang fotografi dan cabang nonvoli. Hobi di luar olahraga hanyalah satu contoh pendukung bakat Zaki.",
+        "B": "Opsi ini menarik kesimpulan moral yang tidak tertulis secara eksplisit sebagai ide pokok teks. Paragraf tidak membahas kisah kegagalan atau keteguhan batin menghadapi rintangan.",
+        "C": "Opsi ini hanya mengutip keterangan identitas fisik pada kalimat kedua. Fakta disabilitas bukan topik keseluruhan yang menjelaskan ragam keahlian olahraga dan fotografi.",
+        "D": "Opsi ini mempersempit bakat Zaki hanya pada cabang bola voli. Teks secara jelas menyebut ia juga mahir fotografi, sepak bola, lari, basket, dan renang.",
+        "E": "Opsi ini tepat karena merangkum langsung kalimat pertama sebagai kalimat utama paragraf deduktif. Semua kalimat berikutnya berfungsi menjabarkan kata multitalenta tersebut."
+      },
+      "mnemonic": "Paragraf yang dibuka klaim umum lalu diikuti banyak contoh tanpa konjungsi simpulan selalu berpola deduktif.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-030"
+  },
+  {
+    "id": "TWK-BIN-125",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V: Kalimat Efektif dan Kata Subjektif",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Cermati bacaan berikut! Jumlah dana yang dialokasikan untuk pemberdayaan masyarakat di tingkat kelurahan cukup besar sehingga tidak menutup kemungkinan peningkatan kualitas lingkungan yang jauh lebih baik daripada yang dicapai tahun lalu. Kalimat di atas tidak efektif sehingga perlu diperbaiki dengan cara...",
+    "options": {
+      "A": "Mengganti kata untuk dengan guna",
+      "B": "Menghilangkan kata cukup dan jauh",
+      "C": "Mengganti kata dialokasikan dengan dianggarkan",
+      "D": "Mengganti daripada dengan dibandingkan",
+      "E": "Mengganti kata menutup dengan tertutup"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 8 B & EYD-V: Kelogisan Subjek dan Predikat Statif (menutup vs tertutup)",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "kelogisan_subjek_predikat",
+      "penggantian_kata_baku_keliru"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[TWK INTEGRITAS DAN BAHASA INDONESIA FULL LATIHAN SOAL | 43:58–48:15]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Tata Bahasa Baku: Kalimat Efektif (Kelogisan Subjek-Predikat Pasif/Statif)"
+    },
+    "rationale": {
+      "key_reason": "Subjek klausa induknya adalah jumlah dana yang bersifat mati sehingga tidak logis menjadi pelaku kata kerja aktif menutup. Kata menutup harus diubah menjadi bentuk pasif atau statif tertutup.",
+      "option_analysis": {
+        "A": "Opsi ini hanya mengganti kata umum untuk dengan kata guna yang semakna. Penggantian preposisi tersebut tidak memperbaiki ketimpangan subjek dan predikat aktif.",
+        "B": "Opsi ini tidak tepat karena kata cukup dan jauh merupakan keterangan derajat yang sah dalam tata bahasa baku. Penghapusan keduanya tidak menyelesaikan kesalahan verba aktif.",
+        "C": "Opsi ini mengganti kata dialokasikan dengan kata dianggarkan yang sama-sama pasif dan bermakna mirip. Kesalahan utama pada frasa tidak menutup kemungkinan tetap bertahan.",
+        "D": "Opsi ini keliru karena kata daripada sudah tepat dipakai dalam konstruksi perbandingan lebih baik. Menggantinya dengan dibandingkan justru menyalahi pasangan kata pembanding.",
+        "E": "Opsi ini tepat karena mengubah menutup menjadi tertutup menyelaraskan predikat dengan subjek tak bernyawa. Bentuk statif 'tidak tertutup kemungkinan' menjadi logis dan baku."
+      },
+      "mnemonic": "Subjek benda mati 'jumlah dana' tidak bisa menutup; ubah menjadi bentuk pasif 'tidak tertutup kemungkinan'.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-031"
+  },
+  {
+    "id": "TWK-BIN-126",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Kalimat Fakta vs Kalimat Opini",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Yang bukan termasuk kalimat fakta di bawah ini adalah...",
+    "options": {
+      "A": "BPS (2021) menyebut telah terjadi 5.787 korban bunuh diri maupun percobaan bunuh diri",
+      "B": "Sagu dikonsumsi oleh masyarakat di wilayah Papua dan sebagian Maluku",
+      "C": "Sekitar 70% penduduk Indonesia mengonsumsi beras sebagai sumber makanan pokok",
+      "D": "Salah satu daerah penghasil beras terbesar di Pulau Jawa adalah Jawa Barat",
+      "E": "Warga Papua sepertinya banyak yang menempuh pendidikan di luar pulaunya"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 8 B (Kalimat Fakta Terverifikasi Dibandingkan Opini Subjektif)",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "tertukar_fakta_dan_opini",
+      "kata_penanda_opini"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[TWK INTEGRITAS DAN BAHASA INDONESIA FULL LATIHAN SOAL | 48:28–52:27]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Kebahasaan: Pembeda Kalimat Fakta dan Opini"
+    },
+    "rationale": {
+      "key_reason": "Kalimat fakta memuat kenyataan objektif atau data yang dapat dibuktikan kebenarannya. Penggunaan kata sepertinya dan banyak tanpa ukuran data menjadikan suatu pernyataan bersifat dugaan atau opini.",
+      "option_analysis": {
+        "A": "Opsi ini adalah kalimat fakta karena merujuk sumber resmi BPS tahun 2021 beserta angka pasti 5.787 kejadian. Data statistik bersumber jelas dapat diverifikasi.",
+        "B": "Opsi ini adalah kalimat fakta karena menyatakan kenyataan geografis pola pangan sagu di Papua dan sebagian Maluku. Keadaan nyata tersebut dapat diamati dan dibuktikan.",
+        "C": "Opsi ini adalah kalimat fakta karena mencantumkan data kuantitatif 70% konsumsi beras nasional. Kata sekitar pada perkiraan statistik tetap merujuk pada hasil survei terukur.",
+        "D": "Opsi ini adalah kalimat fakta karena Jawa Barat memang tercatat secara objektif sebagai salah satu lumbung beras utama di Pulau Jawa. Pernyataan tersebut dapat dibuktikan data produksi.",
+        "E": "Opsi ini tepat sebagai jawaban yang bukan fakta karena memakai penanda dugaan sepertinya dan ukuran relatif banyak. Pernyataan tersebut merupakan pendapat subjektif tanpa bukti data."
+      },
+      "mnemonic": "Kata 'sepertinya', 'mungkin', atau 'menurut saya' menandai kalimat opini, bukan fakta.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-032"
+  },
+  {
+    "id": "TWK-BIN-127",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Majas Hiperbola",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Majas yang digunakan pada kalimat \"Yasmin tidak berkutik ketika mendengar amarah ayahnya yang menggelegar.\" adalah...",
+    "options": {
+      "A": "Metonimia",
+      "B": "Metafora",
+      "C": "Personifikasi",
+      "D": "Paradoks",
+      "E": "Hiperbola"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 8 Q4 (Majas Hiperbola: Melebih-lebihkan Keadaan)",
+    "decision_tree_node": "Klaster 8 Q4",
+    "trap_tags": [
+      "salah_definisi_majas",
+      "tertukar_hiperbola_personifikasi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[TWK INTEGRITAS DAN BAHASA INDONESIA FULL LATIHAN SOAL | 52:33–59:00]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Gaya Bahasa: Majas Perbandingan dan Penegasan (Hiperbola)"
+    },
+    "rationale": {
+      "key_reason": "Kata menggelegar menyamakan suara kemarahan manusia dengan dentuman petir atau meriam yang dahsyat. Penggambaran yang sengaja melebih-lebihkan melampaui kenyataan wajar tersebut adalah ciri majas hiperbola.",
+      "option_analysis": {
+        "A": "Opsi ini salah karena metonimia menggunakan merek dagang atau ciri khas benda untuk menyebut nama barang. Kalimat tidak mengandung penyebutan merek apa pun.",
+        "B": "Opsi ini kurang tepat karena metafora membandingkan dua hal setara secara singkat, sedangkan amarah menggelegar menonjolkan efek melebih-lebihkan suara secara dramatis.",
+        "C": "Opsi ini keliru karena personifikasi memberi sifat makhluk hidup kepada benda mati. Dalam kalimat, pelaku amarah adalah ayah yang merupakan manusia, bukan benda mati.",
+        "D": "Opsi ini salah karena paradoks mempertentangkan dua hal berlawanan dalam satu pernyataan yang tetap masuk akal. Tidak ada pertentangan makna pada kalimat soal.",
+        "E": "Opsi ini tepat karena frasa amarah yang menggelegar melebih-lebihkan suara manusia hingga menyerupai guntur. Efek dramatis melampaui batas wajar mendefinisikan hiperbola."
+      },
+      "mnemonic": "Jika sifat atau suara manusia dilebih-lebihkan seperti petir menggelegar, pilih majas hiperbola.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-033"
+  },
+  {
+    "id": "TWK-BIN-128",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "EYD V / KBBI VI: Kata Tidak Baku (tekhnik)",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Cermati paragraf berikut! Penghargaan Nobel dianugerahkan setiap tahun kepada ilmuwan yang telah melakukan penelitian luar biasa. Penghargaan diberikan kepada orang yang menemukan tekhnik atau peralatan yang baru. Selain baru, alat atau peralatan yang ditemukan tersebut juga memiliki kontribusi luar biasa kepada masyarakat. Saat ini hadiah Nobel dianggap sebagai penghargaan tertinggi bagi orang yang mempunyai jasa besar terhadap dunia. Menjadi penerima Nobel adalah target banyak orang dari berbagai negara. (Bahasa Indonesia Ekspresi Diri dan Akademik Kelas XII/I SMA/MA/SMK/MAK 2015 dengan pengubahan) Kata tidak baku pada paragraf di atas adalah...",
+    "options": {
+      "A": "Kata 'target'",
+      "B": "Kata 'jasa'",
+      "C": "Kata 'ilmuwan'",
+      "D": "Kata 'tekhnik'",
+      "E": "Kata 'kontribusi'"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "EYD-V/KBBI-VI: Penulisan Kata Serapan Baku (teknik vs tekhnik)",
+    "decision_tree_node": "EYD-V: Kata Baku",
+    "trap_tags": [
+      "penyerapan_konsonan_kh",
+      "kata_serapan_baku"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[TWK INTEGRITAS DAN BAHASA INDONESIA FULL LATIHAN SOAL | 59:06–61:18]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI: Kata Baku dan Unsur Serapan (teknik)"
+    },
+    "rationale": {
+      "key_reason": "Dalam KBBI VI, kata serapan baku dari bahasa Belanda techniek ialah teknik tanpa huruf h setelah k. Penulisan tekhnik melanggar kaidah penyerapan konsonan baku bahasa Indonesia.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena kata target merupakan bentuk baku dalam KBBI VI yang berarti sasaran atau batas ketentuan yang telah ditetapkan.",
+        "B": "Opsi ini salah karena kata jasa adalah kosakata asli yang baku dalam KBBI VI untuk menyatakan perbuatan baik yang berguna bagi pihak lain.",
+        "C": "Opsi ini juga keliru karena kata ilmuwan berimbuhan -wan merupakan bentuk baku sesuai KBBI VI, bukan ilmuan.",
+        "D": "Opsi ini tepat sebagai kata tidak baku karena menyisipkan huruf h menjadi tekhnik. Bentuk standar yang diakui dalam KBBI VI dan EYD V ialah teknik.",
+        "E": "Opsi ini salah karena kata kontribusi adalah kata serapan baku dalam KBBI VI yang berarti sumbangan atau peran serta."
+      },
+      "mnemonic": "Lema baku KBBI adalah 'teknik' dan 'ilmuwan', bukan 'tekhnik' atau 'ilmuan'.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-034"
+  },
+  {
+    "id": "TWK-BIN-129",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Kepaduan Paragraf Prosedur (Urutan Kalimat)",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan teks berikut! Cara tarik tunai melalui ATM. 1) Tunggu sampai layar meminta pilih bahasa. Jika ingin menggunakan bahasa Indonesia, pilihlah bahasa Indonesia. 2) Masukkan kartu ATM. 3) Masukkan nomor PIN. Pastikan jangan sampai ada yang mengintip, sebaiknya rapatkan tubuh Anda ke mesin ATM. 4) Masukkan jumlah uang yang akan ditarik (kelipatan Rp50.000,00 atau Rp100.000,00) jika Anda ingin menarik uang. 5) Ambillah uang yang keluar dari lubang uang yang ada di bagian bawah. 6) Pilihlah transaksi yang diinginkan dengan menekan tombol yang ada di sisi layar lurus dengan menu transaksi yang ingin dipilih. 7) Jika transaksi selesai, jawablah pertanyaan bahwa Anda selesai bertransaksi sesuai dengan menu yang tertera di layar. Tunggu sampai keluar kertas bukti transaksi dan ambil kembali kartu ATM Anda. Urutan kalimat tersebut yang tepat agar menjadi paragraf yang padu adalah...",
+    "options": {
+      "A": "2,1,3,6,4,5,7",
+      "B": "1,2,3,6,4,5,7",
+      "C": "1,2,3,7,6,5,4",
+      "D": "1,2,3,4,5,6,7",
+      "E": "2,1,3,6,5,4,7"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 6 (Urutan Kronologis Prosedur yang Logis)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "urutan_prosedur_terbalik",
+      "langkah_awal_keliru"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[TWK INTEGRITAS DAN BAHASA INDONESIA FULL LATIHAN SOAL | 61:26–64:22]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Paragraf: Kepaduan Urutan Teks Prosedur"
+    },
+    "rationale": {
+      "key_reason": "Prosedur tarik tunai di ATM wajib dimulai dengan memasukkan kartu (2), memilih bahasa (1), dan mengetik PIN (3). Setelah itu, pilih menu transaksi (6), ketik nominal (4), ambil uang (5), lalu akhiri transaksi (7).",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menempatkan langkah memasukkan kartu ATM di awal, lalu memilih bahasa, PIN, menu transaksi, jumlah penarikan, mengambil uang, dan mengambil kartu.",
+        "B": "Opsi ini salah karena meletakkan langkah pilih bahasa (1) sebelum memasukkan kartu ATM (2). Mesin ATM tidak menampilkan menu bahasa sebelum kartu masuk.",
+        "C": "Opsi ini keliru karena memulai dari langkah (1) serta menempatkan langkah mengakhiri transaksi (7) dan mengambil uang (5) sebelum memasukkan nominal (4).",
+        "D": "Opsi ini salah ganda karena mendahulukan pilih bahasa (1) dan memasukkan jumlah uang (4) serta mengambil uang (5) sebelum memilih menu transaksi (6).",
+        "E": "Opsi ini salah pada urutan akhir karena menyuruh mengambil uang (5) sebelum mengetik jumlah uang yang ditarik (4). Uang tidak mungkin keluar sebelum nominal diisi."
+      },
+      "mnemonic": "Tarik tunai ATM selalu mulai dari kartu masuk (2), pilih bahasa (1), PIN (3), menu (6), nominal (4), uang (5).",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-035"
+  },
+  {
+    "id": "TWK-BIN-130",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Kalimat Fakta dalam Paragraf",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "(1) Pada tahun 2005 novel Laskar Pelangi karya Andrea Hirata begitu menarik perhatian publik. (2) Novel ini mengisahkan kehidupan sepuluh anak dari keluarga miskin di Pulau Belitung. (3) Tiga tahun kemudian, film Laskar Pelangi dirilis dan tidak kalah sukses dengan novelnya. (4) Penonton dimanjakan dengan gambar-gambar alam Belitung yang menawan sebagai latar cerita. (5) Penduduk Belitung akrab sekali dengan kehidupan bahari. Kalimat yang berisi fakta dalam paragraf tersebut adalah nomor...",
+    "options": {
+      "A": "Kalimat nomor (1)",
+      "B": "Kalimat nomor (2)",
+      "C": "Kalimat nomor (3)",
+      "D": "Kalimat nomor (4)",
+      "E": "Kalimat nomor (5)"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 8 B (Fakta Isi Karya Dibandingkan Penilaian Subjektif)",
+    "decision_tree_node": "Klaster 8 B",
+    "trap_tags": [
+      "tertukar_fakta_dan_opini",
+      "kata_sifat_subjektif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[TWK INTEGRITAS DAN BAHASA INDONESIA FULL LATIHAN SOAL | 64:30–68:40]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Kebahasaan: Identifikasi Kalimat Fakta dan Opini"
+    },
+    "rationale": {
+      "key_reason": "Kalimat fakta menyatakan hal objektif yang dapat dibuktikan kebenarannya tanpa penilaian perasaan. Kalimat nomor (2) memaparkan isi alur novel tentang sepuluh anak Belitung secara objektif tanpa kata sifat relatif.",
+      "option_analysis": {
+        "A": "Opsi ini merupakan opini karena memakai frasa begitu menarik perhatian publik yang bersifat penilaian subjektif tanpa ukuran data penonton atau pembaca.",
+        "B": "Opsi ini tepat karena menyatakan isi faktual novel tentang kisah sepuluh anak keluarga miskin di Pulau Belitung. Kebenaran isi novel tersebut dapat dicek langsung di buku.",
+        "C": "Opsi ini mengandung opini pada frasa tidak kalah sukses karena ukuran kesuksesan tidak disertai angka penjualan atau jumlah penonton yang terukur.",
+        "D": "Opsi ini berupa opini karena memakai kata sifat subjektif dimanjakan dan menawan. Penilaian keindahan latar film bergantung pada selera masing-masing penonton.",
+        "E": "Opsi ini juga merupakan opini karena memakai frasa akrab sekali yang relatif dan tidak didukung ukuran atau data kuantitatif."
+      },
+      "mnemonic": "Buang kalimat dengan kata sifat subjektif ('begitu menarik', 'sukses', 'menawan', 'akrab sekali') untuk temukan fakta.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-036"
+  },
+  {
+    "id": "TWK-BIN-131",
+    "domain": "TWK",
+    "subskill": "TWK-BIN",
+    "topic_tag": "Paragraf Deskripsi (Melengkapi)",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan teks berikut! Harimau bernama Gagah itu kondisinya memprihatinkan. Badannya kurus, matanya tidak tajam, dan keadaannya lemas seakan-akan empat kakinya tidak sanggup menopang tubuhnya untuk berdiri tegak. Rupanya Gagah tidak terawat. Hewan pemangsa itu tampak kurang makan. Kecuali itu, Gagah tidak tampak buas. Ia juga tidak memperhatikan bahwa di sekitar kandangnya terdapat banyak pengunjung yang melihatnya. Gagah tampak lesu dan malas bergerak. Gagah hanya diam meskipun situasi di sekitarnya hiruk-pikuk. Kandangnya pun tidak nyaman untuk Gagah. (Bahasa Indonesia Ekspresi Diri dan Akademik Kelas X SMA/MA/SMK/MAK) Kalimat deskripsi yang sesuai untuk melanjutkan paragraf tersebut adalah...",
+    "options": {
+      "A": "Lantainya bersih dan wangi, Gagah menjadi terganggu dan terlihat tidak senang tinggal di kandang tersebut",
+      "B": "Kandang tersebut segera diganti karena dikhawatirkan akan mencelakakan Gagah di kemudian hari",
+      "C": "Kandang tersebut akan diganti dengan kandang yang dibuat sendiri dari beton yang diprediksi lebih aman ditinggali",
+      "D": "Lantainya kotor, dindingnya kusam, atapnya bocor, dan pintunya yang terbuat dari besi itu juga tidak kukuh",
+      "E": "Dindingnya berlumut dan licin akibatnya beberapa kali Gagah terpeleset hingga terluka dan ditangani dokter"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Stage 3 Sumbu 6 (Kalimat Deskripsi Indra Mendukung Kalimat Akhir)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "kalimat_rencana_bukan_deskripsi",
+      "kontradiksi_isi_teks"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/06_BANK_SOAL_BAHASA_INDONESIA.md"
+      ],
+      "citations": [
+        "[TWK INTEGRITAS DAN BAHASA INDONESIA FULL LATIHAN SOAL | 68:56–91:12]"
+      ],
+      "primary_ref": "EYD-V/KBBI-VI & Kaidah Paragraf: Pengembangan Paragraf Deskripsi"
+    },
+    "rationale": {
+      "key_reason": "Kalimat terakhir menyatakan kandang Gagah tidak nyaman sehingga kalimat lanjutannya harus melukiskan kondisi fisik kandang secara indrawi. Penggambaran lantai kotor, dinding kusam, atap bocor, dan pintu rapuh melanjutkan deskripsi secara padu.",
+      "option_analysis": {
+        "A": "Opsi ini bertolak belakang dengan gagasan kalimat sebelumnya karena menyebut lantai bersih dan wangi. Kondisi bersih seharusnya nyaman, bukan membuat harimau tidak senang.",
+        "B": "Opsi ini berupa kalimat narasi rencana tindakan penggantian kandang di masa depan, bukan kalimat deskripsi keadaan fisik objek saat ini.",
+        "C": "Opsi ini juga bukan deskripsi keadaan kandang, melainkan prediksi pembangunan kandang beton baru. Kalimat tidak menggambarkan rincian indrawi kondisi kandang sekarang.",
+        "D": "Opsi ini tepat karena menggambarkan secara konkret wujud kandang yang tidak nyaman lewat rincian lantai, dinding, atap, dan pintu. Semua unsur dapat diamati pancaindra.",
+        "E": "Opsi ini memang dimulai dari deskripsi dinding berlumut, tetapi bergeser menjadi narasi peristiwa kejadian harimau terpeleset hingga ditangani dokter. Fokus paragraf bergeser dari kondisi kandang."
+      },
+      "mnemonic": "Lanjutkan kalimat 'kandangnya tidak nyaman' dengan gambaran fisik indrawi, bukan rencana perbaikan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-BIN-037"
+  }
+]

@@ -7,6 +7,7 @@ export const TWK_SUBSKILLS = Object.freeze(["TWK-NAS", "TWK-INT", "TWK-BEL", "TW
 export const TKP_SUBSKILLS = Object.freeze(["TKP-PP", "TKP-JK", "TKP-SB", "TKP-TIK", "TKP-PRO", "TKP-AR"]);
 export const ALL_SUBSKILLS = new Set([...TWK_SUBSKILLS, ...TKP_SUBSKILLS]);
 export const OPTION_KEYS = Object.freeze(["A", "B", "C", "D", "E"]);
+export const VALID_SOURCES = Object.freeze(["all", "berasn", "dhedi"]);
 
 export const TWK_PASSING_GRADE = 65;
 export const TWK_MAX_SCORE = 150;
@@ -137,6 +138,26 @@ export function getQuestionById(bank, id) {
   return bank.find((item) => item.id === id) || null;
 }
 
+export function getItemSource(item) {
+  if (String(item?.seed_id || "").startsWith("DG-")) return "dhedi";
+  const sourceFiles = item?.grounding?.source_files;
+  if (Array.isArray(sourceFiles)) {
+    if (sourceFiles.some((sf) => String(sf).startsWith("bank_soal_twk_dhedi_ghazali/"))) {
+      return "dhedi";
+    }
+  }
+  return "berasn";
+}
+
+function normalizeSource(rawSource) {
+  if (rawSource === undefined || rawSource === null) return "all";
+  const s = String(rawSource).trim().toLowerCase();
+  if (!VALID_SOURCES.includes(s)) {
+    throw new EngineError(`Unknown source: '${rawSource}'`);
+  }
+  return s;
+}
+
 export function getBestKey(item) {
   if (item.domain === "TWK") return String(item.scoring.correct_key);
   const scores = item.scoring.scores;
@@ -232,13 +253,14 @@ function nextDueAfter(state, nowDate) {
   return null;
 }
 
-function eligibleItems(bank, domain, subskill, answeredIds) {
+function eligibleItems(bank, domain, subskill, answeredIds, source = "all") {
   const out = [];
   for (const item of bank) {
     if (answeredIds.has(item.id)) continue;
     if (domain === "twk" && item.domain !== "TWK") continue;
     if (domain === "tkp" && item.domain !== "TKP") continue;
     if (subskill && item.subskill !== subskill) continue;
+    if (source !== "all" && getItemSource(item) !== source) continue;
     out.push(item);
   }
   return out;
@@ -403,13 +425,23 @@ function buildPairComparison(state, sessionId, itemA, itemB) {
   };
 }
 
-function createSessionInternal(state, nowDate, mode, domain, target, subskill, alwaysFull) {
+function createSessionInternal(
+  state,
+  nowDate,
+  mode,
+  domain,
+  target,
+  subskill,
+  alwaysFull,
+  source = "all",
+) {
   const counter = (Number(state.sessionCounter) || 0) + 1;
   state.sessionCounter = counter;
   const session = {
     session_id: `S${String(counter).padStart(4, "0")}`,
     mode,
     domain,
+    source,
     target: Number(target),
     subskill: subskill ?? null,
     always_full: Boolean(alwaysFull),
@@ -442,11 +474,12 @@ export function getSelectionSummary(state, bank, options = {}, now = new Date())
   const nowDate = toDate(now);
   const mode = options.mode ?? "mix";
   const domain = getModeDomain(mode);
+  const source = normalizeSource(options.source);
   const allowed = getAllowedSubskills(mode);
   const rawSub = options.subskill ? String(options.subskill).trim().toUpperCase() : null;
   const subskill = rawSub && allowed.includes(rawSub) ? rawSub : null;
 
-  const eligible = eligibleItems(bank, domain, subskill, new Set());
+  const eligible = eligibleItems(bank, domain, subskill, new Set(), source);
   const cardStates = state && state.cardStates ? state.cardStates : {};
   let eligibleCount = 0;
   let pairCount = 0;
@@ -486,6 +519,7 @@ export function getSelectionSummary(state, bank, options = {}, now = new Date())
   return {
     mode,
     domain,
+    source,
     subskill,
     allowed_subskills: allowed,
     eligible_count: eligibleCount,
@@ -499,6 +533,7 @@ export function startSession(state, bank, options = {}, now = new Date()) {
   const nowDate = toDate(now);
   const mode = options.mode ?? "mix";
   let domain = String(options.domain ?? "mix").toLowerCase();
+  const source = normalizeSource(options.source);
   const subskill = options.subskill ? String(options.subskill).trim().toUpperCase() : null;
   const domainExplicit = Boolean(options.domainExplicit);
 
@@ -539,7 +574,7 @@ export function startSession(state, bank, options = {}, now = new Date()) {
     target = 10;
   }
 
-  const eligible = eligibleItems(bank, domain, subskill, new Set());
+  const eligible = eligibleItems(bank, domain, subskill, new Set(), source);
   let eligibleCount;
   if (mode === "minimal-pair") {
     const byPair = new Map();
@@ -564,12 +599,14 @@ export function startSession(state, bank, options = {}, now = new Date()) {
     target,
     subskill,
     Boolean(options.full),
+    source,
   );
 
   const out = {
     session_id: session.session_id,
     mode: session.mode,
     domain: session.domain,
+    source: session.source,
     target: session.target,
     subskill: session.subskill,
     always_full: session.always_full,
@@ -584,17 +621,32 @@ export function startSession(state, bank, options = {}, now = new Date()) {
 export function selectNextQuestion(state, bank, options = {}, now = new Date()) {
   const nowDate = toDate(now);
   const allById = indexBank(bank);
-  let session = state.activeSession;
-  if (!session) {
-    session = createSessionInternal(state, nowDate, "mix", "mix", 10, null, false);
-  }
-
+  const sourceOverride =
+    options.source !== undefined && options.source !== null
+      ? normalizeSource(options.source)
+      : null;
   const subskillOverride = options.subskill ? String(options.subskill).trim().toUpperCase() : null;
   if (subskillOverride !== null && !ALL_SUBSKILLS.has(subskillOverride)) {
     throw new EngineError(`Unknown subskill code: '${subskillOverride}'`);
   }
+
+  let session = state.activeSession;
+  if (!session) {
+    session = createSessionInternal(
+      state,
+      nowDate,
+      "mix",
+      "mix",
+      10,
+      null,
+      false,
+      sourceOverride ?? "all",
+    );
+  }
+
   const effectiveSubskill =
     subskillOverride !== null ? subskillOverride : session.subskill ?? null;
+  const effectiveSource = sourceOverride !== null ? sourceOverride : session.source ?? "all";
   const answeredIds = new Set(session.answered_ids || []);
   const target = Number(session.target);
   const mode = session.mode;
@@ -614,7 +666,7 @@ export function selectNextQuestion(state, bank, options = {}, now = new Date()) 
 
   if (answeredIds.size >= target) return donePayload();
 
-  const candidates = eligibleItems(bank, domain, effectiveSubskill, answeredIds);
+  const candidates = eligibleItems(bank, domain, effectiveSubskill, answeredIds, effectiveSource);
   if (!candidates.length) return donePayload();
 
   const cardStates = state.cardStates || {};
@@ -1103,6 +1155,7 @@ export function computeStatus(state, bank, now = new Date()) {
       session_id: session.session_id,
       mode: session.mode,
       domain: session.domain,
+      source: session.source ?? "all",
       subskill: session.subskill ?? null,
       answered: (session.answered_ids || []).length,
       target: session.target,

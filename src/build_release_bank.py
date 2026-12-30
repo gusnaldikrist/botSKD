@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Release builder for botSKD MVP v1.0.
+"""Release builder for botSKD v2.0.
 
 Uses Python 3.12 standard library only.
-1. Reads modular batch banks (bank_soal/twk_01..05 and tkp_01..06).
+1. Reads modular batch banks (bank_soal/twk_01..05, optional twk_dg_*, and tkp_01..06).
 2. Runs strict validation via validate_bank.py and aborts on any error.
-3. Deterministically selects 22 challenging items (~15%: 11 TWK + 11 TKP) for
-   human spot-check and writes data/spot_check_sample.md.
-4. Compiles and freezes bank_soal/bank_twk_v1.json (75 items),
-   bank_soal/bank_tkp_v1.json (75 items), and bank_soal/manifest_v1.json,
-   re-validating the compiled release bundles before completion.
+3. Deterministically selects ~10% of the new dhedi_ghazali_v2 TWK items (or falls
+   back to v1.0 per-domain sampling when no DG- items are present) for human
+   spot-check and writes data/spot_check_sample_v2.md.
+4. Compiles and freezes bank_soal/bank_twk_v1.json (484 items),
+   bank_soal/bank_tkp_v1.json (75 items), and bank_soal/manifest_v1.json
+   (version 2.0), re-validating the compiled release bundles before completion.
 """
 
 from __future__ import annotations
@@ -50,6 +51,65 @@ SKD10_FLAGGED_TKP: tuple[str, ...] = (
     "TKP-AR-001",
 )
 
+# Dhedi R Ghazali corpus Catatan Verifikasi items mapped to TWK-*-101+ IDs (31 items)
+DHEDI_VERIFICATION_IDS: tuple[str, ...] = (
+    "TWK-BEL-117",
+    "TWK-BEL-122",
+    "TWK-BEL-123",
+    "TWK-BEL-127",
+    "TWK-BEL-143",
+    "TWK-BEL-146",
+    "TWK-BIN-124",
+    "TWK-INT-120",
+    "TWK-INT-126",
+    "TWK-NAS-138",
+    "TWK-NAS-150",
+    "TWK-NAS-163",
+    "TWK-NAS-169",
+    "TWK-PIL-111",
+    "TWK-PIL-112",
+    "TWK-PIL-124",
+    "TWK-PIL-133",
+    "TWK-PIL-154",
+    "TWK-PIL-162",
+    "TWK-PIL-163",
+    "TWK-PIL-164",
+    "TWK-PIL-165",
+    "TWK-PIL-174",
+    "TWK-PIL-192",
+    "TWK-PIL-193",
+    "TWK-PIL-234",
+    "TWK-PIL-249",
+    "TWK-PIL-254",
+    "TWK-PIL-259",
+    "TWK-PIL-272",
+    "TWK-PIL-313",
+)
+
+# DG-08 Blind-Solver & Fact-Check flagged/revised items (20 items)
+DG08_FLAGGED_TWK: tuple[str, ...] = (
+    "TWK-BEL-134",
+    "TWK-BEL-147",
+    "TWK-BIN-109",
+    "TWK-INT-103",
+    "TWK-INT-118",
+    "TWK-INT-127",
+    "TWK-NAS-108",
+    "TWK-NAS-116",
+    "TWK-NAS-149",
+    "TWK-NAS-154",
+    "TWK-NAS-159",
+    "TWK-NAS-168",
+    "TWK-NAS-170",
+    "TWK-PIL-201",
+    "TWK-PIL-210",
+    "TWK-PIL-217",
+    "TWK-PIL-267",
+    "TWK-PIL-271",
+    "TWK-PIL-313",
+    "TWK-PIL-314",
+)
+
 
 def _sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -61,24 +121,38 @@ def _write_json(path: Path, data: Any) -> None:
 
 
 def _load_batch_files(bank_dir: Path) -> tuple[list[Path], list[Path], list[dict[str, Any]], list[dict[str, Any]]]:
-    twk_paths = sorted(bank_dir.glob("twk_0[1-5]_*.json"))
+    twk_v1_paths = sorted(bank_dir.glob("twk_0[1-5]_*.json"))
+    twk_dg_paths = sorted(bank_dir.glob("twk_dg_*.json"))
     tkp_paths = sorted(bank_dir.glob("tkp_0[1-6]_*.json"))
 
-    if len(twk_paths) != 5:
-        raise RuntimeError(f"Expected 5 TWK batch files (twk_01..05), found {len(twk_paths)} in {bank_dir}")
+    if len(twk_v1_paths) != 5:
+        raise RuntimeError(f"Expected 5 TWK v1 batch files (twk_01..05), found {len(twk_v1_paths)} in {bank_dir}")
+    if twk_dg_paths and len(twk_dg_paths) != 7:
+        raise RuntimeError(f"Expected 7 TWK v2 batch files (twk_dg_*), found {len(twk_dg_paths)} in {bank_dir}")
     if len(tkp_paths) != 6:
         raise RuntimeError(f"Expected 6 TKP batch files (tkp_01..06), found {len(tkp_paths)} in {bank_dir}")
 
-    twk_items: list[dict[str, Any]] = []
-    for p in twk_paths:
-        twk_items.extend(json.loads(p.read_text(encoding="utf-8")))
+    twk_v1_items: list[dict[str, Any]] = []
+    for p in twk_v1_paths:
+        twk_v1_items.extend(json.loads(p.read_text(encoding="utf-8")))
+    if len(twk_v1_items) != 75:
+        raise RuntimeError(f"Expected 75 TWK v1 items, found {len(twk_v1_items)}")
+
+    twk_dg_items: list[dict[str, Any]] = []
+    for p in twk_dg_paths:
+        twk_dg_items.extend(json.loads(p.read_text(encoding="utf-8")))
+    if twk_dg_paths and len(twk_dg_items) != 409:
+        raise RuntimeError(f"Expected 409 TWK v2 (Dhedi) items, found {len(twk_dg_items)}")
 
     tkp_items: list[dict[str, Any]] = []
     for p in tkp_paths:
         tkp_items.extend(json.loads(p.read_text(encoding="utf-8")))
 
-    if len(twk_items) != 75:
-        raise RuntimeError(f"Expected 75 TWK items, found {len(twk_items)}")
+    twk_paths = [*twk_v1_paths, *twk_dg_paths]
+    twk_items = [*twk_v1_items, *twk_dg_items]
+
+    if len(twk_items) < 75:
+        raise RuntimeError(f"Expected at least 75 TWK items, found {len(twk_items)}")
     if len(tkp_items) != 75:
         raise RuntimeError(f"Expected 75 TKP items, found {len(tkp_items)}")
 
@@ -210,11 +284,89 @@ def _select_domain_spot_check(
     return ordered, dict(reasons)
 
 
+def _select_v2_twk_spot_check(
+    dg_items: list[dict[str, Any]],
+    target_count: int,
+) -> tuple[list[dict[str, Any]], dict[str, list[str]]]:
+    """Deterministically select ~10% challenging items from dhedi_ghazali_v2 TWK items."""
+    order_idx = {item["id"]: idx for idx, item in enumerate(dg_items)}
+    by_id = {item["id"]: item for item in dg_items}
+    verif_set = set(DHEDI_VERIFICATION_IDS)
+    all_subskills = list(dict.fromkeys(item["subskill"] for item in dg_items))
+
+    selected_ids: set[str] = set()
+    reasons: dict[str, list[str]] = defaultdict(list)
+
+    def add_item(qid: str, reason: str) -> None:
+        if qid not in by_id:
+            return
+        selected_ids.add(qid)
+        if reason not in reasons[qid]:
+            reasons[qid].append(reason)
+
+    def covered_subskills() -> set[str]:
+        return {by_id[qid]["subskill"] for qid in selected_ids}
+
+    # Tier 1: DG-08 Blind-Solver & Fact-Check flagged/revised items
+    for qid in DG08_FLAGGED_TWK:
+        if qid in by_id and len(selected_ids) < target_count:
+            add_item(qid, "DG-08 Flagged/Revised")
+            if qid in verif_set:
+                add_item(qid, "Dhedi Catatan Verifikasi")
+
+    # Tier 2: Ensure every subskill has representation before filling remaining slots
+    for sub in all_subskills:
+        if len(selected_ids) >= target_count:
+            break
+        if sub in covered_subskills():
+            continue
+        sub_candidates = sorted(
+            [it for it in dg_items if it["subskill"] == sub and it["id"] not in selected_ids],
+            key=lambda it: (
+                0 if it["id"] in verif_set else 1,
+                0 if it.get("difficulty") == "hard" else 1,
+                order_idx[it["id"]],
+            ),
+        )
+        if sub_candidates:
+            it = sub_candidates[0]
+            tag = "Dhedi Catatan Verifikasi" if it["id"] in verif_set else "Hard Subskill Representative"
+            add_item(it["id"], tag)
+
+    # Tier 3: Remaining DHEDI_VERIFICATION_IDS prioritized by difficulty (hard first)
+    verif_candidates = sorted(
+        [by_id[qid] for qid in DHEDI_VERIFICATION_IDS if qid in by_id and qid not in selected_ids],
+        key=lambda it: (0 if it.get("difficulty") == "hard" else 1, order_idx[it["id"]]),
+    )
+    for it in verif_candidates:
+        if len(selected_ids) >= target_count:
+            break
+        add_item(it["id"], "Dhedi Catatan Verifikasi")
+
+    # Tier 4: Fill any remaining slots with hardest unselected items deterministically
+    if len(selected_ids) < target_count:
+        rest = sorted(
+            [it for it in dg_items if it["id"] not in selected_ids],
+            key=lambda it: (0 if it.get("difficulty") == "hard" else 1, order_idx[it["id"]]),
+        )
+        for it in rest:
+            if len(selected_ids) >= target_count:
+                break
+            add_item(it["id"], "Hard Challenge Item")
+
+    ordered = sorted((by_id[qid] for qid in selected_ids), key=lambda it: order_idx[it["id"]])
+    return ordered, dict(reasons)
+
+
 def select_spot_check_items(
     twk_items: list[dict[str, Any]],
     tkp_items: list[dict[str, Any]],
     per_domain: int = 11,
 ) -> tuple[list[dict[str, Any]], dict[str, list[str]]]:
+    dg_items = [it for it in twk_items if str(it.get("seed_id") or "").startswith("DG-")]
+    if dg_items:
+        target_count = max(1, (len(dg_items) + 9) // 10)
+        return _select_v2_twk_spot_check(dg_items, target_count=target_count)
     twk_selected, twk_reasons = _select_domain_spot_check(twk_items, SKD10_FLAGGED_TWK, target_count=per_domain)
     tkp_selected, tkp_reasons = _select_domain_spot_check(tkp_items, SKD10_FLAGGED_TKP, target_count=per_domain)
     reasons = {**twk_reasons, **tkp_reasons}
@@ -225,16 +377,46 @@ def render_spot_check_markdown(
     selected_items: list[dict[str, Any]],
     reasons: dict[str, list[str]],
     created_at: str,
+    source_pool_count: int | None = None,
+    total_bank_count: int | None = None,
 ) -> str:
     twk_count = sum(1 for it in selected_items if it["domain"] == "TWK")
     tkp_count = sum(1 for it in selected_items if it["domain"] == "TKP")
+    is_v2 = tkp_count == 0 or any(str(it.get("seed_id") or "").startswith("DG-") for it in selected_items)
+    pool_count = source_pool_count or len(selected_items)
+    pct = round((len(selected_items) / pool_count) * 100.0, 1) if pool_count else 0.0
+    pct_str = f"{pct:.1f}".replace(".", ",")
+
+    if is_v2:
+        title = "# Spot-Check Pack 10% (`DG-09` — Release `v2.0`)"
+        total_note = f"; total bank `v2.0`: `{total_bank_count}` soal" if total_bank_count else ""
+        sample_summary = (
+            f"- **Jumlah Sampel:** `{len(selected_items)}` soal (`{twk_count}` TWK `dhedi_ghazali_v2` = "
+            f"~{pct_str}% dari `{pool_count}` soal baru{total_note})"
+        )
+        criteria_line = (
+            "- **Kriteria Seleksi Deterministik:** Prioritas item temuan/revisi `DG-08`, "
+            "item `Catatan Verifikasi` corpus `dhedi_ghazali_v2`, tingkat kesulitan `hard`, "
+            "serta cakupan penuh seluruh 5 subskill TWK."
+        )
+    else:
+        title = "# Spot-Check Pack (`SKD-11` — Release `v1.0`)"
+        sample_summary = (
+            f"- **Jumlah Sampel:** `{len(selected_items)}` soal (`{twk_count}` TWK + `{tkp_count}` TKP = "
+            f"~{pct_str}% dari `{pool_count}` soal)"
+        )
+        criteria_line = (
+            "- **Kriteria Seleksi Deterministik:** Prioritas item temuan/revisi `SKD-10`, soal EYD V / KBBI VI, "
+            "pasangan *minimal-pair* representatif lintas subskill, serta cakupan penuh seluruh 5 pilar TWK dan 6 aspek TKP."
+        )
+
     lines: list[str] = [
-        "# Spot-Check Pack 15% (`SKD-11` — Release `v1.0`)",
+        title,
         "",
         f"- **Dibuat pada:** `{created_at}`",
-        f"- **Jumlah Sampel:** `{len(selected_items)}` soal (`{twk_count}` TWK + `{tkp_count}` TKP = ~14,7% dari 150 soal)",
+        sample_summary,
         "- **Status Review:** `pending_user_review`",
-        "- **Kriteria Seleksi Deterministik:** Prioritas item temuan/revisi `SKD-10`, soal EYD V / KBBI VI, pasangan *minimal-pair* representatif lintas subskill, serta cakupan penuh seluruh 5 pilar TWK dan 6 aspek TKP.",
+        criteria_line,
         "",
         "---",
         "",
@@ -254,7 +436,13 @@ def render_spot_check_markdown(
 
     lines.extend(["", "---", ""])
 
-    for domain_label, section_title in (("TWK", "Bagian I — Sampel TWK (11 Soal)"), ("TKP", "Bagian II — Sampel TKP (11 Soal)")):
+    sections: list[tuple[str, str]] = []
+    if twk_count > 0:
+        sections.append(("TWK", f"Bagian I — Sampel TWK ({twk_count} Soal)"))
+    if tkp_count > 0:
+        sections.append(("TKP", f"Bagian II — Sampel TKP ({tkp_count} Soal)"))
+
+    for domain_label, section_title in sections:
         lines.append(f"## {section_title}")
         lines.append("")
         dom_items = [it for it in selected_items if it["domain"] == domain_label]
@@ -310,6 +498,7 @@ def build_manifest(
     batch_validation: Any,
     spot_check_ids: list[str],
     created_at: str,
+    spot_check_sample_path: str = "data/spot_check_sample_v2.md",
 ) -> dict[str, Any]:
     all_items = twk_items + tkp_items
     subskill_counts = dict(Counter(it["subskill"] for it in all_items))
@@ -317,11 +506,13 @@ def build_manifest(
     twk_metrics = release_validation.domain_metrics["TWK"]
     tkp_metrics = release_validation.domain_metrics["TKP"]
     eyd_ids = [it["id"] for it in twk_items if _is_eyd_v(it)]
+    berasn_v1_count = sum(1 for it in twk_items if not str(it.get("seed_id") or "").startswith("DG-"))
+    dhedi_v2_count = sum(1 for it in twk_items if str(it.get("seed_id") or "").startswith("DG-"))
 
     total_longest = twk_metrics["longest_correct_count"] + tkp_metrics["longest_correct_count"]
 
     return {
-        "version": "1.0",
+        "version": "2.0",
         "created_at": created_at,
         "sha256": {
             twk_v1_path.name: _sha256_file(twk_v1_path),
@@ -331,6 +522,10 @@ def build_manifest(
         "domain_counts": {
             "TWK": len(twk_items),
             "TKP": len(tkp_items),
+        },
+        "source_counts": {
+            "berasn_v1": berasn_v1_count,
+            "dhedi_ghazali_v2": dhedi_v2_count,
         },
         "subskill_counts": subskill_counts,
         "key_distribution": {
@@ -371,11 +566,11 @@ def build_manifest(
         },
         "eyd_v_count": len(eyd_ids),
         "eyd_v_ids": eyd_ids,
-        "spot_check_sample_path": "data/spot_check_sample.md",
+        "spot_check_sample_path": spot_check_sample_path,
         "spot_check_count": len(spot_check_ids),
         "spot_check_ids": spot_check_ids,
         "spot_check_status": "pending_user_review",
-        "qa_report_path": "data/qa_blind_solver_report.md",
+        "qa_report_path": "data/qa_blind_solver_dhedi_report.md",
         "validation": {
             "batch_errors": len(batch_validation.errors),
             "batch_warnings": len(batch_validation.warnings),
@@ -400,8 +595,15 @@ def build_release(
             "Batch validation failed:\n" + format_text_report(batch_validation, include_metrics=True)
         )
 
+    dg_count = sum(1 for it in twk_items if str(it.get("seed_id") or "").startswith("DG-"))
     selected_items, reasons = select_spot_check_items(twk_items, tkp_items, per_domain=11)
-    spot_md = render_spot_check_markdown(selected_items, reasons, timestamp)
+    spot_md = render_spot_check_markdown(
+        selected_items,
+        reasons,
+        timestamp,
+        source_pool_count=dg_count if dg_count else (len(twk_items) + len(tkp_items)),
+        total_bank_count=len(twk_items) + len(tkp_items),
+    )
     spot_check_out.parent.mkdir(parents=True, exist_ok=True)
     spot_check_out.write_text(spot_md, encoding="utf-8")
 
@@ -424,6 +626,11 @@ def build_release(
         if get_best_key(item) not in OPTION_KEYS:
             raise RuntimeError(f"Missing valid best key for {item.get('id')}")
 
+    try:
+        spot_rel_path = spot_check_out.resolve().relative_to(repo_root.resolve()).as_posix()
+    except ValueError:
+        spot_rel_path = "data/spot_check_sample_v2.md"
+
     manifest = build_manifest(
         twk_items=twk_items,
         tkp_items=tkp_items,
@@ -433,24 +640,25 @@ def build_release(
         batch_validation=batch_validation,
         spot_check_ids=[it["id"] for it in selected_items],
         created_at=timestamp,
+        spot_check_sample_path=spot_rel_path,
     )
     _write_json(manifest_path, manifest)
     return manifest
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Build frozen v1.0 TWK & TKP release banks and spot-check pack.")
+    parser = argparse.ArgumentParser(description="Build frozen v2.0 TWK & TKP release banks and spot-check pack.")
     parser.add_argument(
         "--bank-dir",
         type=Path,
         default=REPO_ROOT / "bank_soal",
-        help="Directory containing batch JSON files and target v1 release files.",
+        help="Directory containing batch JSON files and target release files.",
     )
     parser.add_argument(
         "--spot-check-out",
         type=Path,
-        default=REPO_ROOT / "data" / "spot_check_sample.md",
-        help="Output Markdown path for the 15%% spot-check sample.",
+        default=REPO_ROOT / "data" / "spot_check_sample_v2.md",
+        help="Output Markdown path for the spot-check sample.",
     )
     parser.add_argument(
         "--created-at",

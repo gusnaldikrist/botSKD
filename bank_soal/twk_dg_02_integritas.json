@@ -1,0 +1,1803 @@
+[
+  {
+    "id": "TWK-INT-101",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Keadilan Sosial dan Kebutuhan Dasar",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pemerintah secara resmi menginisiasi program Makan Bergizi Gratis (MBG) yang ditargetkan bagi anak-anak sekolah, balita, dan ibu hamil di seluruh pelosok Indonesia. Program ini bertujuan untuk mengatasi masalah stunting dan meningkatkan kecerdasan bangsa. Program Makan Bergizi Gratis (MBG) merupakan implementasi nilai keadilan di Pancasila karena...",
+    "options": {
+      "A": "Memastikan pemerataan pembangunan di seluruh wilayah Indonesia",
+      "B": "Memberikan jaminan kebutuhan dasar bagi kelompok rentan",
+      "C": "Memberikan jaminan sosial secara adil dan merata bagi masyarakat kurang mampu",
+      "D": "Memberikan jaminan atas hak asasi manusia bagi kelompok rentan",
+      "E": "Mengatasi masalah stunting bagi anak sekolah, balita, dan ibu hamil"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 4 Q4 (Keadilan Sosial dan Kebutuhan Dasar Kelompok Rentan)",
+    "decision_tree_node": "Klaster 4 Q4",
+    "trap_tags": [
+      "dampak_turunan",
+      "salah_level_konsep",
+      "konteks_sila_melenceng"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #52 | 33:57–37:50]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Butir Sila ke-5); UUD NRI Tahun 1945 Pasal 34"
+    },
+    "rationale": {
+      "key_reason": "Program Makan Bergizi Gratis menjamin pemenuhan kebutuhan gizi dasar bagi kelompok rentan seperti balita, ibu hamil, dan pelajar. Pemenuhan kebutuhan dasar tersebut mewujudkan keadilan sosial bagi seluruh rakyat.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena pemerataan infrastruktur fisik tidak menyentuh inti pemenuhan gizi peserta didik. Fokus program ini ialah ketahanan nutrisi warga rentan.",
+        "B": "Opsi ini tepat karena negara menjamin kebutuhan dasar pangan bergizi bagi anak sekolah, balita, dan ibu hamil. Jaminan kebutuhan pokok tersebut mencerminkan keadilan sosial.",
+        "C": "Opsi ini kurang tepat karena menyamakan bantuan gizi universal anak sekolah dengan jaminan sosial kemiskinan. Sasaran program mencakup semua anak usia tumbuh kembang.",
+        "D": "Opsi ini melenceng karena menempatkan program gizi semata pada ranah hak asasi manusia sila kedua. Variabel soal menanyakan perwujudan nilai keadilan.",
+        "E": "Opsi ini hanya mengulang tujuan teknis penurunan angka stunting dari narasi soal. Pernyataan tersebut belum menjelaskan landasan nilai keadilannya."
+      },
+      "mnemonic": "Keadilan program gizi menyasar pemenuhan kebutuhan dasar kelompok rentan, bukan sekadar jaminan sosial.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-001"
+  },
+  {
+    "id": "TWK-INT-102",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Disiplin dan Ketertiban Umum",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Menaati rambu-rambu lalu lintas saat berkendara merupakan bentuk integritas dalam kehidupan masyarakat yang kian luntur. Menaati rambu-rambu lalu lintas merupakan sikap integritas yang diperlukan agar...",
+    "options": {
+      "A": "Terhindar dari sanksi hukum",
+      "B": "Tidak mengalami kecelakaan",
+      "C": "Meningkatkan ketaatan terhadap hukum",
+      "D": "Menjadi contoh dan teladan bagi masyarakat",
+      "E": "Menciptakan ketertiban umum"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 2 Q7 & Sumbu 5 (Orientasi Kolektif Dibandingkan Personal)",
+    "decision_tree_node": "Klaster 2 Q7",
+    "trap_tags": [
+      "salah_skala_objek",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #44 | 08:11–13:38]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Nilai Inti: Disiplin); UU No. 22 Tahun 2009 tentang LLAJ"
+    },
+    "rationale": {
+      "key_reason": "Kepatuhan pada rambu lalu lintas mengarahkan perilaku warga untuk menjaga keselamatan dan kelancaran jalan bersama. Orientasi integritas publik selalu bertujuan mewujudkan ketertiban umum bagi seluruh pengguna jalan.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena hanya berorientasi pada kepentingan pribadi agar bebas dari sanksi tilang. Kepatuhan sejati lahir dari kesadaran nilai, bukan rasa takut dihukum.",
+        "B": "Opsi ini terlalu sempit karena hanya menekankan keselamatan diri sendiri di jalan raya. Integritas bermasyarakat menuntut manfaat kolektif bagi seluruh pengguna jalan.",
+        "C": "Opsi ini keliru karena hanya menggambarkan peningkatan kepatuhan hukum pada tingkat individu. Pertanyaan meminta tujuan sosial yang lebih luas bagi masyarakat.",
+        "D": "Opsi ini kurang tepat karena menjadi teladan merupakan akibat ikutan dari perilaku tertib. Tujuan utama aturan lalu lintas ialah menjaga keteraturan ruang publik.",
+        "E": "Opsi ini tepat karena ketaatan terhadap aturan berkendara langsung menciptakan ketertiban dan keamanan bersama. Dampak kolektif tersebut menjadi tujuan pokok integritas publik."
+      },
+      "mnemonic": "Integritas di ruang publik selalu mengutamakan ketertiban umum kolektif, bukan sekadar aman pribadi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-002"
+  },
+  {
+    "id": "TWK-INT-103",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kepedulian Sosial Tokoh Bangsa",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Suwardi Suryaningrat mengkritik pemerintah Hindia Belanda melalui tulisan-tulisannya yang memuat rasa empati serta kepedulian sosial terhadap nasib rakyat yang menderita akibat eksploitasi kolonial. Aspek sikap peduli dalam integritas yang ditunjukkan Suwardi Suryaningrat adalah...",
+    "options": {
+      "A": "Melawan kolonialisme dengan menulis kritikan-kritikan",
+      "B": "Keprihatinan terhadap kaum pribumi yang tertindas",
+      "C": "Kemampuan menulis kritikan pada Belanda untuk mewujudkan keadilan bagi pribumi",
+      "D": "Penolakan mutlak terhadap seluruh akses pendidikan modern bagi masyarakat pribumi",
+      "E": "Rasa tanggung jawab yang tinggi sebagai tokoh bangsa"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 2 Q3 vs Q1 (Kepedulian Rakyat Dibandingkan Keberanian tanpa Ancaman)",
+    "decision_tree_node": "Klaster 2 Q3",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "dua_nilai_mirip_ide_pokok"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #42 | 25:25–31:48]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Nilai Sikap: Peduli); Keteladanan Suwardi Suryaningrat"
+    },
+    "rationale": {
+      "key_reason": "Tulisan Suwardi Suryaningrat menyoroti penderitaan rakyat pribumi akibat eksploitasi pemerintah kolonial. Fokus empati terhadap penderitaan sesama tersebut mencerminkan nilai kepedulian sosial.",
+      "option_analysis": {
+        "A": "Opsi ini hanya mengulang tindakan teknis menulis kritik dalam narasi soal. Kalimat itu belum merumuskan aspek sikap integritas yang tercermin.",
+        "B": "Opsi ini tepat karena keprihatinan atas nasib rakyat tertindas memicu Suwardi membela kepentingan kaum pribumi. Sikap tersebut memenuhi syarat nilai peduli.",
+        "C": "Opsi ini kurang tepat karena menekankan keterampilan menulis sebagai keahlian pribadi. Sorotan utama narasi ialah empati terhadap masyarakat yang dieksploitasi.",
+        "D": "Opsi ini keliru karena bersikap mutlak menolak pendidikan modern yang justru penting bagi kemajuan rakyat. Gagasan tersebut bertolak belakang dengan perjuangan Suwardi.",
+        "E": "Opsi ini tidak tepat karena cerita tidak menyoroti penanggungan risiko jabatan atau amanah tertentu. Inti kisah berpusat pada pembelaan bagi rakyat terjajah."
+      },
+      "mnemonic": "Bila tidak ada ancaman langsung pada tokoh, empati pada rakyat tertindas mengarah ke peduli.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-003"
+  },
+  {
+    "id": "TWK-INT-104",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Toleransi dan Harmoni Sosial",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Di sebuah desa, setiap hari Minggu seluruh warga rutin melaksanakan kerja bakti untuk membersihkan lingkungan sekitar demi kenyamanan bersama. Dari narasi tersebut, implementasi sikap yang paling tepat menunjukkan nilai toleransi dalam kegiatan tersebut adalah...",
+    "options": {
+      "A": "Warga desa bahu-membahu membersihkan lingkungan sekitar agar tercipta keadilan sosial bagi seluruh warga",
+      "B": "Setiap warga menyisihkan sebagian rezekinya untuk membelikan makanan ringan bagi peserta kerja bakti",
+      "C": "Warga mengizinkan tetangga yang beragama Nasrani untuk pergi ke gereja terlebih dahulu dan bergabung kerja bakti setelahnya",
+      "D": "Seluruh warga desa hadir tepat waktu dan membawa peralatan kebersihan masing-masing dengan penuh kesadaran dan tanggung jawab",
+      "E": "Warga membagi tugas kebersihan secara merata tanpa membeda-bedakan suku, ras, agama dan antargolongan"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 5 (Toleransi Beragama Dibandingkan Gotong Royong Umum)",
+    "decision_tree_node": "Stage 3 Sumbu 5",
+    "trap_tags": [
+      "salah_level_konsep",
+      "konteks_sila_melenceng"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #41 | 01:39–04:57]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Sila ke-1 dan Bhinneka Tunggal Ika)"
+    },
+    "rationale": {
+      "key_reason": "Toleransi dalam kerja bakti hari Minggu terwujud ketika warga memberi ruang ibadah bagi umat lain. Sikap tersebut menghormati kebebasan beragama tanpa mengganggu keharmonisan warga.",
+      "option_analysis": {
+        "A": "Opsi ini lebih menekankan semangat gotong royong serta pemerataan kesejahteraan desa. Pernyataan tersebut belum menyentuh penghormatan atas perbedaan keyakinan warga.",
+        "B": "Opsi ini menunjukkan kedermawanan dan kepedulian sosial antartetangga saat kerja bakti. Tindakan berbagi makanan tidak secara khusus menguji sikap toleransi.",
+        "C": "Opsi ini tepat karena warga memberi kesempatan umat Nasrani beribadah sebelum ikut kerja bakti. Pengaturan waktu tersebut menghargai hak beragama secara nyata.",
+        "D": "Opsi ini menggambarkan kedisiplinan dan tanggung jawab warga terhadap jadwal kerja bakti. Sikap tepat waktu tidak berhubungan langsung dengan pengelolaan perbedaan.",
+        "E": "Opsi ini menonjolkan prinsip nondiskriminasi dan kesetaraan dalam pembagian tugas kebersihan. Namun, konteks izin ibadah hari Minggu lebih konkret menjawab konflik waktu."
+      },
+      "mnemonic": "Toleransi saat kerja bakti hari Minggu tampak nyata lewat kelonggaran waktu ibadah umat lain.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-004"
+  },
+  {
+    "id": "TWK-INT-105",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Keteguhan dan Kerja Keras Tokoh",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Cut Nyak Dhien adalah pahlawan perempuan yang berjuang melawan penjajahan Belanda di Aceh. Ia dikenal karena semangatnya dalam memimpin pasukan. Meskipun mengalami banyak kendala, Cut Nyak Dhien tetap berjuang demi kemerdekaan dan hak-hak rakyatnya. Sikap integritas yang paling tepat diteladani dari Cut Nyak Dhien adalah...",
+    "options": {
+      "A": "Menjadi sosok inspiratif bagi wanita",
+      "B": "Tetap berjuang meskipun dalam situasi yang sulit",
+      "C": "Memimpin pasukan dengan penuh tanggung jawab",
+      "D": "Komitmen dalam menjunjung tinggi prinsip keadilan",
+      "E": "Kepedulian besar terhadap kesejahteraan rakyat Aceh"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 2 Q8 & Sumbu 6 (Kegigihan Menghadapi Kendala Sesuai Ide Pokok)",
+    "decision_tree_node": "Klaster 2 Q8",
+    "trap_tags": [
+      "dua_nilai_mirip_ide_pokok",
+      "kualitas_positif_tanpa_syarat"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #38 | 98:21–100:47]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Etos Kerja: Kerja Keras); Keteladanan Cut Nyak Dhien"
+    },
+    "rationale": {
+      "key_reason": "Kalimat inti narasi menegaskan bahwa Cut Nyak Dhien terus berjuang meski menghadapi banyak kendala berat. Kegigihan bertahan dalam situasi sulit menjadi teladan utama integritasnya.",
+      "option_analysis": {
+        "A": "Opsi ini terlalu umum karena hanya menyebut dampak ketokohan bagi kaum perempuan. Pernyataan tersebut tidak merangkum perjuangan pantang menyerah yang diceritakan.",
+        "B": "Opsi ini tepat karena secara langsung mencerminkan keteguhan Cut Nyak Dhien menghadapi berbagai rintangan perang. Semangat pantang menyerah tersebut menggambarkan kerja keras dan keteguhan.",
+        "C": "Opsi ini kurang kuat karena teks tidak menyoroti penanggungan akibat kesalahan kepemimpinan. Penekanan narasi berada pada kegigihan meneruskan perjuangan di tengah kendala.",
+        "D": "Opsi ini melenceng karena cerita tidak menguji kewenangan memutus perkara secara adil. Nilai yang ditonjolkan ialah ketahanan juang menghadapi tekanan kolonial.",
+        "E": "Opsi ini hanya menyoroti tujuan akhir perjuangan bagi rakyat Aceh. Namun, soal menanyakan sikap keteguhan tokoh ketika menghadapi hambatan berat."
+      },
+      "mnemonic": "Kata kunci mengalami banyak kendala namun tetap berjuang mengunci pilihan pada keteguhan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-005"
+  },
+  {
+    "id": "TWK-INT-106",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Keberanian Menyuarakan Kesetaraan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "R.A. Kartini adalah seorang tokoh nasional yang dikenal karena perjuangannya dalam memperjuangkan hak perempuan di Indonesia. Melalui surat-suratnya, ia mengekspresikan pandangannya tentang pendidikan dan emansipasi wanita. R.A. Kartini menunjukkan sikap integritas yang kuat dengan menentang norma-norma sosial yang membatasi perempuan pada zamannya. Dalam era saat ini, sikap integritas Kartini dapat diteladani oleh generasi muda melalui...",
+    "options": {
+      "A": "Memberikan akses pendidikan bagi perempuan di semua lapisan masyarakat",
+      "B": "Rajin belajar dan mengembangkan kemampuan untuk berkontribusi kepada masyarakat",
+      "C": "Aktif dan tidak takut menyuarakan pendapat di depan publik tentang isu-isu kesetaraan gender",
+      "D": "Aktif dalam organisasi yang memberdayakan perempuan",
+      "E": "Membuka peluang bagi perempuan untuk berkarier di berbagai bidang"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 2 Q1 (Keberanian Menantang Norma Membatasi di Ruang Publik)",
+    "decision_tree_node": "Klaster 2 Q1",
+    "trap_tags": [
+      "syarat_perlu_berani",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #38 | 100:53–104:04]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Nilai Sikap: Berani); Keteladanan R.A. Kartini"
+    },
+    "rationale": {
+      "key_reason": "Narasi menekankan keberanian Kartini menyuarakan gagasan emansipasi dan menentang norma sosial yang mengekang perempuan. Generasi muda meneladaninya dengan berani menyuarakan kesetaraan di ruang publik.",
+      "option_analysis": {
+        "A": "Opsi ini berfokus pada penyediaan fasilitas pendidikan bagi semua perempuan. Langkah tersebut lebih mengarah pada kebijakan struktural daripada keberanian bersuara.",
+        "B": "Opsi ini menggambarkan peningkatan kapasitas diri melalui belajar dan berkarya. Sikap rajin belajar belum menangkap keberanian melawan ketidakadilan norma sosial.",
+        "C": "Opsi ini tepat karena menyuarakan kesetaraan tanpa rasa takut meneruskan langsung semangat kritis Kartini. Aksi tersebut memadukan keberanian moral dan kepedulian sosial.",
+        "D": "Opsi ini hanya menyebut keterlibatan dalam organisasi pemberdayaan perempuan secara umum. Partisipasi organisasi belum menonjolkan keberanian menentang norma diskriminatif.",
+        "E": "Opsi ini menekankan perluasan peluang karier bagi perempuan di sektor kerja. Fokus tersebut bergeser dari inti narasi tentang menyuarakan gagasan kesetaraan."
+      },
+      "mnemonic": "Menentang norma yang membatasi diteladani lewat keberanian bersuara untuk kesetaraan di ruang publik.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-006"
+  },
+  {
+    "id": "TWK-INT-107",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Resolusi Konflik Melalui Mediasi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Di suatu daerah telah terjadi konflik sosial antara desa A dan desa B yang menimbulkan kerugian dan banyak korban berjatuhan. Solusi terbaik untuk menyelesaikan konflik di daerah A dan B adalah...",
+    "options": {
+      "A": "Menangkap yang jadi provokator",
+      "B": "Melakukan mediasi",
+      "C": "Menggelar dialog langsung antardesa",
+      "D": "Menghentikan dengan paksa",
+      "E": "Mempercepat pembangunan adil merata"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 3 & 5 (Mediasi Pihak Ketiga Dibandingkan Dialog Langsung atau Paksaan)",
+    "decision_tree_node": "Stage 3 Sumbu 5",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "separuh_syarat_pelaku"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #37 | 07:58–11:57]"
+      ],
+      "primary_ref": "UU No. 7 Tahun 2012 tentang Penanganan Konflik Sosial (Mediasi Konflik)"
+    },
+    "rationale": {
+      "key_reason": "Konflik antarwilayah yang sudah menelan korban dan kerugian sulit selesai hanya lewat pertemuan dua pihak bertikai. Kehadiran pihak ketiga netral melalui mediasi menjamin kesepakatan damai yang adil.",
+      "option_analysis": {
+        "A": "Opsi ini masuk ke ranah penegakan hukum pidana terhadap pemicu kerusuhan. Penangkapan provokator penting bagi keamanan, tetapi tidak otomatis mendamaikan kedua desa.",
+        "B": "Opsi ini tepat karena mediasi menghadirkan penengah netral untuk mempertemukan pemimpin kedua desa. Pihak ketiga meredam emosi dan menuntun perumusan kesepakatan damai.",
+        "C": "Opsi ini kurang kuat karena dialog langsung antarwarga yang berkonflik berisiko buntu setelah jatuh korban. Kedua pihak membutuhkan fasilitator netral.",
+        "D": "Opsi ini keliru karena pendekatan koersif atau pemaksaan hanya menghentikan bentrok di permukaan. Cara keras justru berpotensi menyisakan dendam sosial.",
+        "E": "Opsi ini merupakan strategi jangka panjang pencegahan ketimpangan ekonomi. Pembangunan merata tidak segera menghentikan eskalasi konflik yang sedang berlangsung."
+      },
+      "mnemonic": "Konflik berkorban jiwa butuh pihak ketiga netral lewat mediasi, bukan sekadar dialog dua kubu.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-007"
+  },
+  {
+    "id": "TWK-INT-108",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Keadilan dan Kepastian Hukum",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pak Rudi melakukan upaya hukum guna melawan atau menggugat keputusan pengadilan yang dinilainya merugikan hak konstitusionalnya. Setelah proses pengadilan yang panjang dan adanya keputusan, kemudian dia mengajukan banding di pengadilan tinggi. Dalam aspek peran negara, hal tersebut di atas menggambarkan...",
+    "options": {
+      "A": "ada jaminan negara sehingga setiap orang mendapat pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil, serta perlakuan yang sama di hadapan hukum",
+      "B": "setiap orang berhak atas pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil, serta perlakuan yang sama di hadapan hakim",
+      "C": "perlakuan hakim di pengadilan merupakan gambaran penting tentang integritas penegakan hukum di suatu negara hukum",
+      "D": "keberadaan konstitusi telah menjamin tegaknya prinsip negara hukum jika dilaksanakan secara adil dan beradab",
+      "E": "pengakuan hukum dan keadilan merupakan syarat mutlak dalam mencapai tegaknya negara hukum yang dijamin oleh konstitusi"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 6 & Sumbu 5 (Persamaan di Hadapan Hukum Dibandingkan Hakim)",
+    "decision_tree_node": "Klaster 6: Pasal 28D(1)",
+    "trap_tags": [
+      "salah_level_konsep",
+      "tail_clause_poison"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #37 | 18:19–21:06]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 28D ayat (1)"
+    },
+    "rationale": {
+      "key_reason": "Pasal 28D ayat (1) UUD NRI Tahun 1945 menjamin hak atas kepastian hukum yang adil dan perlakuan sama di hadapan hukum. Hak mengajukan banding membuktikan berjalannya jaminan negara tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena memuat rumusan konstitusional tentang peran negara menjamin kepastian hukum yang adil. Frasa di hadapan hukum sesuai bunyi Pasal 28D ayat (1).",
+        "B": "Opsi ini gugur karena mengganti kata hukum menjadi hakim serta menghilangkan aspek peran negara. Prinsip negara hukum menuntut kesetaraan di hadapan hukum.",
+        "C": "Opsi ini hanya menyoroti perilaku hakim selama proses persidangan berlangsung. Pernyataan tersebut tidak menjelaskan mekanisme banding sebagai jaminan hak konstitusional warga.",
+        "D": "Opsi ini terlalu umum karena hanya menyebut keberadaan konstitusi secara bersyarat. Jawaban belum merujuk hak warga atas kepastian hukum dan upaya banding.",
+        "E": "Opsi ini hanya menekankan pentingnya pengakuan hukum sebagai syarat normatif negara hukum. Opsi ini tidak secara spesifik menyebut perlindungan hak warga negara."
+      },
+      "mnemonic": "Pasal 28D ayat (1) menjamin perlakuan sama di hadapan hukum, bukan di hadapan hakim.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-008"
+  },
+  {
+    "id": "TWK-INT-109",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Keadilan dan Penegakan Hukum tanpa Pandang Bulu",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Widodo Budidarmo pada 1973 menyeret anaknya ke pengadilan. Kisahnya bermula dari insiden yang melibatkan Agus Aditono anak Widodo. Suatu hari, Tono—panggilan akrab Agus Aditono—yang saat itu masih duduk di bangku kelas II SMP, bermain-main dengan pistol. Tak sengaja, pistol itu meletup dan peluru menyambar sopir mereka. Sikap Widodo menunjukkan integritas karena...",
+    "options": {
+      "A": "tidak melemparkan kesalahan kepada pihak lain",
+      "B": "mengakui dirinya sendiri sebagai pelaku kelalaian senjata",
+      "C": "ingin memberi efek jera atas perbuatan anaknya",
+      "D": "menyeret anaknya sendiri ke pengadilan demi hukum",
+      "E": "membela sopir keluarga yang menjadi korban tembakan"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 2 Q2 vs Q5 (Ketegasan Memproses Hukum Anak Dibandingkan Kesalahan Pribadi)",
+    "decision_tree_node": "Klaster 2 Q2",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #31 | 00:53–03:31]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Adil dan Jujur); Keteladanan Widodo Budidarmo"
+    },
+    "rationale": {
+      "key_reason": "Sebagai pejabat tinggi kepolisian, Widodo Budidarmo tidak melindungi anaknya dari jerat hukum. Keputusannya menyeret sang anak ke pengadilan membuktikan kesamaan derajat warga di hadapan hukum.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena hanya menyebut sikap tidak menyalahkan orang lain. Narasi justru menyoroti tindakan nyata membawa pelaku ke proses peradilan.",
+        "B": "Opsi ini keliru secara fakta karena pelanggaran dilakukan oleh anaknya, bukan oleh Widodo sendiri. Widodo bertindak menegakkan hukum secara adil bagi keluarganya.",
+        "C": "Opsi ini melenceng karena berfokus pada motif psikologis memberi efek jera semata. Inti integritas pejabat terletak pada ketegasan hukum tanpa perlakuan istimewa.",
+        "D": "Opsi ini tepat karena tindakan menyeret anak kandung ke pengadilan membuktikan keberanian dan keadilan pejabat. Widodo menolak menyalahgunakan jabatannya demi keluarga.",
+        "E": "Opsi ini kurang lengkap karena tidak sekadar membela korban secara personal. Puncak integritasnya ialah memastikan proses hukum berjalan terbuka atas keluarga sendiri."
+      },
+      "mnemonic": "Integritas Widodo Budidarmo tampak saat ia menyeret anaknya sendiri ke meja pengadilan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-009"
+  },
+  {
+    "id": "TWK-INT-110",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Keteguhan Pemimpin Bangsa",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Di bawah ini terdapat beberapa pernyataan mengenai implementasi integritas Soekarno. Pilihlah pernyataan yang paling tepat menggambarkan integritasnya sebagai pemimpin bangsa...",
+    "options": {
+      "A": "Soekarno selalu berusaha mendengarkan aspirasi rakyat dan mempertimbangkan setiap masukan sebelum mengambil keputusan penting",
+      "B": "Soekarno selalu mendorong semangat persatuan dan kesatuan bangsa dalam setiap pidatonya, menginspirasi rakyat untuk bersatu",
+      "C": "Soekarno dikenal karena keteguhannya dalam memperjuangkan kemerdekaan Indonesia tanpa kompromi dengan penjajah",
+      "D": "Soekarno sering berkolaborasi dengan berbagai pihak untuk mencari solusi terbaik bagi masalah bangsa",
+      "E": "Soekarno senantiasa menunjukkan sikap tegas dalam menghadapi tantangan politik, baik dari dalam maupun luar negeri"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 2 Q1 & Sumbu 6 (Konsistensi Prinsip Kemerdekaan Tanpa Kompromi)",
+    "decision_tree_node": "Klaster 2 Q1",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #31 | 06:43–10:05]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Berani dan Konsisten); Keteladanan Soekarno"
+    },
+    "rationale": {
+      "key_reason": "Integritas pemimpin bangsa teruji saat mempertahankan prinsip kedaulatan meski mendapat tekanan penjajah. Keteguhan Soekarno memperjuangkan kemerdekaan tanpa kompromi mencerminkan konsistensi nilai kebangsaan tertinggi.",
+      "option_analysis": {
+        "A": "Opsi ini menggambarkan gaya kepemimpinan partisipatif yang mau mendengar aspirasi masyarakat. Namun, sikap itu belum menonjolkan keteguhan prinsip menghadapi penjajah.",
+        "B": "Opsi ini menekankan kemampuan retorika pidato untuk menggerakkan persatuan rakyat. Kemampuan berpidato lebih menonjolkan aspek komunikasi daripada ujian integritas prinsip.",
+        "C": "Opsi ini tepat karena memperjuangkan kemerdekaan tanpa kompromi membuktikan kesesuaian prinsip dan tindakan pemimpin. Soekarno teguh memegang kedaulatan meski berisiko dipenjara.",
+        "D": "Opsi ini menyoroti kemampuan bekerja sama lintas kelompok dalam mencari jalan keluar. Kolaborasi bersifat umum dan tidak menguji keteguhan melawan penindasan.",
+        "E": "Opsi ini menyebut ketegasan menghadapi dinamika politik dalam dan luar negeri secara umum. Ketegasan tanpa penegasan nilai kemerdekaan masih bersifat kabur."
+      },
+      "mnemonic": "Integritas pemimpin bangsa diuji lewat keteguhan prinsip kemerdekaan tanpa kompromi pada penjajah.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-010"
+  },
+  {
+    "id": "TWK-INT-111",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Internalisasi Budaya Antikorupsi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Untuk menciptakan budaya antikorupsi, integritas harus diinternalisasi di setiap elemen organisasi. Dari pernyataan berikut mana yang paling tepat menggambarkan tindakan yang mendukung penguatan integritas antikorupsi di suatu lembaga?",
+    "options": {
+      "A": "Menerapkan sistem pelaporan yang memungkinkan karyawan melaporkan pelanggaran secara anonim",
+      "B": "Memberikan pengawasan ketat terhadap penggunaan anggaran di setiap divisi organisasi",
+      "C": "Menetapkan aturan yang jelas terkait larangan menerima hadiah dalam bentuk apapun dari pihak luar",
+      "D": "Mengutamakan perekrutan karyawan dengan latar belakang yang memiliki rekam jejak bersih dalam pekerjaan sebelumnya",
+      "E": "Mengadakan pembinaan dan diskusi rutin untuk menanamkan etika serta nilai kejujuran pada pegawai"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 2 B & Sumbu 5 (Internalisasi Nilai Dibandingkan Pengawasan Pencegahan)",
+    "decision_tree_node": "Stage 3 Sumbu 5",
+    "trap_tags": [
+      "salah_level_konsep",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #30 | 31:31–34:29]"
+      ],
+      "primary_ref": "Strategi Pendidikan dan Pencegahan Antikorupsi KPK; UU No. 20 Tahun 2001"
+    },
+    "rationale": {
+      "key_reason": "Internalisasi integritas menanamkan kesadaran etika ke dalam diri setiap pegawai secara berkelanjutan. Diskusi rutin nilai kejujuran membangun budaya organisasi dari dalam, bukan sekadar pengawasan eksternal.",
+      "option_analysis": {
+        "A": "Opsi ini termasuk mekanisme pelaporan atau pencegahan sistemik untuk mendeteksi pelanggaran. Sistem pengaduan anonim bekerja setelah muncul indikasi penyimpangan.",
+        "B": "Opsi ini merupakan langkah pengendalian dan pengawasan anggaran agar tidak bocor. Pengawasan ketat bersifat kontrol eksternal, bukan penanaman nilai kesadaran.",
+        "C": "Opsi ini berupa penetapan aturan larangan gratifikasi secara tertulis di lembaga. Aturan formal perlu disertai pembinaan agar nilai jujur mendarah daging.",
+        "D": "Opsi ini berfokus pada penyaringan awal calon pegawai saat proses rekrutmen. Seleksi rekam jejak belum menginternalisasi nilai ke seluruh pegawai aktif.",
+        "E": "Opsi ini tepat karena diskusi etika dan kejujuran secara rutin menanamkan kesadaran integritas pegawai. Pembiasaan dialog membentuk karakter antikorupsi dari dalam diri."
+      },
+      "mnemonic": "Internalisasi nilai berarti menanamkan kesadaran lewat pembinaan rutin, bukan sekadar aturan atau audit.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-011"
+  },
+  {
+    "id": "TWK-INT-112",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Tugas Pencegahan dan Penindakan KPK",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Salah satu tugas Komisi Pemberantasan Korupsi dalam melaksanakan kewenangannya adalah melaksanakan langkah atau upaya pencegahan. Cara yang bisa ditempuh seperti berikut, kecuali...",
+    "options": {
+      "A": "Merancang dan mendorong terlaksananya program sosialisasi pemberantasan tindak pidana korupsi",
+      "B": "Menyelenggarakan program pendidikan antikorupsi pada setiap jenjang pendidikan",
+      "C": "Menerima laporan dan menetapkan status gratifikasi",
+      "D": "Melakukan pendaftaran dan pemeriksaan terhadap laporan harta kekayaan penyelenggara negara",
+      "E": "Mengambil alih penyidikan terhadap pelaku tindak pidana korupsi dan memberikan hukuman berat"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 2 B (Pencegahan dan Pendidikan Dibandingkan Penindakan)",
+    "decision_tree_node": "Stage 1 Polaritas",
+    "trap_tags": [
+      "salah_tingkat_konsep",
+      "tukar_kewenangan_lembaga"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #28 | 46:38–49:32]"
+      ],
+      "primary_ref": "UU No. 19 Tahun 2019 tentang Perubahan Kedua atas UU No. 30 Tahun 2002 tentang KPK Pasal 6–7"
+    },
+    "rationale": {
+      "key_reason": "Soal menanyakan pengecualian dari tugas pencegahan korupsi sebelum tindak pidana terjadi. Mengambil alih penyidikan termasuk tugas penindakan, sedangkan menjatuhkan hukuman merupakan wewenang hakim pengadilan.",
+      "option_analysis": {
+        "A": "Opsi ini termasuk langkah pencegahan karena sosialisasi membangun kesadaran publik sebelum korupsi terjadi. KPK memang bertugas menggerakkan kampanye antikorupsi.",
+        "B": "Opsi ini juga bagian dari upaya pencegahan melalui jalur pendidikan antikorupsi di sekolah dan kampus. Pembinaan sejak dini mencegah munculnya perilaku koruptif.",
+        "C": "Opsi ini sesuai tugas pencegahan karena pelaporan dan penetapan status gratifikasi menutup celah suap. Transparansi hadiah mencegah penyalahgunaan jabatan.",
+        "D": "Opsi ini bagian dari pencegahan lewat pendaftaran dan pemeriksaan LHKPN penyelenggara negara. Pelaporan kekayaan memudahkan pemantauan kewajaran harta pejabat.",
+        "E": "Opsi ini tepat sebagai jawaban kecuali karena pengambilalihan penyidikan masuk ranah penindakan. Selain itu, pemberi hukuman ialah majelis hakim, bukan penyidik KPK."
+      },
+      "mnemonic": "LHKPN, gratifikasi, sosialisasi, dan pendidikan adalah pencegahan; penyidikan adalah penindakan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-012"
+  },
+  {
+    "id": "TWK-INT-113",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Tanggung Jawab Pemimpin dalam Tim",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pemimpin yang berintegritas harus memiliki sikap bertanggung jawab dalam memimpin bawahannya. Berikut ini yang merupakan cerminan tanggung jawab seorang pemimpin yang berintegritas adalah...",
+    "options": {
+      "A": "Mendorong anggota tim untuk saling bersaing demi meningkatkan kinerja individu",
+      "B": "Memberikan sanksi tegas atas kesalahan yang dilakukan bawahannya",
+      "C": "Menetapkan jadwal masuk kantor dan memastikan kepatuhan presensi seluruh anggota tim",
+      "D": "Memberikan penghargaan dan sanksi adil bagi akuntabilitas tim",
+      "E": "Menerima setiap masukan dari bawahannya dengan bijaksana"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 2 Q5 vs Q7 (Evaluasi Adil Reward-Punishment Dibandingkan Disiplin Jadwal)",
+    "decision_tree_node": "Klaster 2 Q5",
+    "trap_tags": [
+      "separuh_syarat_pelaku",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #28 | 49:38–54:36]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Tanggung Jawab dan Adil); Kepemimpinan BerAKHLAK"
+    },
+    "rationale": {
+      "key_reason": "Pemimpin bertanggung jawab menegakkan standar kinerja tim secara objektif dan berimbang. Pemberian penghargaan dan sanksi sekaligus menjaga akuntabilitas hasil kerja bersama.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena mendorong persaingan yang hanya mengejar prestasi pribadi. Kompetisi internal tanpa tujuan bersama berisiko melemahkan solidaritas tim.",
+        "B": "Opsi ini kurang seimbang karena pemimpin hanya menjatuhkan hukuman tanpa mengapresiasi capaian baik. Tanggung jawab pembinaan menuntut keadilan dua arah.",
+        "C": "Opsi ini lebih menonjolkan nilai disiplin dalam kepatuhan jadwal dan presensi kerja harian. Pengaturan waktu masuk kantor belum mencakup pembinaan akuntabilitas kinerja tim.",
+        "D": "Opsi ini tepat karena pemimpin menerapkan penghargaan bagi prestasi dan sanksi atas pelanggaran secara adil. Sikap berimbang itu mewujudkan tanggung jawab akuntabilitas kepemimpinan.",
+        "E": "Opsi ini menggambarkan keterbukaan dan sikap demokratis pemimpin saat menampung saran. Menerima masukan belum tentu diikuti tindakan evaluatif terhadap kinerja tim."
+      },
+      "mnemonic": "Tanggung jawab pemimpin bukan cuma menghukum, melainkan menyeimbangkan penghargaan dan sanksi demi tim.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-013"
+  },
+  {
+    "id": "TWK-INT-114",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Wewenang Komisi Yudisial atas Hakim",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Baru-baru ini, Kejaksaan Agung menetapkan tiga hakim sebagai tersangka dalam kasus suap terkait vonis bebas Gregorius Ronald Tannur. Ronald Tannur adalah terdakwa dalam kasus pembunuhan terhadap pacarnya, Dini Sera Afriyanti. Ketiga hakim tersebut diduga menerima suap untuk memberikan vonis bebas kepada Ronald Tannur. Apa yang harus dilakukan Komisi Yudisial ketika ada hakim yang diduga melakukan suap?",
+    "options": {
+      "A": "Menyusun laporan dan menyerahkan kasus kepada pihak KPK untuk penyelidikan lebih lanjut",
+      "B": "Menyusun laporan dan menyerahkan kasus kepada pihak kepolisian untuk penyelidikan lebih lanjut",
+      "C": "Melakukan penyelidikan internal dan memberikan rekomendasi sanksi kepada MA",
+      "D": "Memecat hakim yang diduga melakukan suap atas persetujuan MA",
+      "E": "Mengeluarkan peringatan tertulis kepada hakim yang bersangkutan"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 6 & Sumbu 5 (Wewenang Pengawasan dan Rekomendasi KY kepada MA)",
+    "decision_tree_node": "Klaster 6: Pasal 24B",
+    "trap_tags": [
+      "tukar_kewenangan_lembaga",
+      "salah_pasal_uud"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #27 | 43:05–47:10]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 24B ayat (1); UU No. 18 Tahun 2011 tentang Komisi Yudisial"
+    },
+    "rationale": {
+      "key_reason": "Pasal 24B ayat (1) UUD NRI Tahun 1945 memberi Komisi Yudisial wewenang menjaga kehormatan serta perilaku hakim. Dalam dugaan pelanggaran etik, KY memeriksa secara internal dan merekomendasikan sanksi ke Mahkamah Agung.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena wewenang utama KY berada pada penegakan kode etik hakim, bukan pelimpahan penyidikan pidana. Kasus pidana suap ditangani aparat penegak hukum.",
+        "B": "Opsi ini keliru karena fungsi konstitusional KY ialah pengawasan etik perilaku hakim. Penyerahan berkas ke kepolisian bukan mekanisme utama penindakan etik oleh KY.",
+        "C": "Opsi ini tepat karena KY berwenang memeriksa dugaan pelanggaran etik hakim secara internal lalu mengusulkan sanksi ke MA. Rekomendasi tersebut menghormati batas wewenang lembaga.",
+        "D": "Opsi ini salah karena KY tidak memiliki hak memecat hakim secara langsung. Pemberhentian tetap hakim diputuskan melalui mekanisme Mahkamah Agung dan Majelis Kehormatan Hakim.",
+        "E": "Opsi ini terlalu lemah untuk pelanggaran berat berupa suap putusan perkara. Peringatan tertulis saja tidak sepadan dengan ancaman pemecatan melalui rekomendasi ke MA."
+      },
+      "mnemonic": "Komisi Yudisial memeriksa etik hakim secara internal lalu merekomendasikan sanksi ke Mahkamah Agung.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-014"
+  },
+  {
+    "id": "TWK-INT-115",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Akuntabilitas Penggunaan Fasilitas Negara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pak Baharuddin Lopa merupakan sosok yang sangat dikenal dengan integritasnya. Saat ia mengetahui bahwa mobil dinasnya telah diisi bensin oleh seorang jaksa tanpa persetujuannya, beliau marah dan memerintahkan sopirnya untuk kembali ke kantor kejaksaan. Di sana, beliau memerintahkan sang jaksa untuk menyedot kembali bensin yang telah dimasukkan, karena menurut beliau, uang perjalanan dinas harus digunakan sesuai dengan kebutuhan yang semestinya. Nilai integritas yang ada dalam kisah di atas adalah...",
+    "options": {
+      "A": "Pemanfaatan wewenang secara bijak untuk kepentingan diri sendiri dan masyarakat",
+      "B": "Penggunaan fasilitas negara dengan efisien tanpa menimbulkan pemborosan atau konflik",
+      "C": "Kemampuan untuk menegosiasikan hak dan kewajiban dalam menggunakan fasilitas dinas",
+      "D": "Penggunaan fasilitas negara sesuai prinsip transparansi dan akuntabilitas",
+      "E": "Menggunakan jabatan dan kewenangan sesuai fungsi strukturalnya"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 2 Q6 & Q7 (Transparansi dan Akuntabilitas Fasilitas Negara)",
+    "decision_tree_node": "Klaster 2 Q7",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "tail_clause_poison"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #22 | 18:12–22:30]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Disiplin dan Jujur); Keteladanan Baharuddin Lopa"
+    },
+    "rationale": {
+      "key_reason": "Baharuddin Lopa menolak pengisian bensin di luar hak tugas resmi agar pemakaian anggaran dinas tetap dapat dipertanggungjawabkan. Sikap tegas itu menjaga transparansi serta kejujuran pemakaian fasilitas negara.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena menyebut kepentingan diri sendiri dalam penggunaan wewenang jabatan. Pejabat berintegritas memisahkan tegas fasilitas dinas dari kepentingan pribadi.",
+        "B": "Opsi ini keliru karena menyebut tanpa menimbulkan konflik, padahal Lopa justru menegur keras jaksa tersebut. Tindakan Lopa berfokus pada kejujuran dan akuntabilitas uang perjalanan dinas.",
+        "C": "Opsi ini keliru karena Lopa sama sekali tidak bernegosiasi atas bensin tersebut. Ia langsung memerintahkan pengembalian bahan bakar ke kantor kejaksaan.",
+        "D": "Opsi ini tepat karena menolak bensin di luar prosedur membuktikan transparansi dan akuntabilitas pemakaian anggaran dinas. Uang negara hanya boleh dipakai sesuai peruntukan sah.",
+        "E": "Opsi ini terlalu sempit karena hanya menyebut pelaksanaan tugas jabatan secara struktural. Pernyataan tersebut tidak menyoroti penolakan atas dana perjalanan dinas yang menyimpang."
+      },
+      "mnemonic": "Tolak bensin di luar hak dinas menjaga transparansi dan akuntabilitas uang negara.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-015"
+  },
+  {
+    "id": "TWK-INT-116",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Keberanian Menyuarakan Kebenaran",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Ki Hadjar Dewantara dikenal sebagai jurnalis dan penulis. Ia banyak mengkritik kebijakan-kebijakan Hindia Belanda yang menyengsarakan rakyat. Tulisannya yang terkenal berjudul Seandainya Aku Seorang Belanda berisi kritik keras terhadap pemerintah kolonial Belanda yang akan menyelenggarakan pesta 100 tahun terlepas dari penjajahan Prancis. Tulisannya tersebut membuat pemerintah Belanda tersinggung, dan pada 1913, Soewardi Soerjaningrat (nama asli Ki Hajar Dewantara) diasingkan ke Belanda bersama Cipto Mangunkusumo dan Douwes Dekker. Sikap integritas yang ditunjukkan Ki Hajar Dewantara tercermin dalam perilaku...",
+    "options": {
+      "A": "Konsistensi Ki Hajar Dewantara dalam memperjuangkan kemerdekaan",
+      "B": "Kejujuran dalam menulis sebagai bentuk perlawanan terhadap penjajah",
+      "C": "Keteguhan dalam menyuarakan keadilan dan kebenaran tanpa takut dengan segala risiko yang ada",
+      "D": "Keberanian dalam melawan penjajah melalui perjuangan fisik",
+      "E": "Sikap tegas Ki Hajar Dewantara terhadap ketidakadilan Belanda kepada rakyat pribumi"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 2 Q1 (Keberanian Menghadapi Risiko Pengasingan)",
+    "decision_tree_node": "Klaster 2 Q1",
+    "trap_tags": [
+      "syarat_perlu_berani",
+      "salah_fakta_sejarah"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #22 | 22:35–27:06]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Berani); Sejarah Pergerakan Nasional (1913)"
+    },
+    "rationale": {
+      "key_reason": "Kritik terbuka terhadap pemerintah kolonial membawa ancaman pengasingan ke negeri Belanda bagi Ki Hadjar Dewantara. Kesediaan menyuarakan kebenaran meski menanggung risiko pengasingan memenuhi syarat mutlak nilai berani.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena teks memfokuskan kritik ketidakadilan kolonial, bukan perjuangan fisik kemerdekaan. Gagasan kemerdekaan penuh belum menjadi fokus tulisan tahun 1913.",
+        "B": "Opsi ini keliru karena hanya menyoroti kejujuran dalam penulisan tanpa menyebut risiko nyata. Puncak integritas kisah ialah keberanian menerima konsekuensi pembuangan.",
+        "C": "Opsi ini tepat karena Ki Hadjar Dewantara teguh mengkritik ketidakadilan pajak pesta kolonial meski akhirnya diasingkan. Risiko nyata tersebut mengunci nilai keberanian.",
+        "D": "Opsi ini salah secara fakta karena perlawanan dilakukan melalui tulisan jurnalistik, bukan angkat senjata. Perjuangan fisik tidak muncul dalam narasi tersebut.",
+        "E": "Opsi ini masih kurang lengkap dibanding opsi C karena belum menyertakan unsur keberanian menanggung risiko. Risiko pengasingan merupakan pembeda utama pada narasi."
+      },
+      "mnemonic": "Ada ancaman atau pengasingan nyata akibat membela kebenaran berarti syarat nilai berani terpenuhi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-016"
+  },
+  {
+    "id": "TWK-INT-117",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Amanah Rahasia Jabatan Negara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Tengku Halimah terhenyak saat menerima gaji suami yang tidak seberapa dan harus dipotong setengah. Saat itu, sebagai menteri keuangan, Syafruddin membuat kebijakan untuk memotong nilai uang menjadi setengahnya. Hal itu dilakukan karena negara sedang kesulitan dana. Kebijakan tersebut dikenal dengan \"Gunting Syafruddin\". Kebijakan pemerintah yang ditandatangani Syafruddin itu memang bersifat rahasia. Sikap integritas yang bisa diteladani dari Syafruddin sesuai cerita di atas adalah...",
+    "options": {
+      "A": "Menerapkan akuntabilitas dan transparansi dalam pengambilan keputusan, bahkan jika itu harus menyembunyikan dari keluarganya sendiri",
+      "B": "Berusaha keras untuk menghindari tanggung jawab dengan membiarkan kebijakan berjalan tanpa penjelasan",
+      "C": "Tanggung jawab pejabat negara terhadap kebijakan moneter rahasia yang telah dibuat",
+      "D": "Mengandalkan kebijakan rahasia untuk menghindari kritik publik terhadap keputusan pemerintah",
+      "E": "Memprioritaskan kepentingan negara di atas kepentingan pribadi meskipun harus menyembunyikan informasi dari istrinya"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 2 Q7 & Sumbu 5 (Kepentingan Negara dan Rahasia Jabatan)",
+    "decision_tree_node": "Klaster 2 Q7",
+    "trap_tags": [
+      "tail_clause_poison",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #22 | 40:25–44:56]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Disiplin dan Tanggung Jawab); Sejarah Kebijakan Gunting Syafruddin (1950)"
+    },
+    "rationale": {
+      "key_reason": "Syafruddin Prawiranegara mendahulukan keselamatan keuangan negara dengan menjaga kerahasiaan kebijakan sanering dari istrinya sendiri. Sikap tersebut mencegah kebocoran informasi yang dapat merusak stabilitas moneter.",
+      "option_analysis": {
+        "A": "Opsi ini mengandung kontradiksi karena menyebut transparansi sekaligus menyembunyikan kebijakan. Kebijakan moneter darurat memang wajib dirahasiakan sebelum berlaku resmi.",
+        "B": "Opsi ini jelas salah karena menyatakan pejabat menghindari tanggung jawab. Syafruddin justru memikul risiko kebijakan sulit demi menyelamatkan kas negara.",
+        "C": "Opsi ini terlalu umum karena belum menegaskan pengorbanan kepentingan keluarga sendiri demi negara. Narasi menyoroti kerahasiaan dari sang istri saat gajinya ikut terpotong.",
+        "D": "Opsi ini keliru karena menuduh rahasia jabatan dipakai untuk menghindari kritik publik. Kerahasiaan sanering bertujuan mencegah spekulasi pasar yang merugikan rakyat.",
+        "E": "Opsi ini tepat karena menggambarkan pengutamaan kepentingan negara di atas kepentingan keluarga sendiri. Menjaga rahasia jabatan dari istri membuktikan integritas tinggi pejabat."
+      },
+      "mnemonic": "Gunting Syafruddin ajarkan pejabat dahulukan negara dan jaga rahasia jabatan bahkan dari keluarga.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-017"
+  },
+  {
+    "id": "TWK-INT-118",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kemandirian Tokoh dalam Pendidikan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Dalam kisah R.A. Kartini yang mendapatkan beasiswa pendidikan ke luar negeri melalui usaha dan surat-suratnya kepada sahabat di Belanda, ia kemudian menawarkan beasiswa tersebut kepada K.H. Agus Salim setelah harus fokus pada kehidupan setelah pernikahannya. K.H. Agus Salim menolak penawaran tersebut dengan alasan bahwa ia ingin mendapatkan pendidikan berdasarkan usaha dan jerih payahnya sendiri. Nilai integritas kemandirian yang diteladankan K.H. Agus Salim dalam kisah penolakan beasiswa di atas adalah...",
+    "options": {
+      "A": "Keberanian R.A. Kartini untuk mengambil keputusan sulit demi kepentingan pendidikan orang lain meskipun harus mengorbankan kesempatan pribadi",
+      "B": "R.A. Kartini yang dengan tulus menawarkan beasiswa kepada K.H. Agus Salim tanpa memikirkan manfaat pribadi, mencerminkan nilai kepedulian sosial",
+      "C": "Kedua tokoh yang menunjukkan komitmen terhadap prinsip-prinsip pendidikan dan keadilan sosial dengan cara masing-masing",
+      "D": "K.H. Agus Salim yang menghargai penawaran R.A. Kartini meskipun memilih untuk tidak menerimanya, menunjukkan sikap saling menghormati",
+      "E": "Sikap K.H. Agus Salim yang memilih menempuh pendidikan dengan usaha sendiri tanpa bergantung pada pemberian"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 2 Q8 (Mandiri Tanpa Bergantung pada Bantuan Orang Lain)",
+    "decision_tree_node": "Klaster 2 Q8",
+    "trap_tags": [
+      "dua_nilai_mirip_ide_pokok",
+      "kualitas_positif_tanpa_syarat"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #22 | 45:06–48:40]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Nilai Etos Kerja: Mandiri); Keteladanan K.H. Agus Salim"
+    },
+    "rationale": {
+      "key_reason": "Puncak narasi berada pada penolakan halus K.H. Agus Salim terhadap beasiswa pemberian R.A. Kartini. Keinginannya menempuh pendidikan dengan jerih payah sendiri mencerminkan nilai kemandirian.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena menonjolkan keberanian Kartini saat berkorban, padahal ia melepas beasiswa karena urusan pernikahan. Fokus akhir cerita ada pada prinsip Agus Salim.",
+        "B": "Opsi ini kurang tepat karena memaknai pengalihan beasiswa sebagai kepedulian sosial umum. Penekanan kalimat akhir kisah berada pada penolakan Agus Salim demi usaha sendiri.",
+        "C": "Opsi ini melenceng karena narasi tidak membahas isu keadilan sosial secara umum. Gagasan utama bagian penutup terletak pada tekad usaha sendiri.",
+        "D": "Opsi ini hanya menyoroti tata krama saling menghormati antarrekan. Penghormatan merupakan etika pergaulan, belum menyentuh inti nilai integritas kemandirian.",
+        "E": "Opsi ini tepat karena secara langsung merangkum tekad K.H. Agus Salim menempuh pendidikan lewat usaha sendiri. Sikap tidak bergantung pada pemberian tersebut mendefinisikan nilai mandiri."
+      },
+      "mnemonic": "Menolak beasiswa karena ingin berhasil lewat jerih payah sendiri adalah ciri mutlak nilai mandiri.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-018"
+  },
+  {
+    "id": "TWK-INT-119",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Keteguhan Juang Jenderal Soedirman",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Jenderal Soedirman, sebagai salah satu pahlawan nasional Indonesia, dikenal karena dedikasinya dalam perjuangan kemerdekaan. Dalam keadaan perang yang sulit dan penuh risiko, Jenderal Soedirman mengalami sakit yang parah. Meskipun demikian, ia tetap memimpin pasukannya dan berjuang untuk kemerdekaan bangsa. Ia sering kali terlihat berjuang meskipun harus menggunakan tandu untuk bergerak, menunjukkan semangat dan tekad yang tak tergoyahkan. Sikapnya ini memotivasi prajurit dan rakyat untuk terus berjuang meskipun dalam keadaan sulit. Dari kisah Jenderal Soedirman tersebut, sikap apa yang bisa dicontoh menjadi teladan oleh generasi muda saat ini?",
+    "options": {
+      "A": "Meningkatkan semangat dan jiwa nasionalisme untuk mempertahankan kedaulatan bangsa dan negara",
+      "B": "Menjaga persatuan dan kesatuan bangsa demi terciptanya keadilan sosial yang adil dan merata",
+      "C": "Menunjukkan semangat juang dan keteguhan menghadapi tantangan bangsa dan negara, meski dalam keadaan sulit",
+      "D": "Belajar dengan rajin untuk berperan aktif dalam mencapai tujuan nasional",
+      "E": "Aktif dalam upaya bela negara bagi bangsa dan negara"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 6 & Klaster 1 Q1 (Keteguhan Menghadapi Kondisi Sulit)",
+    "decision_tree_node": "Stage 3 Sumbu 6",
+    "trap_tags": [
+      "dua_nilai_mirip_ide_pokok",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #22 | 48:44–55:13]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Kerja Keras dan Tanggung Jawab); Keteladanan Jenderal Soedirman"
+    },
+    "rationale": {
+      "key_reason": "Jenderal Soedirman tetap memimpin perang gerilya dari atas tandu meski menderita sakit paru-paru parah. Keteguhan menghadapi rintangan berat menjadi teladan paling khas dari narasi tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini bersifat umum tentang mempertahankan kedaulatan negara. Pernyataan tersebut belum menonjolkan keteguhan tetap berjuang di tengah keterbatasan kondisi fisik.",
+        "B": "Opsi ini mengaitkan teladan gerilya dengan pemerataan keadilan sosial. Fokus kisah berada pada ketahanan mental pemimpin menghadapi situasi perang penuh risiko.",
+        "C": "Opsi ini tepat karena menangkap inti cerita tentang semangat juang dan keteguhan dalam keadaan sulit. Nilai tersebut relevan diterapkan generasi muda saat menghadapi tantangan bangsa.",
+        "D": "Opsi ini memang contoh aplikasi baik bagi pelajar, tetapi terlalu menyempitkan makna keteladanan sang panglima. Kisah menuntut keteguhan saat menghadapi kesulitan nyata.",
+        "E": "Opsi ini terlalu singkat dan abstrak sehingga tidak menggambarkan pesan khusus pengorbanan Jenderal Soedirman. Narasi menonjolkan daya tahan di tengah sakit parah."
+      },
+      "mnemonic": "Soedirman berjuang dari atas tandu mengunci teladan pada semangat dan keteguhan di situasi sulit.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-019"
+  },
+  {
+    "id": "TWK-INT-120",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kebebasan Individu dan HAM BPUPKI",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Moh. Yamin, dalam sidang BPUPKI, menekankan pentingnya hak warga negara seperti hak kebebasan berpendapat, hak berserikat, dan hak beragama. Usulan ini menunjukkan integritas yang tinggi yaitu komitmennya terhadap nilai-nilai hak asasi manusia. Apa yang mendasari pemikiran Moh. Yamin tentang hak-hak tersebut?",
+    "options": {
+      "A": "Kesejahteraan bersama",
+      "B": "Kebebasan individu",
+      "C": "Keadilan sosial",
+      "D": "Kedaulatan Negara",
+      "E": "Persatuan dan Kesatuan"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 5 (Kebebasan Sipil Individu Dibandingkan Kepentingan Kolektif)",
+    "decision_tree_node": "Stage 3 Sumbu 5",
+    "trap_tags": [
+      "salah_level_konsep",
+      "konteks_sila_melenceng"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #21 | 22:24–24:12]"
+      ],
+      "primary_ref": "Risalah Sidang BPUPKI (29 Mei 1945 — Usulan Hak Warga Negara Moh. Yamin)"
+    },
+    "rationale": {
+      "key_reason": "Hak berpendapat, berserikat, dan beragama merupakan hak sipil dasar yang melekat pada setiap warga negara. Usulan Moh. Yamin tersebut berakar pada perlindungan kebebasan individu dari kesewenang-wenangan kekuasaan.",
+      "option_analysis": {
+        "A": "Opsi ini mengacu pada hasil pembangunan sosial ekonomi bagi masyarakat luas. Hak berpendapat dan beragama bukan hak ekonomi kolektif, melainkan hak dasar pribadi.",
+        "B": "Opsi ini tepat karena hak berpendapat, berserikat, dan memeluk agama bertumpu pada pengakuan kebebasan individu. Perlindungan tersebut menjadi pondasi utama hak asasi manusia.",
+        "C": "Opsi ini mengarah pada pemerataan distribusi sumber daya dan kesejahteraan publik. Keadilan sosial tidak menjadi dasar langsung bagi hak sipil kebebasan berekspresi.",
+        "D": "Opsi ini menekankan kekuasaan tertinggi negara atas wilayah dan rakyatnya. Sebaliknya, jaminan hak asasi membatasi kekuasaan negara agar tidak melanggar hak warga.",
+        "E": "Opsi ini merujuk pada ikatan integrasi nasional antarwilayah dan suku. Persatuan merupakan tujuan bernegara, sedangkan hak beragama dan berpendapat melindungi otonomi warga."
+      },
+      "mnemonic": "Hak berpendapat, berserikat, dan beragama lahir dari pengakuan atas kebebasan individu warga negara.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-020"
+  },
+  {
+    "id": "TWK-INT-121",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kebebasan Berpendapat dan Solidaritas Inklusif",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Moh. Yamin, dalam sidang BPUPKI, menekankan pentingnya hak warga negara seperti hak kebebasan berpendapat, hak berserikat, dan hak beragama. Usulan ini menunjukkan integritas yang tinggi yaitu komitmennya terhadap nilai-nilai hak asasi manusia. Bagaimana generasi muda dapat meneladani integritas Moh. Yamin pada era globalisasi seperti saat ini?",
+    "options": {
+      "A": "Menggunakan platform digital untuk mengenalkan keberagaman Indonesia ke dunia internasional",
+      "B": "Menggalang solidaritas lintas komunitas untuk membahas isu-isu sosial melalui platform digital",
+      "C": "Membangun jaringan sosial yang eksklusif untuk memperkuat ideologi yang sama dan mengabaikan perbedaan",
+      "D": "Berpartisipasi dalam debat publik yang hanya fokus pada isu-isu yang berpotensi meningkatkan popularitas pribadi",
+      "E": "Menggunakan platform digital untuk menggalang dana bantuan bagi korban bencana"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 3 & 4 (Solidaritas Lintas Komunitas Inklusif Dibandingkan Eksklusif)",
+    "decision_tree_node": "Stage 3 Sumbu 3",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #21 | 24:18–27:36]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 28E; Keteladanan Pemikiran HAM Moh. Yamin"
+    },
+    "rationale": {
+      "key_reason": "Menggalang solidaritas lintas komunitas untuk membahas isu sosial memadukan hak berserikat, kebebasan berpendapat, dan penghormatan keberagaman agama. Aksi digital inklusif itu meneruskan semangat hak warga negara Moh. Yamin.",
+      "option_analysis": {
+        "A": "Opsi ini lebih menekankan promosi budaya bangsa ke luar negeri. Promosi pariwisata atau budaya belum mencerminkan praktik kebebasan berpendapat dan berserikat.",
+        "B": "Opsi ini tepat karena menyatukan diskusi isu sosial secara terbuka lintas komunitas di ruang digital. Praktik itu mewujudkan hak berserikat, berpendapat, dan toleransi sekaligus.",
+        "C": "Opsi ini gugur karena membangun jaringan eksklusif dan mengabaikan perbedaan. Integritas kebangsaan Indonesia menuntut sikap inklusif yang merangkul keragaman warga.",
+        "D": "Opsi ini keliru karena berpartisipasi dalam debat publik hanya demi mengejar popularitas pribadi. Motif mencari ketenaran bertentangan dengan komitmen pembelaan hak warga.",
+        "E": "Opsi ini menampilkan kepedulian sosial melalui penggalangan dana bencana. Aksi filantropi bersifat sosial darurat dan tidak menguji ruang berserikat maupun berpendapat."
+      },
+      "mnemonic": "Teladani gagasan hak warga Moh. Yamin lewat forum diskusi lintas komunitas yang inklusif.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-021"
+  },
+  {
+    "id": "TWK-INT-122",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kemanusiaan yang Adil dan Beradab (Sila ke-2)",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dalam konteks menjaga ketertiban dan keharmonisan dalam masyarakat, penerapan dari sila \"Kemanusiaan yang Adil dan Beradab\" dalam Pancasila adalah...",
+    "options": {
+      "A": "Menegakkan hukuman yang setara untuk pelanggaran yang sama, tanpa memandang status sosial pelaku",
+      "B": "Memastikan kebijakan pembangunan ekonomi nasional mengutamakan kesejahteraan bersama di seluruh wilayah",
+      "C": "Membangun fasilitas umum yang dapat diakses oleh semua kalangan masyarakat",
+      "D": "Menjamin kebebasan berbicara dan berpendapat selama tidak melanggar hukum",
+      "E": "Menyediakan subsidi pangan dan fasilitas kesehatan merata bagi seluruh lapisan masyarakat"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 4 Q4 (Kesetaraan Derajat Sila 2 Dibandingkan Sila 4 dan Sila 5)",
+    "decision_tree_node": "Klaster 4 Q4",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #20 | 03:56–07:13]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Butir Sila ke-2: Persamaan Derajat dan Tanpa Memandang Status Sosial)"
+    },
+    "rationale": {
+      "key_reason": "Sila kedua menegaskan persamaan derajat dan perlakuan hukum tanpa membedakan kedudukan sosial warga. Penegakan sanksi yang setara bagi setiap pelanggar menjaga ketertiban sekaligus keharmonisan masyarakat.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menolak perlakuan istimewa berdasarkan status sosial sekaligus menjaga ketertiban hukum. Prinsip persamaan derajat manusia merupakan inti sila kedua Pancasila.",
+        "B": "Opsi ini lebih menekankan pemerataan kesejahteraan ekonomi publik yang menjadi ranah sila kelima. Fokus pembangunan ekonomi berbeda dengan pengakuan martabat setara pada sila kedua.",
+        "C": "Opsi ini mengutamakan penyediaan sarana fisik publik bagi warga. Akses fasilitas umum lebih dekat pada aspek keadilan distributif fasilitas di sila kelima.",
+        "D": "Opsi ini keliru karena kebebasan berpendapat dan berbicara merupakan wujud demokrasi pada sila keempat. Soal menanyakan penerapan sila kedua Pancasila.",
+        "E": "Opsi ini mengarah pada program kesejahteraan sosial dan pemerataan layanan dasar pada sila kelima. Pertanyaan menuntut perwujudan kesetaraan martabat manusia."
+      },
+      "mnemonic": "Kunci Sila 2 untuk ketertiban warga ialah hukum setara tanpa memandang status sosial.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-022"
+  },
+  {
+    "id": "TWK-INT-123",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Keadilan Sosial dalam Kebijakan Publik",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Salah satu nilai penting dalam Pancasila adalah \"Keadilan Sosial bagi Seluruh Rakyat Indonesia.\" Nilai ini menekankan pentingnya perlakuan adil bagi semua warga negara tanpa diskriminasi. Dalam konteks kebijakan pemerintah, penerapan nilai ini yang paling tepat adalah...",
+    "options": {
+      "A": "Membuka lapangan kerja baru bagi angkatan kerja di kawasan industri utama",
+      "B": "Mengembangkan program pendidikan yang terjangkau dan berkualitas bagi seluruh lapisan masyarakat",
+      "C": "Menyediakan fasilitas kesehatan gratis untuk semua warga negara tanpa pengecualian",
+      "D": "Memberikan bantuan sosial hanya kepada kelompok tertentu yang memiliki pengaruh",
+      "E": "Mengutamakan pembangunan infrastruktur di daerah-daerah terpencil dan kurang berkembang"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 3 & 4 (Keadilan Proporsional dan Kesempatan Setara Pendidikan)",
+    "decision_tree_node": "Stage 3 Sumbu 3",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "separuh_syarat_pelaku"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #15 | 11:28–16:43]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Butir Sila ke-5); UUD NRI Tahun 1945 Pasal 31"
+    },
+    "rationale": {
+      "key_reason": "Program pendidikan yang terjangkau dan berkualitas memberi kesempatan setara bagi seluruh lapisan masyarakat untuk maju. Kebijakan ini proporsional serta realistis diterapkan sebagai wujud keadilan sosial.",
+      "option_analysis": {
+        "A": "Opsi ini hanya berfokus pada penciptaan lapangan kerja di kawasan industri tertentu sehingga belum menjangkau seluruh warga. Sebaliknya, pendidikan bermutu membuka akses kemajuan bagi semua lapisan tanpa diskriminasi.",
+        "B": "Opsi ini tepat karena pendidikan terjangkau dan bermutu memberi peluang setara tanpa membedakan latar sosial warga. Negara menunaikan keadilan sosial secara proporsional.",
+        "C": "Opsi ini kurang realistis karena mengratiskan kesehatan tanpa pengecualian bagi kelompok mampu sekalipun. Keadilan sosial menuntut subsidi tepat sasaran sesuai kebutuhan.",
+        "D": "Opsi ini jelas melanggar sila kelima karena hanya mengutamakan kelompok berpengaruh. Bantuan publik wajib bebas dari favoritisme atau kepentingan golongan.",
+        "E": "Opsi ini keliru karena pembangunan infrastruktur harus menjangkau seluruh wilayah secara proporsional. Mengutamakan sebagian daerah saja berisiko mengabaikan kebutuhan daerah lain."
+      },
+      "mnemonic": "Keadilan sosial berarti peluang setara dan proporsional bagi semua lapisan, seperti pendidikan bermutu.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-023"
+  },
+  {
+    "id": "TWK-INT-124",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Keberanian dan Risiko Proklamasi 1945",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pada 17 Agustus 1945, beberapa hari setelah Jepang menyerah kepada Sekutu dalam Perang Dunia II, situasi di Indonesia masih tidak menentu. Di tengah ketidakpastian dan tekanan dari berbagai pihak, termasuk golongan muda yang mendesak proklamasi segera dilakukan, Soekarno dan Hatta akhirnya memproklamasikan kemerdekaan Indonesia. Tindakan ini, yang dilakukan dengan risiko personal yang tinggi, dalam konteks integritas menunjukkan...",
+    "options": {
+      "A": "Kesediaan untuk menghadapi risiko demi mewujudkan cita-cita bersama",
+      "B": "Kesiapan para pemimpin untuk memikul tanggung jawab atas nasib bangsa",
+      "C": "Proklamasi sebagai simbol perlawanan terhadap penjajahan",
+      "D": "Pentingnya momentum dalam perjuangan mencapai kemerdekaan",
+      "E": "Kecekatan mengambil keputusan cepat di tengah situasi politik yang mendesak"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 2 Q1 & Sumbu 6 (Kesediaan Menanggung Risiko Pribadi)",
+    "decision_tree_node": "Klaster 2 Q1",
+    "trap_tags": [
+      "syarat_perlu_berani",
+      "dua_nilai_mirip_ide_pokok"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #14 | 01:00–03:56]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Berani dan Tanggung Jawab); Sejarah Proklamasi 17 Agustus 1945"
+    },
+    "rationale": {
+      "key_reason": "Kalimat penutup narasi menegaskan bahwa Soekarno dan Hatta memproklamasikan kemerdekaan di tengah risiko pribadi yang tinggi. Kesediaan menanggung risiko demi cita-cita bangsa menjadi inti integritasnya.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena secara langsung menghubungkan risiko personal yang tinggi dengan cita-cita kemerdekaan bersama. Kesediaan menghadapi bahaya nyata menandai keberanian berintegritas.",
+        "B": "Opsi ini menonjolkan kesanggupan memikul beban nasib bangsa secara umum. Namun, frasa risiko personal yang tinggi pada soal lebih spesifik merujuk pada pilihan A.",
+        "C": "Opsi ini hanya memaknai proklamasi sebagai lambang perlawanan terhadap kolonialisme. Pernyataan tersebut tidak menjelaskan sisi integritas pribadi para proklamator.",
+        "D": "Opsi ini hanya menekankan ketepatan waktu politik setelah kekalahan Jepang. Memanfaatkan momentum merupakan strategi sejarah, bukan sikap integritas moral.",
+        "E": "Opsi ini hanya menyoroti kecepatan membaca situasi politik tanpa memuat unsur menanggung risiko pribadi. Narasi secara khusus menguji sikap pemimpin menghadapi risiko personal yang tinggi."
+      },
+      "mnemonic": "Jika soal menyebut risiko personal yang tinggi, pilih opsi yang memuat kesediaan menghadapi risiko.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-024"
+  },
+  {
+    "id": "TWK-INT-125",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Menjaga Rahasia Jabatan dan Negara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Tengku Halimah terhenyak saat menerima gaji suami yang tidak seberapa dan harus dipotong setengah. Saat itu, sebagai menteri keuangan, Syafruddin membuat kebijakan untuk memotong nilai uang menjadi setengahnya. \"Kok tidak bilang-bilang?\" protes Tengku Halimah kepada suaminya. Namun, Syafruddin menjawab, \"Kalau bilang-bilang, tidak rahasia, dong!\" Sikap integritas yang bisa diteladani dari Syafruddin sesuai cerita di atas adalah...",
+    "options": {
+      "A": "Seorang pejabat harus menjaga rahasia jabatan dan negara",
+      "B": "Seorang pejabat hendaknya membuat kebijakan yang sesuai peraturan undang-undang",
+      "C": "Dalam membuat kebijakan harus mementingkan kepentingan rakyat",
+      "D": "Seorang pejabat hendaknya mendahulukan kepentingan rakyat di atas kepentingan pribadi",
+      "E": "Seorang pejabat harus mendahulukan kepentingan bangsa dan negara di atas segalanya"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 2 Q7 & Sumbu 6 (Kerahasiaan Jabatan pada Kalimat Penutup)",
+    "decision_tree_node": "Klaster 2 Q7",
+    "trap_tags": [
+      "dua_nilai_mirip_ide_pokok",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #14 | 04:03–08:00]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023 (Kewajiban Menjaga Rahasia Jabatan); Kisah Gunting Syafruddin"
+    },
+    "rationale": {
+      "key_reason": "Dialog penutup memperlihatkan penolakan Syafruddin membocorkan kebijakan moneter kepada istrinya sendiri. Keteguhan menjaga rahasia jabatan dan negara merupakan kewajiban inti integritas aparatur publik.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena langsung menjawab alasan Syafruddin tidak memberi tahu keluarganya tentang pemotongan uang. Menjaga rahasia negara melindungi kebijakan dari penyalahgunaan.",
+        "B": "Opsi ini menyoroti kepatuhan prosedur hukum saat menyusun kebijakan secara umum. Kepatuhan legal memang penting, tetapi tidak menangkap inti dialog tentang kerahasiaan.",
+        "C": "Opsi ini menekankan orientasi kebijakan bagi rakyat secara luas. Pernyataan tersebut terlalu umum dibanding konflik menjaga rahasia negara dari keluarga sendiri.",
+        "D": "Opsi ini positif secara moral, tetapi tidak secara spesifik menunjuk pada kewajiban merahasiakan dokumen strategis negara. Dialog Syafruddin mengunci pesan pada rahasia jabatan.",
+        "E": "Opsi ini mengedepankan kepentingan bangsa di atas segalanya secara abstrak. Jawaban tetap lebih akurat bila merujuk langsung pada penjagaan rahasia jabatan."
+      },
+      "mnemonic": "Kalimat penutup 'Kalau bilang-bilang tidak rahasia' langsung mengunci jawaban pada rahasia jabatan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-025"
+  },
+  {
+    "id": "TWK-INT-126",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Tiga Dimensi Utama Integritas",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Definisi umum dari integritas adalah adanya kesesuaian antara hati, ucapan, dan tindakan dari seseorang. Orang yang memiliki integritas akan memegang teguh prinsip-prinsip moral dan menolak untuk mengubahnya walaupun harus menghadapi godaan ataupun situasi dan kondisi yang menyulitkannya. Secara konsep, integritas dapat dibagi menjadi 3 (tiga) dimensi utama yaitu...",
+    "options": {
+      "A": "Kejujuran, Tanggung jawab, dan Profesionalisme",
+      "B": "Adil, berani, dan peduli",
+      "C": "Konsistensi, Profesionalisme, dan Tanggung jawab",
+      "D": "Kejujuran, konsistensi, dan keberanian",
+      "E": "Komitmen, Kejujuran dan Keberanian"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 2 (Tiga Dimensi Konseptual Integritas: Kejujuran, Konsistensi, Keberanian)",
+    "decision_tree_node": "Klaster 2: Konsep",
+    "trap_tags": [
+      "salah_level_konsep",
+      "dua_nilai_mirip_ide_pokok"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #14 | 16:40–19:32]"
+      ],
+      "primary_ref": "Konsep Dasar Integritas (Kejujuran, Konsistensi, dan Keberanian); Modul Integritas ASN"
+    },
+    "rationale": {
+      "key_reason": "Integritas menuntut keselarasan hati, ucapan, dan tindakan dalam menghadapi godaan serta tekanan. Konsep tersebut bertumpu pada tiga dimensi utama: kejujuran, konsistensi, dan keberanian.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena memasukkan profesionalisme dan tanggung jawab menggantikan konsistensi serta keberanian. Padahal, teks menyoroti keteguhan menolak godaan.",
+        "B": "Opsi ini merupakan tiga nilai sikap dalam sembilan nilai antikorupsi KPK. Ketiganya bukan rumusan tiga dimensi konseptual yang menyusun definisi integritas.",
+        "C": "Opsi ini kurang tepat karena tidak menyertakan dimensi kejujuran dan keberanian. Profesionalisme lebih menyangkut kompetensi kerja dibanding keteguhan prinsip moral.",
+        "D": "Opsi ini tepat karena kejujuran menyelaraskan hati dan ucapan, konsistensi menjaga keteguhan tindakan, dan keberanian melawan godaan. Ketiga dimensi ini utuh sesuai definisi.",
+        "E": "Opsi ini mengganti dimensi konsistensi dengan komitmen secara umum. Dalam modul integritas, unsur kesesuaian tindakan terus-menerus disebut konsistensi."
+      },
+      "mnemonic": "Tiga dimensi utama integritas disingkat JKB: Kejujuran, Konsistensi, dan Keberanian.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-026"
+  },
+  {
+    "id": "TWK-INT-127",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Amanah Pejabat dalam Kebijakan Sanering",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Demi membeli sebuah mesin jahit, sedikit demi sedikit istri Bung Hatta menyisihkan sebagian dari penghasilan yang diberikan Bung Hatta. Namun, ketika tabungannya sudah cukup untuk membeli mesin jahit idamannya, tiba-tiba saja pemerintah mengeluarkan kebijakan sanering (pemotongan nilai uang sebesar 50% pada 1950). Ibu Rahmi merasa dikhianati karena justru Bung Hatta yang mengumumkan senering tersebut. Keluhan sang istri yang akrab dipanggil Yuke itu tak membuat Bung Hatta marah. Dengan tenang, dia berujar, \"Yuke seandainya Kak Hatta mengatakan terlebih dahulu kepadamu, nanti pasti hal itu akan disampaikan kepada ibumu. Lalu kalian berdua akan mempersiapkan diri, dan mungkin akan memberi tahu kawan-kawan dekat lainnya. Itu tidak baik!\" Sikap integritas yang bisa diteladani dari Bung Hatta sesuai cerita di atas adalah...",
+    "options": {
+      "A": "Sikap mandiri dan kerja keras dalam mencapai sesuatu yang diinginkan",
+      "B": "Menghadapi kesulitan dengan lapang dada tanpa menyalahkan orang lain",
+      "C": "Sikap pantang menyerah untuk meraih hal yang diinginkan",
+      "D": "Menghadapi segala sesuatu dengan tenang dan tidak emosi",
+      "E": "Menjaga kerahasiaan informasi jabatan negara sebagai amanah publik"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 2 Q7 (Amanah Memegang Rahasia Jabatan di Tengah Desakan Keluarga)",
+    "decision_tree_node": "Klaster 2 Q7",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[BAHAS 10 SOAL TWK MODEL TERBARU | 55:54–60:59]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Tanggung Jawab dan Disiplin); Keteladanan Mohammad Hatta"
+    },
+    "rationale": {
+      "key_reason": "Bung Hatta menolak membocorkan rencana pemotongan nilai uang kepada istrinya demi mencegah keuntungan sepihak orang terdekat. Kesetiaan menjaga amanah negara mencerminkan tanggung jawab pejabat publik.",
+      "option_analysis": {
+        "A": "Opsi ini merujuk pada usaha pribadi menabung demi membeli barang kebutuhan. Sikap menabung Ibu Rahmi bukan inti teladan amanah jabatan pada soal.",
+        "B": "Opsi ini berfokus pada kesabaran menerima kerugian finansial akibat kebijakan ekonomi. Narasi justru menguji ketegasan Bung Hatta menjaga rahasia negara.",
+        "C": "Opsi ini menggambarkan kegigihan mengejar tujuan pribadi agar tidak mudah menyerah. Ketekunan pribadi tersebut tidak menyentuh etika pejabat negara.",
+        "D": "Opsi ini hanya menyoroti pengendalian emosi Bung Hatta saat menghadapi keluhan istri. Ketenangan bersikap sekadar cara berkomunikasi, bukan nilai inti amanah jabatan.",
+        "E": "Opsi ini tepat karena menjaga kerahasiaan informasi jabatan membuktikan Bung Hatta memegang teguh amanah publik. Ia mencegah kebocoran kebijakan negara bagi lingkungan keluarganya."
+      },
+      "mnemonic": "Bung Hatta menahan rahasia sanering dari istrinya sebagai bukti menjaga amanah publik.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-027"
+  },
+  {
+    "id": "TWK-INT-128",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Tanggung Jawab Negara pada Pasal 34 UUD 1945",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pasal 34 ayat (1) UUD NRI Tahun 1945 berbunyi, \"Fakir miskin dan anak-anak yang terlantar dipelihara oleh negara.\" Nilai integritas yang terkandung dalam amanat pasal tersebut adalah...",
+    "options": {
+      "A": "Negara bertanggung jawab memelihara fakir miskin dan anak-anak yang terlantar",
+      "B": "Kemandirian negara dalam memelihara fakir miskin dan anak-anak yang terlantar",
+      "C": "Negara wajib memberikan keadilan sosial bagi fakir miskin dan anak-anak yang terlantar",
+      "D": "Kepedulian negara terhadap fakir miskin dan anak-anak yang terlantar",
+      "E": "Negara dalam memberikan bantuan kepada fakir miskin dan anak yang terlantar harus jujur dan bebas dari korupsi"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 2 Q5 vs Q3 (Amanah Konstitusional Negara Dibandingkan Kepedulian Personal)",
+    "decision_tree_node": "Klaster 2 Q5",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[BAHAS 10 SOAL TWK MODEL TERBARU | 61:07–84:05]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 34 ayat (1); Sembilan Nilai Integritas KPK (Tanggung Jawab)"
+    },
+    "rationale": {
+      "key_reason": "Pasal 34 ayat (1) menetapkan kewajiban hukum yang mengikat negara untuk memelihara fakir miskin dan anak terlantar. Amanat konstitusional tersebut merupakan tanggung jawab negara, bukan sekadar rasa iba.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena pemeliharaan fakir miskin dan anak terlantar merupakan mandat hukum wajib bagi negara. Kewajiban resmi yang memikul konsekuensi hukum mencerminkan tanggung jawab.",
+        "B": "Opsi ini keliru karena kemandirian bermakna kemampuan berdiri sendiri tanpa bergantung pada pihak lain. Pasal 34 justru mengatur perlindungan negara atas warga tidak mampu.",
+        "C": "Opsi ini menyebut tujuan keadilan sosial secara umum tanpa menunjuk nilai integritas pelaksananya. Pertanyaan menguji nilai integritas di balik kewajiban konstitusional negara.",
+        "D": "Opsi ini menjebak karena kepedulian bersifat empati sukarela, sedangkan amanat undang-undang dasar bersifat wajib dituntut. Pemerintah memikul tanggung jawab konstitusional.",
+        "E": "Opsi ini menambahkan syarat penyaluran bantuan bebas korupsi yang tidak tertulis dalam bunyi pasal. Opsi ini melampaui isi teks Pasal 34 ayat (1)."
+      },
+      "mnemonic": "Mandat konstitusi kepada negara bukan sekadar peduli sukarela, melainkan tanggung jawab wajib.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-028"
+  },
+  {
+    "id": "TWK-INT-129",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Arah Politik Luar Negeri Bidang Ekonomi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Bangsa Indonesia dalam membina hubungan dengan negara lain menerapkan prinsip politik luar negeri yang bebas aktif dan diabdikan bagi kepentingan nasional. Arah hubungan internasional di bidang ekonomi adalah...",
+    "options": {
+      "A": "Meningkatkan persaudaraan segala bangsa sebagai pelaksanaan cita-cita yang tersimpul dalam Pancasila, dasar dan filsafat negara kita",
+      "B": "Mempertahankan kemerdekaan bangsa sekaligus menjaga kedaulatan dan keselamatan negara serta seluruh warga",
+      "C": "Mengandalkan dukungan ekonomi dari negara lain guna mencukupi kebutuhan pokok seluruh rakyat Indonesia dalam hubungan yang selaras",
+      "D": "Membentuk satu masyarakat yang adil dan makmur secara material ataupun spiritual dalam wadah Negara Kesatuan Republik Indonesia",
+      "E": "Membentuk satu negara Republik Indonesia yang berdaulat guna memajukan kesejahteraan umum dan menciptakan keadilan sosial"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 5 (Tujuan Ekonomi Kesejahteraan Dibandingkan Kedaulatan dan Perdamaian)",
+    "decision_tree_node": "Stage 3 Sumbu 5",
+    "trap_tags": [
+      "salah_tingkat_konsep",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #2 | 08:04–12:45]"
+      ],
+      "primary_ref": "Tap MPR tentang Politik Luar Negeri Bebas Aktif; Pembukaan UUD NRI Tahun 1945 Alinea 4"
+    },
+    "rationale": {
+      "key_reason": "Kerja sama ekonomi luar negeri diarahkan untuk memajukan kesejahteraan umum sesuai amanat konstitusi. Tujuan akhirnya ialah membentuk masyarakat adil dan makmur secara material serta spiritual dalam wadah NKRI.",
+      "option_analysis": {
+        "A": "Opsi ini merujuk pada misi keempat politik luar negeri, yaitu mempererat persaudaraan segala bangsa. Fokusnya pada solidaritas perdamaian dunia, bukan arah khusus bidang ekonomi.",
+        "B": "Opsi ini mengacu pada kepentingan pertahanan dan keamanan untuk menjaga kedaulatan negara. Pernyataan tersebut tidak menjawab arah hubungan internasional di bidang ekonomi.",
+        "C": "Opsi ini keliru karena menyandarkan pemenuhan kebutuhan pokok rakyat pada bantuan ekonomi negara lain. Politik luar negeri bebas aktif harus mengabdi pada kemandirian serta kepentingan nasional.",
+        "D": "Opsi ini tepat karena secara eksplisit merumuskan tujuan kesejahteraan rakyat secara material dan spiritual. Cita-cita masyarakat adil makmur selaras dengan arah ekonomi nasional.",
+        "E": "Opsi ini berfokus pada pembentukan negara berdaulat sebagai syarat ketatanegaraan awal. Poin tersebut lebih menekankan aspek kedaulatan politik daripada pembangunan ekonomi."
+      },
+      "mnemonic": "Arah hubungan luar negeri bidang ekonomi bermuara pada masyarakat adil dan makmur material spiritual.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-029"
+  },
+  {
+    "id": "TWK-INT-130",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kepedulian Pendidikan Ki Hadjar Dewantara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Ki Hadjar sangat cinta dengan pendidikan. Ia mengkritik cara pengajaran pemerintah Hindia Belanda. Menurutnya, sistem pendidikan yang ada tidak dapat mengangkat derajat masyarakat pribumi. Masyarakat pribumi hanya mendapat pendidikan yang sangat rendah, tulis Suparto Rahardjo. Dari kondisi itulah, Tamansiswa lahir. Tamansiswa berdiri pada 3 Juli 1922 memiliki pendidikan khas yang bertumpu pada tradisi kepamongan dan pengolahan karakter berbudaya. Para ahli melihat cita-cita pendidikan Tamansiswa sama dengan yang diperjuangkan sekolah Shantiniketan yang dibangun Rabindranath Tagore di India. Sikap integritas Ki Hajar Dewantara yang tercermin dalam kisah di atas adalah...",
+    "options": {
+      "A": "Keberanian Ki Hajar Dewantara dalam mengkritik kebijakan Belanda sekaligus memperjuangkan pendidikan bagi pribumi",
+      "B": "Kesadaran dan kepedulian Ki Hajar Dewantara terhadap pendidikan sebagai sarana mengangkat derajat pribumi",
+      "C": "Sikap rela berkorban dan patriotisme Ki Hajar Dewantara dalam pergerakan kemerdekaan",
+      "D": "Tanggung jawab Ki Hajar Dewantara dalam memperjuangkan pendidikan bagi kaum pribumi dalam meraih kemerdekaan",
+      "E": "Kerja keras Ki Hajar Dewantara dalam mendirikan Tamansiswa sebagai organisasi pergerakan nasional"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 2 Q3 vs Q1 (Kepedulian Mengangkat Derajat Pribumi Melalui Pendidikan)",
+    "decision_tree_node": "Klaster 2 Q3",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[TERNYATA BEGINI MODEL TWK INTEGRITAS, MUDAH BANGET BOS!! | 01:10–04:29]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Peduli); Sejarah Pendirian Tamansiswa (3 Juli 1922)"
+    },
+    "rationale": {
+      "key_reason": "Dorongan utama Ki Hadjar Dewantara mendirikan Tamansiswa ialah keprihatinan melihat rendahnya akses pendidikan bagi kaum pribumi. Kesadaran dan kepedulian tersebut menjadi inti integritasnya dalam kisah ini.",
+      "option_analysis": {
+        "A": "Opsi ini menonjolkan keberanian mengkritik, padahal narasi tidak menyebut ancaman atau hukuman atas pendirian sekolah. Syarat bahaya untuk nilai berani tidak muncul.",
+        "B": "Opsi ini tepat karena kecintaan pada pendidikan lahir dari kepedulian mengangkat derajat masyarakat pribumi. Pendirian Tamansiswa membuktikan kepedulian nyata tersebut.",
+        "C": "Opsi ini menggeser fokus cerita ke nilai rela berkorban dan patriotisme bela negara. Narasi berpusat pada pembenahan pengajaran bagi rakyat pribumi.",
+        "D": "Opsi ini keliru karena menempatkan perjuangan pendidikan sebagai tanggung jawab tunggal tokoh meraih kemerdekaan. Kemerdekaan merupakan cita-cita kolektif seluruh bangsa.",
+        "E": "Opsi ini keliru menyebut Tamansiswa sebagai organisasi pergerakan politik, padahal lembaga ini bergerak di bidang pendidikan. Selain itu, cerita menekankan kepedulian derajat rakyat."
+      },
+      "mnemonic": "Pendirian Tamansiswa lahir dari kesadaran dan kepedulian mengangkat derajat pendidikan pribumi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-030"
+  },
+  {
+    "id": "TWK-INT-131",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Etika Perilaku ASN dan Gaya Hidup Sederhana",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (PANRB) Abdullah Azwar Anas turut meminta kepada para aparatur sipil negara (ASN) termasuk para pegawai negeri sipil (PNS) untuk tidak gemar pamer harta. Hal ini sebelumnya telah disampaikan Presiden Joko Widodo dalam menyikapi adanya kasus gaya hidup mewah pejabat di Ditjen Pajak dan Ditjen Bea Cukai Kementerian Keuangan. Kasus pamer harta dan memperlihatkan gaya hidup mewah yang dilakukan ASN tidak mencerminkan integritas karena...",
+    "options": {
+      "A": "Melanggar kode etik dan kode perilaku ASN serta norma kesusilaan",
+      "B": "Mencerminkan sikap sombong yang bertentangan dengan moral serta hati nurani",
+      "C": "Tidak sesuai dengan norma kesopanan yang dipegang teguh masyarakat",
+      "D": "Berakibat kepada ketimpangan sosial yang ada di tengah masyarakat",
+      "E": "Merendahkan harga diri orang lain terutama orang-orang tidak mampu"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 2 & Klaster 2 Q4 (Pelanggaran Kode Etik ASN Dibandingkan Norma Sosial Umum)",
+    "decision_tree_node": "Stage 3 Sumbu 2",
+    "trap_tags": [
+      "salah_level_konsep",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[TERNYATA BEGINI MODEL TWK INTEGRITAS, MUDAH BANGET BOS!! | 04:36–06:55]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023 (Kode Etik dan Kode Perilaku ASN); Nilai Sederhana KPK"
+    },
+    "rationale": {
+      "key_reason": "Sebagai aparatur negara, ASN terikat kode etik dan kode perilaku yang mewajibkan kesederhanaan serta keteladanan. Pamer harta melanggar ketentuan etik jabatan publik dan norma kesusilaan.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena secara langsung mengaitkan status ASN dengan pelanggaran kode etik dan kode perilaku ASN. UU ASN mewajibkan aparatur menjaga wibawa jabatan dan kesederhanaan.",
+        "B": "Opsi ini hanya menilai sifat sombong pada tingkat moral pribadi. Bagi ASN, ukuran pelanggaran integritas utama merujuk pada ketentuan kode etik jabatan.",
+        "C": "Opsi ini mempersempit persoalan menjadi sekadar norma kesopanan pergaulan sehari-hari. Pamer harta pejabat publik menyentuh akuntabilitas etik dan kepercayaan warga terhadap negara.",
+        "D": "Opsi ini keliru karena menyebut pamer harta menyebabkan ketimpangan sosial. Kemewahan pejabat tidak otomatis menciptakan kesenjangan ekonomi, melainkan melukai keadilan etik publik.",
+        "E": "Opsi ini hanya menyoroti dampak perasaan bagi masyarakat kurang mampu. Pelanggaran utama pejabat terletak pada pengabaian kode etik aparatur negara."
+      },
+      "mnemonic": "Bila pelaku ASN melanggar integritas, cari pelanggaran kode etik dan perilaku ASN.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-031"
+  },
+  {
+    "id": "TWK-INT-132",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Keberanian Melawan Ketidakadilan Kolonial",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Ki Hadjar dikenal sebagai jurnalis dan penulis. Ia banyak mengkritik kebijakan-kebijakan Hindia Belanda yang menyengsarakan rakyat. Tulisannya yang terkenal berjudul Seandainya Aku Seorang Belanda (Als ik eens Nederlander was). Isinya mengkritik pemerintah kolonial yang akan menyelenggarakan pesta 100 tahun Belanda terlepas dari penjajahan Prancis. Namun, biaya pesta itu dibebankan pada masyarakat Hindia Belanda dan menarik berbagai pajak. Karangan itu segera meluas ke masyarakat karena diterjemahkan oleh Abdoel Moeis ke dalam bahasa Melayu. \"Pemerintah kolonial Belanda tersinggung dan murka. Akibatnya, pada 1913, Soewardi Soerjaningrat dibuang ke Belanda bersama Cipto Mangunkusumo dan Douwes Dekker,\" tulis Suparto Rahardjo dalam bukunya Ki Hajar Dewantara Biografi Singkat 1889-1959 (Garasi: 2012). Sikap integritas yang ditunjukkan Ki Hajar Dewantara tercermin dalam perilaku...",
+    "options": {
+      "A": "Tegas dan mantap menyuarakan keadilan serta kebenaran meskipun tahu risiko yang akan didapatkan",
+      "B": "Sikap tegas Ki Hajar Dewantara terhadap ketidakadilan Belanda kepada rakyat pribumi",
+      "C": "Konsistensi Ki Hajar Dewantara dalam memperjuangkan kemerdekaan",
+      "D": "Menggelorakan semangat perjuangan melalui tulisan-tulisan yang dibuat",
+      "E": "Kejujuran dalam menulis sebagai bentuk perlawanan terhadap penjajah"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 2 Q1 (Ketegasan Menyuarakan Kebenaran dengan Kesadaran Risiko)",
+    "decision_tree_node": "Klaster 2 Q1",
+    "trap_tags": [
+      "syarat_perlu_berani",
+      "dua_nilai_mirip_ide_pokok"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[TERNYATA BEGINI MODEL TWK INTEGRITAS, MUDAH BANGET BOS!! | 14:03–18:20]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Berani); Risalah Als Ik Eens Nederlander Was (1913)"
+    },
+    "rationale": {
+      "key_reason": "Puncak narasi menjelaskan bahwa tulisan kritik pajak pesta kolonial memicu kemarahan Belanda hingga Soewardi diasingkan. Ketegasan menyuarakan kebenaran meski tahu risiko pembuangan menjadi wujud nyata nilai berani.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menyatukan ketegasan membela kebenaran dengan kesiapan menghadapi risiko pengasingan. Unsur ancaman nyata dari penguasa kolonial terpenuhi utuh.",
+        "B": "Opsi ini kurang lengkap karena berhenti pada sikap tegas tanpa memuat kesiapan menanggung risiko. Kehadiran hukuman pembuangan menjadi pembeda utama pada teks.",
+        "C": "Opsi ini kurang tepat karena teks tahun 1913 berfokus pada protes pajak pesta kolonial, bukan perjuangan kemerdekaan penuh. Konteks peristiwa belum selaras.",
+        "D": "Opsi ini terlalu umum karena hanya menyebut pengobaran semangat lewat tulisan. Pernyataan tersebut mengabaikan konsekuensi nyata pengasingan yang diterima sang tokoh.",
+        "E": "Opsi ini melenceng karena menyoroti kejujuran penulisan saja. Tantangan integritas terbesar dalam kisah tersebut ialah keberanian menanggung murka penguasa kolonial."
+      },
+      "mnemonic": "Kritik terbuka yang berakhir pengasingan menuntut opsi yang menyebut ketegasan sekaligus risiko.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-033"
+  },
+  {
+    "id": "TWK-INT-133",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Kejujuran Menolak Hadiah dan Gratifikasi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Baharuddin Lopa adalah sosok yang sangat alergi terhadap hadiah dalam bentuk apa pun, baik yang diberikan oleh pejabat bawahannya, pejabat dari instansi lain, maupun pengusaha. Ia selalu menolak dengan halus. Setiap menerima parsel pun, ia akan langsung mengembalikannya. Pariama yang pernah menjadi ajudan Lopa tahu betul mengenai hal itu. \"Ia selalu mengatakan kepada si pemberi hadiah bahwa dirinya tidak perlu diberi hadiah karena ia memiliki gaji. Yang perlu diberi hadiah adalah rakyat yang susah,\" katanya. Sikap integritas yang ditunjukkan cerita di atas adalah...",
+    "options": {
+      "A": "Sikap tanggung jawab",
+      "B": "Sikap kepedulian",
+      "C": "Sikap kedisiplinan",
+      "D": "Sikap kejujuran",
+      "E": "Sikap kemandirian"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 2 Q6 (Kejujuran Menolak Gratifikasi Dibandingkan Disiplin Aturan)",
+    "decision_tree_node": "Klaster 2 Q6",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "syarat_perlu_jujur"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[10 SOAL TWK TERBARU FULL PENALARAN, YAKIN BISA BENAR SEMUA? | 32:44–36:13]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Nilai Inti: Jujur — Menolak Suap/Gratifikasi); UU No. 20 Tahun 2001 Pasal 12B"
+    },
+    "rationale": {
+      "key_reason": "Baharuddin Lopa menolak segala hadiah dan mengembalikan parsel karena ia merasa sudah menerima gaji resmi negara. Sikap lurus hati menolak gratifikasi yang bukan haknya merupakan inti nilai kejujuran.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena kisah tidak menampilkan penanggungan akibat kesalahan pribadi atau tugas. Lopa menolak pemberian sejak awal sebelum terjadi pelanggaran.",
+        "B": "Opsi ini menjebak karena ucapan Lopa menyebut rakyat susah hanya sebagai alasan penolakan halus. Ia tidak sedang menyelesaikan benturan dua kepentingan demi orang lain.",
+        "C": "Opsi ini kurang tepat karena cerita tidak menonjolkan ketaatan pada tata tertib jam kerja atau prosedur tertulis tertentu. Fokus utama kisah ialah penolakan hadiah di luar hak gaji.",
+        "D": "Opsi ini tepat karena menolak suap dan mengembalikan hadiah yang bukan haknya merupakan syarat utama nilai jujur. Lopa berpegang teguh hanya pada gaji sahnya.",
+        "E": "Opsi ini melenceng karena gaji pejabat tetap bersumber dari negara sesuai ketentuan kerja. Penolakan parsel bukanlah soal berusaha sendiri tanpa bantuan pihak lain."
+      },
+      "mnemonic": "Menolak hadiah jabatan dan parsel karena cukup dengan gaji sah adalah nilai jujur antigratifikasi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-034"
+  },
+  {
+    "id": "TWK-INT-134",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Tanggung Jawab Atasan atas Kinerja Tim",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Rahmad adalah seorang atasan di sebuah perusahaan. Suatu ketika, ada klien yang protes bahwa proyek yang dikerjakan oleh Rinto sebagai bawahannya ternyata belum selesai sesuai waktu yang sudah disepakati. Sikap integritas yang bisa ditunjukkan Rahmad adalah...",
+    "options": {
+      "A": "Meminta Rinto untuk meminta maaf kepada klien dan memintanya untuk segera menyelesaikan proyek tersebut",
+      "B": "Memanggil Rinto dan menegurnya serta meminta Rinto untuk bertanggung jawab untuk menyelesaikan proyek tersebut",
+      "C": "Memanggil Rinto dan mencari tahu alasan Rinto belum menyelesaikan proyek dan meminta Rinto untuk meminta maaf serta bertanggung jawab atas kesalahannya",
+      "D": "Meminta maaf kepada klien dan menjelaskan bahwa kesalahan ada kepada Rinto bawahannya",
+      "E": "Meminta maaf kepada kliennya dan berjanji akan dengan segera menyelesaikan proyek tersebut serta menegur Rinto atas kesalahannya"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 2 Q5 (Atasan Memikul Tanggung Jawab Kolektif Tim)",
+    "decision_tree_node": "Klaster 2 Q5",
+    "trap_tags": [
+      "separuh_syarat_pelaku",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[10 SOAL TWK TERBARU FULL PENALARAN, YAKIN BISA BENAR SEMUA? | 36:22–40:45]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Tanggung Jawab Kepemimpinan)"
+    },
+    "rationale": {
+      "key_reason": "Atasan yang berintegritas tidak melemparkan kesalahan bawahan sepenuhnya kepada klien. Rahmad wajib meminta maaf kepada klien, menjamin penyelesaian proyek, sekaligus membina bawahannya secara internal.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena atasan melepaskan tanggung jawab dengan menyuruh bawahan menghadap klien sendirian. Kelalaian tim kerja tetap menjadi tanggung jawab pemimpinnya.",
+        "B": "Opsi ini kurang tepat karena hanya menyalahkan bawahan secara internal tanpa menenangkan keluhan klien. Atasan perlu hadir langsung memberi kepastian penyelesaian proyek.",
+        "C": "Opsi ini juga gugur karena atasan membebankan permintaan maaf dan tanggung jawab hanya kepada Rinto. Pemimpin sejati ikut memikul akibat keterlambatan kerja tim.",
+        "D": "Opsi ini salah karena pemimpin justru menunjuk kesalahan Rinto di hadapan klien. Menyalahkan anak buah di depan pihak luar merusak integritas kepemimpinan.",
+        "E": "Opsi ini tepat karena Rahmad meminta maaf ke klien, berkomitmen menyelesaikan proyek, lalu menegur Rinto secara internal. Atasan memikul tanggung jawab eksternal sekaligus membina tim."
+      },
+      "mnemonic": "Atasan berintegritas pasang badan ke klien untuk tuntaskan proyek, lalu tegur bawahan di dalam.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-035"
+  },
+  {
+    "id": "TWK-INT-135",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Tujuan Utama Pakta Integritas",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pakta Integritas menjadi dokumen penting dalam menjamin kapasitas dan kualitas kerja pegawai yang berdampak secara langsung pada kinerja organisasi. Pakta Integritas diwajibkan bagi para pimpinan Kementerian/Lembaga dan pemerintah daerah, para pejabat serta seluruh Pegawai Negeri Sipil di lingkungan Kementerian/Lembaga dan Pemerintah Daerah dan diawali dengan penandatanganan dokumen Pakta Integritas. Adapun tujuan utama dari pakta integritas adalah...",
+    "options": {
+      "A": "Memperkuat komitmen bersama dalam pencegahan dan pemberantasan korupsi",
+      "B": "Membangun keinginan untuk menciptakan budaya antikorupsi",
+      "C": "Memberikan pelayanan publik secara maksimal",
+      "D": "Membangun budaya kerja yang serasi, harmonis dan seimbang",
+      "E": "Membangun karakter yang kuat dan tangguh dalam menjalankan tugas dan fungsi"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 2 B & Sumbu 1 (Komitmen Pencegahan Korupsi Dibandingkan Dampak Turunan)",
+    "decision_tree_node": "Stage 3 Sumbu 1",
+    "trap_tags": [
+      "dampak_turunan",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[TWK INTEGRITAS DAN BAHASA INDONESIA FULL LATIHAN SOAL | 31:03–35:44]"
+      ],
+      "primary_ref": "PermenPANRB No. 49 Tahun 2011 tentang Pedoman Umum Pakta Integritas"
+    },
+    "rationale": {
+      "key_reason": "Pakta Integritas merupakan pernyataan janji bersama pejabat dan aparatur negara saat menjalankan amanah jabatan. Tujuan utamanya ialah memperkuat komitmen bersama dalam mencegah dan memberantas tindak korupsi.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena sesuai rumusan resmi PermenPANRB tentang fungsi dokumen Pakta Integritas. Penandatanganan pakta mengikat komitmen bersama melawan praktik korupsi.",
+        "B": "Opsi ini terlalu lemah karena berhenti pada tataran membangun keinginan semata. Pakta integritas menuntut komitmen mengikat dan langkah nyata antikorupsi.",
+        "C": "Opsi ini merupakan dampak lanjutan dari tata kelola birokrasi yang bersih. Pelayanan prima tercapai setelah aparatur bebas dari penyimpangan korupsi.",
+        "D": "Opsi ini lebih menggambarkan iklim hubungan kerja internal antarpegawai. Keharmonisan kerja tidak menjadi sasaran utama dokumen perjanjian antikorupsi.",
+        "E": "Opsi ini mengarah pada pembinaan ketahanan mental individu pegawai secara umum. Pakta integritas secara spesifik menyasar pencegahan kolusi, korupsi, dan nepotisme."
+      },
+      "mnemonic": "Pakta Integritas adalah janji mengikat untuk memperkuat komitmen bersama cegah dan berantas korupsi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-036"
+  },
+  {
+    "id": "TWK-INT-136",
+    "domain": "TWK",
+    "subskill": "TWK-INT",
+    "topic_tag": "Integritas di Lingkungan Pendidikan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Berikut ini yang bukan merupakan contoh nilai integritas dalam dunia pendidikan adalah...",
+    "options": {
+      "A": "Guru menolak hadiah dari wali murid saat ujian sekolah",
+      "B": "Tidak menitipkan absen kepada teman saat tidak masuk sekolah",
+      "C": "Memberikan hadiah kepada dosen saat sidang skripsi agar mendapat nilai bagus",
+      "D": "Membuat agenda seminar antikorupsi kepada mahasiswa baru",
+      "E": "Memberikan pendidikan karakter tentang kejujuran dan kedisiplinan"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 2 B (Penolakan Gratifikasi Akademik Dibandingkan Perilaku Jujur)",
+    "decision_tree_node": "Stage 1 Polaritas",
+    "trap_tags": [
+      "gratifikasi_terselubung",
+      "polaritas_kecuali"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/03_BANK_SOAL_INTEGRITAS.md"
+      ],
+      "citations": [
+        "[TWK INTEGRITAS DAN BAHASA INDONESIA FULL LATIHAN SOAL | 35:59–39:20]"
+      ],
+      "primary_ref": "Sembilan Nilai Integritas KPK (Jujur dan Disiplin); UU No. 20 Tahun 2001 Pasal 12B"
+    },
+    "rationale": {
+      "key_reason": "Memberikan hadiah kepada dosen penguji dengan harapan memperoleh nilai tinggi merupakan bentuk suap dan gratifikasi akademik. Tindakan tersebut jelas melanggar kejujuran serta merusak integritas pendidikan.",
+      "option_analysis": {
+        "A": "Opsi ini mencerminkan kejujuran dan ketegasan guru menjaga penilaian tetap objektif. Menolak hadiah wali murid menutup celah gratifikasi di sekolah.",
+        "B": "Opsi ini menunjukkan kejujuran dan disiplin siswa dalam mematuhi aturan kehadiran. Menolak titip absen membiasakan pelajar tidak memanipulasi data.",
+        "C": "Opsi ini tepat sebagai jawaban yang bukan contoh integritas karena memberi hadiah demi nilai bagus adalah suap. Praktik tersebut mencederai keadilan akademik.",
+        "D": "Opsi ini mendukung pencegahan korupsi lewat edukasi dini bagi mahasiswa baru. Seminar antikorupsi menanamkan kesadaran integritas sejak awal perkuliahan.",
+        "E": "Opsi ini merupakan langkah positif membangun watak jujur dan disiplin peserta didik. Pendidikan karakter memperkuat budaya integritas di lembaga belajar."
+      },
+      "mnemonic": "Memberi hadiah ke dosen demi nilai bagus adalah gratifikasi akademik, bukan integritas.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-INT-037"
+  }
+]

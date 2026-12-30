@@ -6,13 +6,14 @@ Tujuannya sederhana: membantu kamu terbiasa membedakan opsi jawaban yang tampak 
 
 ## Apa Saja yang Ada di Dalamnya?
 
-- **150 soal latihan terkurasi**
-  - **75 soal TWK** (Nasionalisme, Integritas, Bela Negara, Bahasa Indonesia termasuk EYD V, dan Pilar Negara).
-  - **75 soal TKP** dengan skor 1–5 (Pelayanan Publik, Jejaring Kerja, Sosial Budaya, TIK, Profesionalisme, dan Anti-Radikalisme).
+- **559 soal latihan terkurasi**
+  - **484 soal TWK** dari dua sumber: **75 soal berASN** (`v1.0`) dan **409 soal Dhedi R Ghazali** (`v2.0`). Materinya mencakup Nasionalisme, Integritas, Bela Negara, Bahasa Indonesia termasuk EYD V, dan Pilar Negara.
+  - **75 soal TKP Fandi AP** dengan skor 1–5 (Pelayanan Publik, Jejaring Kerja, Sosial Budaya, TIK, Profesionalisme, dan Anti-Radikalisme).
   - Termasuk **24 pasang soal kembar (48 soal)** untuk melatih kepekaan membedakan dua situasi yang hampir sama.
 - **Materi ringkas dan kartu saku PDF**
-  - Catatan materi TWK di folder `twk_skd_cpns_berasn/` (lengkap dengan `KARTU_SAKU_TWK_CPNS.pdf`).
-  - Catatan materi TKP di folder `tkp_skd_cpns_fandiap/` (lengkap dengan `KARTU_SAKU_TKP_CPNS.pdf`).
+  - Catatan materi TWK berASN dan `KARTU_SAKU_TWK_CPNS.pdf` di folder `twk_skd_cpns_berasn/`.
+  - Kumpulan soal dan ringkasan pola TWK Dhedi R Ghazali di folder `bank_soal_twk_dhedi_ghazali/`.
+  - Catatan materi TKP Fandi AP dan `KARTU_SAKU_TKP_CPNS.pdf` di folder `tkp_skd_cpns_fandiap/`.
 - **Pembahasan berbahasa sederhana**
   - Setiap soal dibahas dengan kalimat pendek dan jelas, lengkap dengan alasan mengapa opsi lain kurang tepat dan jembatan keledai untuk mengingatnya.
 - **Latihan bertahap yang adaptif**
@@ -34,6 +35,7 @@ python3 -m http.server --directory web
 Lalu buka `http://localhost:8000`. Situs web ini berisi:
 
 - **6 mode latihan** (campuran, TWK, TKP, minimal-pair, simulasi CAT berwaktu, fokus kelemahan).
+- **Filter sumber soal opsional** pada panel filter di Beranda (`Semua sumber`, `berASN & Fandi AP (v1.0)`, atau `Dhedi R Ghazali (TWK)`).
 - **Pembahasan lengkap** dengan analisis semua opsi, beda Poin 5 vs Poin 4 untuk TKP, perbandingan soal kembar, dan jembatan keledai.
 - **Progres tersimpan di browser** lengkap dengan ekspor dan impor berkas JSON.
 - **Dukungan offline** lewat service worker dan tampilan yang nyaman di HP maupun desktop.
@@ -85,9 +87,10 @@ Kamu bisa mengetik perintah ini kapan saja di tengah sesi:
 
 ## Daftar Folder Utama
 
-- `twk_skd_cpns_berasn/` — catatan materi TWK dan kartu saku PDF.
-- `tkp_skd_cpns_fandiap/` — catatan materi TKP dan kartu saku PDF.
-- `bank_soal/` — kumpulan 150 soal latihan TWK dan TKP.
+- `twk_skd_cpns_berasn/` — catatan materi TWK berASN dan kartu saku PDF.
+- `bank_soal_twk_dhedi_ghazali/` — bank soal TWK Dhedi R Ghazali dan ringkasan pola pembeda opsi.
+- `tkp_skd_cpns_fandiap/` — catatan materi TKP Fandi AP dan kartu saku PDF.
+- `bank_soal/` — kumpulan 559 soal latihan TWK dan TKP terkurasi.
 - `web/` — aplikasi web simulasi SKD (HTML, CSS, modul JavaScript, dan berkas PWA).
 - `docs/` — dokumentasi proyek, termasuk panduan deploy web.
 - `src/` dan `tests/` — berkas pendukung aplikasi latihan dan pengujian.

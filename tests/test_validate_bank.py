@@ -695,3 +695,137 @@ def test_plain_language_allows_clean_words_with_similar_substrings(tmp_path: Pat
         "Petugas menyampaikan informasi secara terbuka misalnya melalui papan pengumuman dengan bahasa lugas untuk warga."
     )
     assert vb.validate_banks([_write_json(tmp_path, "clean_words.json", [item])]).errors == []
+
+
+# ---------------------------------------------------------------------------
+# 10. Multi-Source Dhedi Citations, Placeholder Rejection, & TWK-BIN Case Contrast
+# ---------------------------------------------------------------------------
+
+def test_dhedi_citations_format_and_markdown_extraction(tmp_path: Path) -> None:
+    # Real repo Dhedi source citation
+    real_dhedi = make_twk(101, seed_id="DG-TWK-NAS-001")
+    real_dhedi["grounding"] = {
+        "source_files": ["bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"],
+        "citations": ["[FOKUS TWK #50 | 28:33–32:06]"],
+        "primary_ref": "Tap MPR No. I/MPR/2003",
+    }
+    assert vb.validate_banks([_write_json(tmp_path, "real_dhedi.json", [real_dhedi])]).errors == []
+
+    # Backticked & semicolon-separated multi-citations + 3-digit minutes + ASCII hyphen
+    fake_repo = tmp_path / "repo"
+    md_dir = fake_repo / "bank_soal_twk_dhedi_ghazali"
+    md_dir.mkdir(parents=True)
+    md_file = md_dir / "04_BANK_SOAL_BELA_NEGARA.md"
+    md_file.write_text(
+        "### TWK-BN-001 — Bela Negara\n"
+        "- **Sumber:** `[Ep Satu | 01:12–03:40]`; `[Ep Dua Panjang | 104:08-173:28]`\n",
+        encoding="utf-8",
+    )
+
+    extracted = vb.extract_md_citations(md_file)
+    assert "[Ep Satu | 01:12–03:40]" in extracted
+    assert "[Ep Dua Panjang | 104:08-173:28]" in extracted
+
+    multi_item = make_twk(102, subskill="TWK-BEL", id="TWK-BEL-102", seed_id="DG-TWK-BN-001")
+    multi_item["grounding"] = {
+        "source_files": ["bank_soal_twk_dhedi_ghazali/04_BANK_SOAL_BELA_NEGARA.md"],
+        "citations": [
+            "[Ep Satu | 01:12–03:40]",
+            "[Ep Dua Panjang | 104:08-173:28]",
+        ],
+        "primary_ref": "UU No. 23 Tahun 2019",
+    }
+    json_path = _write_json(tmp_path, "multi_dhedi.json", [multi_item])
+    assert vb.validate_banks([json_path], repo_root=fake_repo).errors == []
+
+    # Invalid Dhedi citation formats
+    schema = json.loads((REPO_ROOT / "schema" / "question_twk.schema.json").read_text(encoding="utf-8"))
+    schema_pat = re.compile(schema["properties"]["grounding"]["properties"]["citations"]["items"]["pattern"])
+    invalid_cits = [
+        "[FOKUS TWK #50 | 28:33]",
+        "[FOKUS TWK #50 | 28:33–32:06",
+        "[FOKUS TWK #50 \\| 28:33–32:06]",
+        "[FOKUS | TWK | 28:33–32:06]",
+        "[FOKUS TWK #50 | 1234:00–1235:00]",
+    ]
+    for bad_cit in invalid_cits:
+        assert schema_pat.fullmatch(bad_cit) is None, f"Schema pattern unexpectedly matched {bad_cit!r}"
+        bad_item = make_twk(103)
+        bad_item["grounding"]["citations"] = [bad_cit]
+        res = vb.validate_banks([_write_json(tmp_path, "bad_dhedi_cit.json", [bad_item])])
+        assert "CITATION_FORMAT" in _error_codes(res), f"Expected CITATION_FORMAT for {bad_cit!r}"
+
+    # Valid berASN and Dhedi citations match schema pattern too
+    for ok_cit in (
+        "[Part #1 | 03:18]",
+        "[FOKUS TWK #50 | 28:33–32:06]",
+        "[Ep Dua Panjang | 104:08-173:28]",
+    ):
+        assert schema_pat.fullmatch(ok_cit) is not None, f"Schema pattern failed on valid {ok_cit!r}"
+
+
+@pytest.mark.parametrize(
+    "bad_placeholder",
+    [
+        "Opsi ini tidak dibahas eksplisit oleh siapa pun.",
+        "Silakan direenshot untuk bahan belajar mandiri.",
+        "Simpan screenshot layar sebagai catatan pribadi.",
+        "Pembahasan soal nomor tiga merujuk pada sila kedua.",
+        "Pilihan paling tepat adalah huruf D, Bos.",
+        "Penjelasan lengkap tersimpan dalam transkrip video.",
+        "Hal tersebut dijelaskan langsung oleh pemateri.",
+        "Opsi keliru terhadap kata kunci pembahasan di atas.",
+        "Mari kita lanjut menuju contoh kasus berikutnya.",
+        "Silakan simak next soal pada bagian akhir.",
+    ],
+)
+def test_rationale_placeholder_rejected(tmp_path: Path, bad_placeholder: str) -> None:
+    item = make_twk(101)
+    item["rationale"]["option_analysis"]["A"] = bad_placeholder
+    res = vb.validate_banks([_write_json(tmp_path, "placeholder.json", [item])])
+    assert "RATIONALE_PLACEHOLDER" in _error_codes(res), f"Failed to reject placeholder: {bad_placeholder!r}"
+
+
+def test_rationale_placeholder_checked_all_fields_and_no_substring_false_positive(tmp_path: Path) -> None:
+    phrase = "Kalimat ini tidak dibahas eksplisit di modul."
+    for field_setter in (
+        lambda it: it["rationale"].__setitem__("key_reason", phrase),
+        lambda it: it["rationale"]["option_analysis"].__setitem__("E", phrase),
+        lambda it: it["rationale"].__setitem__("mnemonic", phrase),
+        lambda it: it["rationale"].__setitem__("point_5_vs_4_diff", phrase),
+    ):
+        bad_tkp = make_tkp(10)
+        field_setter(bad_tkp)
+        res = vb.validate_banks([_write_json(tmp_path, "ph_field.json", [bad_tkp])])
+        assert "RATIONALE_PLACEHOLDER" in _error_codes(res)
+
+    clean_item = make_twk(105)
+    clean_item["rationale"]["key_reason"] = (
+        "Pegawai membuat terobosan layanan agar masyarakat tidak bosan menunggu antrean berkas."
+    )
+    assert vb.validate_banks([_write_json(tmp_path, "ph_clean.json", [clean_item])]).errors == []
+
+
+def test_twk_bin_case_sensitive_option_uniqueness(tmp_path: Path) -> None:
+    # TWK-BIN with capitalization contrast (prof. vs Prof.) MUST pass
+    bin_ok = make_twk(101, id="TWK-BIN-101", subskill="TWK-BIN", seed_id="DG-TWK-BIN-029")
+    bin_ok["options"] = {
+        "A": "prof. Dr. Suryono, S.H., menghadiri rapat koordinasi nasional.",
+        "B": "Prof. dr. Suryono, SH., menghadiri rapat koordinasi nasional.",
+        "C": "Prof Dr. Suryono, S.H., menghadiri rapat koordinasi nasional.",
+        "D": "Prof. Dr. Suryono, S.H., menghadiri rapat koordinasi nasional.",
+        "E": "Prof. Dr. Suryono, s.h., menghadiri rapat koordinasi nasional.",
+    }
+    assert vb.validate_banks([_write_json(tmp_path, "bin_ok.json", [bin_ok])]).errors == []
+
+    # TWK-BIN with exact case-sensitive duplicate (differing only in whitespace) MUST fail
+    bin_dup = copy.deepcopy(bin_ok)
+    bin_dup["options"]["E"] = "  Prof.  Dr. Suryono, S.H., menghadiri rapat koordinasi nasional. "
+    res_bin_dup = vb.validate_banks([_write_json(tmp_path, "bin_dup.json", [bin_dup])])
+    assert "OPTION_DUPLICATE" in _error_codes(res_bin_dup)
+
+    # Non-TWK-BIN (e.g., TWK-NAS) with case-only difference MUST fail OPTION_DUPLICATE
+    nas_dup = make_twk(102, id="TWK-NAS-102", subskill="TWK-NAS")
+    nas_dup["options"]["D"] = nas_dup["options"]["A"].lower()
+    res_nas_dup = vb.validate_banks([_write_json(tmp_path, "nas_dup.json", [nas_dup])])
+    assert "OPTION_DUPLICATE" in _error_codes(res_nas_dup)

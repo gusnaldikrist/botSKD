@@ -6,7 +6,7 @@ Dokumen ini menetapkan kontrak skema JSON dan rubrik penulisan soal terkalibrasi
 
 ## 1. Kontrak File Bank Soal (`bank_soal/*.json`)
 
-1. Setiap file batch (`bank_soal/twk_01_*.json` hingga `bank_soal/tkp_06_*.json`) dan file rilis terkompilasi (`bank_soal/bank_twk_v1.json`, `bank_soal/bank_tkp_v1.json`) berformat **array JSON** (`list[dict]`) berisi objek soal.
+1. Setiap file batch (`bank_soal/twk_01_*.json` hingga `bank_soal/tkp_06_*.json`, serta `bank_soal/twk_dg_*.json` untuk paket `v2.0`) dan file rilis terkompilasi (`bank_soal/bank_twk_v1.json`, `bank_soal/bank_tkp_v1.json`) berformat **array JSON** (`list[dict]`) berisi objek soal.
 2. Encoding wajib **UTF-8**, `indent=2`, dan `ensure_ascii=False`.
 3. File metadata rilis (`bank_soal/manifest_v1.json`) berbentuk objek JSON dan dilewati secara aman oleh validator bila dipanggil lewat glob `bank_soal/*.json`.
 
@@ -29,7 +29,7 @@ Kedua skema memakai standar **JSON Schema Draft 2020-12** (`https://json-schema.
 | 7 | `pair_variable` | `string \| null` | `null` jika `cat_5opt`; string non-kosong pembeda pasangan jika `minimal_pair` | `null` jika `cat_5opt`; string non-kosong pembeda pasangan jika `minimal_pair` |
 | 8 | `difficulty` | `string`, enum | `"medium"` \| `"hard"` | `"medium"` \| `"hard"` |
 | 9 | `stem` | `string` (`minLength: 40`) | Vinyet kontekstual HOTS + pertanyaan tegas | Vinyet skenario kerja/layanan publik + pertanyaan tindakan |
-| 10 | `options` | `object`, tepat kunci `A..E` | Tiap nilai `string` (`minLength: 5`), saling unik | Tiap nilai `string` (`minLength: 5`), saling unik |
+| 10 | `options` | `object`, tepat kunci `A..E` | Tiap nilai `string` (`minLength: 5`), saling unik (`TWK-BIN` *case-sensitive* setelah normalisasi spasi; subskill lain *case-insensitive*) | Tiap nilai `string` (`minLength: 5`), saling unik (*case-insensitive*) |
 | 11 | `scoring` | `object` (`additionalProperties: false`) | `{"correct_key": "A".."E"}` | `{"scores": {"A".."E": 1..5}, "score_tags": {"A".."E": str}}` dengan nilai `scores` berupa permutasi tepat `{1, 2, 3, 4, 5}` |
 | 12 | `discriminator_axis` | `string` (`minLength: 5`) | Sumbu pembeda/klaster dari `08_PLAYBOOK_*` atau kaidah EYD V | Sumbu pembeda/klaster dari `09_PLAYBOOK_*` |
 | 13 | `decision_tree_node` | `string` (`minLength: 3`) | Simpul pohon keputusan (misalnya `"Klaster 1 Q3"`, `"EYD-V: Tanda Baca"`) | Simpul pohon keputusan (misalnya `"Klaster 1 Q2"`, `"Klaster 6 Q1"`) |
@@ -37,7 +37,7 @@ Kedua skema memakai standar **JSON Schema Draft 2020-12** (`https://json-schema.
 | 15 | `rule_confidence` | `string`, enum | `"HARD_RULE"` \| `"HEURISTIK_PEMATERI"` | `"HARD_RULE"` \| `"HEURISTIK_PEMATERI"` |
 | 16 | `grounding` | `object` (`additionalProperties: false`) | `source_files`, `citations`, `primary_ref` (lihat §2.3) | `source_files`, `citations`, `primary_ref` (lihat §2.3) |
 | 17 | `rationale` | `object` (`additionalProperties: false`) | `key_reason`, `option_analysis` (`A..E`), `mnemonic`, `point_5_vs_4_diff` (`string \| null`) | `key_reason`, `option_analysis` (`A..E`), `mnemonic`, `point_5_vs_4_diff` (`string`, `minLength: 20`, wajib non-null) |
-| 18 | `seed_id` | `string \| null` (wajib ada di `required`) | ID seed dari `data/seeds_twk.json`, `"EYD-V-NEW-NN"`, atau `null` | ID seed dari `data/seeds_tkp.json`, atau `null` |
+| 18 | `seed_id` | `string \| null` (wajib ada di `required`) | ID seed dari `data/seeds_twk.json`, `"DG-<ID_ASAL>"` (paket `Dhedi R Ghazali`), `"EYD-V-NEW-NN"`, atau `null` | ID seed dari `data/seeds_tkp.json`, atau `null` |
 
 ### 2.2 Aturan `if/then/else` Minimal-Pair
 
@@ -49,13 +49,16 @@ Kedua skema memberlakukan syarat bi-implikasi (*iff*) pada level objek:
 ### 2.3 Konvensi ID, Sumber, dan Format Sitasi
 
 1. **Konvensi ID Soal:**
-   - TWK: `TWK-<SUB>-NNN` dengan `<SUB>` ∈ `{NAS, INT, BEL, PIL, BIN}` dan `NNN` tiga digit (`001`–`021`).
+   - TWK: `TWK-<SUB>-NNN` dengan `<SUB>` ∈ `{NAS, INT, BEL, PIL, BIN}`. Paket `v1.0` (`berASN`) memakai blok `001`–`021`; paket `v2.0` (`Dhedi R Ghazali`) memakai blok **`101+`** per subskill (`TWK-NAS-101..170`, `TWK-INT-101..136`, `TWK-BEL-101..151`, `TWK-PIL-101..321`, `TWK-BIN-101..131`) dengan `seed_id` berawalan `"DG-"` (misalnya `"DG-TWK-PAN-011"`).
    - TKP: `TKP-<SUB>-NNN` dengan `<SUB>` ∈ `{PP, JK, SB, TIK, PRO, AR}` dan `NNN` tiga digit (`001`–`014`).
    - Minimal-Pair: `MP-TWK-<SUB>-NN` atau `MP-TKP-<SUB>-NN` (`01`–`03`).
 2. **`grounding.source_files`:**
-   - Array non-kosong berisi path relatif dari akar repositori (misalnya `"twk_skd_cpns_berasn/02_NASIONALISME.md"` atau `"tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md"`). Setiap file wajib ada di disk.
+   - Array non-kosong berisi path relatif dari akar repositori (misalnya `"twk_skd_cpns_berasn/02_NASIONALISME.md"`, `"bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"`, atau `"tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md"`). Setiap file wajib ada di disk.
 3. **`grounding.citations`:**
-   - Format kanonik TWK: `^\[Part #\d+ \| \d{2}:\d{2}\]$` (contoh: `"[Part #1 | 03:18]"`). Tanpa backtick dan tanpa escape `\|`.
+   - Format kanonik TWK mendukung dua format sumber:
+     - `berASN` (`v1.0`): `^\[Part #\d+ \| \d{2}:\d{2}\]$` (contoh: `"[Part #1 | 03:18]"`).
+     - `Dhedi R Ghazali` (`v2.0`): `^\[[^\[\]|]+ \| \d{2,3}:\d{2}[–-]\d{2,3}:\d{2}\]$` (contoh: `"[FOKUS TWK #50 | 28:33–32:06]"` atau `"[Judul Episode | 104:08–173:28]"`).
+     - Keduanya wajib ditulis tanpa backtick pembungkus dan tanpa escape `\|` pada JSON (pada Markdown sumber Dhedi, baris ``- **Sumber:** `[...]` `` serta sitasi majemuk dipisahkan `;` diekstrak otomatis oleh `extract_md_citations()`).
    - Format kanonik TKP: `^\[V\d{3} \| \d{4} \| \d{2}:\d{2}\]$` (contoh: `"[V003 | 2026 | 21:03]"`). Tanpa backtick dan tanpa escape `\|`.
    - Setiap sitasi harus ditemukan secara verbatim (setelah normalisasi `\|` → `|` dan pemisahan tanda `;` dalam kurung siku) pada minimal satu file di `grounding.source_files`.
    - Pengecualian khusus **EYD V / KBBI VI** pada `TWK-BIN`: jika `grounding.primary_ref` diawali `"EYD-V/KBBI-VI"`, maka `citations` boleh berupa array kosong `[]` (atau merujuk `[Part #13 | 16:07]` sebagai catatan celah korpus), sementara `source_files` tetap wajib menyertakan `"twk_skd_cpns_berasn/06_BAHASA_INDONESIA.md"` atau `"twk_skd_cpns_berasn/08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md"`.
@@ -81,13 +84,13 @@ Kedua skema memberlakukan syarat bi-implikasi (*iff*) pada level objek:
 
 ### 3.2 Aturan Anti Length-Bias
 
-1. **Batas Domain & Batch:** Opsi jawaban benar (TWK) atau opsi Poin 5 (TKP) **tidak boleh** menjadi opsi dengan jumlah karakter terpanjang (baik terpanjang tunggal maupun seri terpanjang) pada **lebih dari 30%** soal dalam satu domain (75 soal) maupun per file batch (`>= 10` soal).
+1. **Batas Domain & Batch:** Opsi jawaban benar (TWK) atau opsi Poin 5 (TKP) **tidak boleh** menjadi opsi dengan jumlah karakter terpanjang (baik terpanjang tunggal maupun seri terpanjang) pada **lebih dari 30%** soal dalam satu domain (`>= 10` soal) maupun per file batch (`>= 10` soal).
 2. **Batas Rasio per Soal:** Pada satu soal, rasio `panjang_opsi_terpanjang / panjang_opsi_terpendek` tidak boleh melebihi **2,2x** (`> 2.2` memicu **WARNING** di validator; pertahankan idealnya di kisaran `1,0x–1,6x`).
 
 ### 3.3 Aturan Keseimbangan Kunci A–E
 
 1. **Tingkat Batch (`>= 10` soal):** Distribusi huruf kunci benar (TWK) atau huruf Poin 5 (TKP) untuk masing-masing A, B, C, D, dan E wajib berada dalam rentang **12%–28%**.
-2. **Tingkat Agregat Domain (`75` soal):** Distribusi masing-masing huruf A–E wajib berada dalam rentang **16%–24%** (`12` hingga `18` soal per huruf; target ideal `15` soal atau `20,0%` per huruf).
+2. **Tingkat Agregat Domain (`>= 75` soal):** Distribusi masing-masing huruf A–E wajib berada dalam rentang **16%–24%** (misalnya `12` hingga `18` soal per huruf pada `75` soal `v1.0`, target ideal `20,0%` per huruf).
 
 ### 3.4 Rubrik Gradasi TKP (Skala 5–4–3–2–1)
 
@@ -125,6 +128,7 @@ Seluruh teks pembahasan di `rationale.key_reason`, `rationale.option_analysis[A.
    - `terkait` (ganti dengan `tentang`, `mengenai`, atau `soal`),
    - `mis.` (ganti dengan `misalnya`),
    - `yang mana`, `yaitu adalah`, `yg`, `dgn`, `utk`, `dll`, dan `dsb`.
+5. **Larangan Placeholder & Sisa Transkrip (`RATIONALE_PLACEHOLDER` ERROR):** Dilarang keras menyisakan frasa placeholder atau ungkapan lisan transkrip di seluruh `rationale.*`, yaitu `tidak dibahas eksplisit`, `direenshot`/`screenshot`, `soal nomor`, `bos` (kata berdiri sendiri), `dalam transkrip`/`oleh pemateri`, `kata kunci pembahasan di atas`, serta `kita lanjut`/`next soal`. Validator (`src/validate_bank.py`) menolak kemunculan pola tersebut sebagai **ERROR** `RATIONALE_PLACEHOLDER`.
 
 ---
 

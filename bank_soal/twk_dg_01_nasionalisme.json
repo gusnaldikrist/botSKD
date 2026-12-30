@@ -1,0 +1,3501 @@
+[
+  {
+    "id": "TWK-NAS-101",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Dimensi Realitas Nilai Persatuan dan Kemanusiaan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Berikut ini yang merupakan dimensi realitas nilai persatuan sekaligus kemanusiaan di dalam Pancasila adalah...",
+    "options": {
+      "A": "Menumbuhkan rasa cinta tanah air melalui pengenalan sejarah perjuangan bangsa.",
+      "B": "Menumbuhkan sikap tenggang rasa dan tepa selira dalam pergaulan sehari-hari.",
+      "C": "Menjaga moral dan etika yang baik dalam pergaulan di lingkungan masyarakat.",
+      "D": "Tidak melakukan diskriminasi terhadap sesama warga negara atas dasar perbedaan.",
+      "E": "Menghindarkan diri dari sikap primordialisme dan etnosentrisme yang memecah belah."
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 4 Q3 (Irisan Nilai Kemanusiaan Sila 2 dan Persatuan Sila 3)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "separuh_syarat_pelaku"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #50 | 28:33–32:06]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Pengamalan Pancasila Sila ke-2 dan Sila ke-3)"
+    },
+    "rationale": {
+      "key_reason": "Tindakan menolak diskriminasi antarsesama warga negara memadukan pengakuan kesetaraan martabat manusia dengan semangat menjaga persatuan bangsa. Sikap tersebut mewujudkan nilai kemanusiaan sila kedua sekaligus persatuan sila ketiga.",
+      "option_analysis": {
+        "A": "Opsi ini hanya menonjolkan rasa cinta tanah air pada lingkup persatuan bangsa. Kalimat tersebut belum memuat unsur perlindungan martabat kemanusiaan.",
+        "B": "Opsi ini berfokus pada empati dan tenggang rasa antarpribadi yang merujuk sila kedua. Pernyataan tersebut belum menyentuh aspek keutuhan warga negara.",
+        "C": "Opsi ini menekankan etika pergaulan sosial yang terlalu umum bagi kedua nilai. Tindakan tersebut belum mengikat dimensi persatuan kebangsaan.",
+        "D": "Opsi ini tepat karena menolak diskriminasi menjaga hak setara manusia sekaligus merawat keutuhan warga lintas suku dan agama. Kedua nilai Pancasila hadir utuh.",
+        "E": "Opsi ini mencegah sikap kedaerahan sempit yang mengancam persatuan pada sila ketiga. Namun, pilihan ini tidak secara langsung menegaskan kesetaraan derajat manusia."
+      },
+      "mnemonic": "Tolak diskriminasi sesama warga menggabungkan kesetaraan Sila 2 dan keutuhan Sila 3.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-001"
+  },
+  {
+    "id": "TWK-NAS-102",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Politik Luar Negeri Bebas Aktif dan Sila Kemanusiaan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Di dalam geopolitik dunia, Indonesia menganut prinsip politik bebas aktif. Salah satunya ditunjukkan dengan tidak memihak salah satu negara yang berkonflik, seperti antara Palestina dan Israel. Indonesia memilih jalan damai melalui diplomasi serta menyalurkan bantuan kemanusiaan kepada korban konflik. Politik bebas aktif tersebut sesuai dengan nilai dasar sila kedua karena...",
+    "options": {
+      "A": "Bangsa Indonesia merasa dirinya sebagai bagian dari seluruh umat manusia",
+      "B": "Bangsa Indonesia mengakui bahwa setiap bangsa berhak menentukan nasib negaranya sendiri",
+      "C": "Bangsa Indonesia merupakan bangsa religius yang wajib menolong sesama manusia tertindas",
+      "D": "Bangsa Indonesia ingin menciptakan ketertiban dunia berdasarkan perdamaian abadi",
+      "E": "Bangsa Indonesia ingin menjaga stabilitas keamanan internasional demi kepentingan nasional"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 4 Q4 & Sumbu 5 (Butir Sila ke-2 dibandingkan Tujuan Nasional Umum)",
+    "decision_tree_node": "Klaster 4 Q4",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #49 | 32:52–35:40]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Butir Sila ke-2); Pembukaan UUD NRI Tahun 1945 Alinea ke-4"
+    },
+    "rationale": {
+      "key_reason": "Prinsip politik bebas aktif dalam misi kemanusiaan mencerminkan butir sila kedua bahwa bangsa Indonesia merupakan bagian dari seluruh umat manusia. Kesadaran solidaritas lintas negara ini mendorong diplomasi damai tanpa memihak blok kekuatan.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena mengutip langsung butir pengamalan sila kedua Pancasila. Kesadaran sebagai bagian umat manusia melandasi bantuan kemanusiaan dan diplomasi damai.",
+        "B": "Opsi ini menekankan kedaulatan politik antarbangsa sesuai alinea pertama Pembukaan UUD 1945. Pernyataan tersebut tidak secara spesifik menjelaskan solidaritas kemanusiaan lintas konflik.",
+        "C": "Opsi ini mengaitkan tindakan diplomasi dengan karakter religius bangsa pada ranah sila pertama. Soal menuntut landasan nilai kemanusiaan sila kedua.",
+        "D": "Opsi ini merujuk pada tujuan nasional dalam alinea keempat Pembukaan UUD 1945 secara umum. Kalimat tersebut bukan butir penentu nilai dasar sila kedua.",
+        "E": "Opsi ini menyempitkan politik bebas aktif sekadar menjadi kepentingan strategis keamanan nasional. Motif kemanusiaan universal pada narasi soal menjadi terabaikan."
+      },
+      "mnemonic": "Bebas aktif bantu korban konflik lahir dari kesadaran menjadi bagian seluruh umat manusia.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-002"
+  },
+  {
+    "id": "TWK-NAS-103",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Peran Pemerintah dalam Bhinneka Tunggal Ika",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Bhinneka Tunggal Ika merupakan semboyan bangsa Indonesia. Dengan semboyan ini, masyarakat diharapkan tetap bersatu di tengah keberagaman melalui sikap toleransi dan keharmonisan hidup berbangsa. Wujud semboyan Bhinneka Tunggal Ika yang dapat dilakukan pemerintah adalah...",
+    "options": {
+      "A": "Saling menghargai dan menghormati antarpemeluk agama",
+      "B": "Menjamin kebebasan warga dalam memeluk agama dan beribadah",
+      "C": "Tidak mengganggu kegiatan peribadahan pemeluk agama lain",
+      "D": "Menyediakan fasilitas rumah ibadah yang layak bagi seluruh pemeluk agama",
+      "E": "Meletakkan kepentingan bangsa dan negara di atas kepentingan pribadi"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 3 (Subjek Pelaku Pemerintah dibandingkan Masyarakat Umum)",
+    "decision_tree_node": "Sumbu 3",
+    "trap_tags": [
+      "separuh_syarat_pelaku",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #47 | 00:55–04:05]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 29 ayat (2); PP No. 66 Tahun 1951"
+    },
+    "rationale": {
+      "key_reason": "Pemerintah berperan menghadirkan kebijakan, perlindungan hukum, dan kepastian hak bagi seluruh warga yang beragam. Jaminan kebebasan memeluk agama dan beribadah merupakan kewenangan negara untuk menjaga kerukunan nasional.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena saling menghargai merupakan perilaku sosial sehari-hari antarwarga. Tindakan tersebut tidak menunjukkan peran regulatif pemerintah.",
+        "B": "Opsi ini tepat karena hanya negara yang berwenang menetapkan jaminan hukum atas kebebasan beragama. Kebijakan tersebut melindungi keberagaman secara adil.",
+        "C": "Opsi ini gugur karena menahan diri agar tidak mengganggu ibadah adalah sikap individu warga. Aksi tersebut bukan fungsi kebijakan pemerintah.",
+        "D": "Opsi ini kurang tepat karena pembangunan rumah ibadah umumnya berasal dari swadaya umat dan bukan jaminan hukum menyeluruh. Fokus pemerintah terletak pada kepastian regulasi.",
+        "E": "Opsi ini terlalu umum sebagai prinsip pengorbanan warga negara bagi bangsa. Pilihan tersebut tidak menjawab tugas spesifik pemerintah dalam mengelola keberagaman."
+      },
+      "mnemonic": "Peran pemerintah hadir lewat aturan dan jaminan hukum, bukan sekadar sikap harian warga.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-003"
+  },
+  {
+    "id": "TWK-NAS-104",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Pergerakan Nasional: Pemikiran Douwes Dekker",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Salah satu tokoh pendiri Indische Partij yang berkontribusi besar dalam perkembangan nasionalisme adalah Douwes Dekker. Ia menjelaskan bahwa usaha golongan pribumi untuk mencapai cita-cita pergerakan nasional tidak akan maksimal jika berjuang sendiri tanpa bantuan golongan lain. Apa makna pernyataan tersebut jika dikaitkan dengan semangat nasionalisme?",
+    "options": {
+      "A": "Perjuangan golongan pribumi untuk mewujudkan tujuan pergerakan nasional harus lebih maksimal",
+      "B": "Golongan pribumi Indonesia memiliki kedudukan yang lemah di hadapan penjajah",
+      "C": "Semangat kerja sama lintas golongan diperlukan untuk mencapai tujuan pergerakan nasional",
+      "D": "Douwes Dekker merangkul golongan pribumi untuk mewujudkan cita-cita pergerakan nasional Indonesia",
+      "E": "Golongan pribumi mampu mencapai tujuan pergerakan nasional tanpa bantuan golongan lainnya"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 5 (Makna Persatuan Kolektif dibandingkan Pernyataan Parsial)",
+    "decision_tree_node": "Sejarah Pergerakan Nasional",
+    "trap_tags": [
+      "kebalikan_logika_soal",
+      "parsial_tanpa_kunci_narasi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #41 | 11:24–14:01]"
+      ],
+      "primary_ref": "Sejarah Pergerakan Nasional: Indische Partij (1912) dan Nasionalisme Inklusif"
+    },
+    "rationale": {
+      "key_reason": "Pernyataan Douwes Dekker menegaskan bahwa perjuangan yang terpecah tidak akan efektif tanpa persatuan lintas golongan. Kerja sama kolektif menjadi inti nasionalisme untuk menggalang kekuatan bersama mencapai kemerdekaan.",
+      "option_analysis": {
+        "A": "Opsi ini hanya mengulang tuntutan hasil maksimal tanpa menyebut syarat persatuan. Makna kolaborasi antargolongan pada pernyataan tokoh hilang.",
+        "B": "Opsi ini keliru karena mereduksi pesan persatuan menjadi penilaian pesimistis atas posisi pribumi. Douwes Dekker justru mendorong kekuatan kolektif.",
+        "C": "Opsi ini tepat karena menafsirkan perlunya bantuan golongan lain sebagai semangat kerja sama lintas golongan. Persatuan berbagai elemen adalah kunci pergerakan.",
+        "D": "Opsi ini hanya menceritakan peran personal Douwes Dekker secara sepihak. Kalimat tersebut tidak merumuskan prinsip nasionalisme dari pernyataan yang ditanyakan.",
+        "E": "Opsi ini bertentangan langsung dengan isi narasi yang menegaskan perjuangan sendiri tidak akan maksimal. Pembalikan logika membuat pilihan ini gugur."
+      },
+      "mnemonic": "Tak maksimal jika berjuang sendiri bermakna wajib membangun kerja sama antargolongan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-004"
+  },
+  {
+    "id": "TWK-NAS-105",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Keberanian Tokoh Proklamasi 17 Agustus 1945",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Jepang pernah menjanjikan kemerdekaan kepada Indonesia, namun saat Jepang kalah dalam Perang Dunia II, janji tersebut tidak ditepati. Dalam situasi genting dan tanpa kepastian, para tokoh bangsa seperti Soekarno, Hatta, dan tokoh lainnya segera memproklamasikan kemerdekaan pada 17 Agustus 1945. Nilai integritas yang tercermin dari tindakan para tokoh bangsa tersebut adalah...",
+    "options": {
+      "A": "Keinginan dan keteguhan hati yang kuat demi kemerdekaan bangsa Indonesia",
+      "B": "Keberanian mengambil keputusan demi kemerdekaan meski penuh risiko",
+      "C": "Rela berkorban harta dan jiwa demi kemerdekaan Indonesia",
+      "D": "Tanggung jawab moral sebagai tokoh pemimpin bangsa Indonesia",
+      "E": "Semangat persatuan rakyat demi kemerdekaan bangsa Indonesia"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 2 Q1 (Syarat Perlu Nilai Berani: Ancaman dan Risiko Nyata)",
+    "decision_tree_node": "Klaster 2 Q1",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #40 | 15:06–18:29]"
+      ],
+      "primary_ref": "Sejarah Proklamasi 17 Agustus 1945; 9 Nilai Integritas KPK (Berani)"
+    },
+    "rationale": {
+      "key_reason": "Menyatakan kemerdekaan saat tentara Jepang masih bersenjata menempatkan Soekarno dan Hatta dalam bahaya nyata. Nilai integritas yang paling menonjol dari keputusan di tengah ancaman tersebut adalah keberanian.",
+      "option_analysis": {
+        "A": "Opsi ini hanya menggambarkan tekad batin tanpa menyoroti unsur risiko ancaman fisik. Kata keinginan belum termasuk sembilan nilai inti integritas.",
+        "B": "Opsi ini tepat karena syarat mutlak nilai berani terpenuhi oleh adanya bahaya dan situasi genting. Para tokoh tetap bertindak meski nyawa terancam.",
+        "C": "Opsi ini merujuk pada nilai dasar bela negara, bukan kategori spesifik nilai integritas. Fokus pertanyaan meminta identifikasi nilai integritas.",
+        "D": "Opsi ini kurang tepat karena tanggung jawab berfokus pada menanggung akibat tugas rutin. Narasi lebih menekankan keberanian menembus ketidakpastian militer.",
+        "E": "Opsi ini menyebut nilai kebangsaan persatuan yang tidak termasuk sembilan nilai integritas KPK. Pertanyaan secara tegas menanyakan nilai integritas."
+      },
+      "mnemonic": "Ada situasi genting dan bahaya nyata di balik proklamasi, maka nilai integritasnya adalah berani.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-005"
+  },
+  {
+    "id": "TWK-NAS-106",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Upaya Meningkatkan Rasa Nasionalisme",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Salah satu cara yang dapat dilakukan warga untuk meningkatkan rasa nasionalisme adalah...",
+    "options": {
+      "A": "Ikut serta aktif dalam persaingan pasar perdagangan internasional",
+      "B": "Ikut serta aktif dalam program pembangunan ekonomi nasional",
+      "C": "Mencintai produk dalam negeri dan memiliki rasa bangga sebagai bangsa Indonesia",
+      "D": "Membangun komunitas pemuda untuk belajar literasi digital",
+      "E": "Memperkenalkan budaya Indonesia dalam berbagai media baik nasional maupun internasional"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 1 Q3 (Rasa Bangga Identitas Bangsa dan Cinta Produk Lokal)",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "dampak_turunan",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #38 | 81:08–86:43]"
+      ],
+      "primary_ref": "Konsep Dasar Nasionalisme dan Cinta Tanah Air (Klaster 1)"
+    },
+    "rationale": {
+      "key_reason": "Nasionalisme bertumpu pada kesadaran beridentitas dan kebanggaan menjadi bagian dari bangsa Indonesia. Memadukan kecintaan terhadap produk lokal dengan rasa bangga sebagai bangsa langsung menguatkan ikatan kebangsaan.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena keikutsertaan di pasar global lebih berorientasi pada motif dagang dan ekspor. Aktivitas komersial tidak otomatis menumbuhkan kesadaran kebangsaan.",
+        "B": "Opsi ini terlalu sempit pada aspek ekonomi tanpa memuat unsur kebanggaan identitas nasional. Pembangunan ekonomi merupakan dampak turunan dari warga yang berdaya.",
+        "C": "Opsi ini tepat karena menggabungkan tindakan nyata memilih karya bangsa dengan rasa bangga sebagai orang Indonesia. Kedua unsur itu inti penguatan nasionalisme.",
+        "D": "Opsi ini berfokus pada kecakapan teknologi informasi bagi kelompok pemuda. Peningkatan literasi digital tidak secara langsung membentuk identitas nasional.",
+        "E": "Opsi ini baru menyentuh aspek promosi kebudayaan di ruang media. Opsi tersebut belum menunjukkan sikap batin bangga menjadi bagian utuh bangsa Indonesia."
+      },
+      "mnemonic": "Nasionalisme kuat butuh cinta karya lokal plus bangga menjadi bangsa Indonesia.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-006"
+  },
+  {
+    "id": "TWK-NAS-107",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Identifikasi Perilaku Nasionalisme",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan poin-poin berikut ini! 1) Mengikuti upacara bendera dengan khidmat. 2) Menjunjung tinggi hak asasi manusia dalam kehidupan. 3) Aktif dalam kegiatan gotong royong di lingkungan masyarakat. 4) Membayar pajak tepat waktu. 5) Menggunakan hak suara dalam pemilihan umum dan berpartisipasi aktif dalam proses demokrasi. Dalam pembedaan nilai kebangsaan, sikap yang mencerminkan nasionalisme dan persatuan warga terdapat pada nomor...",
+    "options": {
+      "A": "3, 4, dan 5",
+      "B": "1, 2, dan 3",
+      "C": "2, 3, dan 4",
+      "D": "1, 4, dan 5",
+      "E": "1, 3, dan 5"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 1 Q3 & Klaster 4 (Simbol Nasional, Persatuan, dan Demokrasi Kebangsaan)",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "hierarki_sikap_kebangsaan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #38 | 86:52–90:33]"
+      ],
+      "primary_ref": "Klaster 1 Nasionalisme dan Bela Negara (08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md)"
+    },
+    "rationale": {
+      "key_reason": "Upacara bendera, gotong royong, dan partisipasi pemilu mencerminkan penghormatan simbol negara, persatuan sosial, serta kesetiaan pada kedaulatan bangsa. Ketiga sikap tersebut secara langsung menunjukkan wujud nasionalisme warga negara.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena memasukkan poin 4 tentang membayar pajak. Kewajiban pajak masuk ranah kepatuhan hukum fiskal dan kesadaran bela negara.",
+        "B": "Opsi ini salah karena memuat poin 2 tentang hak asasi manusia. Menjunjung hak asasi merupakan fokus nilai kemanusiaan universal pada sila kedua.",
+        "C": "Opsi ini gugur karena menggabungkan dua poin noninti, yaitu nomor 2 dan nomor 4. Pilihan ini juga melewatkan upacara bendera dan pemilu.",
+        "D": "Opsi ini kurang tepat karena menyertakan poin 4 dan menghilangkan semangat persatuan sosial pada gotong royong nomor 3.",
+        "E": "Opsi ini tepat karena memadukan penghormatan bendera pada poin 1, persatuan gotong royong pada poin 3, dan partisipasi demokrasi pada poin 5."
+      },
+      "mnemonic": "Nasionalisme hadir lewat upacara bendera, gotong royong warga, dan suara di pemilu.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-007"
+  },
+  {
+    "id": "TWK-NAS-108",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Naturalisasi Atlet dan Bela Negara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Proses naturalisasi pemain asing ke dalam tim nasional Indonesia dalam cabang olahraga seperti sepak bola menjadi topik yang banyak diperbincangkan. Langkah tersebut meneguhkan kewajiban warga negara untuk membela dan menjaga kehormatan negara melalui pengabdian sesuai profesi atlet. Dalam konteks tersebut, tindakan pemain timnas itu mencerminkan...",
+    "options": {
+      "A": "Kepentingan pragmatis yang hanya mengejar prestasi tanpa mempertimbangkan identitas nasional",
+      "B": "Nasionalisme yang memandang kesetaraan peluang karier individu sebagai tujuan utama tim nasional",
+      "C": "Bela negara yang menegaskan tanggung jawab warga lokal maupun naturalisasi menjaga kehormatan bangsa",
+      "D": "Patriotisme yang berkaitan dengan kebanggaan memperjuangkan warna dan lambang negara di kompetisi internasional",
+      "E": "Cinta tanah air yang diwujudkan lewat pemakaian produk kerajinan lokal dalam keseharian"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 1 Q2 (Pengabdian Profesi Atlet sebagai Bela Negara dibandingkan Patriotisme)",
+    "decision_tree_node": "Klaster 1 Q2",
+    "trap_tags": [
+      "hierarki_sikap_kebangsaan",
+      "kualitas_positif_tanpa_syarat"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #38 | 90:43–94:55]"
+      ],
+      "primary_ref": "UU No. 23 Tahun 2019 tentang PSDN; Hierarki Sikap Kebangsaan (Klaster 1 Q2)"
+    },
+    "rationale": {
+      "key_reason": "Atlet tim nasional menjalankan pengabdian sesuai profesi untuk membela kehormatan negara di arena resmi. Baik warga kelahiran lokal maupun warga naturalisasi mengemban kewajiban bela negara yang setara setelah menjadi WNI.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena menuduh naturalisasi hanya bersifat pragmatis tanpa identitas. Proses alih kewarganegaraan sah tetap mengikat kesetiaan hukum pada NKRI.",
+        "B": "Opsi ini salah fokus karena menyempitkan peran atlet timnas menjadi sekadar kesetaraan peluang karier individu. Narasi menekankan pengabdian membela kehormatan bangsa.",
+        "C": "Opsi ini tepat karena membela timnas melalui profesi atlet dan menjaga kehormatan negara memenuhi kriteria bela negara menurut konstitusi.",
+        "D": "Opsi ini gugur karena patriotisme menuntut pengorbanan melampaui kewajiban profesi seperti cedera berat atau risiko nyawa. Narasi tidak menyebut pengorbanan ekstrem tersebut.",
+        "E": "Opsi ini melenceng karena pemakaian produk lokal di keseharian bukan bagian dari tugas pengabdian profesi atlet tim nasional."
+      },
+      "mnemonic": "Atlet lokal atau naturalisasi yang berjuang membawa nama negara masuk bela negara profesi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-008"
+  },
+  {
+    "id": "TWK-NAS-109",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nasionalisme Pendukung Tim Nasional",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Keberhasilan tim nasional Indonesia di ajang internasional tidak hanya ditentukan oleh kemampuan teknik dan strategi permainan, tetapi juga didorong oleh semangat dukungan masyarakat. Di tengah beragam tantangan, para pendukung memiliki peran penting membangun semangat juang tim. Dalam konteks ini, sikap yang paling mencerminkan nilai bagi pendukung timnas adalah...",
+    "options": {
+      "A": "Bela negara — menganggap setiap kemenangan tim nasional sebagai perjuangan menjaga kedaulatan bangsa",
+      "B": "Nasionalisme — mengedepankan semangat solidaritas, kebersamaan, serta kebanggaan terhadap bangsa dan negara",
+      "C": "Integritas — menunjukkan tanggung jawab moral masyarakat dalam mendukung penuh tim nasional",
+      "D": "Patriotisme — menunjukkan keberanian bersuara dan berkontribusi dalam setiap upaya memperkuat tim nasional",
+      "E": "Cinta tanah air — menunjukkan dukungan tulus dan penuh semangat tanpa mengharapkan imbalan apa pun"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 1 Q3 (Solidaritas dan Kebanggaan Identitas Nasional dibandingkan Bela Negara)",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "hierarki_sikap_kebangsaan",
+      "kualitas_positif_tanpa_syarat"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #38 | 95:03–98:16]"
+      ],
+      "primary_ref": "Klaster 1 Sikap Kebangsaan (08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md)"
+    },
+    "rationale": {
+      "key_reason": "Dukungan suporter menyatukan masyarakat lintas daerah dalam rasa bangga dan solidaritas terhadap tim kebanggaan negara. Kebersamaan serta kebanggaan atas identitas bangsa di pentas olahraga merupakan wujud nyata nasionalisme.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena menyamakan dukungan penonton dengan upaya menjaga kedaulatan pertahanan negara. Sorakan pendukung bukan tugas bela negara formal.",
+        "B": "Opsi ini tepat karena solidaritas kolektif, kebersamaan, dan kebanggaan terhadap bangsa adalah inti sikap nasionalisme warga.",
+        "C": "Opsi ini melenceng karena integritas menuntut konsistensi kejujuran dan moral antikorupsi, bukan sekadar antusiasme mendukung pertandingan olahraga.",
+        "D": "Opsi ini gugur karena patriotisme mensyaratkan pengorbanan nyawa, harta besar, atau risiko berat. Menonton dan menyemangati tim tidak memuat bahaya tersebut.",
+        "E": "Opsi ini kurang tepat karena dukungan tulus tanpa imbalan belum menggambarkan ikatan solidaritas kolektif dan kebanggaan identitas nasional."
+      },
+      "mnemonic": "Suporter bersatu penuh bangga membawa solidaritas bangsa adalah nasionalisme.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-009"
+  },
+  {
+    "id": "TWK-NAS-110",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Tujuan Mempertahankan Identitas Nasional",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Identitas nasional melekat dan dimiliki Negara Kesatuan Republik Indonesia melalui nilai budaya di berbagai daerah yang membentuk satu kesatuan utuh bangsa. Di bawah ini yang menjadi alasan paling tepat mempertahankan identitas nasional bagi keutuhan bangsa adalah...",
+    "options": {
+      "A": "Sebagai tindakan nyata yang membedakan dan menjadi ciri khas dengan bangsa lain",
+      "B": "Sebagai upaya menyamakan seluruh perbedaan demi persatuan dan kesatuan bangsa",
+      "C": "Sebagai upaya sikap patriotisme terhadap Negara Kesatuan Republik Indonesia",
+      "D": "Sebagai tindakan nyata mempertahankan persatuan dan kesatuan bangsa",
+      "E": "Sebagai upaya pemerintah semata dalam menjaga integrasi nasional"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 3 & Sumbu 5 (Telos Persatuan Bangsa dibandingkan Fungsi Pembeda)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "salah_level_konsep",
+      "separuh_syarat_pelaku"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #37 | 04:22–07:49]"
+      ],
+      "primary_ref": "Konsep Identitas Nasional dan Persatuan Bangsa (UUD NRI Tahun 1945 Pasal 32)"
+    },
+    "rationale": {
+      "key_reason": "Nilai budaya daerah yang menyatu dalam identitas nasional berfungsi mengikat keberagaman agar tetap utuh dalam NKRI. Karena itu, alasan utama menjaganya ialah mempertahankan persatuan dan kesatuan seluruh bangsa.",
+      "option_analysis": {
+        "A": "Opsi ini hanya menyebut fungsi identitas sebagai pembeda di mata dunia. Pilihan tersebut belum menjawab alasan mendasar bagi keutuhan masyarakat majemuk.",
+        "B": "Opsi ini keliru karena persatuan Indonesia menghargai keragaman, bukan menyeragamkan atau menghapus perbedaan budaya daerah.",
+        "C": "Opsi ini salah kelas konsep karena mempertahankan budaya bersama merupakan wujud nasionalisme, bukan pengorbanan ekstrem patriotisme.",
+        "D": "Opsi ini tepat karena menjawab tujuan hakiki identitas nasional sebagai perekat persatuan warga lintas daerah dan budaya.",
+        "E": "Opsi ini gugur akibat jebakan separuh pelaku yang membatasi tanggung jawab hanya pada pemerintah. Menjaga identitas membutuhkan peran seluruh warga negara."
+      },
+      "mnemonic": "Pertahankan identitas nasional demi merawat persatuan, bukan menyeragamkan perbedaan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-010"
+  },
+  {
+    "id": "TWK-NAS-111",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Partisipasi Aktif Mendukung Program Desa",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Untuk meningkatkan taraf hidup masyarakat, Kepala Desa Mekarsari membuat program perbaikan jalan umum di daerah pedesaan. Sikap nasionalisme yang tepat untuk mendukung program ini adalah...",
+    "options": {
+      "A": "Menggalang dana melalui platform digital dan media sosial",
+      "B": "Mengusulkan agar perbaikan jalan dilaksanakan secara adil dan merata",
+      "C": "Mengawasi jalannya program perbaikan jalan agar tidak dikorupsi",
+      "D": "Berperan aktif ikut serta bergotong royong dalam perbaikan jalan",
+      "E": "Memberikan bantuan dana pribadi untuk program perbaikan jalan"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 1 & Sumbu 3 (Partisipasi Nyata Inklusif dibandingkan Peran Tambahan)",
+    "decision_tree_node": "Sumbu 3",
+    "trap_tags": [
+      "kualitas_positif_tanpa_syarat",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #36 | 01:17–05:24]"
+      ],
+      "primary_ref": "Gotong Royong sebagai Wujud Nasionalisme Sosial (Sila ke-3 Pancasila)"
+    },
+    "rationale": {
+      "key_reason": "Program perbaikan jalan desa membutuhkan keterlibatan langsung warga secara kolektif agar segera selesai dan dirasakan manfaatnya. Berperan aktif dalam kerja nyata gotong royong menunjukkan dukungan nasionalisme yang inklusif bagi semua warga.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena penggalangan dana daring belum tentu sesuai kebutuhan kerja fisik perbaikan jalan desa yang bersifat swadaya langsung.",
+        "B": "Opsi ini hanya berhenti pada tahap menyampaikan usulan kebijakan tanpa keterlibatan langsung warga dalam pelaksanaan program.",
+        "C": "Opsi ini lebih menekankan fungsi pengawasan antikorupsi atau integritas, bukan partisipasi gotong royong mewujudkan pembangunan desa.",
+        "D": "Opsi ini tepat karena menggambarkan partisipasi nyata masyarakat melalui gotong royong yang dapat diikuti semua warga tanpa syarat modal khusus.",
+        "E": "Opsi ini terbatas hanya pada warga yang memiliki kemampuan finansial berlebih. Tindakan tersebut tidak seinklusif keterlibatan tenaga bersama."
+      },
+      "mnemonic": "Dukung program desa dengan turun langsung bergotong royong secara inklusif.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-011"
+  },
+  {
+    "id": "TWK-NAS-112",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Gotong Royong dalam Pembangunan Nasional",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Semua program pembangunan yang dirancang pemerintah dapat berjalan baik apabila mendapat dukungan dari seluruh masyarakat. Dukungan masyarakat merupakan bentuk nyata semangat memajukan bangsa yang mencerminkan cinta tanah air. Apa yang dapat dilakukan masyarakat untuk mendukung setiap program pembangunan agar berjalan dengan baik?",
+    "options": {
+      "A": "Aktif memberikan usulan serta masukan terhadap program pembangunan yang dirancang pemerintah",
+      "B": "Menumbuhkan sikap yang mencerminkan semangat gotong royong dalam kehidupan bersama",
+      "C": "Menaati segala hukum yang berlaku dengan penuh tanggung jawab",
+      "D": "Mengawasi setiap program pembangunan agar tidak bertentangan dengan hukum dan keadilan sosial",
+      "E": "Menggunakan produk dalam negeri dalam memenuhi kebutuhan kehidupan sehari-hari"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 1 & Sumbu 5 (Gotong Royong Kolektif sebagai Karakter Pembangunan Bangsa)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "salah_level_konsep",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #36 | 09:41–15:01]"
+      ],
+      "primary_ref": "Nilai Gotong Royong dalam Pembangunan Nasional (Sila ke-3 Pancasila)"
+    },
+    "rationale": {
+      "key_reason": "Gotong royong merupakan kepribadian luhur bangsa yang menggerakkan partisipasi aktif warga dalam seluruh program pembangunan. Semangat bekerja sama menopang pelaksanaan kebijakan pemerintah di berbagai sektor.",
+      "option_analysis": {
+        "A": "Opsi ini hanya mencakup tahap pemberian saran pada perencanaan, belum menyentuh dukungan pelaksanaan program secara menyeluruh.",
+        "B": "Opsi ini tepat karena gotong royong menyatukan kontribusi nyata seluruh lapisan masyarakat untuk menyukseskan setiap program pembangunan.",
+        "C": "Opsi ini berfokus pada kepatuhan hukum umum sebagai warga negara. Sikap taat hukum belum mencerminkan partisipasi aktif memajukan pembangunan.",
+        "D": "Opsi ini menekankan pengawasan hukum terhadap penyimpangan proyek. Peran pengawasan lebih dekat dengan prinsip integritas dan tata kelola.",
+        "E": "Opsi ini hanya menyentuh dukungan ekonomi lewat konsumsi barang lokal. Program pembangunan negara mencakup bidang sosial, infrastruktur, dan layanan lain."
+      },
+      "mnemonic": "Kunci dukungan masyarakat pada setiap program pembangunan adalah semangat gotong royong.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-012"
+  },
+  {
+    "id": "TWK-NAS-113",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Motivasi Warga Negara dalam Bela Negara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pasal 27 ayat (3) UUD NRI Tahun 1945 menegaskan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Apa motivasi utama yang mendorong warga negara untuk melakukan kewajiban bela negara?",
+    "options": {
+      "A": "Sikap patuh warga negara terhadap hukum dan pemerintahan",
+      "B": "Tanggung jawab warga negara pada masyarakat, bangsa, dan negara",
+      "C": "Pelaksanaan hak dan kewajiban sebagai warga negara karena terpaksa",
+      "D": "Partisipasi aktif yang berasal dari warga negara pada bangsa dan negara",
+      "E": "Sikap yang mencerminkan rasa cinta tanah air dan bangsa Indonesia"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Sumbu 5 & Klaster 3 (Motivasi Batiniah Cinta Tanah Air dibandingkan Bentuk Partisipasi)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "salah_level_konsep",
+      "kualitas_positif_tanpa_syarat"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #36 | 27:44–32:46]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 27 ayat (3); UU No. 23 Tahun 2019 (Nilai Dasar Bela Negara)"
+    },
+    "rationale": {
+      "key_reason": "Motivasi adalah dorongan batin yang menggerakkan warga sebelum bertindak membela negara. Rasa cinta kepada tanah air dan bangsa menjadi fondasi emosional yang melahirkan kesediaan berkorban demi kedaulatan NKRI.",
+      "option_analysis": {
+        "A": "Opsi ini merujuk pada kepatuhan terhadap aturan luar atau hukum formal. Kepatuhan administratif bukan dorongan batiniah utama bela negara.",
+        "B": "Opsi ini menggambarkan kesadaran akan beban kewajiban status kewarganegaraan. Rasa tanggung jawab muncul setelah tumbuh kecintaan pada tanah air.",
+        "C": "Opsi ini keliru karena bela negara dilandasi kesadaran sukarela dan kecintaan, bukan pelaksanaan kewajiban karena terpaksa.",
+        "D": "Opsi ini gugur karena partisipasi aktif merupakan wujud tindakan di lapangan, bukan motivasi pendorong di balik tindakan tersebut.",
+        "E": "Opsi ini tepat karena rasa cinta tanah air merupakan nilai dasar pertama yang memotivasi warga negara menunaikan hak dan kewajiban bela negara."
+      },
+      "mnemonic": "Motivasi pendorong bela negara lahir dari rasa cinta tanah air, bukan keterpaksaan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-013"
+  },
+  {
+    "id": "TWK-NAS-114",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Prioritas Kepentingan Umum di Atas Pribadi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pada hari Minggu, Pak Rudi sudah memiliki rencana bertemu sanak saudaranya di luar daerah. Pada saat yang sama, lingkungan tempat tinggalnya mengadakan kerja bakti gotong royong, dan terdapat aturan denda bagi warga yang tidak hadir. Sebagai warga yang mengedepankan semangat nasionalisme dan kepentingan bersama, tindakan manakah yang paling tepat dilakukan Pak Rudi?",
+    "options": {
+      "A": "Meminta izin untuk tidak ikut gotong royong dan membayar denda sesuai aturan yang berlaku",
+      "B": "Mengikuti gotong royong sebentar lalu izin pulang lebih awal untuk bertemu sanak saudaranya",
+      "C": "Meminta anggota keluarga yang lain untuk menggantikannya ikut bergotong royong",
+      "D": "Tetap berangkat menemui sanak saudaranya yang berada di luar daerah",
+      "E": "Menunda rencana bertemu sanak saudara karena ingin mengikuti gotong royong"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Sumbu 5 & Klaster 4 Q3 (Mendahulukan Kepentingan Bersama dibandingkan Urusan Pribadi)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "tail_clause_poison",
+      "kualitas_positif_tanpa_syarat"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #35 | 16:59–20:47]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Butir Sila ke-3: Kepentingan Bangsa di Atas Kepentingan Pribadi)"
+    },
+    "rationale": {
+      "key_reason": "Dalam soal TWK, konflik antara agenda pribadi dan kepentingan bersama menuntut warga mendahulukan kepentingan masyarakat. Pak Rudi menunda rencana keluarga agar dapat berpartisipasi penuh dalam gotong royong lingkungan.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena memilih membayar denda menunjukkan Pak Rudi tetap menomorsatukan kepentingan pribadi di atas kebersamaan warga.",
+        "B": "Opsi ini kurang tepat karena mengikuti sebentar lalu pergi tidak mencerminkan komitmen penuh terhadap kepentingan bersama dalam kerja bakti.",
+        "C": "Opsi ini gugur karena mewakilkan kehadiran kepada orang lain menandakan penghindaran dari tanggung jawab sosial pribadi sebagai warga.",
+        "D": "Opsi ini salah karena mengabaikan agenda kolektif lingkungan maupun aturan warga hanya demi urusan pribadi.",
+        "E": "Opsi ini tepat karena Pak Rudi rela mengorbankan agenda pribadi untuk hadir dan bekerja bersama warga demi kepentingan lingkungan."
+      },
+      "mnemonic": "Pada konflik TWK, kepentingan bersama selalu menang atas agenda pribadi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-014"
+  },
+  {
+    "id": "TWK-NAS-115",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Mengatasi Potensi Konflik Keberagaman Ras",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Kondisi masyarakat Indonesia yang memiliki keberagaman ras menimbulkan potensi konflik yang merugikan masyarakat dan bangsa Indonesia. Sikap yang perlu diwujudkan untuk mengatasi potensi konflik tersebut adalah...",
+    "options": {
+      "A": "Menjunjung tinggi semangat persatuan di tengah keberagaman",
+      "B": "Mengedepankan keadilan dalam kehidupan bermasyarakat, berbangsa, dan bernegara",
+      "C": "Menjunjung tinggi rasa kekerabatan dan persaudaraan antarwarga",
+      "D": "Menjunjung tinggi nilai musyawarah dalam setiap penyelesaian konflik",
+      "E": "Mengedepankan sikap saling menghormati antarpemeluk agama"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 4 Q3 (Semangat Persatuan Nasional dibandingkan Elemen Parsial)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "parsial_tanpa_kunci_narasi"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #35 | 20:53–24:04]"
+      ],
+      "primary_ref": "Sila ke-3 Pancasila; Semboyan Bhinneka Tunggal Ika"
+    },
+    "rationale": {
+      "key_reason": "Potensi konflik akibat keberagaman ras hanya dapat diredam dengan menomorsatukan ikatan persatuan bangsa. Semangat persatuan di tengah keberagaman merangkum sikap persaudaraan, penghormatan perbedaan, dan dialog damai.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menjawab langsung tantangan keberagaman ras dengan payung besar persatuan dalam bingkai Bhinneka Tunggal Ika.",
+        "B": "Opsi ini melenceng ke ranah sila kelima tentang keadilan sosial. Soal menyoroti potensi perpecahan akibat keberagaman ras.",
+        "C": "Opsi ini merupakan salah satu unsur turunan dari semangat persatuan. Cakupan rasa kekerabatan lebih sempit daripada komitmen persatuan nasional.",
+        "D": "Opsi ini merujuk pada mekanisme penyelesaian perkara lewat sila keempat. Akar pencegahan konflik rasial tetap bertumpu pada semangat persatuan.",
+        "E": "Opsi ini keliru objek karena soal menanyakan konflik akibat perbedaan ras, bukan perbedaan agama."
+      },
+      "mnemonic": "Konflik keberagaman ras diredam dengan menjunjung tinggi persatuan di atas perbedaan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-015"
+  },
+  {
+    "id": "TWK-NAS-116",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Tantangan Nasionalisme Generasi Muda Era Modern",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Dalam sejarah perjuangan bangsa, semangat persatuan, kesatuan, dan nasionalisme menjadi faktor penting dalam merebut kemerdekaan. Para pejuang mengobarkan semangat persatuan untuk melawan penjajahan. Mengapa di tengah derasnya arus konten digital di ruang siber saat ini sulit menumbuhkan semangat persatuan dan nasionalisme pada generasi muda?",
+    "options": {
+      "A": "Kurangnya pemahaman tentang sejarah perjuangan bangsa",
+      "B": "Rendahnya tingkat pendidikan formal yang dimiliki generasi muda saat ini",
+      "C": "Tidak adanya tekanan dari bangsa lain yang bisa membuat generasi muda bersatu",
+      "D": "Terbatasnya jumlah lembaga pendidikan tinggi di wilayah perkotaan",
+      "E": "Munculnya berbagai media sosial yang menggerogoti karakter generasi muda"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Sumbu 5 (Faktor Pemicu Eksternal Era Digital dibandingkan Kondisi Masa Lalu)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "dampak_turunan",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #35 | 24:14–29:43]"
+      ],
+      "primary_ref": "Tantangan Nasionalisme Era Digital dan Globalisasi"
+    },
+    "rationale": {
+      "key_reason": "Di era modern, derasnya arus media sosial menjadi saluran utama masuknya budaya asing, individualisme, dan disinformasi. Pengikisan karakter generasi muda melalui media sosial melemahkan kepekaan terhadap nilai persatuan bangsa.",
+      "option_analysis": {
+        "A": "Opsi ini hanya menyoroti aspek pengetahuan kognitif sejarah. Kurangnya minat belajar sejarah sering dipicu oleh pengalihan perhatian dari media digital.",
+        "B": "Opsi ini keliru karena akses dan tingkat pendidikan generasi muda modern justru semakin meningkat dibandingkan masa penjajahan.",
+        "C": "Opsi ini tidak tepat karena ancaman modern tetap hadir dalam wujud nonmiliter seperti perang informasi dan budaya tanpa harus berbentuk invasi fisik.",
+        "D": "Opsi ini tidak relevan karena keterbatasan kampus di kota besar bukanlah pemicu melemahnya karakter kebangsaan di ruang siber.",
+        "E": "Opsi ini tepat karena menuding langsung faktor khas era modern, yaitu media sosial yang memengaruhi pola pikir serta menggerogoti karakter kebangsaan pemuda."
+      },
+      "mnemonic": "Tantangan khas era modern yang menggerogoti karakter pemuda datang dari arus media sosial.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-016"
+  },
+  {
+    "id": "TWK-NAS-117",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Fondasi Utama Menumbuhkan Cinta Tanah Air",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Cinta tanah air menjadi sikap penting untuk menumbuhkan semangat bela negara. Dengan rasa cinta kepada tanah air, warga negara akan rela berkorban demi kemajuan bangsa. Berikut ini fondasi utama untuk menumbuhkan sikap cinta tanah air dalam diri warga negara adalah...",
+    "options": {
+      "A": "Mempelajari sejarah perjuangan bangsa melalui pendidikan kewarganegaraan",
+      "B": "Mengikuti upacara bendera dengan penuh rasa khidmat",
+      "C": "Menggunakan produk buatan dalam negeri untuk mendukung kemandirian ekonomi nasional",
+      "D": "Menjaga kelestarian lingkungan di sekitar tempat tinggal",
+      "E": "Mempelajari dan mengenal keberagaman budaya bangsa"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 2 & Sumbu 5 (Fondasi Pembentukan Kesadaran dibandingkan Contoh Aplikasi)",
+    "decision_tree_node": "Sumbu 2",
+    "trap_tags": [
+      "salah_level_konsep",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #34 | 20:52–25:16]"
+      ],
+      "primary_ref": "Pendidikan Kewarganegaraan dan Nilai Dasar Cinta Tanah Air (UU No. 20 Tahun 2003)"
+    },
+    "rationale": {
+      "key_reason": "Kata kunci fondasi utama menunjuk pada akar pembentuk kesadaran sebelum seseorang melakukan tindakan nyata. Mempelajari sejarah perjuangan melalui pendidikan kewarganegaraan membangun pengetahuan, rasa memiliki, dan ikatan batin terhadap tanah air.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena pemahaman sejarah perjuangan lewat pendidikan terstruktur menjadi dasar lahirnya rasa cinta dan kesiapan membela negara.",
+        "B": "Opsi ini hanya merupakan salah satu bentuk perwujudan seremonial di lapangan, bukan akar pembentuk kesadaran sejak dini.",
+        "C": "Opsi ini merupakan wujud perilaku ekonomi cinta tanah air yang tumbuh setelah seseorang memiliki kesadaran kebangsaan.",
+        "D": "Opsi ini adalah contoh aplikasi harian menjaga alam sekitar yang tidak menjelaskan fondasi pendidikan karakter bangsa.",
+        "E": "Opsi ini hanya mencakup pengenalan unsur budaya, belum menanamkan kesadaran perjuangan dan komitmen bernegara secara utuh."
+      },
+      "mnemonic": "Fondasi cinta tanah air dibangun dari kesadaran sejarah melalui pendidikan kewarganegaraan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-017"
+  },
+  {
+    "id": "TWK-NAS-118",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Pembeda Nilai Persatuan dengan Nilai Kemanusiaan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Persatuan dan kesatuan menjadi hal penting yang harus dimiliki masyarakat. Berikut ini perilaku yang mencerminkan nilai persatuan dan kesatuan, kecuali...",
+    "options": {
+      "A": "Saling menghargai dan menghormati dalam perbedaan",
+      "B": "Senantiasa mendahulukan kepentingan bangsa dan negara di atas kepentingan pribadi dan golongan",
+      "C": "Ikut berpartisipasi aktif dalam berbagai kegiatan kemanusiaan",
+      "D": "Memiliki rasa bangga menjadi bagian dari bangsa Indonesia",
+      "E": "Bersedia berkorban bagi kepentingan bangsa dan negara"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 4 Q3-Q4 (Nilai Kemanusiaan Sila 2 dibandingkan Nilai Persatuan Sila 3)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "kebalikan_logika_soal"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #33 | 13:03–15:46]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Butir Pengamalan Sila ke-2 dan Sila ke-3 Pancasila)"
+    },
+    "rationale": {
+      "key_reason": "Empat opsi merujuk langsung pada butir pengamalan sila ketiga tentang persatuan dan kesatuan bangsa. Sebaliknya, partisipasi aktif dalam kegiatan kemanusiaan merupakan butir resmi pengamalan sila kedua sehingga tepat untuk pertanyaan kecuali.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena menghargai perbedaan merupakan syarat menjaga persatuan bangsa Indonesia yang ber-Bhinneka Tunggal Ika.",
+        "B": "Opsi ini gugur karena mengutamakan kepentingan bangsa di atas kepentingan pribadi adalah butir langsung sila ketiga.",
+        "C": "Opsi ini tepat karena gemar melakukan kegiatan kemanusiaan tercantum sebagai butir sila kedua, bukan butir nilai persatuan.",
+        "D": "Opsi ini gugur karena rasa bangga bertanah air Indonesia merupakan butir pengamalan sila ketiga Pancasila.",
+        "E": "Opsi ini gugur karena kesediaan berkorban demi bangsa dan negara tercantum eksplisit dalam butir sila ketiga."
+      },
+      "mnemonic": "Kegiatan kemanusiaan milik Sila 2; rela berkorban dan bangga berbangsa milik Sila 3.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-018"
+  },
+  {
+    "id": "TWK-NAS-119",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Menjaga Nasionalisme Generasi Muda dari Liberalisme",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Seiring perkembangan zaman, etika dan moral generasi muda mulai luntur akibat pengaruh paham liberalisme yang mengutamakan kebebasan individu tanpa batas. Kondisi ini melemahkan semangat juang mengisi kemerdekaan dengan nasionalisme. Bagaimana agar semangat nasionalisme generasi muda tidak luntur di tengah perkembangan zaman?",
+    "options": {
+      "A": "Generasi muda perlu memperkuat persatuan dan kesatuan dalam menghadapi berbagai ancaman dari luar",
+      "B": "Generasi muda perlu memperkuat semangat bangga menjadi bagian dari bangsa Indonesia sehingga tidak mudah terpengaruh bangsa lain",
+      "C": "Generasi muda perlu menanamkan nilai-nilai luhur bangsa sebagai pedoman dan pandangan hidup",
+      "D": "Generasi muda perlu meningkatkan semangat kebhinnekaan demi kelangsungan hidup bangsa dan negara",
+      "E": "Generasi muda perlu membiasakan sikap menghargai segala perbedaan demi kemajuan bangsa"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 5A & Sumbu 1 (Benteng Etika Moral Pancasila sebagai Pandangan Hidup)",
+    "decision_tree_node": "Klaster 5A",
+    "trap_tags": [
+      "salah_level_konsep",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #33 | 15:53–20:39]"
+      ],
+      "primary_ref": "Pancasila sebagai Pandangan Hidup Bangsa (Klaster 5A)"
+    },
+    "rationale": {
+      "key_reason": "Narasi soal menyoroti lunturnya etika, moral, dan semangat juang akibat paham kebebasan individualisme. Solusi mendasar untuk membentengi perilaku sehari-hari generasi muda ialah menanamkan nilai luhur Pancasila sebagai pedoman hidup.",
+      "option_analysis": {
+        "A": "Opsi ini hanya berfokus pada kesiapan menghadapi ancaman luar tanpa menjawab akar krisis etika dan moral internal pemuda.",
+        "B": "Opsi ini menumbuhkan rasa bangga kebangsaan, tetapi belum menyediakan pedoman nilai moral untuk menyaring kebebasan individu.",
+        "C": "Opsi ini tepat karena menjadikan nilai luhur bangsa sebagai pandangan hidup langsung membimbing etika, moral, dan ketahanan ideologi pemuda.",
+        "D": "Opsi ini menonjolkan pengelolaan keberagaman budaya, padahal masalah utama pada narasi adalah erosi moral akibat liberalisme.",
+        "E": "Opsi ini berfokus pada toleransi perbedaan sosial dan tidak langsung membentengi generasi muda dari paham individualisme."
+      },
+      "mnemonic": "Lawan lunturnya etika dan moral akibat liberalisme dengan menjadikan nilai luhur pedoman hidup.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-019"
+  },
+  {
+    "id": "TWK-NAS-120",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Orasi Bung Tomo dibandingkan Tantangan Pemuda Kini",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Orasi Bung Tomo pada masa perjuangan kemerdekaan berhasil membakar semangat arek-arek Suroboyo melawan Sekutu. Dengan kata-kata penuh semangat juang, Bung Tomo mengikat hati dan pikiran generasi muda saat itu untuk bersatu. Namun, di era sekarang persatuan generasi muda seperti itu sulit terwujud karena...",
+    "options": {
+      "A": "Kurangnya pemahaman generasi muda tentang sejarah perjuangan bangsa",
+      "B": "Kurangnya tokoh inspiratif yang menyampaikan pesan kebangsaan secara relevan",
+      "C": "Perubahan nilai sosial yang mengutamakan individualisme dibandingkan kolektivisme dalam berjuang",
+      "D": "Munculnya berbagai media sosial yang mengalihkan perhatian generasi muda dari isu-isu kebangsaan dan perjuangan",
+      "E": "Hidup dalam kondisi damai yang tidak menuntut pengorbanan besar"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 5 (Akar Pergeseran Nilai Sosial dibandingkan Faktor Pemicu Sekunder)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "dampak_turunan",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #31 | 23:07–26:24]"
+      ],
+      "primary_ref": "Sejarah Pertempuran Surabaya 10 November 1945; Nilai Kolektivisme Kebangsaan"
+    },
+    "rationale": {
+      "key_reason": "Kekuatan orasi Bung Tomo terletak pada kemampuan menyatukan ribuan pemuda dalam perjuangan kolektif. Di era modern, penyatuan itu sulit terwujud karena nilai sosial bergeser ke arah individualisme yang mengalahkan semangat kebersamaan.",
+      "option_analysis": {
+        "A": "Opsi ini hanya menyoroti aspek pengetahuan sejarah masa lalu dan tidak menjelaskan mengapa solidaritas kolektif sulit digerakkan saat ini.",
+        "B": "Opsi ini kurang tepat karena menyalahkan ketiadaan tokoh, padahal tantangan utama berada pada sikap masyarakat yang makin terpecah secara individual.",
+        "C": "Opsi ini tepat karena menuding langsung pergeseran nilai dari kolektivisme ke individualisme yang menghambat gerak bersatu generasi muda.",
+        "D": "Opsi ini hanya menyebut media sosial sebagai sarana pengalih perhatian. Media sosial sendiri hanyalah pemicu lahirnya sikap individualistis tersebut.",
+        "E": "Opsi ini keliru karena kondisi damai tetap membutuhkan kesatuan kolektif untuk membangun bangsa, bukan alasan untuk bersikap apatis."
+      },
+      "mnemonic": "Bung Tomo menyatukan pemuda lewat kolektivisme; era kini sulit bersatu karena individualisme.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-020"
+  },
+  {
+    "id": "TWK-NAS-121",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Identifikasi Sikap Cinta kepada NKRI",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan lima sikap berikut: 1. Melihat pertunjukan budaya Indonesia di luar negeri. 2. Menonton pertandingan sepak bola timnas Indonesia secara langsung. 3. Menyaksikan konser musik band lokal. 4. Menghadiri pembukaan acara peringatan Hari Sumpah Pemuda. 5. Mengikuti upacara bendera. Pilihlah tiga sikap yang menunjukkan rasa cinta kepada NKRI...",
+    "options": {
+      "A": "1, 4, dan 5",
+      "B": "1, 2, dan 3",
+      "C": "1, 2, dan 4",
+      "D": "3, 4, dan 5",
+      "E": "1, 3, dan 5"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 1 Q3 & Sumbu 5 (Simbol Negara dan Identitas Nasional dibandingkan Hiburan)",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "dampak_turunan",
+      "hierarki_sikap_kebangsaan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #30 | 01:36–06:13]"
+      ],
+      "primary_ref": "Identitas Nasional dan Semangat Sumpah Pemuda (UU No. 24 Tahun 2009)"
+    },
+    "rationale": {
+      "key_reason": "Mengapresiasi budaya bangsa di luar negeri, memperingati Sumpah Pemuda, dan mengikuti upacara bendera berpusat pada simbol serta jati diri NKRI. Ketiganya melampaui sekadar hiburan pribadi atau tontonan olahraga.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menyatukan kebanggaan atas budaya Indonesia, semangat persatuan Sumpah Pemuda, dan penghormatan bendera negara.",
+        "B": "Opsi ini keliru karena memasukkan poin 2 dan 3 yang lebih dominan sebagai aktivitas hiburan atau dukungan olahraga.",
+        "C": "Opsi ini gugur karena memuat poin 2 tentang menonton pertandingan yang belum sekuat upacara bendera dalam menegaskan kesetiaan pada NKRI.",
+        "D": "Opsi ini salah karena mengikutsertakan poin 3 tentang konser band lokal yang hanya bersifat menikmati hiburan musik komersial.",
+        "E": "Opsi ini tidak tepat karena memilih konser band lokal pada poin 3 dan menyingkirkan peringatan Hari Sumpah Pemuda pada poin 4."
+      },
+      "mnemonic": "Cinta NKRI mengutamakan simbol bendera, Sumpah Pemuda, dan budaya bangsa di panggung dunia.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-023"
+  },
+  {
+    "id": "TWK-NAS-122",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Perilaku Nasionalisme dalam Kehidupan Sehari-hari",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan enam sikap dalam kehidupan sehari-hari berikut: 1. Mengutamakan produk dalam negeri. 2. Mencintai alam dengan mengurangi penggunaan plastik. 3. Menghargai perbedaan budaya dan keyakinan antarwarga masyarakat. 4. Mematuhi hukum di negara lain saat bepergian ke luar negeri. 5. Terlibat dalam kegiatan gotong royong di lingkungan sekitar. 6. Mendukung kegiatan olahraga internasional yang diikuti atlet lokal. Pilihlah tiga sikap yang mencerminkan nilai-nilai nasionalisme...",
+    "options": {
+      "A": "2, 3, dan 6",
+      "B": "3, 4, dan 6",
+      "C": "1, 3, dan 5",
+      "D": "3, 4, dan 5",
+      "E": "2, 4, dan 5"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 2 & Klaster 4 Q3 (Aplikasi Harian Persatuan Bangsa dibandingkan Kepedulian Umum)",
+    "decision_tree_node": "Sumbu 2",
+    "trap_tags": [
+      "salah_level_konsep",
+      "konteks_sila_melenceng"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #30 | 06:21–11:47]"
+      ],
+      "primary_ref": "Nilai Nasionalisme dan Gotong Royong (Sila ke-3 Pancasila)"
+    },
+    "rationale": {
+      "key_reason": "Mengutamakan produk lokal, menghargai perbedaan budaya serta keyakinan, dan bergotong royong merupakan tindakan keseharian warga yang langsung merawat persatuan dan kemandirian bangsa. Ketiganya menguatkan ikatan nasionalisme sehari-hari.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena poin 2 tentang pengurangan plastik lebih merujuk pada kepedulian lingkungan hidup, bukan nilai utama nasionalisme.",
+        "B": "Opsi ini gugur karena poin 4 tentang mematuhi hukum luar negeri tidak mencerminkan aktivitas keseharian masyarakat di dalam negeri.",
+        "C": "Opsi ini tepat karena memadukan keberpihakan pada karya bangsa pada poin 1, toleransi pada poin 3, dan gotong royong pada poin 5.",
+        "D": "Opsi ini salah karena mengikutsertakan poin 4 yang hanya berlaku saat warga bepergian ke luar negeri dan melewatkan dukungan produk lokal.",
+        "E": "Opsi ini tidak tepat karena menggabungkan isu lingkungan poin 2 dan aturan luar negeri poin 4 sekaligus mengabaikan toleransi budaya."
+      },
+      "mnemonic": "Nasionalisme harian warga tercermin dari produk lokal, toleransi budaya, dan gotong royong.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-024"
+  },
+  {
+    "id": "TWK-NAS-123",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nasionalisme Ki Hadjar Dewantara di Era Modern",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Ki Hadjar Dewantara dikenal sebagai Bapak Pendidikan Nasional Indonesia yang berjuang memajukan pendidikan dan kesadaran nasional. Semangat nasionalisme yang ia usung menekankan pentingnya pendidikan yang merata dan berkualitas bagi seluruh rakyat. Di era modern, gagasan ini menuntut inisiatif agar setiap anak bangsa mendapat hak pendidikan layak. Manakah yang paling mencerminkan implementasi nasionalisme Ki Hadjar Dewantara di era modern?",
+    "options": {
+      "A": "Mengadakan pelatihan bagi guru untuk meningkatkan kompetensi dan metode pengajaran yang inovatif",
+      "B": "Membangun perpustakaan digital yang dapat diakses oleh seluruh masyarakat untuk memperluas akses terhadap sumber belajar",
+      "C": "Menyediakan beasiswa bagi siswa daerah terpencil untuk melanjutkan pendidikan lebih tinggi",
+      "D": "Mengadakan program literasi nasional yang melibatkan masyarakat untuk meningkatkan minat baca dan pengetahuan umum",
+      "E": "Membuka akses internet gratis di sekolah-sekolah untuk mendukung proses belajar mengajar dan memperluas wawasan siswa"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 5 (Pemerataan Hak Pendidikan Anak Bangsa dibandingkan Pengadaan Sarana)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "dampak_turunan",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #30 | 11:54–16:42]"
+      ],
+      "primary_ref": "Pemikiran Pendidikan Ki Hadjar Dewantara; UUD NRI Tahun 1945 Pasal 31"
+    },
+    "rationale": {
+      "key_reason": "Narasi menuntut pemerataan hak pendidikan bagi setiap anak bangsa, terutama yang mengalami ketimpangan akses. Memberikan beasiswa bagi siswa di daerah terpencil langsung membuka kesempatan belajar yang setara ke jenjang lebih tinggi.",
+      "option_analysis": {
+        "A": "Opsi ini berfokus pada peningkatan mutu pendidik dan metode mengajar. Sasaran utamanya adalah guru, bukan pemenuhan langsung hak siswa daerah tertinggal.",
+        "B": "Opsi ini hanya menyediakan sarana sumber bacaan digital bagi masyarakat umum dan belum menyentuh kesenjangan akses sekolah formal anak daerah terpencil.",
+        "C": "Opsi ini tepat karena menjawab langsung masalah pemerataan hak pendidikan bagi anak bangsa dari wilayah terpencil agar tidak tertinggal.",
+        "D": "Opsi ini berorientasi pada kampanye minat baca masyarakat luas, bukan penjaminan akses pendidikan berjenjang bagi peserta didik.",
+        "E": "Opsi ini terbatas pada penyediaan fasilitas jaringan internet sekolah tanpa menjamin keterjangkauan biaya pendidikan anak bangsa."
+      },
+      "mnemonic": "Nasionalisme Ki Hadjar Dewantara fokus pada pemerataan hak belajar anak di daerah terpencil.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-025"
+  },
+  {
+    "id": "TWK-NAS-124",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Strategi Menghadapi Ancaman Bidang Politik",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Bangsa Indonesia harus menunjukkan diri sebagai negara yang kuat dan mandiri, tahan uji, serta mampu mengelola konflik kepentingan tanpa meninggalkan kemitraan dan kerja sama dengan negara lain dalam hubungan yang seimbang. Hal ini sangat diperlukan dalam strategi mengatasi ancaman di bidang...",
+    "options": {
+      "A": "Bidang politik dalam hubungan antarnegara",
+      "B": "Bidang sosial dan budaya masyarakat",
+      "C": "Bidang ekonomi dan perdagangan bebas",
+      "D": "Bidang pertahanan dan keamanan negara",
+      "E": "Bidang ideologi dan falsafah bangsa"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 3B & Sumbu 5 (Ancaman Politik Luar Negeri dibandingkan Bidang Lain)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #29 | 34:36–39:38]"
+      ],
+      "primary_ref": "Strategi Mengatasi Ancaman Bidang Politik (Kedaulatan dan Diplomasi Luar Negeri)"
+    },
+    "rationale": {
+      "key_reason": "Pengelolaan konflik kepentingan dan kemitraan seimbang dengan negara lain merupakan inti diplomasi dalam hubungan internasional. Aktivitas kedaulatan serta kerja sama antarnegara termasuk strategi pertahanan menghadapi ancaman di bidang politik.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena kedaulatan mengelola konflik kepentingan serta diplomasi kemitraan antarnegara merupakan instrumen utama bidang politik.",
+        "B": "Opsi ini keliru karena ancaman sosial budaya berfokus pada pergeseran gaya hidup, konsumerisme, dan lunturnya nilai tradisi lokal.",
+        "C": "Opsi ini kurang tepat karena soal menyoroti pengelolaan konflik kepentingan diplomatik secara luas, bukan sekadar transaksi perdagangan atau pasar.",
+        "D": "Opsi ini gugur karena ancaman pertahanan dan keamanan berkaitan dengan agresi militer, spionase, separatisme, dan pelanggaran wilayah.",
+        "E": "Opsi ini tidak sesuai karena ancaman ideologi menyasar masuknya paham yang bertentangan dengan dasar negara Pancasila."
+      },
+      "mnemonic": "Kelola konflik kepentingan dan kemitraan seimbang antarnegara adalah strategi bidang politik.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-026"
+  },
+  {
+    "id": "TWK-NAS-125",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nasionalisme Ekonomi di Era Toko Daring",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Cara belanja dewasa ini mengalami perubahan karena teknologi yang berkembang pesat membuat toko online menjamur. Kondisi tersebut berdampak pada membanjirnya produk luar negeri yang mudah dan cepat dibeli. Menyikapi hal ini, sebagai generasi penerus bangsa yang memiliki jiwa nasionalisme tinggi sebaiknya...",
+    "options": {
+      "A": "Menggunakan kemajuan teknologi untuk menanamkan gerakan mencintai produk lokal",
+      "B": "Menghindari penggunaan teknologi dalam berbelanja dan lebih memilih membeli produk di pasar lokal",
+      "C": "Memberikan bantuan biaya kepada pelaku usaha UMKM agar bisa lebih berkembang",
+      "D": "Menggunakan kemajuan teknologi untuk memajukan persatuan dan kesatuan bangsa",
+      "E": "Menggunakan kemajuan teknologi untuk mempromosikan produk dalam negeri ke pasar internasional"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 4 & Sumbu 5 (Pemanfaatan Teknologi untuk Produk Lokal dibandingkan Sikap Menolak)",
+    "decision_tree_node": "Sumbu 4",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #28 | 05:00–09:30]"
+      ],
+      "primary_ref": "Cinta Tanah Air dan Kemandirian Ekonomi Nasional (Klaster 1)"
+    },
+    "rationale": {
+      "key_reason": "Banjir produk impor melalui toko daring harus dihadapi dengan memanfaatkan teknologi itu sendiri untuk memperkuat kecintaan terhadap produk buatan dalam negeri. Langkah ini menumbuhkan kemandirian ekonomi tanpa bersikap antiteknologi.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena memadukan kecakapan memanfaatkan teknologi digital dengan gerakan membela produk buatan lokal.",
+        "B": "Opsi ini gugur karena bersikap anti terhadap kemajuan teknologi belanja modern. Sikap menutup diri bukan solusi adaptif di era digital.",
+        "C": "Opsi ini kurang inklusif dan tidak menjawab masalah penggunaan teknologi dalam mengubah perilaku konsumen yang lebih suka barang impor.",
+        "D": "Opsi ini terlalu umum dan tidak menyentuh akar masalah pada narasi, yaitu serbuan produk luar negeri melalui toko daring.",
+        "E": "Opsi ini melenceng dari kebutuhan utama narasi yang menuntut penguatan minat belanja produk lokal di pasar domestik."
+      },
+      "mnemonic": "Hadapi serbuan produk impor di toko daring dengan menggerakkan cinta produk lokal lewat teknologi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-027"
+  },
+  {
+    "id": "TWK-NAS-126",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Perwujudan Nilai-Nilai Nasionalisme",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan nilai-nilai berikut ini! 1) Rela berkorban untuk kepentingan bangsa dan negara. 2) Toleransi antarumat beragama. 3) Mengutamakan musyawarah untuk mufakat. 4) Menumbuhkan sikap cinta tanah air. 5) Bangga sebagai bangsa Indonesia dan bertanah air Indonesia. 6) Kemakmuran yang merata bagi seluruh rakyat Indonesia. Berdasarkan nilai-nilai tersebut, yang merupakan perwujudan nilai-nilai nasionalisme adalah...",
+    "options": {
+      "A": "3, 4, dan 6",
+      "B": "4, 5, dan 6",
+      "C": "1, 2, dan 5",
+      "D": "1, 2, dan 3",
+      "E": "1, 4, dan 5"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 1 & Klaster 4 (Nilai Kebangsaan Sila ke-3 dibandingkan Sila Lain)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "hierarki_sikap_kebangsaan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #28 | 24:00–26:43]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Butir Sila ke-3: Persatuan Indonesia)"
+    },
+    "rationale": {
+      "key_reason": "Rela berkorban demi bangsa, cinta tanah air, dan bangga sebagai bangsa Indonesia merupakan wujud langsung nilai nasionalisme dalam sila ketiga. Sementara poin lainnya merujuk langsung pada sila keagamaan, musyawarah, dan keadilan sosial.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena memasukkan musyawarah sila keempat pada nomor 3 dan pemerataan kemakmuran sila kelima pada nomor 6.",
+        "B": "Opsi ini salah karena menyertakan poin 6 tentang kemakmuran merata yang termasuk tujuan sila kelima keadilan sosial.",
+        "C": "Opsi ini gugur karena mencantumkan toleransi beragama pada nomor 2 yang merupakan ranah khusus sila pertama Ketuhanan.",
+        "D": "Opsi ini tidak tepat karena menggabungkan poin nomor 2 sila pertama dan nomor 3 sila keempat sekaligus melewatkan cinta tanah air.",
+        "E": "Opsi ini tepat karena menyatukan pengorbanan untuk bangsa pada poin 1, cinta tanah air pada poin 4, dan kebanggaan berbangsa pada poin 5."
+      },
+      "mnemonic": "Nasionalisme berpusat pada rela berkorban, cinta tanah air, dan bangga berbangsa Indonesia.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-028"
+  },
+  {
+    "id": "TWK-NAS-127",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nasionalisme dan Nilai Persatuan Pancasila",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan poin-poin berikut ini! 1) Mengikuti perayaan hari besar nasional. 2) Mendukung Usaha Mikro Kecil Menengah (UMKM) untuk pemberdayaan masyarakat. 3) Mengedepankan dialog antarumat beragama agar tidak terjadi konflik. 4) Aktif dalam kegiatan gotong royong. 5) Aktif dalam organisasi kemasyarakatan. Sikap nasionalisme yang sesuai dengan nilai persatuan di dalam Pancasila terdapat pada nomor...",
+    "options": {
+      "A": "4 dan 5",
+      "B": "1 dan 4",
+      "C": "1 dan 2",
+      "D": "1 dan 3",
+      "E": "2 dan 4"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 4 Q3 (Nilai Persatuan Sila ke-3 dibandingkan Sila ke-1 dan Ekonomi)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #28 | 39:50–43:05]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Butir Sila ke-3 Pancasila); Klaster 4"
+    },
+    "rationale": {
+      "key_reason": "Peringatan hari besar nasional menumbuhkan identitas bersama, sedangkan gotong royong mempererat ikatan sosial warga. Keduanya mencerminkan nilai persatuan sila ketiga Pancasila.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena keaktifan dalam organisasi kemasyarakatan pada nomor 5 belum tentu mencerminkan semangat persatuan nasional secara langsung.",
+        "B": "Opsi ini tepat karena memadukan perayaan kebangsaan pada nomor 1 dan kerja sama gotong royong warga pada nomor 4.",
+        "C": "Opsi ini keliru karena pemberdayaan UMKM pada nomor 2 lebih mengarah pada penguatan ekonomi kerakyatan sila kelima.",
+        "D": "Opsi ini gugur karena dialog antarumat beragama pada nomor 3 merupakan pengamalan nilai ketuhanan pada sila pertama.",
+        "E": "Opsi ini melenceng karena menggabungkan pemberdayaan ekonomi UMKM pada nomor 2 dan mengabaikan perayaan hari besar nasional."
+      },
+      "mnemonic": "Persatuan Sila 3 tampak pada perayaan hari nasional dan gotong royong warga.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-029"
+  },
+  {
+    "id": "TWK-NAS-128",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Penanganan Konflik SARA oleh Masyarakat",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dalam mengatasi konflik SARA (Suku, Agama, Ras, dan Antargolongan) di Indonesia, sikap nasionalisme yang tepat untuk diterapkan oleh masyarakat adalah...",
+    "options": {
+      "A": "Merayakan perbedaan melalui festival nasional lintas suku dan agama",
+      "B": "Tidak mengganggu pelaksanaan ibadah umat beragama lain di sekitarnya",
+      "C": "Mendorong dialog antarkelompok untuk mencapai kesepakatan bersama",
+      "D": "Mengembangkan pendidikan multikulturalisme untuk meningkatkan toleransi",
+      "E": "Menyebarkan informasi perdamaian dan persatuan melalui media sosial"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 5 (Resolusi Konflik Aktif dibandingkan Pencegahan Umum)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "salah_level_konsep",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #23 | 17:23–20:16]"
+      ],
+      "primary_ref": "Resolusi Konflik Sosial dan Persatuan Nasional (UU No. 7 Tahun 2012)"
+    },
+    "rationale": {
+      "key_reason": "Kata kunci mengatasi konflik menandakan perselisihan SARA sudah berlangsung dan membutuhkan penyelesaian langsung. Dialog antarkelompok untuk mencapai kesepakatan bersama menjadi langkah resolusi paling tepat untuk menghentikan konflik.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena perayaan festival budaya bersifat apresiasi preventif saat situasi damai, bukan cara meredam konflik yang sedang terjadi.",
+        "B": "Opsi ini hanya menunjukkan sikap pasif menjaga kerukunan antaragama dan belum menyelesaikan pertikaian antarkelompok suku atau golongan.",
+        "C": "Opsi ini tepat karena dialog langsung mempertemukan pihak yang bertikai untuk merumuskan kesepakatan damai yang mengakhiri konflik.",
+        "D": "Opsi ini bersifat pendidikan jangka panjang untuk pencegahan, bukan tindakan cepat mengatasi konflik SARA yang sudah pecah.",
+        "E": "Opsi ini hanya menyentuh kampanye opini di media sosial tanpa menyentuh akar penyelesaian sengketa antarkelompok."
+      },
+      "mnemonic": "Jika konflik sudah terjadi, atasi dengan dialog antarkelompok menuju kesepakatan damai.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-030"
+  },
+  {
+    "id": "TWK-NAS-129",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nasionalisme dibandingkan Liberalisme",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Meskipun negara-negara berpaham liberalisme sering dianggap lebih maju, Soekarno menilai nasionalisme lebih cocok bagi bangsa Indonesia. Mengapa Indonesia memilih nasionalisme dibandingkan liberalisme?",
+    "options": {
+      "A": "Karena nasionalisme lebih mudah diterima oleh masyarakat Indonesia yang plural",
+      "B": "Karena nasionalisme dapat menyatukan berbagai kelompok etnis dan budaya di Indonesia",
+      "C": "Karena nasionalisme lebih mengedepankan eksklusivitas dibandingkan liberalisme",
+      "D": "Karena liberalisme dianggap kurang cocok dengan struktur masyarakat tradisional Indonesia",
+      "E": "Karena persamaan senasib dan seperjuangan di antara masyarakat Indonesia"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 5 & Klaster 4 Q3 (Fungsi Pemersatu Kemajemukan dibandingkan Aspek Historis)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "kebalikan_logika_soal",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #23 | 24:09–28:10]"
+      ],
+      "primary_ref": "Pemikiran Nasionalisme Soekarno (Sidang BPUPKI 1 Juni 1945)"
+    },
+    "rationale": {
+      "key_reason": "Liberalisme berpusat pada kebebasan individu yang berisiko memecah ikatan sosial masyarakat majemuk. Nasionalisme Indonesia dipilih karena mampu mempersatukan ratusan suku, etnis, dan budaya dalam satu cita-cita kebangsaan.",
+      "option_analysis": {
+        "A": "Opsi ini belum menjelaskan fungsi aktif nasionalisme, melainkan hanya menyebut tingkat penerimaan sosial masyarakat.",
+        "B": "Opsi ini tepat karena menjawab langsung alasan Indonesia membutuhkan ideologi kolektif yang merekatkan keragaman etnis dan budaya.",
+        "C": "Opsi ini keliru karena nasionalisme Indonesia bersifat inklusif dan kekeluargaan, bukan eksklusif atau menutup diri.",
+        "D": "Opsi ini hanya menyoroti ketidaksesuaian dengan tradisi lama tanpa menegaskan kekuatan nasionalisme dalam menyatukan bangsa modern.",
+        "E": "Opsi ini menjelaskan faktor historis pendorong lahirnya pergerakan nasional, bukan alasan strategis mempertahankan persatuan majemuk."
+      },
+      "mnemonic": "Indonesia memilih nasionalisme daripada liberalisme karena mampu menyatukan etnis dan budaya.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-031"
+  },
+  {
+    "id": "TWK-NAS-130",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Menangkal Hoaks Kesehatan Melalui Literasi Digital",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Di tengah pandemi Covid-19, banyak berita hoaks beredar mengenai vaksinasi, termasuk klaim bahwa vaksin mengandung cip pengendali populasi. Berita tersebut menyebar luas di media sosial dan membuat banyak warga ragu divaksin. Dalam konteks masa kini, tindakan nasionalisme yang tepat agar hal serupa tidak terulang adalah...",
+    "options": {
+      "A": "Mengedepankan semangat persatuan dan kesatuan agar terhindar dari berita hoaks",
+      "B": "Menggunakan sumber media yang kredibel dan terpercaya sebagai sumber informasi",
+      "C": "Mengampanyekan bahaya penyebaran berita hoaks kepada masyarakat luas",
+      "D": "Melaporkan penyebaran berita hoaks kepada pihak berwajib",
+      "E": "Memberikan pendidikan literasi digital kepada masyarakat"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Sumbu 1 & Sumbu 5 (Pencegahan Akar Masalah Disinformasi dibandingkan Tindakan Reaktif)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "dampak_turunan",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #23 | 28:18–30:54]"
+      ],
+      "primary_ref": "Ketahanan Nasional Era Digital; Gerakan Nasional Literasi Digital"
+    },
+    "rationale": {
+      "key_reason": "Penyebaran hoaks di media sosial terjadi karena banyak warga belum mampu menyaring kebenaran informasi secara mandiri. Pendidikan literasi digital membekali masyarakat keterampilan verifikasi jangka panjang agar tidak mudah terprovokasi.",
+      "option_analysis": {
+        "A": "Opsi ini terlalu abstrak karena seruan persatuan tidak otomatis memberi kemampuan teknis menyaring berita palsu di media sosial.",
+        "B": "Opsi ini hanya menggambarkan kebiasaan individu dalam memilih sumber berita, belum mencegah kerentanan masyarakat luas terhadap hoaks.",
+        "C": "Opsi ini sekadar memberi peringatan bahaya tanpa melatih kecakapan kritis warga dalam memeriksa kebenaran konten digital.",
+        "D": "Opsi ini bersifat penindakan hukum setelah hoaks terlanjur beredar dan menimbulkan keresahan publik.",
+        "E": "Opsi ini tepat karena menjawab akar persoalan secara menyeluruh dengan membekali warga kecakapan berpikir kritis di ruang digital."
+      },
+      "mnemonic": "Agar warga tidak termakan hoaks media sosial, berikan pendidikan literasi digital.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-032"
+  },
+  {
+    "id": "TWK-NAS-131",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Peran Indonesia dalam Penyelesaian Konflik Internasional",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dalam konteks nasionalisme dan politik luar negeri, Indonesia memiliki peran penting dalam menyikapi konflik Israel–Palestina. Apa peran tepat yang dapat dilakukan Indonesia untuk mendorong penyelesaian konflik tersebut?",
+    "options": {
+      "A": "Mendorong PBB agar lebih aktif dalam menangani konflik Israel–Palestina",
+      "B": "Mengirimkan bantuan kemanusiaan seperti bantuan medis dan tenaga kesehatan",
+      "C": "Mendukung kemerdekaan Palestina dengan mengirim bantuan militer",
+      "D": "Memboikot seluruh produk buatan Israel di pasar perdagangan nasional",
+      "E": "Menghentikan semua hubungan diplomatik dengan Israel dan negara-negara yang mendukung Israel"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 4 & Sumbu 5 (Diplomasi Multilateral Penyelesaian Konflik dibandingkan Bantuan Darurat)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #23 | 31:03–35:22]"
+      ],
+      "primary_ref": "Pembukaan UUD NRI Tahun 1945 Alinea ke-4; Politik Luar Negeri Bebas Aktif"
+    },
+    "rationale": {
+      "key_reason": "Pertanyaan menuntut langkah penyelesaian konflik sesuai prinsip politik luar negeri bebas aktif yang menjunjung perdamaian. Mendorong Perserikatan Bangsa-Bangsa berperan aktif merupakan jalur diplomasi multilateral yang sah untuk menghentikan pertikaian.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menempuh jalur diplomasi internasional melalui lembaga resmi dunia untuk menyelesaikan akar konflik secara damai.",
+        "B": "Opsi ini membantu meringankan penderitaan korban kemanusiaan, tetapi belum menjadi langkah politik penyelesaian konflik bersenjata.",
+        "C": "Opsi ini keliru karena pengiriman bantuan militer bertentangan dengan prinsip diplomasi damai politik bebas aktif Indonesia.",
+        "D": "Opsi ini merupakan bentuk tekanan ekonomi sepihak warga dan bukan mekanisme resmi penyelesaian konflik antarnegara.",
+        "E": "Opsi ini gugur akibat sikap absolutisme memutus hubungan dengan banyak negara pendukung yang justru menutup ruang diplomasi."
+      },
+      "mnemonic": "Penyelesaian konflik global sesuai bebas aktif ditempuh lewat diplomasi aktif di PBB.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-033"
+  },
+  {
+    "id": "TWK-NAS-132",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Menumbuhkan Cinta Tanah Air Ala Sumpah Pemuda",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Generasi muda Indonesia diharapkan mampu melanjutkan semangat nasionalisme para pemuda saat peristiwa Sumpah Pemuda. Salah satu cara efektif untuk menumbuhkan rasa cinta tanah air di kalangan generasi muda sesuai semangat Sumpah Pemuda adalah...",
+    "options": {
+      "A": "Menggelar forum diskusi tentang keberagaman dan kebangsaan",
+      "B": "Menggalang bantuan dana kemanusiaan untuk korban bencana alam",
+      "C": "Menggelar festival pertunjukan seni dan budaya daerah",
+      "D": "Membatasi peran bahasa asing agar fokus pada budaya nasional",
+      "E": "Bersama-sama membersihkan lingkungan tempat tinggal sekitar"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 5 (Dialog Gagasan Pemuda Lintas Latar Belakang dibandingkan Aktivitas Umum)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #23 | 35:29–39:55]"
+      ],
+      "primary_ref": "Kongres Pemuda II 28 Oktober 1928 (Sumpah Pemuda)"
+    },
+    "rationale": {
+      "key_reason": "Sumpah Pemuda lahir dari pertemuan gagasan para pemuda lintas daerah yang berdiskusi menyatukan visi kebangsaan. Menggelar forum diskusi kebangsaan menumbuhkan kesadaran kritis dan persatuan generasi muda masa kini.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena mewarisi langsung metode dialog intelektual pemuda 1928 dalam merawat persatuan di tengah keberagaman.",
+        "B": "Opsi ini lebih mencerminkan kepedulian sosial kemanusiaan sila kedua daripada penguatan wawasan kebangsaan Sumpah Pemuda.",
+        "C": "Opsi ini hanya menampilkan hiburan pertunjukan seni daerah tanpa menyentuh dialog gagasan persatuan dan kebangsaan.",
+        "D": "Opsi ini gugur karena bersikap sempit membatasi penguasaan bahasa asing, padahal pemuda Indonesia perlu cakap bergaul di dunia global.",
+        "E": "Opsi ini merupakan kegiatan kerja bakti lingkungan sehari-hari yang terlalu sempit terhadap semangat persatuan nasional pemuda."
+      },
+      "mnemonic": "Sumpah Pemuda lahir dari dialog gagasan pemuda; hidupkan kembali lewat forum kebangsaan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-034"
+  },
+  {
+    "id": "TWK-NAS-133",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nasionalisme Inklusif dan Filter Budaya Asing",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan poin-poin berikut ini! 1) Menjaga nama baik Indonesia saat berada di luar negeri. 2) Menolak segala jenis pengaruh budaya asing yang masuk ke Indonesia. 3) Mengenalkan adat dan budaya Indonesia di kalangan internasional. 4) Menggunakan bahasa daerah saat mengikuti musyawarah lintas adat. 5) Menolak budaya asing yang tidak sejalan dengan nilai-nilai Pancasila. Sikap nasionalisme ditunjukkan oleh nomor...",
+    "options": {
+      "A": "1, 3, dan 5",
+      "B": "2, 3, dan 4",
+      "C": "2, 4, dan 5",
+      "D": "1, 2, dan 3",
+      "E": "3, 4, dan 5"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 4 (Filter Budaya Selektif dibandingkan Penolakan Mutlak dan Eksklusivisme)",
+    "decision_tree_node": "Sumbu 4",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "konteks_sila_melenceng"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #23 | 40:04–42:41]"
+      ],
+      "primary_ref": "Sumbu 4 Moderasi dan Inklusivitas Nasionalisme (08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md)"
+    },
+    "rationale": {
+      "key_reason": "Nasionalisme Indonesia bersifat inklusif dengan tetap menyaring pengaruh luar berdasarkan Pancasila dan memelihara bahasa persatuan. Poin menjaga nama baik, mempromosikan budaya nasional, dan menolak budaya yang bertentangan Pancasila tepat menggambarkan sikap tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena memadukan kehormatan bangsa di luar negeri, diplomasi budaya, dan penyaringan nilai asing secara selektif.",
+        "B": "Opsi ini keliru karena memuat poin 2 yang menolak semua budaya asing secara mutlak dan poin 4 yang memaksakan bahasa daerah dalam forum lintas adat.",
+        "C": "Opsi ini gugur karena menggabungkan sikap ekstrem poin 2 dan perilaku eksklusif berbahasa daerah pada poin 4.",
+        "D": "Opsi ini salah karena menyertakan poin 2 tentang penolakan menyeluruh terhadap seluruh budaya asing tanpa seleksi.",
+        "E": "Opsi ini tidak tepat karena memasukkan poin 4 yang mengabaikan fungsi bahasa Indonesia sebagai bahasa pemersatu antarsuku."
+      },
+      "mnemonic": "Nasionalisme inklusif menyaring budaya asing dengan Pancasila dan memakai bahasa pemersatu.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-035"
+  },
+  {
+    "id": "TWK-NAS-134",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Penguatan Semangat Nasionalisme Inklusif",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan tindakan berikut! 1) Menyelenggarakan pameran budaya yang menampilkan keragaman suku dan budaya Indonesia. 2) Mewajibkan penggunaan bahasa Indonesia dalam semua iklan dan papan nama di kota. 3) Mengadakan lomba debat bertema kebangsaan di kalangan pelajar dari berbagai daerah. 4) Membatasi impor produk luar negeri untuk mendukung produk lokal meski kualitas belum optimal. 5) Mengembangkan program pertukaran pelajar ASEAN untuk memperluas wawasan internasional. Tindakan yang tepat untuk memperkuat nasionalisme terdapat pada nomor...",
+    "options": {
+      "A": "1 dan 5",
+      "B": "2 dan 3",
+      "C": "3 dan 5",
+      "D": "1 dan 3",
+      "E": "2 dan 4"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 4 (Promosi Kebangsaan Konstruktif dibandingkan Pembatasan Kaku)",
+    "decision_tree_node": "Sumbu 4",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #23 | 47:18–52:35]"
+      ],
+      "primary_ref": "Sumbu 4 Inklusivitas Nasionalisme; UU No. 24 Tahun 2009"
+    },
+    "rationale": {
+      "key_reason": "Pameran keragaman budaya dan lomba debat kebangsaan antardaerah langsung menumbuhkan kebanggaan serta dialog persatuan antarwarga. Keduanya memperkuat nasionalisme tanpa bersikap kaku menutup ruang interaksi global.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena pertukaran pelajar ASEAN pada poin 5 lebih berfokus pada wawasan global daripada penguatan ikatan kebangsaan internal.",
+        "B": "Opsi ini keliru karena poin 2 memaksakan bahasa Indonesia secara mutlak pada semua papan nama tanpa memberi ruang bahasa asing yang wajar.",
+        "C": "Opsi ini melenceng karena menggabungkan lomba debat kebangsaan dengan perluasan wawasan internasional pada nomor 5.",
+        "D": "Opsi ini tepat karena memadukan pengenalan keragaman budaya nusantara pada poin 1 dan dialog kebangsaan antardaerah pada poin 3.",
+        "E": "Opsi ini gugur karena memuat poin 2 yang terlalu membatasi dan poin 4 yang melindungi produk tanpa mendorong peningkatan mutu."
+      },
+      "mnemonic": "Perkuat nasionalisme lewat pameran budaya nusantara dan debat kebangsaan antardaerah.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-036"
+  },
+  {
+    "id": "TWK-NAS-135",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nasionalisme dalam Bingkai Bhinneka Tunggal Ika",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan sikap-sikap berikut ini! 1) Memfilter budaya asing yang bertentangan dengan Pancasila. 2) Menghargai dan menghormati keberagaman Indonesia. 3) Rela berkorban demi kepentingan bangsa dan negara. 4) Menggunakan bahasa Indonesia sebagai bahasa persatuan. 5) Menaati hukum dan peraturan yang berlaku. 6) Membangun hubungan yang rukun dan harmonis antarindividu dan masyarakat. Sikap nasionalisme dalam konteks Bhinneka Tunggal Ika ditunjukkan oleh nomor...",
+    "options": {
+      "A": "2, 4, dan 6",
+      "B": "3, 4, dan 5",
+      "C": "3, 5, dan 6",
+      "D": "1, 4, dan 6",
+      "E": "1, 2, dan 4"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 7 (Prinsip Persatuan dalam Keberagaman Bhinneka Tunggal Ika)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "salah_level_konsep",
+      "konteks_sila_melenceng"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #23 | 52:42–59:17]"
+      ],
+      "primary_ref": "Prinsip Bhinneka Tunggal Ika (Klaster 7); PP No. 66 Tahun 1951"
+    },
+    "rationale": {
+      "key_reason": "Konteks Bhinneka Tunggal Ika menekankan cara hidup bersatu dan harmonis di tengah perbedaan suku, budaya, serta bahasa daerah. Menghargai keberagaman, memakai bahasa pemersatu, dan menjaga kerukunan antarwarga menjawab langsung tema tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena memadukan penghormatan keragaman pada poin 2, bahasa persatuan pada poin 4, dan kerukunan sosial pada poin 6.",
+        "B": "Opsi ini keliru karena poin 3 lebih merujuk pada bela negara dan poin 5 merujuk pada kepatuhan hukum umum.",
+        "C": "Opsi ini salah karena mengabaikan penghormatan keberagaman dan bahasa persatuan serta memasukkan poin 3 dan 5.",
+        "D": "Opsi ini kurang tepat karena poin 1 berfokus pada penyaringan budaya luar, bukan pengelolaan harmonisasi keberagaman internal.",
+        "E": "Opsi ini melenceng karena mengganti keharmonisan sosial pada poin 6 dengan penyaringan budaya asing pada poin 1."
+      },
+      "mnemonic": "Bhinneka Tunggal Ika menuntut hargai keragaman, bahasa pemersatu, dan hidup rukun.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-037"
+  },
+  {
+    "id": "TWK-NAS-136",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Menjaga Identitas Nasional di Era Digital",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Dalam sidang BPUPKI, tokoh seperti Soekarno dan Mohammad Hatta menekankan pentingnya mempertahankan identitas nasional di tengah keragaman budaya, suku, dan agama. Di era globalisasi dan digitalisasi saat ini, tantangan menjaga identitas nasional semakin kompleks. Strategi tepat untuk menjaga identitas nasional Indonesia sejalan dengan nilai BPUPKI adalah...",
+    "options": {
+      "A": "Mendorong masyarakat mengadopsi budaya asing sepenuhnya demi kemajuan teknologi dan ekonomi",
+      "B": "Menghilangkan seluruh unsur lokal dalam produk dan layanan yang bersifat global",
+      "C": "Meningkatkan kontrol ketat pemerintah terhadap media sosial untuk membatasi pengaruh asing",
+      "D": "Mengintegrasikan nilai-nilai budaya lokal ke dalam kurikulum pendidikan nasional",
+      "E": "Menyusun regulasi ketat terhadap budaya asing dan mengurangi kolaborasi internasional"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 4 (Pelestarian Konstruktif melalui Pendidikan dibandingkan Pembatasan Kaku)",
+    "decision_tree_node": "Sumbu 4",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #21 | 34:08–41:17]"
+      ],
+      "primary_ref": "Nilai Kebangsaan Sidang BPUPKI 1945; UU No. 20 Tahun 2003"
+    },
+    "rationale": {
+      "key_reason": "Menjaga identitas nasional di tengah arus digital memerlukan pewarisan nilai budaya secara berkelanjutan melalui jalur pendidikan. Memasukkan nilai budaya lokal ke kurikulum nasional memperkuat jati diri generasi muda tanpa menutup diri dari dunia.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena mendorong adopsi budaya asing secara penuh justru mengikis kepribadian dan identitas bangsa sendiri.",
+        "B": "Opsi ini salah karena menghapus unsur lokal berarti meniadakan ciri khas bangsa yang diperjuangkan para pendiri negara.",
+        "C": "Opsi ini gugur akibat pendekatan pengawasan ketat yang berpotensi membatasi kebebasan berekspresi di ruang digital.",
+        "D": "Opsi ini tepat karena menanamkan nilai budaya lokal secara terstruktur melalui pendidikan nasional demi ketahanan identitas jangka panjang.",
+        "E": "Opsi ini terjebak absolutisme dengan mengurangi kerja sama internasional, padahal Indonesia memerlukan pergaulan global yang setara."
+      },
+      "mnemonic": "Jaga identitas nasional secara konstruktif lewat integrasi budaya lokal ke kurikulum pendidikan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-038"
+  },
+  {
+    "id": "TWK-NAS-137",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Implementasi Pancasila sebagai Pandangan Hidup",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Kedudukan Pancasila sebagai pandangan hidup bangsa Indonesia diimplementasikan dalam kehidupan bernegara dengan cara...",
+    "options": {
+      "A": "Berpartisipasi dalam pembangunan ekonomi negara",
+      "B": "Berpartisipasi aktif dalam pemilihan umum",
+      "C": "Mendorong anak-anak untuk mendapatkan pendidikan",
+      "D": "Mematuhi hukum dan peraturan yang dibuat negara",
+      "E": "Berpartisipasi dalam perayaan festival budaya daerah"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 5A & Sumbu 1 (Kepatuhan pada Kaidah Hukum Merangkum Perilaku Warga)",
+    "decision_tree_node": "Klaster 5A",
+    "trap_tags": [
+      "parsial_tanpa_kunci_narasi",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #18 | 09:39–12:54]"
+      ],
+      "primary_ref": "Kedudukan Pancasila sebagai Pandangan Hidup dan Sumber Hukum (Klaster 5A)"
+    },
+    "rationale": {
+      "key_reason": "Seluruh aktivitas warga dalam ekonomi, pemilu, pendidikan, maupun kebudayaan berjalan tertib apabila warga menaati aturan hukum yang berlaku. Kepatuhan terhadap hukum dan peraturan negara merangkum pengamalan nyata pandangan hidup dalam bernegara.",
+      "option_analysis": {
+        "A": "Opsi ini hanya mencakup satu sektor parsial, yaitu keterlibatan dalam kegiatan ekonomi tanpa mewakili bidang kehidupan lain.",
+        "B": "Opsi ini terbatas pada partisipasi politik lima tahunan sehingga belum merangkum pedoman perilaku hidup bernegara sehari-hari.",
+        "C": "Opsi ini hanya menyentuh tanggung jawab sektor pendidikan anak dan tidak mewakili keseluruhan tatanan hidup warga negara.",
+        "D": "Opsi ini tepat karena kepatuhan terhadap hukum yang bersumber pada Pancasila menjadi payung bagi ketertiban seluruh aspek kehidupan warga.",
+        "E": "Opsi ini bersifat parsial pada kegiatan perayaan seni budaya dan belum mencerminkan ketaatan menyeluruh pada norma berbangsa."
+      },
+      "mnemonic": "Patuhi hukum negara adalah payung besar yang merangkum seluruh implementasi warga.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-039"
+  },
+  {
+    "id": "TWK-NAS-138",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Pergerakan Nasional: Program Indische Partij",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Indische Partij adalah partai politik pertama pada masa pergerakan nasional yang didirikan pada 25 Desember 1912 oleh Tiga Serangkai, yaitu E.F.E. Douwes Dekker, Tjipto Mangoenkoesoemo, dan Ki Hadjar Dewantara. Indische Partij bercita-cita menumbuhkan semangat nasionalisme Indonesia melalui berbagai program untuk kemajuan bangsa. Berikut ini yang bukan merupakan program Indische Partij adalah...",
+    "options": {
+      "A": "Program pendidikan yang ditujukan untuk kepentingan Hindia",
+      "B": "Memperjuangkan kesetaraan hak-hak bagi penduduk Hindia",
+      "C": "Memperkuat pengaruh pro-Hindia dalam sistem pemerintahan",
+      "D": "Menanamkan cita-cita nasional Hindia untuk mencapai kemerdekaan",
+      "E": "Meningkatkan kesadaran akan pentingnya persatuan dan chauvinisme bangsa Indonesia"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 1B Q1 (Paham Penghambat Chauvinisme dibandingkan Program Nasionalisme Inklusif)",
+    "decision_tree_node": "Klaster 1B Q1",
+    "trap_tags": [
+      "paham_penghambat_nasionalisme",
+      "kebalikan_logika_soal"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #18 | 16:16–19:45]"
+      ],
+      "primary_ref": "Sejarah Pergerakan Nasional: Program Indische Partij (1912); Klaster 1B"
+    },
+    "rationale": {
+      "key_reason": "Indische Partij memperjuangkan persatuan dan kesetaraan semua golongan di Hindia Belanda secara inklusif menuju kemerdekaan. Sebaliknya, chauvinisme merupakan paham mengagungkan bangsa sendiri secara berlebihan sambil merendahkan bangsa lain sehingga bukan program Indische Partij.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena pengajaran yang ditujukan untuk kepentingan Hindia termasuk agenda resmi program pendidikan Indische Partij.",
+        "B": "Opsi ini gugur karena penghapusan kesombongan rasial dan perjuangan persamaan hak merupakan program inti Tiga Serangkai.",
+        "C": "Opsi ini gugur karena memperkuat pengaruh pro-Hindia dalam pemerintahan kolonial memang menjadi strategi politik partai tersebut.",
+        "D": "Opsi ini gugur karena menumbuhkan cita-cita nasional Hindia menuju kemerdekaan adalah tujuan utama pendirian Indische Partij.",
+        "E": "Opsi ini tepat untuk pertanyaan kecuali karena chauvinisme merupakan paham penyimpang yang bertentangan dengan nasionalisme inklusif."
+      },
+      "mnemonic": "Indische Partij menolak chauvinisme; ia memperjuangkan kesetaraan dan cita-cita kemerdekaan Hindia.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-040"
+  },
+  {
+    "id": "TWK-NAS-139",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Kemandirian Ekonomi dan Produk Dalam Negeri",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perekonomian bangsa Indonesia saat ini dihadapkan pada tantangan kemandirian dalam pengembangan kegiatan usaha. Berkaitan dengan hal tersebut, mengapa membeli barang produksi dalam negeri merupakan partisipasi warga negara untuk mempertahankan keutuhan NKRI?",
+    "options": {
+      "A": "Masyarakat dapat memperoleh barang kebutuhan dengan harga murah",
+      "B": "Membentuk kebiasaan hidup sederhana pada masyarakat Indonesia",
+      "C": "Meningkatkan daya beli masyarakat secara umum di pasar",
+      "D": "Membantu memberdayakan usaha ekonomi dalam negeri",
+      "E": "Meningkatkan arus perdagangan antarwilayah dalam negeri"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 5 (Pemberdayaan Kemandirian Usaha Lokal dibandingkan Efek Turunan)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "dampak_turunan",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #18 | 22:37–27:34]"
+      ],
+      "primary_ref": "Kemandirian Ekonomi Nasional dan Cinta Produk Dalam Negeri (Pasal 33 UUD NRI 1945)"
+    },
+    "rationale": {
+      "key_reason": "Narasi soal mengunci tantangan kemandirian dalam pengembangan kegiatan usaha nasional. Membeli produk buatan Indonesia langsung menyalurkan modal bagi pelaku usaha lokal agar mampu mandiri dan berdaya saing.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena tujuan membela produk lokal adalah memperkuat produsen nasional, bukan sekadar berburu harga barang murah.",
+        "B": "Opsi ini tidak relevan dengan tantangan pengembangan usaha nasional karena gaya hidup sederhana berada pada ranah etika konsumsi pribadi.",
+        "C": "Opsi ini kurang tepat karena daya beli masyarakat juga dapat mengalir ke barang impor jika tidak diarahkan pada produsen domestik.",
+        "D": "Opsi ini tepat karena menjawab langsung tantangan kemandirian usaha dengan memberdayakan pelaku ekonomi dalam negeri.",
+        "E": "Opsi ini hanya menyoroti peningkatan volume arus dagang yang dapat saja didominasi produk distributor barang luar negeri."
+      },
+      "mnemonic": "Tantangan kemandirian usaha dijawab langsung dengan memberdayakan ekonomi dalam negeri.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-041"
+  },
+  {
+    "id": "TWK-NAS-140",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Partisipasi Aktif Memperingati Kemerdekaan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Dalam merayakan kemerdekaan Republik Indonesia, berbagai bentuk implementasi bela negara dapat dilakukan oleh warga negara. Di antara pilihan berikut, manakah yang paling tepat mencerminkan partisipasi aktif dan penghormatan terhadap perjuangan kemerdekaan Indonesia?",
+    "options": {
+      "A": "Mengikuti rangkaian kegiatan perayaan kemerdekaan di lingkungan",
+      "B": "Membeli bendera Merah Putih dari pedagang musiman",
+      "C": "Membaca dan mempelajari buku tentang sejarah kemerdekaan",
+      "D": "Mengikuti upacara bendera untuk menghormati jasa pahlawan",
+      "E": "Memasang bendera Merah Putih di halaman depan rumah"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 3 & Klaster 1 Q3 (Syarat Ganda: Partisipasi Aktif dan Penghormatan Pahlawan)",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "separuh_syarat_pelaku",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #17 | 11:34–15:22]"
+      ],
+      "primary_ref": "Nilai Dasar Bela Negara dan Penghormatan Simbol Kemerdekaan (UU No. 24 Tahun 2009)"
+    },
+    "rationale": {
+      "key_reason": "Pertanyaan menuntut dua unsur sekaligus, yaitu keterlibatan aktif warga dalam peringatan kemerdekaan serta penghormatan kepada pejuang bangsa. Mengikuti upacara bendera memenuhi kedua unsur itu secara khidmat dan nyata.",
+      "option_analysis": {
+        "A": "Opsi ini hanya menekankan keikutsertaan pada acara perayaan lingkungan yang sering bersifat hiburan perlombaan.",
+        "B": "Opsi ini sebatas transaksi ekonomi membeli atribut dan belum menunjukkan tindakan penghormatan terhadap perjuangan pahlawan.",
+        "C": "Opsi ini merupakan aktivitas belajar pribadi yang belum mencerminkan partisipasi kolektif merayakan hari kemerdekaan.",
+        "D": "Opsi ini tepat karena upacara bendera menggabungkan kehadiran aktif warga dan penghormatan resmi atas jasa para pahlawan.",
+        "E": "Opsi ini memang wujud penghormatan simbol negara, tetapi tingkat partisipasi aktifnya lebih pasif dibandingkan mengikuti upacara."
+      },
+      "mnemonic": "Gabungan partisipasi aktif dan hormat jasa pahlawan terwujud utuh saat mengikuti upacara.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-042"
+  },
+  {
+    "id": "TWK-NAS-141",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nasionalisme Budaya Sesuai Pasal 32 UUD 1945",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Sikap nasionalisme yang dapat dilakukan dalam kehidupan sehari-hari sesuai dengan amanat Pasal 32 UUD NRI Tahun 1945 adalah...",
+    "options": {
+      "A": "Bangga terhadap bangsa dan negara Indonesia",
+      "B": "Taat terhadap peraturan hukum yang berlaku",
+      "C": "Mengikuti upacara bendera nasional dengan khidmat",
+      "D": "Menjaga wibawa bendera Merah Putih dalam kehidupan sehari-hari",
+      "E": "Melestarikan dan mengembangkan budaya daerah"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 6 (Substansi Kebudayaan Nasional Pasal 32 UUD NRI Tahun 1945)",
+    "decision_tree_node": "Klaster 6",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "salah_pasal_uud"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #16 | 01:15–04:09]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 32 ayat (1) dan ayat (2) tentang Kebudayaan dan Bahasa Daerah"
+    },
+    "rationale": {
+      "key_reason": "Pasal 32 UUD NRI Tahun 1945 mengatur jaminan negara atas kebebasan masyarakat memelihara kebudayaan nasional serta menghormati bahasa daerah. Melestarikan budaya daerah menjadi wujud langsung nasionalisme berdasarkan pasal tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini merupakan sikap nasionalisme secara umum dan tidak merujuk secara khusus pada substansi Pasal 32.",
+        "B": "Opsi ini merujuk pada kepatuhan terhadap negara hukum yang diatur dalam Pasal 1 ayat (3) dan Pasal 27 ayat (1).",
+        "C": "Opsi ini berkaitan dengan penghormatan simbol bendera negara yang diatur dalam Pasal 35 UUD NRI Tahun 1945.",
+        "D": "Opsi ini juga merujuk pada atribut kenegaraan bendera Merah Putih dalam Pasal 35, bukan pasal kebudayaan.",
+        "E": "Opsi ini tepat karena memelihara dan mengembangkan budaya daerah merupakan inti amanat Pasal 32 UUD NRI Tahun 1945."
+      },
+      "mnemonic": "Pasal 32 UUD 1945 berbicara tentang kebudayaan nasional dan pemeliharaan bahasa daerah.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-043"
+  },
+  {
+    "id": "TWK-NAS-142",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Prinsip Kesamaan Hukum, Hak, dan Kewajiban",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Dalam semangat nasionalisme, antara hukum, hak, dan kewajiban diatur sedemikian rupa agar warga masyarakat dapat hidup berdampingan dalam bingkai persatuan. Hubungan antara hukum, hak, dan kewajiban terhadap prinsip nasionalisme adalah...",
+    "options": {
+      "A": "Setiap orang hendaknya mematuhi hukum dengan melaksanakan kewajiban dengan penuh tanggung jawab",
+      "B": "Setiap orang memiliki kedudukan yang sama di depan hukum, hak, dan kewajiban",
+      "C": "Setiap orang memiliki hak yang sama tetapi memiliki kewajiban yang berbeda",
+      "D": "Setiap orang memiliki kewajiban menaati hukum dan peraturan yang berlaku",
+      "E": "Setiap orang hendaknya melaksanakan kewajiban dan hak secara bersamaan"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 3 & Klaster 6 (Kesamaan Kedudukan Equality dibandingkan Unsur Parsial)",
+    "decision_tree_node": "Sumbu 3",
+    "trap_tags": [
+      "separuh_syarat_pelaku",
+      "kebalikan_logika_soal"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #16 | 04:17–09:13]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 27 ayat (1); Pilar Nasionalisme (Equality)"
+    },
+    "rationale": {
+      "key_reason": "Soal menanyakan hubungan ketiga variabel sekaligus, yakni hukum, hak, dan kewajiban dalam prinsip kesetaraan nasionalisme. Prinsip kesamaan kedudukan warga negara menjamin setiap orang setara di hadapan hukum, hak, serta kewajibannya.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena hanya menyebut kepatuhan hukum dan pelaksanaan kewajiban tanpa memasukkan unsur hak warga negara.",
+        "B": "Opsi ini tepat karena merangkum hukum, hak, dan kewajiban secara utuh di bawah prinsip kesetaraan warga dalam UUD 1945.",
+        "C": "Opsi ini keliru karena membedakan kedudukan kewajiban antarwarga, padahal konstitusi menjamin kesetaraan tanpa diskriminasi.",
+        "D": "Opsi ini hanya menyoroti kewajiban menaati peraturan tanpa menjelaskan posisi hak dan kesetaraan di depan hukum.",
+        "E": "Opsi ini tidak menyebut unsur hukum sekaligus menyederhanakan konsep kesetaraan menjadi sekadar waktu pelaksanaan hak dan kewajiban."
+      },
+      "mnemonic": "Tiga kata kunci hukum, hak, dan kewajiban bertemu utuh pada prinsip kesamaan kedudukan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-044"
+  },
+  {
+    "id": "TWK-NAS-143",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Keteladanan Sutan Sjahrir dalam Nasionalisme",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Sutan Sjahrir adalah tokoh nasional yang berperan penting dalam diplomasi kemerdekaan Indonesia. Sebagai Perdana Menteri pertama, ia memperjuangkan pengakuan internasional atas kemerdekaan Indonesia serta mendirikan Partai Sosialis Indonesia untuk memperjuangkan keadilan sosial dan demokrasi. Dalam situasi penuh tantangan, ia tetap teguh pada prinsip untuk mencapai kedaulatan bangsa. Sikap nasionalisme yang dapat diteladani dari Sutan Sjahrir adalah...",
+    "options": {
+      "A": "Membatasi perjuangannya hanya pada lingkup nasional tanpa melibatkan dukungan internasional",
+      "B": "Mendirikan partai politik untuk memperjuangkan keadilan sosial dan demokrasi di tengah ancaman penjajah",
+      "C": "Berjuang untuk kemerdekaan Indonesia meskipun harus berkompromi dengan pihak asing",
+      "D": "Gigih memperjuangkan kemerdekaan dengan mengorbankan prinsip-prinsip hidupnya",
+      "E": "Mengutamakan kerja sama dengan luar negeri demi kemerdekaan dan kedaulatan Indonesia"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 6 & Sumbu 4 (Kesesuaian Fakta Narasi dibandingkan Kontradiksi Teks)",
+    "decision_tree_node": "Sumbu 6",
+    "trap_tags": [
+      "kebalikan_logika_soal",
+      "parsial_tanpa_kunci_narasi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #16 | 09:20–14:17]"
+      ],
+      "primary_ref": "Sejarah Diplomasi Kemerdekaan: Peran Sutan Sjahrir (1945–1947)"
+    },
+    "rationale": {
+      "key_reason": "Narasi soal secara eksplisit menegaskan pendirian Partai Sosialis Indonesia demi keadilan sosial dan demokrasi serta keteguhan Sjahrir menjaga prinsip. Pilihan yang paling setia pada seluruh fakta teks adalah mendirikan partai untuk tujuan luhur tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini bertentangan langsung dengan fakta teks bahwa Sjahrir aktif memperjuangkan pengakuan internasional bagi Indonesia.",
+        "B": "Opsi ini tepat karena merekam langsung langkah nyata Sjahrir pada narasi untuk memperjuangkan demokrasi dan keadilan di tengah tekanan penjajah.",
+        "C": "Opsi ini menyimpang dari ketegasan prinsip Sjahrir dengan menggambarkan kompromi yang melemahkan posisi kedaulatan.",
+        "D": "Opsi ini berkebalikan dengan keterangan narasi yang menyatakan Sjahrir tetap teguh memegang prinsip hidupnya.",
+        "E": "Opsi ini kurang tepat karena memosisikan kerja sama luar negeri di atas perjuangan menegakkan prinsip demokrasi dan keadilan rakyat."
+      },
+      "mnemonic": "Pada soal narasi tokoh, ikuti fakta keteguhan prinsip dan aksi nyata di dalam teks.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-045"
+  },
+  {
+    "id": "TWK-NAS-144",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nasionalisme dalam Masyarakat Majemuk",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan sikap-sikap berikut ini! 1) Saling menghargai dan menghormati antarmasyarakat. 2) Menjalin kerja sama dengan pihak internasional untuk mengatasi konflik internal. 3) Mengedepankan dialog dan musyawarah dalam menyelesaikan masalah. 4) Taat terhadap hukum dan peraturan yang berlaku. 5) Menjaga kerukunan dan keharmonisan masyarakat. 6) Melibatkan masyarakat dalam upaya menjaga kedaulatan negara. Sikap nasionalisme yang tepat dilakukan dalam masyarakat majemuk terdapat pada nomor...",
+    "options": {
+      "A": "1, 2, dan 4",
+      "B": "3, 4, dan 5",
+      "C": "2, 4, dan 6",
+      "D": "1, 3, dan 5",
+      "E": "1, 3, dan 6"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Klaster 7 & Sumbu 5 (Harmonisasi Masyarakat Majemuk dibandingkan Kedaulatan Eksternal)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "salah_level_konsep",
+      "konteks_sila_melenceng"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #16 | 14:24–18:11]"
+      ],
+      "primary_ref": "Masyarakat Majemuk dan Bhinneka Tunggal Ika (Klaster 7)"
+    },
+    "rationale": {
+      "key_reason": "Masyarakat majemuk menuntut interaksi sosial yang rukun agar perbedaan suku, agama, dan budaya tidak memicu perpecahan. Sikap saling menghargai, bermusyawarah saat berselisih, dan menjaga keharmonisan menjawab langsung kebutuhan tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena poin 2 justru mengundang campur tangan pihak asing untuk urusan konflik dalam negeri.",
+        "B": "Opsi ini kurang tepat karena memasukkan poin 4 tentang kepatuhan hukum formal dan menghilangkan sikap saling menghormati pada poin 1.",
+        "C": "Opsi ini gugur karena memuat poin 2 tentang intervensi internasional serta mengabaikan poin 1, 3, dan 5.",
+        "D": "Opsi ini tepat karena menyatukan penghormatan sosial pada poin 1, dialog musyawarah pada poin 3, dan kerukunan pada poin 5.",
+        "E": "Opsi ini kurang tepat karena poin 6 berfokus pada pertahanan kedaulatan negara, bukan interaksi sosial harian warga majemuk."
+      },
+      "mnemonic": "Masyarakat majemuk butuh tiga kunci: saling menghargai, musyawarah, dan menjaga kerukunan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-046"
+  },
+  {
+    "id": "TWK-NAS-145",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nilai Kerelaan dalam Bandung Lautan Api",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Peristiwa Bandung Lautan Api terjadi pada 23 Maret 1946. Penduduk Bandung diungsikan sementara rumah dan bangunan penting dibakar untuk mencegah Sekutu serta tentara NICA Belanda memakainya sebagai markas militer. Sikap utama dalam peristiwa Bandung Lautan Api dapat dinilai dari...",
+    "options": {
+      "A": "Kerelaan dan semangat juang demi mempertahankan kemerdekaan",
+      "B": "Kepedulian tinggi dalam mempertahankan kemerdekaan",
+      "C": "Perjuangan gigih masyarakat Bandung dalam mengusir penjajah",
+      "D": "Kesadaran berbangsa dan bernegara untuk mempertahankan kemerdekaan",
+      "E": "Kesetiaan kepada bangsa dan negara di atas segalanya"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Klaster 3A Q1 (Rela Berkorban Harta Benda dan Tempat Tinggal demi Kemerdekaan)",
+    "decision_tree_node": "Klaster 3A Q1",
+    "trap_tags": [
+      "parsial_tanpa_kunci_narasi",
+      "kualitas_positif_tanpa_syarat"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #14 | 08:06–12:59]"
+      ],
+      "primary_ref": "Sejarah Bandung Lautan Api (23 Maret 1946); Klaster 3A Rela Berkorban"
+    },
+    "rationale": {
+      "key_reason": "Warga Bandung merelakan rumah dan harta bendanya hangus dibakar agar tidak jatuh ke tangan tentara Sekutu dan NICA. Pengorbanan besar tersebut paling tepat dirangkum dalam kerelaan berkorban dan semangat juang mempertahankan kemerdekaan.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena memadukan unsur kerelaan mengorbankan harta benda milik warga serta semangat juang menjaga kedaulatan kota.",
+        "B": "Opsi ini hanya menyebut kepedulian yang sifatnya terlalu umum dan tidak menangkap pengorbanan membakar rumah sendiri.",
+        "C": "Opsi ini sudah tercakup dalam semangat juang, tetapi belum menonjolkan kerelaan warga meninggalkan dan membakar tempat tinggalnya.",
+        "D": "Opsi ini merujuk pada kepatuhan warga secara normatif tanpa menyoroti besarnya pengorbanan material dalam peristiwa tersebut.",
+        "E": "Opsi ini terlalu abstrak mengenai loyalitas dan belum menggambarkan tindakan konkret pembumihangusan aset warga demi kemerdekaan."
+      },
+      "mnemonic": "Bandung Lautan Api adalah bukti kerelaan membakar harta benda demi kemerdekaan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-047"
+  },
+  {
+    "id": "TWK-NAS-146",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Tujuan Saling Menghormati Antarumat Beragama",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pemaksaan suatu ajaran agama terhadap orang lain sangat tidak dibenarkan karena bertentangan dengan nilai-nilai Pancasila. Karena itu, dibutuhkan sikap saling menghormati terhadap agama dan keyakinan orang lain. Berikut yang menjadi alasan utama diperlukannya sikap saling menghormati antarpemeluk agama adalah...",
+    "options": {
+      "A": "Menghindari konflik di tengah masyarakat",
+      "B": "Menumbuhkan semangat cinta tanah air dan nasionalisme",
+      "C": "Dapat menyamakan ajaran agama yang berbeda",
+      "D": "Mencegah radikalisme dan ekstremisme di tengah masyarakat",
+      "E": "Menghilangkan segala perbedaan berdasarkan Bhinneka Tunggal Ika"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 5 (Tujuan Dasar Toleransi Beragama dibandingkan Efek Lanjutan)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "dampak_turunan",
+      "kebalikan_logika_soal"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #13 | 01:20–05:24]"
+      ],
+      "primary_ref": "Tap MPR No. I/MPR/2003 (Butir Sila ke-1); UUD NRI Tahun 1945 Pasal 29"
+    },
+    "rationale": {
+      "key_reason": "Toleransi dan penghormatan antarumat beragama dibutuhkan agar perbedaan keyakinan tidak berkembang menjadi gesekan sosial. Mencegah dan menghindari konflik menjadi alasan paling mendasar demi terciptanya kedamaian masyarakat.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menjawab fungsi primer toleransi dalam menjaga kerukunan dan mencegah benturan horizontal di masyarakat.",
+        "B": "Opsi ini menyebut dampak turunan bagi semangat kebangsaan, bukan alasan langsung pencegahan pemaksaan ajaran agama.",
+        "C": "Opsi ini keliru karena toleransi menghormati perbedaan akidah tiap agama, bukan menyamakan atau mencampuradukkan ajarannya.",
+        "D": "Opsi ini hanya menyoroti pencegahan paham ekstrem tertentu yang skalanya lebih khusus daripada menjaga ketenteraman pergaulan umum.",
+        "E": "Opsi ini salah karena Bhinneka Tunggal Ika justru merawat keberagaman, bukan menghilangkan perbedaan keyakinan yang ada."
+      },
+      "mnemonic": "Hormati keyakinan sesama bukan untuk menyamakan agama, melainkan menghindari konflik.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-048"
+  },
+  {
+    "id": "TWK-NAS-147",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nasionalisme Ekonomi dalam Pasal 33 Ayat (1)",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pasal 33 ayat (1) UUD NRI Tahun 1945 menyatakan bahwa perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan. Konsep kekeluargaan diusung konstitusi untuk mengembangkan nasionalisme dalam perekonomian. Hal tersebut bertujuan...",
+    "options": {
+      "A": "Membangun perekonomian dengan mengutamakan kepentingan nasional",
+      "B": "Mengedepankan perekonomian yang menjunjung rasa cinta tanah air",
+      "C": "Menciptakan perekonomian yang mengutamakan kepentingan keluarga secara utuh",
+      "D": "Membangun konsep perekonomian yang bangga terhadap bangsa Indonesia",
+      "E": "Menghadirkan perekonomian Indonesia yang hanya berfokus pada pasar domestik"
+    },
+    "scoring": {
+      "correct_key": "A"
+    },
+    "discriminator_axis": "Sumbu 5 & Klaster 6 (Telos Kepentingan Nasional Bersama dibandingkan Kepentingan Sempit)",
+    "decision_tree_node": "Klaster 6",
+    "trap_tags": [
+      "salah_level_konsep",
+      "absolutisme_bermoral"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #12 | 04:39–09:50]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 33 ayat (1) tentang Perekonomian Nasional"
+    },
+    "rationale": {
+      "key_reason": "Asas kekeluargaan dalam Pasal 33 ayat (1) menempatkan kemakmuran bersama seluruh rakyat sebagai orientasi utama pembangunan ekonomi. Dalam kerangka nasionalisme, prinsip tersebut bertujuan membangun perekonomian yang mendahulukan kepentingan nasional di atas monopoli pribadi.",
+      "option_analysis": {
+        "A": "Opsi ini tepat karena menjawab langsung tujuan asas kekeluargaan dalam mengarahkan ekonomi demi kemaslahatan dan kepentingan nasional.",
+        "B": "Opsi ini hanya menggambarkan sikap batin cinta tanah air dalam berekonomi tanpa merumuskan tujuan sistemik kebijakan negara.",
+        "C": "Opsi ini keliru menafsirkan kata kekeluargaan secara sempit sebagai kepentingan keluarga inti atau kelompok kerabat semata.",
+        "D": "Opsi ini lebih menonjolkan rasa bangga emosional, bukan tujuan objektif pengelolaan sistem perekonomian nasional.",
+        "E": "Opsi ini gugur karena menyempitkan peran ekonomi hanya pada pasar domestik dan mengabaikan hubungan ekonomi luar negeri."
+      },
+      "mnemonic": "Asas kekeluargaan Pasal 33 ayat (1) bertujuan mengutamakan kepentingan ekonomi nasional.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-049"
+  },
+  {
+    "id": "TWK-NAS-148",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Perekat Persatuan di Negara Kepulauan Majemuk",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Indonesia merupakan negara kepulauan yang besar dan bersifat majemuk dengan keanekaragaman budaya di dalamnya. Perbedaan dalam masyarakat Indonesia tidak terelakkan sehingga harus dipersatukan. Hal utama yang diperlukan untuk menyatukannya adalah...",
+    "options": {
+      "A": "Tekad dan semangat juang yang tinggi dari seluruh masyarakat",
+      "B": "Rasa cinta tanah air dan rela berkorban terhadap bangsa Indonesia",
+      "C": "Keterikatan antargolongan tertentu dalam kehidupan masyarakat",
+      "D": "Jiwa patriotisme dan bela negara untuk mempertahankan kedaulatan",
+      "E": "Menghormati perbedaan SARA serta mengedepankan sikap toleransi"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 7 (Syarat Hidup Bersama dalam Kemajemukan: Toleransi)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "salah_level_konsep",
+      "separuh_syarat_pelaku"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #12 | 09:58–15:37]"
+      ],
+      "primary_ref": "Prinsip Bhinneka Tunggal Ika (Klaster 7); Sila ke-3 Pancasila"
+    },
+    "rationale": {
+      "key_reason": "Kemajemukan suku, agama, ras, dan golongan hanya dapat disatukan bila warga saling menghargai perbedaan tersebut. Sikap menghormati perbedaan dan mengedepankan toleransi menjadi perekat utama keberagaman di negara kepulauan.",
+      "option_analysis": {
+        "A": "Opsi ini terlalu umum karena semangat juang tanpa sikap menghargai perbedaan tetap dapat memicu gesekan antarbudaya.",
+        "B": "Opsi ini merupakan sikap kebangsaan secara umum dan tidak langsung menyentuh cara mengelola perbedaan antarwarga majemuk.",
+        "C": "Opsi ini gugur karena keterikatan antargolongan tertentu saja belum mencakup keutuhan lintas suku, agama, dan ras seluruh Indonesia.",
+        "D": "Opsi ini lebih mengarah pada kesiapan mempertahankan kedaulatan negara dari ancaman, bukan tata cara merawat harmoni kemajemukan.",
+        "E": "Opsi ini tepat karena menjawab langsung kebutuhan negara majemuk melalui penghormatan perbedaan SARA dan penguatan toleransi."
+      },
+      "mnemonic": "Perbedaan majemuk disatukan dengan menghormati keberagaman SARA dan toleransi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-050"
+  },
+  {
+    "id": "TWK-NAS-149",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Makna Sejarah Bendera Merah Putih",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Bendera Merah Putih menjadi identitas nasional yang mampu meningkatkan semangat kebangsaan karena mengingatkan warga pada pengorbanan sejarah merebut kemerdekaan. Alasan utama bendera Merah Putih dapat membangkitkan semangat kebangsaan tersebut adalah...",
+    "options": {
+      "A": "Bendera Merah Putih hanya dipakai saat kunjungan diplomatik pejabat negara di luar negeri",
+      "B": "Bendera Merah Putih merupakan lambang sakral kenegaraan yang wajib dihormati seluruh lapisan masyarakat",
+      "C": "Bendera Merah Putih hanya berfungsi sebagai hiasan seremonial saat peringatan hari besar saja",
+      "D": "Bendera Merah Putih melambangkan semangat perjuangan kemerdekaan yang diraih dengan susah payah",
+      "E": "Bendera Merah Putih merupakan simbol kenegaraan yang membedakan Indonesia dari negara lain"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 5 (Makna Emosional Perjuangan Pengorbanan dibandingkan Fungsi Simbol Formal)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "salah_level_konsep",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #12 | 20:20–25:12]"
+      ],
+      "primary_ref": "UU No. 24 Tahun 2009 tentang Bendera Negara; Sejarah Pengibaran 17 Agustus 1945"
+    },
+    "rationale": {
+      "key_reason": "Semangat kebangsaan tumbuh kuat ketika warga mengingat pengorbanan para pahlawan yang direpresentasikan oleh Sang Saka Merah Putih. Karena itu, alasan utamanya terletak pada makna bendera sebagai lambang perjuangan berat merebut kemerdekaan.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena mempersempit fungsi bendera Merah Putih hanya untuk kunjungan diplomatik pejabat negara di luar negeri.",
+        "B": "Opsi ini berfokus pada tata krama penghormatan formal terhadap lambang negara, bukan sumber inspirasi kebangsaan di baliknya.",
+        "C": "Opsi ini keliru karena mereduksi makna sakral bendera sekadar menjadi hiasan seremonial tanpa nilai pengorbanan sejarah.",
+        "D": "Opsi ini tepat karena mengingatkan warga pada darah dan kesucian perjuangan meraih kemerdekaan sehingga membangkitkan semangat kebangsaan.",
+        "E": "Opsi ini sekadar menyebut fungsi pembeda identitas di dunia internasional tanpa menyentuh nilai historis pembangkit semangat nasional."
+      },
+      "mnemonic": "Merah Putih membakar semangat kebangsaan karena melambangkan perjuangan meraih kemerdekaan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-051"
+  },
+  {
+    "id": "TWK-NAS-150",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Toleransi dalam Masyarakat Multikultural",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan poin-poin berikut! 1) Membebaskan setiap orang untuk memilih dan menjalankan agamanya. 2) Menggunakan bahasa Indonesia dalam forum lintas daerah. 3) Menghargai kehidupan pribadi dan hak asasi setiap orang. 4) Mengembangkan sikap rela berkorban demi bangsa dan negara. 5) Mendahulukan kepentingan kelompok dan mengorbankan kepentingan pribadi. 6) Memberikan hak yang menjadi milik setiap individu. Sikap nasionalisme yang menciptakan suasana toleransi dalam masyarakat multikultural Indonesia adalah...",
+    "options": {
+      "A": "1, 2, dan 4",
+      "B": "2, 4, dan 5",
+      "C": "1, 4, dan 5",
+      "D": "3, 4, dan 6",
+      "E": "1, 3, dan 6"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 7 & Klaster 4 (Penghormatan Kebebasan dan Hak Asasi dalam Toleransi Multikultural)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "konteks_sila_melenceng",
+      "absolutisme_bermoral"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #11 | 00:54–06:38]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 28E dan Pasal 28I; Prinsip Toleransi Multikultural"
+    },
+    "rationale": {
+      "key_reason": "Toleransi multikultural berdiri di atas penghormatan terhadap kebebasan beragama, privasi, serta hak dasar setiap individu. Membebaskan orang beribadah, menghormati hak asasi pribadi, dan memenuhi hak individu langsung menciptakan suasana toleran.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena poin 2 tentang bahasa persatuan dan poin 4 tentang rela berkorban tidak secara khusus membahas toleransi hak individu.",
+        "B": "Opsi ini gugur karena menyertakan poin 5 yang memaksakan pengorbanan hak pribadi demi kelompok sehingga melanggar prinsip kesetaraan multikultural.",
+        "C": "Opsi ini salah karena tetap memasukkan poin 5 tentang menundukkan kepentingan pribadi kepada kelompok tertentu serta poin 4.",
+        "D": "Opsi ini kurang tepat karena memilih poin 4 rela berkorban dan meninggalkan kebebasan memeluk agama pada poin 1 yang vital bagi toleransi.",
+        "E": "Opsi ini tepat karena memadukan kebebasan beragama pada poin 1, penghormatan hak asasi pada poin 3, dan pemenuhan hak individu pada poin 6."
+      },
+      "mnemonic": "Toleransi multikultural melindungi kebebasan beragama, hak asasi, dan hak milik setiap orang.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-052"
+  },
+  {
+    "id": "TWK-NAS-151",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Landasan Politik Luar Negeri Bebas Aktif",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Hubungan internasional merupakan hubungan antarbangsa di dunia yang bersifat dinamis dalam rangka pencapaian tujuan nasional. Alasan yang melatarbelakangi pemerintah Indonesia menerapkan politik luar negeri bebas aktif dalam tata hubungan tersebut adalah...",
+    "options": {
+      "A": "Bangsa Indonesia ingin melindungi segenap dan seluruh tumpah darah Indonesia",
+      "B": "Memperoleh barang dari luar negeri untuk meningkatkan kesejahteraan rakyatnya",
+      "C": "Bangsa Indonesia ingin menjadi bangsa yang besar dan disegani bangsa lain di dunia",
+      "D": "Mempertahankan kemerdekaan bangsa dan menjaga keutuhan negara Indonesia",
+      "E": "Netralitas bangsa Indonesia dan keinginan berperan aktif dalam perdamaian dunia"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 6 & Sumbu 5 (Makna Bebas dan Aktif Sesuai Tujuan Nasional Alinea ke-4)",
+    "decision_tree_node": "Klaster 6",
+    "trap_tags": [
+      "salah_level_konsep",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #9 | 06:00–09:17]"
+      ],
+      "primary_ref": "Pembukaan UUD NRI Tahun 1945 Alinea ke-4; UU No. 37 Tahun 1999 tentang Hubungan Luar Negeri"
+    },
+    "rationale": {
+      "key_reason": "Kata bebas bermakna netral tanpa memihak blok kekuatan dunia, sedangkan kata aktif berarti berperan serta menciptakan ketertiban dan perdamaian dunia. Keduanya langsung merujuk pada tujuan nasional dalam alinea keempat Pembukaan UUD NRI Tahun 1945.",
+      "option_analysis": {
+        "A": "Opsi ini hanya mengutip tujuan perlindungan warga negara di dalam negeri tanpa menjelaskan alasan bebas aktif dalam tata hubungan internasional.",
+        "B": "Opsi ini menyempitkan politik luar negeri sebatas kepentingan perdagangan impor barang ekonomi.",
+        "C": "Opsi ini bersifat ambisi pengakuan status internasional dan bukan landasan konstitusional politik luar negeri Indonesia.",
+        "D": "Opsi ini lebih berfokus pada aspek pertahanan kedaulatan internal negara daripada tujuan perdamaian dunia.",
+        "E": "Opsi ini tepat karena netralitas mewakili makna bebas dan peran perdamaian dunia mewakili makna aktif sesuai konstitusi."
+      },
+      "mnemonic": "Bebas berarti netral tanpa blok; aktif berarti ikut menjaga perdamaian dunia.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-053"
+  },
+  {
+    "id": "TWK-NAS-152",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Manfaat Kerja Sama Internasional bagi Indonesia",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Salah satu manfaat utama kerja sama internasional bagi bangsa Indonesia adalah...",
+    "options": {
+      "A": "Mewujudkan keamanan dan kesejahteraan nasional",
+      "B": "Memperkuat pelaksanaan serta kepastian hukum internasional",
+      "C": "Mengatasi berbagai macam persoalan hubungan internasional",
+      "D": "Mengetahui keunggulan dan kelemahan negara-negara lain",
+      "E": "Meningkatkan kemajuan di berbagai bidang kehidupan"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Sumbu 1 & Sumbu 5 (Cakupan Menyeluruh Lintas Bidang dibandingkan Bidang Tunggal)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "parsial_tanpa_kunci_narasi",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[BAHAS 10 SOAL TWK MODEL TERBARU | 24:58–29:18]"
+      ],
+      "primary_ref": "Tujuan Kerja Sama Internasional dan Kepentingan Nasional"
+    },
+    "rationale": {
+      "key_reason": "Kerja sama internasional Indonesia meliputi sektor ekonomi, pendidikan, teknologi, pertahanan, hukum, hingga budaya. Pilihan yang menyatakan kemajuan di berbagai bidang kehidupan merangkum seluruh manfaat strategis tersebut bagi bangsa.",
+      "option_analysis": {
+        "A": "Opsi ini hanya menyebutkan aspek keamanan dan kesejahteraan secara terbatas tanpa mencakup sektor iptek, budaya, serta pendidikan.",
+        "B": "Opsi ini terbatas pada bidang penegakan hukum antarnegara saja sehingga terlalu sempit sebagai manfaat menyeluruh.",
+        "C": "Opsi ini hanya menyoroti penyelesaian sengketa global dan bukan fokus utama kemajuan pembangunan bangsa Indonesia.",
+        "D": "Opsi ini keliru karena sekadar mengetahui keunggulan negara lain tidak otomatis membawa kemajuan nyata bagi Indonesia.",
+        "E": "Opsi ini tepat karena kemajuan di berbagai bidang kehidupan mencakup seluruh manfaat ekonomi, sosial, hukum, budaya, dan teknologi."
+      },
+      "mnemonic": "Pilih manfaat kerja sama internasional yang merangkum kemajuan di berbagai bidang kehidupan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-054"
+  },
+  {
+    "id": "TWK-NAS-153",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Komitmen Persatuan dalam Masyarakat Kebhinnekaan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Komitmen terhadap persatuan dan kesatuan bangsa Indonesia merupakan proses dinamis yang tumbuh dari unsur-unsur sosial budaya masyarakat beragam dan mencerminkan kebhinnekaan. Contoh perilaku yang mencerminkan komitmen tersebut adalah...",
+    "options": {
+      "A": "Bersikap mengutamakan kebersihan lingkungan di sekitar lingkungan tempat tinggal",
+      "B": "Meningkatkan solidaritas dalam kegiatan yang berorientasi semangat kedaerahan",
+      "C": "Bergaul santun dan akrab tanpa memandang perbedaan suku dan daerah",
+      "D": "Membantu korban bencana alam ketika bencana tersebut terjadi di wilayah asalnya",
+      "E": "Bekerja sama dalam segala bidang kehidupan dengan sesama suku, agama, dan daerah"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Klaster 1B & Klaster 7 (Inklusivitas Lintas Suku dibandingkan Primordialisme Daerah)",
+    "decision_tree_node": "Klaster 7",
+    "trap_tags": [
+      "paham_penghambat_nasionalisme",
+      "separuh_syarat_pelaku"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[BAHAS 10 SOAL TWK MODEL TERBARU | 33:34–39:40]"
+      ],
+      "primary_ref": "Prinsip Kebhinnekaan dan Anti-Primordialisme (Klaster 1B & Klaster 7)"
+    },
+    "rationale": {
+      "key_reason": "Komitmen persatuan dalam kebhinnekaan menuntut keterbukaan bergaul lintas latar belakang tanpa membeda-bedakan asal usul. Sikap santun dan akrab tanpa memandang perbedaan suku maupun daerah menolak paham sempit primordialisme.",
+      "option_analysis": {
+        "A": "Opsi ini hanya berfokus pada kebersihan lingkungan sekitar tanpa menyentuh interaksi keberagaman sosial budaya masyarakat.",
+        "B": "Opsi ini gugur karena berorientasi pada semangat kedaerahan sempit yang mengarah pada primordialisme.",
+        "C": "Opsi ini tepat karena membangun pergaulan harmonis lintas suku dan daerah secara inklusif sesuai semangat kebhinnekaan.",
+        "D": "Opsi ini keliru karena membatasi kepedulian kemanusiaan hanya untuk korban dari wilayah asalnya sendiri.",
+        "E": "Opsi ini salah karena mempersempit kerja sama hanya dengan kelompok yang sesuku, seagama, dan sedaerah."
+      },
+      "mnemonic": "Tolak sikap pilih-pilih daerah asal; bergaul akrab lintas suku merawat kebhinnekaan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-055"
+  },
+  {
+    "id": "TWK-NAS-154",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Pembeda Bela Negara Profesi dengan Patriotisme",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Adinda adalah seorang pegawai negeri sipil yang tinggal di kota besar dengan segala fasilitas nyaman. Suatu hari, ia menerima penugasan resmi kedinasan untuk bertugas di daerah 3T sesuai amanat profesinya. Ia menerima penugasan dinas tersebut dengan penuh tanggung jawab sebagai aparatur negara. Sikap Adinda tersebut paling tepat dikategorikan sebagai...",
+    "options": {
+      "A": "Nasionalisme",
+      "B": "Patriotisme",
+      "C": "Tepa selira",
+      "D": "Cinta Tanah Air",
+      "E": "Bela negara"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Klaster 1 Q2 (Pengabdian Tugas Profesi di Daerah 3T dibandingkan Patriotisme)",
+    "decision_tree_node": "Klaster 1 Q2",
+    "trap_tags": [
+      "hierarki_sikap_kebangsaan",
+      "kualitas_positif_tanpa_syarat"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[BAHAS 10 SOAL TWK MODEL TERBARU | 44:54–49:40]"
+      ],
+      "primary_ref": "UU No. 23 Tahun 2019 (Pengabdian Sesuai Profesi); Hierarki Klaster 1 Q2"
+    },
+    "rationale": {
+      "key_reason": "Adinda melaksanakan penugasan resmi kedinasan sebagai pegawai pemerintahan di wilayah tertinggal, terdepan, dan terluar. Pengabdian sesuai tanggung jawab profesi tanpa bahaya nyawa ekstrem termasuk kategori bela negara.",
+      "option_analysis": {
+        "A": "Opsi ini lebih merujuk pada kesetiaan umum atau simbol identitas negara, bukan penugasan kedinasan profesi aparatur.",
+        "B": "Opsi ini gugur karena patriotisme mensyaratkan pengorbanan melampaui tugas resmi seperti risiko nyawa atau cedera berat.",
+        "C": "Opsi ini keliru karena tepa selira adalah sikap tenggang rasa antarpribadi dalam pergaulan sehari-hari.",
+        "D": "Opsi ini hanya menjadi landasan perasaan Adinda di latar cerita, sedangkan aksi intinya adalah melaksanakan tugas negara.",
+        "E": "Opsi ini tepat karena menerima penugasan pemerintah sesuai profesi demi kemajuan wilayah Indonesia merupakan wujud bela negara."
+      },
+      "mnemonic": "Mengabdi di daerah 3T sesuai penugasan profesi ASN masuk ranah bela negara.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-056"
+  },
+  {
+    "id": "TWK-NAS-155",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Kedisiplinan Nasional sebagai Tanggung Jawab Kemajuan Bangsa",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Keberhasilan suatu bangsa sangat ditentukan oleh kemampuan warganya menerapkan kedisiplinan nasional yang tercermin dari sikap...",
+    "options": {
+      "A": "Memelihara dan menjaga stabilitas nasional yang sehat dan dinamis",
+      "B": "Memiliki rasa tanggung jawab terhadap kemajuan bangsa dan negara",
+      "C": "Tidak terpengaruh dengan perbuatan-perbuatan yang tercela",
+      "D": "Menyesuaikan budaya asing yang masuk dengan kebudayaan nasional",
+      "E": "Pandai menggunakan waktu dan kesempatan yang ada dengan baik"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 2 & Sumbu 5 (Kesadaran Tanggung Jawab Nasional dibandingkan Disiplin Pribadi)",
+    "decision_tree_node": "Sumbu 2",
+    "trap_tags": [
+      "salah_level_konsep",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #4 | 00:46–04:28]"
+      ],
+      "primary_ref": "Disiplin Nasional dan Tanggung Jawab Warga Negara"
+    },
+    "rationale": {
+      "key_reason": "Kedisiplinan pada tingkat keberhasilan bangsa lahir dari rasa tanggung jawab warga terhadap nasib dan kemajuan negara. Tanpa tanggung jawab kolektif tersebut, kedisiplinan hanya berhenti menjadi kebiasaan pribadi.",
+      "option_analysis": {
+        "A": "Opsi ini menggambarkan hasil atau dampak akhir yang tercapai jika warga negara telah memiliki disiplin, bukan esensi disiplinnya.",
+        "B": "Opsi ini tepat karena kesadaran bertanggung jawab atas kemajuan negara menjadi penggerak warga untuk tertib dan disiplin dalam berbangsa.",
+        "C": "Opsi ini hanya merujuk pada pengendalian moral pribadi agar terhindar dari perilaku tercela.",
+        "D": "Opsi ini membahas mekanisme penyaringan budaya asing dan tidak berkaitan langsung dengan kedisiplinan nasional.",
+        "E": "Opsi ini hanya menjelaskan manajemen waktu individu sehari-hari, belum menyentuh komitmen terhadap kemajuan bangsa."
+      },
+      "mnemonic": "Disiplin skala bangsa lahir dari tanggung jawab warga atas kemajuan negara.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-057"
+  },
+  {
+    "id": "TWK-NAS-156",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Makna Historis Sumpah Pemuda 1928",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan hal-hal berikut ini! 1) Menjadi awal tumbuhnya kesadaran hidup berbangsa dan bernegara. 2) Menjadi awal keinginan untuk melepaskan diri dari penjajahan. 3) Menjadikan bahasa Indonesia sebagai bahasa persatuan. 4) Munculnya lambang pemersatu seperti bendera Merah Putih dan lagu Indonesia Raya. 5) Menggalang dan memperkokoh persatuan serta kesatuan bangsa. 6) Menjadi momentum munculnya organisasi pergerakan nasional pertama. Makna Sumpah Pemuda ditunjukkan oleh nomor...",
+    "options": {
+      "A": "2, 3, dan 5",
+      "B": "3, 4, dan 6",
+      "C": "1, 2, dan 3",
+      "D": "3, 5, dan 6",
+      "E": "1, 3, dan 4"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Sejarah Pergerakan Nasional (Kongres Pemuda II 1928 dibandingkan Kebangkitan Nasional 1908)",
+    "decision_tree_node": "Sejarah Pergerakan Nasional",
+    "trap_tags": [
+      "pengecoh_sejarah",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #3 | 00:50–05:06]"
+      ],
+      "primary_ref": "Sejarah Kongres Pemuda II (28 Oktober 1928); Ikrar Sumpah Pemuda"
+    },
+    "rationale": {
+      "key_reason": "Sumpah Pemuda 1928 melahirkan ikrar satu bangsa, satu tanah air, dan menjunjung bahasa Indonesia sebagai bahasa persatuan. Pada momen Kongres Pemuda II tersebut pula lagu Indonesia Raya diperkenalkan serta bendera Merah Putih menjadi simbol pemersatu.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena poin 2 tentang awal keinginan lepas dari penjajahan sudah dimulai sejak berdirinya organisasi kebangkitan nasional 1908.",
+        "B": "Opsi ini salah karena poin 6 tentang lahirnya organisasi pergerakan nasional pertama merujuk pada Budi Utomo tahun 1908.",
+        "C": "Opsi ini gugur karena tetap memasukkan poin 2 yang bukan kekhasan peristiwa Sumpah Pemuda tahun 1928.",
+        "D": "Opsi ini tidak tepat karena mencantumkan poin 6 yang merupakan tonggak Hari Kebangkitan Nasional, bukan Sumpah Pemuda.",
+        "E": "Opsi ini tepat karena menyatukan kesadaran berbangsa pada poin 1, bahasa persatuan pada poin 3, dan simbol bendera serta lagu pada poin 4."
+      },
+      "mnemonic": "Sumpah Pemuda 1928 mengikat kesadaran berbangsa, bahasa Indonesia, dan simbol pemersatu; 1908 milik Budi Utomo.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-058"
+  },
+  {
+    "id": "TWK-NAS-157",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Makna Penting Persatuan dan Kesatuan bagi NKRI",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pentingnya persatuan dan kesatuan bagi bangsa Indonesia adalah untuk...",
+    "options": {
+      "A": "Menjadikan bangsa Indonesia sebagai bangsa yang besar",
+      "B": "Mencapai masyarakat yang adil dan makmur",
+      "C": "Menjaga dan mempertahankan Negara Kesatuan Republik Indonesia",
+      "D": "Mempertahankan ideologi bangsa yaitu Pancasila",
+      "E": "Menciptakan rasa nasionalisme yang tinggi bagi seluruh warga negara"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 1 & Sumbu 5 (Eksistensi Keutuhan NKRI sebagai Tujuan Utama Persatuan)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "dampak_turunan",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #3 | 05:12–08:23]"
+      ],
+      "primary_ref": "UUD NRI Tahun 1945 Pasal 1 ayat (1); Sila ke-3 Persatuan Indonesia"
+    },
+    "rationale": {
+      "key_reason": "Persatuan dan kesatuan merupakan syarat mutlak agar negara kepulauan yang beragam tetap berdiri utuh sebagai satu negara. Menjaga dan mempertahankan NKRI merangkum prasyarat bagi terwujudnya tujuan nasional lainnya.",
+      "option_analysis": {
+        "A": "Opsi ini bermakna kabur karena ukuran bangsa yang besar tidak terdefinisi secara konkret.",
+        "B": "Opsi ini merupakan tujuan kesejahteraan sosial jangka panjang yang baru dapat dicapai jika keutuhan negara terjaga.",
+        "C": "Opsi ini tepat karena keutuhan wilayah dan eksistensi NKRI adalah muara langsung dari persatuan seluruh rakyat Indonesia.",
+        "D": "Opsi ini menyempitkan peran persatuan hanya pada aspek ideologi tanpa menyebut keutuhan negara secara menyeluruh.",
+        "E": "Opsi ini terbalik secara kausalitas karena rasa nasionalisme justru menjadi modal untuk mewujudkan persatuan, bukan tujuan akhir NKRI."
+      },
+      "mnemonic": "Persatuan dan kesatuan paling penting untuk menjaga serta mempertahankan keutuhan NKRI.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-059"
+  },
+  {
+    "id": "TWK-NAS-158",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Dampak Globalisasi Budaya terhadap Persatuan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Arus globalisasi yang pesat membuat pengaruh budaya asing yang tidak sesuai kepribadian bangsa semakin kuat melalui media elektronik. Hal ini dapat menjadi penghambat persatuan dan kesatuan bangsa, yaitu...",
+    "options": {
+      "A": "Mengurangi wawasan masyarakat terhadap budaya sendiri",
+      "B": "Menciptakan masyarakat yang apatis terhadap budaya bangsanya sendiri",
+      "C": "Melunturkan semangat memajukan budaya bangsa sendiri",
+      "D": "Melemahnya penghayatan nilai budaya luhur bangsa",
+      "E": "Menghapus nilai kearifan lokal masyarakat adat"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sumbu 5 (Erosi Nilai Luhur Perekat Bangsa dibandingkan Dampak Parsial)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "absolutisme_bermoral",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[FOKUS TWK #3 | 15:55–20:50]"
+      ],
+      "primary_ref": "Ketahanan Budaya Nasional di Era Globalisasi (Pasal 32 UUD NRI 1945)"
+    },
+    "rationale": {
+      "key_reason": "Nilai budaya bangsa berfungsi sebagai perekat sosial dan pedoman persatuan di tengah keberagaman. Ketika budaya asing mendominasi media, penghayatan atas nilai luhur bangsa melemah sehingga persatuan ikut terancam.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena pengurangan wawasan pengetahuan lebih dipengaruhi oleh akses edukasi dan literasi budaya.",
+        "B": "Opsi ini hanya menggambarkan sikap acuh tak acuh sebagian masyarakat sebagai akibat lanjut dari melemahnya nilai budaya.",
+        "C": "Opsi ini menyoroti penurunan motivasi berkarya di bidang seni budaya, belum menyentuh akar nilai perekat persatuan.",
+        "D": "Opsi ini tepat karena menunjuk langsung akar penghambat persatuan, yakni melemahnya nilai budaya bangsa akibat serbuan nilai asing.",
+        "E": "Opsi ini terlalu absolut dengan menyebut penghapusan total kearifan lokal, padahal banyak tradisi daerah tetap bertahan."
+      },
+      "mnemonic": "Budaya asing yang tak tersaring melemahkan nilai budaya bangsa sebagai perekat persatuan.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-060"
+  },
+  {
+    "id": "TWK-NAS-159",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Tantangan Kompleks Nasionalisme Era Kontemporer",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Nasionalisme Indonesia harus mampu berkontribusi mewujudkan tata masyarakat yang sejahtera, bermartabat, dan berkeadilan. Permasalahan paling kompleks yang dihadapi negara Indonesia di tengah dinamika pergaulan internasional dan keterbukaan informasi saat ini yang mengakibatkan tergerusnya nasionalisme adalah...",
+    "options": {
+      "A": "Rendahnya tingkat kepercayaan publik terhadap kinerja pemerintah",
+      "B": "Perkembangan globalisasi yang kian pesat",
+      "C": "Permasalahan disintegrasi antardaerah di Indonesia",
+      "D": "Lemahnya kinerja aparatur penegak hukum nasional",
+      "E": "Perselisihan ideologi dan konflik politik bersenjata pada awal masa kemerdekaan"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 5 (Konteks Era Kini dibandingkan Masalah Orde Lama dan Orde Baru)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "pengecoh_sejarah",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[SOAL INI PERNAH KELUAR, TWK CPNS NASIONALISME | 01:02–05:00]"
+      ],
+      "primary_ref": "Periodisasi Tantangan Nasionalisme Indonesia Era Reformasi/Kontemporer"
+    },
+    "rationale": {
+      "key_reason": "Dalam konteks Indonesia masa kini tanpa pembatasan periode masa lalu, arus globalisasi membuka batas informasi, ekonomi, dan budaya secara serentak. Dampak multidimensi globalisasi menjadi tantangan paling kompleks yang dapat menggerus identitas dan nasionalisme warga.",
+      "option_analysis": {
+        "A": "Opsi ini merupakan pemicu utama krisis nasionalisme pada akhir masa Orde Baru menjelang Reformasi 1998.",
+        "B": "Opsi ini tepat karena globalisasi saat ini membawa pengaruh budaya, teknologi, dan ekonomi lintas batas secara menyeluruh dan kompleks.",
+        "C": "Opsi ini lebih menonjol sebagai ancaman keamanan kewilayahan pada masa awal kemerdekaan dan gejolak daerah masa lalu.",
+        "D": "Opsi ini merupakan persoalan tata kelola institusi hukum internal, bukan tantangan global paling kompleks terhadap nasionalisme masa kini.",
+        "E": "Opsi ini keliru periode karena perselisihan ideologi dan konflik bersenjata tersebut merujuk pada gejolak politik masa lalu."
+      },
+      "mnemonic": "Tantangan tergerusnya nasionalisme era kini adalah globalisasi; Orde Baru krisis kepercayaan; Orde Lama konflik ideologi.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-061"
+  },
+  {
+    "id": "TWK-NAS-160",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Krisis Nasionalisme pada Masa Orde Baru",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Orde Baru merupakan masa pemerintahan Presiden Soeharto dari tahun 1966 hingga 1998 yang bercorak sentralisme birokratik serta praktik korupsi, kolusi, dan nepotisme hingga berakhir pada gelombang Reformasi. Permasalahan paling kompleks pada masa tersebut yang mengakibatkan tergerusnya nasionalisme adalah...",
+    "options": {
+      "A": "Perselisihan ideologi, politik, dan moral di tengah masyarakat",
+      "B": "Rendahnya kepercayaan terhadap kinerja pemerintah",
+      "C": "Permasalahan disintegrasi kedaerahan",
+      "D": "Lemahnya aparatur penegak hukum negara",
+      "E": "Perkembangan globalisasi yang kian pesat"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sejarah Nasional (Pemicu Reformasi 1998 pada Masa Orde Baru)",
+    "decision_tree_node": "Sejarah Pergerakan Nasional",
+    "trap_tags": [
+      "pengecoh_sejarah",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[SOAL INI PERNAH KELUAR, TWK CPNS NASIONALISME | 05:07–09:07]"
+      ],
+      "primary_ref": "Sejarah Nasional Indonesia: Akhir Masa Orde Baru dan Reformasi 1998"
+    },
+    "rationale": {
+      "key_reason": "Praktik sentralisme kekuasaan, korupsi, kolusi, dan krisis ekonomi menjelang 1998 meruntuhkan legitimasi pemerintah Orde Baru. Rendahnya kepercayaan rakyat terhadap kinerja pemerintah memicu gelombang Reformasi sekaligus menggerus nasionalisme kala itu.",
+      "option_analysis": {
+        "A": "Opsi ini keliru periode karena konflik ideologi besar terjadi pada masa Orde Lama sebelum tahun 1966.",
+        "B": "Opsi ini tepat karena krisis kepercayaan publik atas kinerja pemerintah Orde Baru terbukti memicu gerakan Reformasi 1998.",
+        "C": "Opsi ini tidak menjadi faktor utama penyebab runtuhnya legitimasi Orde Baru dibandingkan krisis kepercayaan politik dan ekonomi.",
+        "D": "Opsi ini hanyalah salah satu gejala turunannya, sedangkan akar krisis nasionalnya adalah hilangnya kepercayaan terhadap pemerintah.",
+        "E": "Opsi ini merujuk pada tantangan era modern pascareformasi ketika internet dan arus global berkembang pesat."
+      },
+      "mnemonic": "Pada masa Orde Baru, nasionalisme tergerus akibat rendahnya kepercayaan rakyat kepada pemerintah.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-062"
+  },
+  {
+    "id": "TWK-NAS-161",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Gagasan Nasionalisme Bung Karno (Nation Character Building)",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Perhatikan pernyataan berikut! 1) Anti-imperialisme. 2) Anti-kolonialisme. 3) Anti-chauvinisme. 4) Pro-perdamaian. 5) Anti-primordialisme. 6) Pro-sosialisme. Berdasarkan pernyataan tersebut, tujuan nasionalisme Bung Karno yang mengarah pada gagasan nation character building adalah...",
+    "options": {
+      "A": "2, 4, dan 5",
+      "B": "2, 4, dan 6",
+      "C": "1, 2, dan 6",
+      "D": "1, 2, dan 4",
+      "E": "1, 3, dan 6"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sejarah Pemikiran Nasionalisme Soekarno (Anti-Penjajahan dan Cinta Damai)",
+    "decision_tree_node": "Sejarah Pergerakan Nasional",
+    "trap_tags": [
+      "pengecoh_sejarah",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[SOAL INI PERNAH KELUAR, TWK CPNS NASIONALISME | 09:12–12:52]"
+      ],
+      "primary_ref": "Pemikiran Nasionalisme Soekarno (Nation and Character Building; Konferensi Asia Afrika 1955)"
+    },
+    "rationale": {
+      "key_reason": "Nasionalisme Bung Karno dalam membangun karakter bangsa bertumpu pada penolakan segala bentuk penjajahan dan penguasaan negara lain serta komitmen pada perdamaian dunia. Sikap anti-imperialisme, anti-kolonialisme, dan pro-perdamaian merangkum gagasan tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena menyisihkan poin 1 anti-imperialisme yang berpasangan erat dengan anti-kolonialisme dalam pidato Soekarno.",
+        "B": "Opsi ini salah karena memasukkan pro-sosialisme pada poin 6 dan menghilangkan anti-imperialisme pada poin 1. Nasionalisme Soekarno berpijak pada Pancasila, bukan paham sosialisme semata.",
+        "C": "Opsi ini kurang tepat karena memilih pro-sosialisme pada poin 6 dan meninggalkan sikap pro-perdamaian pada poin 4. Gagasan Soekarno menekankan perdamaian dunia.",
+        "D": "Opsi ini tepat karena menyatukan penolakan imperialisme pada poin 1, penolakan kolonialisme pada poin 2, dan komitmen perdamaian pada poin 4.",
+        "E": "Opsi ini gugur karena menghilangkan anti-kolonialisme dan pro-perdamaian sambil memasukkan pro-sosialisme."
+      },
+      "mnemonic": "Nasionalisme Bung Karno: tolak imperialisme dan kolonialisme, sekaligus pro-perdamaian dunia.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-063"
+  },
+  {
+    "id": "TWK-NAS-162",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Krisis Nasionalisme pada Masa Orde Lama",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pada masa pemerintahan Orde Lama lahir konsep NASAKOM (Nasionalis, Agama, dan Komunis) sebagai tiga pilar yang diharapkan menyatukan bangsa dan menangkal pengaruh imperialisme Barat. Permasalahan paling kompleks yang dialami negara Indonesia pada masa Orde Lama adalah...",
+    "options": {
+      "A": "Ekonomi yang tidak kunjung mengalami kemajuan",
+      "B": "Masih besarnya pengaruh kolonialisme dan imperialisme",
+      "C": "Perkembangan globalisasi yang kian pesat",
+      "D": "Perselisihan ideologi, politik, dan moral",
+      "E": "Masih adanya pengaruh Barat terhadap kedaulatan negara"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Sejarah Nasional (Konflik Ideologi dan Politik Masa Orde Lama 1959–1966)",
+    "decision_tree_node": "Sejarah Pergerakan Nasional",
+    "trap_tags": [
+      "pengecoh_sejarah",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[SOAL INI PERNAH KELUAR, TWK CPNS NASIONALISME | 12:59–16:54]"
+      ],
+      "primary_ref": "Sejarah Nasional Indonesia: Masa Demokrasi Terpimpin dan Peristiwa G30S/PKI"
+    },
+    "rationale": {
+      "key_reason": "Penyatuan unsur nasionalis, agama, dan komunis memicu pertentangan tajam antarpartai dan kekuatan politik yang berpuncak pada upaya pengkhianatan ideologi Pancasila tahun 1965. Perselisihan ideologi, politik, dan moral menjadi krisis paling kompleks pada masa Orde Lama.",
+      "option_analysis": {
+        "A": "Opsi ini merupakan akibat turunan dari ketidakstabilan politik yang menghambat pembangunan ekonomi nasional saat itu.",
+        "B": "Opsi ini lebih menggambarkan tantangan eksternal pada masa revolusi fisik mempertahankan kemerdekaan sebelum pengakuan kedaulatan 1949.",
+        "C": "Opsi ini melenceng secara historis karena arus globalisasi digital baru menjadi isu kompleks pada era kontemporer.",
+        "D": "Opsi ini tepat karena konflik terbuka antaraliran ideologi politik hingga pengkhianatan terhadap dasar negara mendominasi akhir Orde Lama.",
+        "E": "Opsi ini hanya menyoroti isu hubungan luar negeri dan tidak menggambarkan konflik internal paling tajam antarunsur Nasakom."
+      },
+      "mnemonic": "Pada masa Orde Lama dan Nasakom, krisis terbesarnya adalah perselisihan ideologi, politik, dan moral.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-064"
+  },
+  {
+    "id": "TWK-NAS-163",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Karakteristik Nasionalisme Masa Awal Kemerdekaan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Ciri khusus perkembangan nasionalisme Indonesia pada masa awal kemerdekaan (1945–1949) adalah...",
+    "options": {
+      "A": "Nasionalisme bersifat militeristik",
+      "B": "Nasionalisme mengarah pada revolusi fisik",
+      "C": "Nasionalisme bersifat moderat",
+      "D": "Nasionalisme memiliki corak sentralisme birokratik",
+      "E": "Nasionalisme dipengaruhi adanya politik etis"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Periodisasi Sejarah Nasionalisme (Awal Kemerdekaan dibandingkan Era Pergerakan dan Orde Baru)",
+    "decision_tree_node": "Sejarah Pergerakan Nasional",
+    "trap_tags": [
+      "pengecoh_sejarah"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[SOAL INI PERNAH KELUAR, TWK CPNS NASIONALISME | 17:02–20:39]"
+      ],
+      "primary_ref": "Periodisasi Sejarah Nasionalisme Indonesia (Revolusi Fisik 1945–1949)"
+    },
+    "rationale": {
+      "key_reason": "Setelah Proklamasi 1945, tentara Sekutu dan NICA Belanda kembali berupaya menguasai Indonesia melalui agresi militer. Akibatnya, nasionalisme rakyat pada masa awal kemerdekaan diwujudkan melalui perjuangan bersenjata atau revolusi fisik mempertahankan kedaulatan.",
+      "option_analysis": {
+        "A": "Opsi ini keliru periode karena corak militeristik yang terpusat di pemerintahan merupakan ciri nasionalisme masa Orde Baru.",
+        "B": "Opsi ini tepat karena periode 1945–1949 ditandai pertempuran langsung mempertahankan kemerdekaan dari agresi Belanda.",
+        "C": "Opsi ini merujuk pada strategi kooperatif sebagian organisasi pergerakan nasional pada masa kolonial dekade 1930-an.",
+        "D": "Opsi ini juga merupakan ciri pemerintahan sentralistis pada masa Orde Baru tahun 1966–1998.",
+        "E": "Opsi ini merujuk pada periode awal kebangkitan nasional abad ke-20 saat kaum terpelajar mulai lahir akibat Politik Etis."
+      },
+      "mnemonic": "Politik etis era 1908; revolusi fisik awal kemerdekaan 1945; sentralistik era Orde Baru.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-065"
+  },
+  {
+    "id": "TWK-NAS-164",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Tujuan Kongres Pemuda I Tahun 1926",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Pada tahun 1908, Budi Utomo berdiri dan diikuti munculnya organisasi pemuda kedaerahan seperti Tri Koro Dharmo, Jong Sumatranen Bond, dan Jong Ambon. Beragam pemikiran dari banyak organisasi kepemudaan menuntut adanya mufakat bersama sehingga dilaksanakan Kongres Pemuda I. Adapun tujuan utama dari Kongres Pemuda I adalah...",
+    "options": {
+      "A": "Mendesak organisasi kedaerahan untuk secara bersama bergerak mencapai cita-cita kemerdekaan tanpa adanya fanatisme kedaerahan",
+      "B": "Membulatkan tekad secara bersama-sama untuk berbangsa dan bertanah air satu yaitu Indonesia",
+      "C": "Menjadikan bahasa Indonesia sebagai bahasa pemersatu dalam perjuangan kemerdekaan",
+      "D": "Mendesak generasi tua untuk segera memproklamasikan kemerdekaan Indonesia dan menolak kemerdekaan pemberian Jepang",
+      "E": "Membangkitkan kerja sama dan menyamakan persepsi antarorganisasi kepemudaan menuju kemerdekaan"
+    },
+    "scoring": {
+      "correct_key": "E"
+    },
+    "discriminator_axis": "Sejarah Pergerakan Nasional (Kongres Pemuda I 1926 dibandingkan Kongres Pemuda II 1928)",
+    "decision_tree_node": "Sejarah Pergerakan Nasional",
+    "trap_tags": [
+      "pengecoh_sejarah",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[SOAL TWK TERLENGKAP SESUAI KISI-KISI MENPAN RB | 01:13–03:35]"
+      ],
+      "primary_ref": "Sejarah Kongres Pemuda I (30 April–2 Mei 1926)"
+    },
+    "rationale": {
+      "key_reason": "Kongres Pemuda I tahun 1926 bertujuan menanamkan semangat persatuan dan menyamakan pandangan antarperhimpunan pemuda daerah sebelum peleburan penuh tercapai. Langkah tersebut menjadi jembatan awal menuju kesepakatan Sumpah Pemuda pada Kongres Pemuda II.",
+      "option_analysis": {
+        "A": "Opsi ini kurang tepat karena penghapusan penuh sifat kedaerahan dan peleburan organisasi baru matang terwujud menjelang Kongres Pemuda II.",
+        "B": "Opsi ini keliru periode karena ikrar berbangsa satu dan bertanah air satu merupakan hasil Kongres Pemuda II tahun 1928.",
+        "C": "Opsi ini juga merujuk pada ikrar ketiga Sumpah Pemuda hasil Kongres Pemuda II, bukan tujuan awal Kongres Pemuda I.",
+        "D": "Opsi ini melenceng ke peristiwa Rengasdengklok tahun 1945 menjelang Proklamasi Kemerdekaan.",
+        "E": "Opsi ini tepat karena Kongres Pemuda I berfokus menyamakan persepsi dan membangkitkan kerja sama antarorganisasi pemuda daerah."
+      },
+      "mnemonic": "Kongres Pemuda I menyamakan persepsi kerja sama; Kongres Pemuda II melahirkan ikrar Sumpah Pemuda.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-066"
+  },
+  {
+    "id": "TWK-NAS-165",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Kesetiaan Kewarganegaraan dan Nasionalisme BJ Habibie",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Bagi sebagian orang, tawaran pindah kewarganegaraan ke negara maju seperti Jerman tampak menggiurkan. Namun, BJ Habibie menolak tawaran Jerman atas kecemerlangannya. Dalam buku Solichin Salam berjudul 'Habibie dari Pare-Pare lewat Aachen dan Tulisan-Tulisan Lain', Habibie berkata bahwa sekalipun berpaspor Jerman, ia akan merobeknya dan pulang jika tanah air memanggil. Sikap BJ Habibie tersebut menunjukkan sikap...",
+    "options": {
+      "A": "Patriotisme",
+      "B": "Nasionalisme",
+      "C": "Bela negara",
+      "D": "Integritas",
+      "E": "Cinta Tanah Air"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 1 Q3 (Kesetiaan Tertinggi pada Kewarganegaraan dan Identitas Negara)",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "hierarki_sikap_kebangsaan",
+      "kualitas_positif_tanpa_syarat"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[SOAL TWK BELA NEGARA SUPER HOTS!! | 19:32–24:05]"
+      ],
+      "primary_ref": "Hierarki Sikap Kebangsaan Klaster 1 Q3 (Kesetiaan Tertinggi Warga Negara)"
+    },
+    "rationale": {
+      "key_reason": "Menolak status kewarganegaraan negara maju dan tetap memilih kesetiaan kepada Indonesia menunjukkan loyalitas tertinggi terhadap bangsa dan negara. Kesetiaan penuh pada kewarganegaraan dan panggilan tanah air mencerminkan sikap nasionalisme.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena narasi tidak menggambarkan pengorbanan nyawa atau risiko keselamatan fisik di medan perjuangan.",
+        "B": "Opsi ini tepat karena kesetiaan mempertahankan identitas sebagai warga negara Indonesia di atas keuntungan pribadi merupakan inti nasionalisme.",
+        "C": "Opsi ini tidak tepat karena konteks menolak tawaran kewarganegaraan asing tidak sedang menjalankan tugas pertahanan negara.",
+        "D": "Opsi ini melenceng karena integritas berfokus pada kejujuran dan perilaku antikorupsi dalam menjalankan amanah.",
+        "E": "Opsi ini baru menyentuh perasaan sayang terhadap tanah kelahiran, sedangkan kesetiaan memilih status kewarganegaraan telah naik ke tingkat nasionalisme."
+      },
+      "mnemonic": "Setia mempertahankan kewarganegaraan Indonesia di atas tawaran negara maju adalah nasionalisme.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-067"
+  },
+  {
+    "id": "TWK-NAS-166",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Faktor Internal Lunturnya Nasionalisme Pemuda",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Lunturnya nasionalisme di kalangan generasi muda terutama pelajar saat ini dipengaruhi oleh beberapa faktor. Berikut ini yang bukan merupakan faktor internal lunturnya nasionalisme di kalangan generasi muda adalah...",
+    "options": {
+      "A": "Lingkungan keluarga dan masyarakat yang minim keteladanan tentang nasionalisme",
+      "B": "Implementasi demokrasi yang tidak mempertimbangkan etika dan moral",
+      "C": "Tidak adanya kurikulum pendidikan yang mampu menumbuhkan sikap nasionalisme",
+      "D": "Perilaku para elite serta oknum pemerintahan yang menimbulkan kekecewaan generasi muda",
+      "E": "Masih tertinggalnya bangsa Indonesia dengan negara lain sehingga berakibat pada generasi muda yang tidak kompetitif"
+    },
+    "scoring": {
+      "correct_key": "C"
+    },
+    "discriminator_axis": "Sumbu 4 & Sumbu 6 (Pernyataan Keliru Faktual dalam Soal Kecuali)",
+    "decision_tree_node": "Sumbu 4",
+    "trap_tags": [
+      "kebalikan_logika_soal",
+      "pengecoh_sejarah"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[10 SOAL TWK TERBARU FULL PENALARAN, YAKIN BISA BENAR SEMUA? | 01:13–05:58]"
+      ],
+      "primary_ref": "UU No. 20 Tahun 2003 tentang Sisdiknas (Kurikulum Pendidikan Pancasila dan Kewarganegaraan)"
+    },
+    "rationale": {
+      "key_reason": "Sistem pendidikan nasional Indonesia telah lama memuat mata pelajaran Pendidikan Pancasila dan Pendidikan Kewarganegaraan untuk menanamkan semangat kebangsaan. Karena itu, pernyataan bahwa kurikulum penumbuh nasionalisme tidak ada keliru secara faktual.",
+      "option_analysis": {
+        "A": "Opsi ini gugur karena minimnya keteladanan di keluarga dan masyarakat memang menjadi faktor internal melemahnya karakter kebangsaan anak muda.",
+        "B": "Opsi ini gugur karena praktik demokrasi yang mengabaikan etika politik membuat generasi muda apatis terhadap kehidupan bernegara.",
+        "C": "Opsi ini tepat untuk pertanyaan bukan karena kurikulum pendidikan Indonesia secara nyata memiliki muatan wajib Pendidikan Pancasila dan Kewarganegaraan.",
+        "D": "Opsi ini gugur karena perilaku koruptif dan penyimpangan elite pemerintah secara nyata menurunkan rasa percaya serta nasionalisme pemuda.",
+        "E": "Opsi ini gugur karena ketertinggalan daya saing nasional dapat memicu rendah diri sebagian pemuda terhadap produk dan budaya bangsa sendiri."
+      },
+      "mnemonic": "Kurikulum PPKn dan Pancasila sudah ada sejak lama, sehingga klaim ketiadaannya keliru.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-068"
+  },
+  {
+    "id": "TWK-NAS-167",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Penguatan Pendidikan Karakter Mengatasi Pudarnya Nasionalisme",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Tergerusnya rasa nasionalisme generasi muda muncul antara lain karena nasionalisme dipahami sebatas perjuangan fisik serta mudahnya pemuda terseret dampak globalisasi yang bertentangan dengan Pancasila. Cara yang tepat untuk mengatasi pudarnya rasa nasionalisme di kalangan generasi muda adalah...",
+    "options": {
+      "A": "Mengadakan pendidikan wajib militer",
+      "B": "Menguatkan pendidikan karakter bangsa",
+      "C": "Meningkatkan literasi digital pemuda",
+      "D": "Penegakan hukum dan pemerataan pembangunan",
+      "E": "Menciptakan lapangan kerja bagi generasi muda"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Sumbu 5 (Solusi Pembentukan Nilai Karakter Menyeluruh dibandingkan Program Sektoral)",
+    "decision_tree_node": "Sumbu 5",
+    "trap_tags": [
+      "salah_level_konsep",
+      "dampak_turunan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[TWK BELA NEGARA DAN NASIONALISME ! FULL DURASI 1 JAM LEBIH | 53:59–57:25]"
+      ],
+      "primary_ref": "Perpres No. 87 Tahun 2017 tentang Penguatan Pendidikan Karakter"
+    },
+    "rationale": {
+      "key_reason": "Pudarnya pemahaman nilai Pancasila di tengah arus globalisasi menuntut pembinaan nilai moral, religius, dan nasionalis secara terpadu sejak dini. Penguatan pendidikan karakter membentuk daya tahan nilai generasi muda agar tidak terseret budaya asing.",
+      "option_analysis": {
+        "A": "Opsi ini justru mengulang pemahaman sempit bahwa nasionalisme hanya berbentuk perjuangan fisik atau kemiliteran.",
+        "B": "Opsi ini tepat karena penguatan pendidikan karakter menanamkan langsung nilai Pancasila, integritas, dan nasionalisme secara menyeluruh.",
+        "C": "Opsi ini hanya membekali kecakapan menyaring informasi digital tanpa membangun fondasi karakter kebangsaan secara utuh.",
+        "D": "Opsi ini berfokus pada fungsi pemerintahan dan keadilan ekonomi, bukan pembinaan langsung sikap mental pelajar dan pemuda.",
+        "E": "Opsi ini menjawab persoalan ketenagakerjaan ekonomi, bukan masalah tergerusnya nilai budaya dan nasionalisme."
+      },
+      "mnemonic": "Atasi lunturnya nilai Pancasila pemuda dari arus globalisasi dengan penguatan pendidikan karakter.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-069"
+  },
+  {
+    "id": "TWK-NAS-168",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Nasionalisme dalam Proses Naturalisasi Atlet Keturunan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Timnas sepak bola Indonesia melakukan proses alih status kewarganegaraan (naturalisasi) terhadap Shayne Elian Jay Pattynama yang lahir di Belanda dan memiliki garis keturunan Indonesia. Dalam rapat persetujuan pengalihan status menjadi warga negara Indonesia, Shayne menyatakan kesetiaannya untuk berpindah kewarganegaraan demi membela Indonesia. Keputusan memilih kewarganegaraan Indonesia tersebut menunjukkan sikap...",
+    "options": {
+      "A": "Cinta Tanah Air",
+      "B": "Nasionalisme",
+      "C": "Bela Negara",
+      "D": "Patriotisme",
+      "E": "Bangga sebagai WNI"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 1 Q3 (Pilihan Loyalitas Kewarganegaraan dibandingkan Tugas Profesi Berjalan)",
+    "decision_tree_node": "Klaster 1 Q3",
+    "trap_tags": [
+      "hierarki_sikap_kebangsaan",
+      "salah_level_konsep"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[TWK BELA NEGARA DAN NASIONALISME ! FULL DURASI 1 JAM LEBIH | 66:56–72:18]"
+      ],
+      "primary_ref": "UU No. 12 Tahun 2006 tentang Kewarganegaraan; Klaster 1 Q3"
+    },
+    "rationale": {
+      "key_reason": "Narasi menyoroti keputusan Shayne berpindah status kewarganegaraan menjadi WNI demi membela tim nasional Indonesia. Kesediaan mengikatkan kesetiaan resmi pada negara Indonesia mencerminkan sikap nasionalisme.",
+      "option_analysis": {
+        "A": "Opsi ini baru merujuk pada rasa sayang terhadap tanah leluhur tanpa menegaskan komitmen resmi pergantian status kewarganegaraan.",
+        "B": "Opsi ini tepat karena Shayne menunjukkan kesetiaan tertinggi dengan memilih menjadi warga negara Indonesia untuk membela Merah Putih.",
+        "C": "Opsi ini belum menjadi fokus utama karena narasi berada pada tahap proses alih kewarganegaraan, bukan pelaksanaan pertandingan resmi.",
+        "D": "Opsi ini gugur karena tidak terdapat pengorbanan nyawa atau cedera berat melampaui kewajiban dalam narasi.",
+        "E": "Opsi ini merupakan bagian sikap turunan setelah menyandang status kewarganegaraan, bukan konsep induk kebangsaan yang diuji."
+      },
+      "mnemonic": "Proses memilih menjadi WNI demi membela Merah Putih menunjukkan sikap nasionalisme.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-070"
+  },
+  {
+    "id": "TWK-NAS-169",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Lima Pilar Nasionalisme: Personality",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Nasionalisme merupakan kesadaran hidup bersama sebagai satu bangsa karena kebersamaan kepentingan, rasa senasib sepenanggungan, serta kesamaan tujuan masa depan. Nasionalisme memiliki prinsip utama yang disebut pilar nasionalisme. Adapun salah satu pilar nasionalisme berupa rasa bangga terhadap identitas bangsa yang tumbuh dari sejarah dan kebudayaan disebut...",
+    "options": {
+      "A": "Pilar Liberty",
+      "B": "Pilar Achievement",
+      "C": "Pilar Equality",
+      "D": "Pilar Personality",
+      "E": "Pilar Unity"
+    },
+    "scoring": {
+      "correct_key": "D"
+    },
+    "discriminator_axis": "Lima Pilar Nasionalisme (Personality dibandingkan Unity, Equality, Liberty, Achievement)",
+    "decision_tree_node": "Klaster 5A",
+    "trap_tags": [
+      "salah_level_konsep",
+      "pengecoh_sejarah"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[TWK BELA NEGARA DAN NASIONALISME ! FULL DURASI 1 JAM LEBIH | 74:25–108:14]"
+      ],
+      "primary_ref": "Lima Pilar Nasionalisme (Hans Kohn): Unity, Liberty, Equality, Personality, Achievement"
+    },
+    "rationale": {
+      "key_reason": "Pilar personality berarti kepribadian khas suatu bangsa yang membentuk rasa bangga atas jati diri sejarah dan budayanya. Ciri kepribadian bangsa tersebut membedakan pilar ini dari kesatuan wilayah maupun kesamaan hak.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena pilar liberty merujuk pada kebebasan individu dalam beragama, berpendapat, dan berorganisasi secara bertanggung jawab.",
+        "B": "Opsi ini salah karena pilar achievement mengarah pada cita-cita bersama untuk meraih prestasi dan kesejahteraan bangsa.",
+        "C": "Opsi ini gugur karena pilar equality mengatur persamaan kedudukan, hak, dan kewajiban setiap warga negara di depan hukum.",
+        "D": "Opsi ini tepat karena kepribadian atau personality merujuk langsung pada rasa bangga terhadap identitas sejarah dan kebudayaan bangsa.",
+        "E": "Opsi ini keliru karena pilar unity menekankan kesatuan wilayah, bahasa, bangsa, serta pemerintahan dalam satu negara."
+      },
+      "mnemonic": "Identity budaya adalah Personality; kesatuan Unity; kesamaan Equality; kebebasan Liberty; prestasi Achievement.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-071"
+  },
+  {
+    "id": "TWK-NAS-170",
+    "domain": "TWK",
+    "subskill": "TWK-NAS",
+    "topic_tag": "Makna Perjuangan Kemerdekaan dalam Pembukaan UUD 1945",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Sebelum abad ke-20, perlawanan masyarakat Indonesia kepada penjajah dilakukan secara kedaerahan dengan senjata tradisional sehingga selalu gagal. Setelah muncul kaum terpelajar dan lahir Sumpah Pemuda, perlawanan menjadi lebih terorganisir dan bersifat nasional. Semangat perjuangan tersebut merupakan pokok kaidah pembentukan negara yang tersirat dalam Pembukaan UUD NRI Tahun 1945...",
+    "options": {
+      "A": "Alinea pertama Pembukaan UUD 1945",
+      "B": "Alinea kedua Pembukaan UUD 1945",
+      "C": "Alinea ketiga Pembukaan UUD 1945",
+      "D": "Alinea keempat Pembukaan UUD 1945",
+      "E": "Alinea pertama dan ketiga Pembukaan UUD 1945"
+    },
+    "scoring": {
+      "correct_key": "B"
+    },
+    "discriminator_axis": "Klaster 6 (Substansi Perjuangan Pergerakan pada Alinea ke-2 dibandingkan Alinea Lain)",
+    "decision_tree_node": "Klaster 6",
+    "trap_tags": [
+      "salah_pasal_uud",
+      "pengecoh_sejarah"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"
+      ],
+      "citations": [
+        "[BAHAS TUNTAS TWK PILAR NEGARA + LATIHAN SOAL | 46:39–52:14]"
+      ],
+      "primary_ref": "Pembukaan UUD NRI Tahun 1945 Alinea ke-2 (Perjuangan Pergerakan Kemerdekaan)"
+    },
+    "rationale": {
+      "key_reason": "Alinea kedua Pembukaan UUD NRI Tahun 1945 menegaskan bahwa perjuangan pergerakan kemerdekaan Indonesia telah mengantarkan rakyat menuju pintu gerbang kemerdekaan. Narasi tentang perjuangan terorganisir kaum terpelajar dan Sumpah Pemuda merujuk tepat pada alinea kedua tersebut.",
+      "option_analysis": {
+        "A": "Opsi ini keliru karena alinea pertama baru berisi pernyataan hak kemerdekaan segala bangsa dan penolakan penjajahan di dunia.",
+        "B": "Opsi ini tepat karena alinea kedua secara langsung memuat kalimat tentang perjuangan pergerakan kemerdekaan bangsa Indonesia.",
+        "C": "Opsi ini salah karena alinea ketiga berfokus pada pengakuan kemerdekaan sebagai rahmat Tuhan Yang Maha Esa dan pernyataan kemerdekaan.",
+        "D": "Opsi ini gugur karena alinea keempat memuat tujuan nasional, bentuk negara republik berkedaulatan rakyat, serta dasar negara Pancasila.",
+        "E": "Opsi ini tidak tepat karena menggabungkan alinea penolakan penjajahan dan pernyataan religius sambil melewatkan alinea perjuangan pergerakan."
+      },
+      "mnemonic": "Alinea 1 tolak penjajahan; Alinea 2 perjuangan pergerakan; Alinea 3 rahmat Tuhan; Alinea 4 tujuan negara.",
+      "point_5_vs_4_diff": null
+    },
+    "seed_id": "DG-TWK-NAS-072"
+  }
+]

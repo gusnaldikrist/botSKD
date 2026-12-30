@@ -89,11 +89,17 @@ def build_meta(manifest: dict[str, Any], twk: list[dict[str, Any]], tkp: list[di
         if item.get("item_type") == "minimal_pair" and item.get("pair_id"):
             pair_ids.add(str(item["pair_id"]))
 
+    source_counts = manifest.get("source_counts") or {
+        "berasn_v1": sum(1 for it in twk if not str(it.get("seed_id") or "").startswith("DG-")),
+        "dhedi_ghazali_v2": sum(1 for it in twk if str(it.get("seed_id") or "").startswith("DG-")),
+    }
+
     return {
         "version": str(manifest.get("version", "1.0")),
         "bank_hash": combined,
         "total_items": len(twk) + len(tkp),
         "domain_counts": {"TWK": len(twk), "TKP": len(tkp)},
+        "source_counts": source_counts,
         "subskill_counts": subskill_counts,
         "minimal_pair_count": len(pair_ids),
     }

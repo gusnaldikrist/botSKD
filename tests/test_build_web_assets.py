@@ -44,15 +44,16 @@ def test_success_generates_expected_assets(tmp_path: Path) -> None:
     tkp = json.loads((out / "bank_tkp_v1.json").read_text(encoding="utf-8"))
     meta = json.loads((out / "web_meta.json").read_text(encoding="utf-8"))
 
-    assert len(twk) == 75
+    assert len(twk) == 484
     assert len(tkp) == 75
-    assert meta["version"] == "1.0"
-    assert meta["total_items"] == 150
-    assert meta["domain_counts"] == {"TWK": 75, "TKP": 75}
+    assert meta["version"] == "2.0"
+    assert meta["total_items"] == 559
+    assert meta["domain_counts"] == {"TWK": 484, "TKP": 75}
+    assert meta["source_counts"] == {"berasn_v1": 75, "dhedi_ghazali_v2": 409}
     assert len(meta["bank_hash"]) == 12
     assert meta["minimal_pair_count"] == 24
-    assert sum(meta["subskill_counts"].values()) == 150
-    assert meta["subskill_counts"]["TWK-NAS"] == 14
+    assert sum(meta["subskill_counts"].values()) == 559
+    assert meta["subskill_counts"]["TWK-NAS"] == 84
 
     # Compact output is valid UTF-8 JSON with no ASCII escaping.
     raw_twk = (out / "bank_twk_v1.json").read_text(encoding="utf-8")
