@@ -1,0 +1,68 @@
+[
+  {
+    "id": "TKP-TIK-101",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Literasi Digital dan Adaptasi Teknologi di Era New Normal",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda disiapkan menjadi ASN di era new normal. Pandemi menyebabkan perubahan di segala bidang terutama penggunaan teknologi dalam menjalankan birokrasi. Di era new normal nanti dimana akan sangat erat berdampingan dengan teknologi, Anda akan menjadi ASN yang ...",
+    "options": {
+      "A": "Sanggup belajar menggunakan teknologi baru jika ada yang mengajari dan memberikan tutorial.",
+      "B": "Tetap dengan kemampuan IT yang sudah ada seperti pertama kali diterima sebagai CASN.",
+      "C": "Memiliki stabilitas dalam pekerjaan karena tidak semua perubahan teknologi dampaknya baik.",
+      "D": "Mengikuti tradisi di kantor karena teknologi akan mengubah kebiasaan yang sudah baik.",
+      "E": "Mampu meningkatkan literasi digital dan cepat beradaptasi dengan teknologi baru."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "belajar_menunggu_diajari",
+        "B": "stagnan_kemampuan_lama",
+        "C": "adaptif_pilahi_perubahan",
+        "D": "bertahan_tradisi_tolak_perubahan",
+        "E": "literasi_digital_adaptif_proaktif"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 4 Q2",
+    "trap_tags": [
+      "belajar_pasif_menunggu_tutorial",
+      "stagnan_kemampuan_lama",
+      "tolak_perubahan_teknologi",
+      "adaptif_tanpa_inovasi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/05_TIK_TEKNOLOGI_INFORMASI.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-CV | 24:16–27:14]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "ASN di era new normal wajib meningkatkan literasi digital dan cepat beradaptasi dengan teknologi. Sikap proaktif ini membuat birokrasi tetap efektif menghadapi perubahan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda bersedia belajar teknologi baru hanya jika diajari dan diberi tutorial. Sikap menunggu arahan itu belum menunjukkan inisiatif proaktif.",
+        "B": "Opsi ini meraih poin 1 karena Anda bertahan pada kemampuan IT lama sejak menjadi CASN. Sikap stagnan itu membuat Anda tertinggal dari perubahan teknologi.",
+        "C": "Opsi ini meraih poin 4 karena Anda mau memilah teknologi yang bermanfaat bagi pekerjaan. Namun, sikap hati-hati berlebihan itu belum menunjukkan inovasi dan kreativitas.",
+        "D": "Opsi ini meraih poin 2 karena Anda memilih mengikuti tradisi kantor dan menolak perubahan. Penolakan itu menghambat adaptasi teknologi yang dituntut era new normal.",
+        "E": "Opsi ini meraih poin 5 karena Anda meningkatkan literasi digital dan cepat beradaptasi dengan teknologi baru. Tindakan proaktif itu memenuhi nilai Adaptif dan mendukung kinerja birokrasi."
+      },
+      "mnemonic": "ASN era digital wajib meningkatkan literasi dan beradaptasi cepat dengan teknologi baru.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 1 dan Klaster 4 Q2, opsi E meraih Poin 5 karena Anda meningkatkan literasi digital secara proaktif. Opsi C turun ke Poin 4 karena hanya memilah teknologi tanpa berinovasi."
+    },
+    "seed_id": "BA-TKP-TIK-010"
+  }
+]

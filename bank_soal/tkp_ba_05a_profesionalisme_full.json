@@ -1,0 +1,596 @@
+[
+  {
+    "id": "TKP-PRO-101",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Tugas Mendadak Atasan dan Liburan Keluarga",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pak Ali dan keluarganya sedang mempersiapkan liburan yang telah mereka rencanakan akhir pekan ini. Tiba-tiba atasan memberikan tugas yang sangat mendadak untuk bertemu klien internasional pada akhir pekan tersebut. Sikap Pak Ali ...",
+    "options": {
+      "A": "Melaksanakan tugas dari atasan setelah pulang liburan.",
+      "B": "Menolak tugas dan tetap pergi berlibur karena sudah direncanakan lebih dahulu.",
+      "C": "Melaksanakan tugas dan meminta waktu pengganti liburan.",
+      "D": "Melaksanakan tugas dan menjadwal ulang liburan bersama keluarga.",
+      "E": "Menawarkan teman untuk menggantikannya menyelesaikan tugas tersebut."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "menunda_tugas_setelah_liburan",
+        "B": "nilai_mati_menolak_tugas",
+        "C": "tugas_selesai_minta_libur_pengganti",
+        "D": "tugas_tuntas_jadwal_libur_diatur_ulang",
+        "E": "lempar_tugas_ke_rekan"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 5 Q3",
+    "trap_tags": [
+      "menunda_tugas",
+      "mengorbankan_keluarga",
+      "lempar_tugas_ke_rekan",
+      "menolak_tugas_sah"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #16 | 02:50–04:55]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Atasan memberi tugas mendadak yang mendesak pada akhir pekan. Pak Ali perlu menunaikan tugas kantor sambil mengatur ulang liburan keluarga agar dua kepentingan tetap terpenuhi.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena Pak Ali menunda tugas atasan sampai pulang liburan. Penundaan itu mengabaikan tenggat tugas mendadak yang harus segera ditangani.",
+        "B": "Opsi ini meraih poin 1 karena Pak Ali menolak tugas atasan dan tetap pergi berlibur. Sikap itu melanggar kewajiban pegawai untuk melaksanakan perintah dinas yang sah.",
+        "C": "Opsi ini meraih poin 4 karena Pak Ali melaksanakan tugas lalu meminta waktu pengganti liburan. Tindakan itu positif, tetapi masih berorientasi pada kompensasi pribadi.",
+        "D": "Opsi ini meraih poin 5 karena Pak Ali melaksanakan tugas dan menjadwal ulang liburan bersama keluarga. Solusi ini menuntaskan kewajiban kantor tanpa menghilangkan hak liburan keluarga.",
+        "E": "Opsi ini meraih poin 3 karena Pak Ali menawarkan rekan untuk menggantikan tugasnya. Pengalihan tugas mendadak itu menunjukkan tanggung jawab yang kurang."
+      },
+      "mnemonic": "Tunaikan tugas mendadak atasan lalu atur ulang jadwal liburan bersama keluarga.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 5 dan Klaster 5 Q3, opsi D meraih Poin 5 karena liburan keluarga dijadwal ulang secara realistis. Opsi C turun ke Poin 4 karena hanya meminta waktu pengganti liburan."
+    },
+    "seed_id": "BA-TKP-PRO-001"
+  },
+  {
+    "id": "TKP-PRO-102",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Beban Kerja Terberat dan Daya Juang",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dari seluruh pegawai yang ada di kantor tempat saya bekerja, saya merasa beban tugas saya adalah yang terberat. Untuk itu saya ...",
+    "options": {
+      "A": "Mengerjakan semua tugas dengan penuh semangat.",
+      "B": "Meminta atasan untuk meninjau beban kerja yang saya terima.",
+      "C": "Mengerjakan semua tugas dengan terburu-buru agar cepat selesai.",
+      "D": "Merasa berat dan berencana untuk mengundurkan diri.",
+      "E": "Meminta rekan kerja lain untuk membantu penyelesaian tugas Anda."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "semangat_tanggung_jawab_beban",
+        "B": "minta_atasan_tinjau_beban",
+        "C": "kerjakan_terburu_buru",
+        "D": "berencana_mundur_dari_beban",
+        "E": "minta_rekan_bantu_tugas"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "terburu_buru_kualitas",
+      "mengeluh_pasif",
+      "mundur_menghindar",
+      "tidak_mandiri"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #16 | 05:20–07:10]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Beban kerja yang terasa berat menuntut sikap profesional dan daya juang tinggi. Pegawai perlu mengerjakan tugas dengan semangat dan tanggung jawab, bukan mengeluh atau mundur.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda mengerjakan semua tugas dengan penuh semangat. Sikap itu menunjukkan daya juang dan tanggung jawab profesional.",
+        "B": "Opsi ini meraih poin 2 karena Anda meminta atasan meninjau beban kerja. Permintaan itu cenderung pasif dan terkesan mengeluh tanpa menuntaskan tugas.",
+        "C": "Opsi ini meraih poin 4 karena Anda tetap mengerjakan semua tugas. Namun, sikap terburu-buru agar cepat selesai berisiko menurunkan kualitas hasil.",
+        "D": "Opsi ini meraih poin 1 karena Anda merasa berat lalu berencana mengundurkan diri. Sikap menghindar itu meninggalkan tanggung jawab jabatan.",
+        "E": "Opsi ini meraih poin 3 karena Anda meminta rekan lain membantu penyelesaian tugas. Tindakan itu mengurangi kemandirian dalam menjalankan pekerjaan sendiri."
+      },
+      "mnemonic": "Hadapi beban kerja dengan semangat dan tanggung jawab, bukan mengeluh atau mundur.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 6 dan Klaster 5 Q4, opsi A meraih Poin 5 karena tugas dikerjakan dengan semangat dan tanggung jawab. Opsi C turun ke Poin 4 karena terburu-buru sehingga kualitas kerja berisiko."
+    },
+    "seed_id": "BA-TKP-PRO-002"
+  },
+  {
+    "id": "TKP-PRO-103",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Kewenangan Keputusan Front Office Tanpa Atasan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Sonya merupakan seorang front office di sebuah hotel ternama yang tugasnya melayani administrasi setiap tamu yang datang ke hotel tersebut. Suatu hari, hotel kedatangan pengunjung yang ingin bertemu dengan manager hotel, sedangkan manager hotel sedang keluar kota untuk urusan pekerjaan. Tamu tersebut terus mendesak Sonya untuk menghubungi manager tersebut karena ada hal administratif yang harus segera diputuskan manager hotel bersama tamu tersebut. Namun, beberapa kali Sonya mencoba menghubungi managernya, nomor atasannya tersebut tidak dapat dihubungi. Tamu tersebut meminta Sonya untuk segera mengambil keputusan, sikap Sonya ...",
+    "options": {
+      "A": "Mengambil keputusan tanpa petunjuk atasan selama tidak bertentangan dengan kebijakan yang berlaku di hotel tersebut.",
+      "B": "Tidak berani mengambil keputusan tanpa petunjuk atasan karena mengambil keputusan bukan hak Sonya dan meminta tamu untuk bersabar.",
+      "C": "Ragu-ragu dalam mengambil keputusan tanpa petunjuk atasan karena takut melakukan kesalahan.",
+      "D": "Menunda-nunda pengambilan keputusan tanpa petunjuk atasan karena takut melakukan kesalahan.",
+      "E": "Mengambil keputusan tanpa petunjuk atasan karena sangat mendesak dan atasan pasti akan memaklumi Sonya."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "putuskan_sesuai_kebijakan_hotel",
+        "B": "tidak_berani_putuskan_minta_sabar",
+        "C": "ragu_ragu_takut_salah",
+        "D": "menunda_nunda_keputusan",
+        "E": "putuskan_karena_mendesak_lampaui_kewenangan"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "melampaui_kewenangan",
+      "ragu_tanpa_dasar",
+      "menunda_keputusan",
+      "robot_sop"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #16 | 07:10–09:30]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Sonya menghadapi tamu yang mendesak keputusan saat atasan tidak dapat dihubungi. Ia perlu mengambil keputusan sebatas kebijakan hotel agar tetap solutif tanpa melampaui kewenangan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Sonya mengambil keputusan sesuai kebijakan hotel yang berlaku. Tindakan itu solutif sekaligus menjaga batas kewenangan dan prosedur.",
+        "B": "Opsi ini meraih poin 3 karena Sonya menolak memutuskan dan meminta tamu bersabar. Sikap kaku itu tidak memberi jalan keluar atas kebutuhan mendesak tamu.",
+        "C": "Opsi ini meraih poin 2 karena Sonya ragu mengambil keputusan akibat takut salah. Keraguan itu membuat tamu tidak memperoleh kepastian layanan.",
+        "D": "Opsi ini meraih poin 1 karena Sonya menunda-nunda keputusan tanpa alasan jelas. Sikap itu paling tidak profesional dan merugikan tamu.",
+        "E": "Opsi ini meraih poin 4 karena Sonya berani mengambil keputusan saat mendesak. Namun, ia mengabaikan batas kewenangan dengan mengandalkan pemakluman atasan."
+      },
+      "mnemonic": "Putuskan sebatas kebijakan hotel saat atasan tak terjangkau, jangan menunda atau melampaui.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 3 dan Klaster 5 Q4, opsi A meraih Poin 5 karena keputusan tetap mengikuti kebijakan hotel. Opsi E turun ke Poin 4 karena mengambil keputusan mendesak tanpa dasar kewenangan."
+    },
+    "seed_id": "BA-TKP-PRO-003"
+  },
+  {
+    "id": "TKP-PRO-104",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Rapat Dadakan Kantor dan Penjemputan Ibu di Bandara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda merupakan seorang karyawan di Perusahaan A. Kemarin anda telah meminta ijin atasan untuk menjemput ibu Anda ke bandara. Namun di saat Anda bersiap berangkat ke bandara, atasan Anda mengadakan rapat dadakan untuk persiapan project yang akan dilangsungkan dua hari lagi. Hal yang akan Anda lakukan adalah....",
+    "options": {
+      "A": "Mengikuti rapat, dan meminta bantuan istri atau kerabat untuk menjemput ibu di bandara.",
+      "B": "Langsung meninggalkan kantor karena itu adalah rapat dadakan dan sudah melebihi jam kerja kantor.",
+      "C": "Meminta izin kepada atasan untuk menjemput ibu dahulu, lalu kembali untuk mengikuti rapat.",
+      "D": "Mengikuti rapat dan meminta ibu Anda untuk menunggu dijemput saat rapatnya selesai.",
+      "E": "Meminta izin kepada atasan untuk tidak mengikuti rapat dikarenakan harus menjemput ibu yang sudah menunggu di bandara."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "rapat_diikuti_penjemputan_didelegasikan",
+        "B": "tinggalkan_kantor_tanpa_izin",
+        "C": "minta_izin_jemput_lalu_kembali",
+        "D": "rapat_diikuti_ibu_menunggu",
+        "E": "tidak_ikuti_rapat_demi_keluarga"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 5 Q3",
+    "trap_tags": [
+      "mengorbankan_keluarga",
+      "meninggalkan_kantor_tanpa_izin",
+      "menghindar_rapat",
+      "waktu_tidak_pasti"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #16 | 09:35–11:30]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Rapat dadakan untuk proyek dua hari lagi dan penjemputan ibu sama-sama mendesak. Pegawai perlu mengikuti rapat sambil mendelegasikan penjemputan kepada kerabat agar dua kepentingan terpenuhi.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda mengikuti rapat dan meminta kerabat menjemput ibu. Solusi itu menuntaskan kewajiban kantor tanpa membiarkan ibu terlantar di bandara.",
+        "B": "Opsi ini meraih poin 1 karena Anda langsung meninggalkan kantor tanpa izin atasan. Tindakan itu melanggar disiplin kerja meskipun rapat bersifat mendadak.",
+        "C": "Opsi ini meraih poin 3 karena Anda meminta izin menjemput ibu lalu kembali mengikuti rapat. Waktu kepastiannya tidak jelas sehingga rapat berisiko terganggu.",
+        "D": "Opsi ini meraih poin 4 karena Anda mengikuti rapat dan menjemput ibu setelah rapat selesai. Tindakan itu positif, tetapi membiarkan ibu menunggu terlalu lama di bandara.",
+        "E": "Opsi ini meraih poin 2 karena Anda meminta izin tidak mengikuti rapat demi menjemput ibu. Sikap itu menghindari kewajiban rapat padahal penjemputan dapat didelegasikan."
+      },
+      "mnemonic": "Ikuti rapat dadakan, titipkan penjemputan ibu kepada kerabat agar dua kepentingan beres.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 5 dan Klaster 5 Q3, opsi A meraih Poin 5 karena penjemputan ibu didelegasikan kepada kerabat. Opsi D turun ke Poin 4 karena ibu tetap dibiarkan menunggu di bandara."
+    },
+    "seed_id": "BA-TKP-PRO-004"
+  },
+  {
+    "id": "TKP-PRO-105",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Tugas Belajar Luar Negeri dan Tawaran Lanjut Studi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Anda merupakan seorang ASN yang sedang mengikuti tugas belajar di luar negeri dan dibiayai oleh pemerintah, dengan ketentuan harus mengabdi selama beberapa tahun di kementerian tempat kerja Anda. Pada tahun ini, Anda akan lulus, tetapi karena nilai Anda yang sangat memuaskan, profesor tempat anda menempuh studi menawarkan agar Anda dapat langsung melanjutkan studi di sini untuk jenjang yang lebih tinggi sehingga ilmu yang Anda dapat lebih lengkap dan dapat berguna di dunia kerja. Anda menjadi bimbang karena harus memilih antara melanjutkan studi atau kembali ke Indonesia karena masa tugas belajar telah berakhir. Langkah yang akan Anda lakukan adalah....",
+    "options": {
+      "A": "Menjelaskan kepada profesor bahwa Anda kembali ke Indonesia untuk menuntaskan kewajiban, lalu melanjutkan studi.",
+      "B": "Menolak dengan tegas tawaran profesor dan segera kembali ke Indonesia untuk menuntaskan seluruh kewajiban pengabdian.",
+      "C": "Menghilang tanpa memberi kabar dan diam-diam melanjutkan studi di luar negeri.",
+      "D": "Memberi tahu atasan bahwa Anda akan mengambil kesempatan langka itu karena berguna bagi kantor.",
+      "E": "Mengirim surat kepada pimpinan agar diberi izin resmi melanjutkan studi ke jenjang lebih tinggi."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 1,
+        "D": 2,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "kembali_tuntaskan_kewajiban_lalu_lanjut",
+        "B": "tolak_tegas_kembali_tanpa_peluang",
+        "C": "nilai_mati_menghilang_lanjut_studi",
+        "D": "ambil_kesempatan_abaikan_kewajiban",
+        "E": "surat_izin_pimpinan_belum_tuntas"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 5 Q3",
+    "trap_tags": [
+      "abaikan_kewajiban_pengabdian",
+      "nilai_mati_menghilang",
+      "menutup_peluang",
+      "prosedural_tanpa_tuntas"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #16 | 11:40–13:55]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "ASN penerima beasiswa negara wajib menuntaskan masa pengabdian sebelum mengambil kesempatan studi lanjut. Komitmen itu menjaga integritas sekaligus membuka peluang studi di masa depan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda kembali ke Indonesia untuk menuntaskan kewajiban lalu melanjutkan studi. Solusi itu menjaga komitmen pengabdian tanpa menutup peluang pendidikan.",
+        "B": "Opsi ini meraih poin 4 karena Anda menolak tegas tawaran profesor dan kembali mengabdi. Tindakan itu bertanggung jawab, tetapi menutup peluang studi yang masih mungkin dijaga.",
+        "C": "Opsi ini meraih poin 1 karena Anda menghilang dan diam-diam melanjutkan studi. Perbuatan itu melanggar ketentuan tugas belajar dan merusak integritas ASN.",
+        "D": "Opsi ini meraih poin 2 karena Anda memberi tahu atasan lalu mengambil kesempatan tanpa izin. Keputusan itu mengabaikan kewajiban pengabdian yang sudah disepakati.",
+        "E": "Opsi ini meraih poin 3 karena Anda mengirim surat resmi meminta izin melanjutkan studi. Langkah prosedural itu belum menuntaskan kewajiban pengabdian terlebih dahulu."
+      },
+      "mnemonic": "Tuntaskan kewajiban pengabdian dulu sebelum melanjutkan studi agar integritas terjaga.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 5 dan Klaster 5 Q3, opsi A meraih Poin 5 karena kewajiban pengabdian dituntaskan sambil peluang studi tetap dijaga. Opsi B turun ke Poin 4 karena menolak tegas sehingga peluang studi tertutup."
+    },
+    "seed_id": "BA-TKP-PRO-005"
+  },
+  {
+    "id": "TKP-PRO-106",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Seleksi Beasiswa dan Proyek Besar Kantor",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda adalah seorang ASN di suatu lembaga. Tahun ini Anda berkesempatan untuk mengikuti tes seleksi beasiswa yang Anda idam-idamkan. Namun bersamaan dengan itu, beberapa minggu belakangan ini, kantor sedang mengerjakan proyek besar sehingga pekerjaan Anda menjadi sangat menumpuk. Langkah yang harus Anda lakukan adalah....",
+    "options": {
+      "A": "Membiarkan rekan lain mengerjakan tugas kantor karena beasiswa akan mengharumkan nama kantor.",
+      "B": "Membayar joki agar dapat mengikuti tes seleksi beasiswa tanpa belajar sendiri.",
+      "C": "Mempersiapkan tes seleksi beasiswa di sela pekerjaan kantor agar bisa sambil bekerja.",
+      "D": "Merampungkan pekerjaan kantor terlebih dahulu, kemudian mempersiapkan tes seleksi beasiswa.",
+      "E": "Meninggalkan kesempatan beasiswa tersebut karena masih ada kesempatan tahun depan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "bebankan_tugas_kepada_rekan",
+        "B": "nilai_mati_bayar_joki",
+        "C": "siapkan_tes_sambil_bekerja",
+        "D": "tuntaskan_kantor_lalu_siapkan_tes",
+        "E": "lepaskan_beasiswa_pasif"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 5 Q3",
+    "trap_tags": [
+      "tidak_bertanggung_jawab",
+      "nilai_mati_joki",
+      "kaburkan_prioritas",
+      "pasif_lepaskan_peluang"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #16 | 13:55–16:00]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Pegawai perlu mendahulukan proyek kantor yang sedang menumpuk sambil tetap mengejar kesempatan beasiswa. Urutan prioritas yang jelas menyelesaikan tugas negara tanpa mengorbankan pengembangan diri.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena Anda membiarkan rekan mengerjakan tugas kantor. Tindakan itu tidak bertanggung jawab meskipun beasiswa membawa nama baik kantor.",
+        "B": "Opsi ini meraih poin 1 karena Anda membayar joki untuk mengikuti seleksi beasiswa. Perbuatan itu melanggar integritas dan merusak keadilan seleksi.",
+        "C": "Opsi ini meraih poin 4 karena Anda mempersiapkan tes sambil mengerjakan tugas kantor. Upaya itu baik, tetapi mengaburkan prioritas dan berisiko menurunkan kualitas keduanya.",
+        "D": "Opsi ini meraih poin 5 karena Anda merampungkan pekerjaan kantor lalu mempersiapkan tes beasiswa. Solusi itu menjaga kinerja instansi sekaligus memberi peluang lolos seleksi.",
+        "E": "Opsi ini meraih poin 3 karena Anda meninggalkan kesempatan beasiswa karena masih ada tahun depan. Sikap pasif itu melewatkan peluang pengembangan kompetensi tanpa alasan kuat."
+      },
+      "mnemonic": "Selesaikan pekerjaan kantor lebih dulu, baru persiapkan tes beasiswa dengan jujur.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 5 dan Klaster 5 Q3, opsi D meraih Poin 5 karena pekerjaan kantor dituntaskan lebih dulu. Opsi C turun ke Poin 4 karena persiapan tes dilakukan sambil bekerja sehingga prioritas kabur."
+    },
+    "seed_id": "BA-TKP-PRO-006"
+  },
+  {
+    "id": "TKP-PRO-107",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Menolak Hadiah Mahasiswa di Zona Integritas",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Saya merupakan seorang dosen di salah satu perguruan tinggi. Suatu hari saya diminta untuk menguji skripsi salah seorang mahasiswa. Setelah selesai menguji skripsi mahasiswa, tiba-tiba seseorang mengetuk pintu ruangan dan membawa beberapa makanan dan buah-buahan, mahasiswa tersebut mengucapkan bahwa hal tersebut sudah biasa terjadi ketika selesai ujian skripsi, namun rektor telah menghimbau untuk tidak menerima apa pun karena kampus merupakan wilayah zona integritas wilayah bebas korupsi. Bagaimanakah sikap saya seharusnya?",
+    "options": {
+      "A": "Menerima makanan tersebut sebagai bentuk penghargaan kepada mahasiswa karena tidak ingin mengecewakan.",
+      "B": "Menolak makanan tersebut dengan cara yang baik serta menjelaskan alasannya.",
+      "C": "Mengambil makanan tersebut dan meminta kepada mahasiswa untuk tidak memberitahukan kepada rektor.",
+      "D": "Bekerja sama dengan seluruh dosen untuk tetap menerima hadiah dari para mahasiswa tanpa sepengetahuan rektor.",
+      "E": "Tidak mengambil makanan tersebut dan mengembalikannya kepada mahasiswa agar dimakan saja bersama keluarga."
+    },
+    "scoring": {
+      "scores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "terima_hadiah_tak_ingin_mengecewakan",
+        "B": "tolak_sopan_jelaskan_alasan",
+        "C": "ambil_hadiah_sembunyi_dari_rektor",
+        "D": "kerja_sama_terima_hadiah_tersembunyi",
+        "E": "kembalikan_tanpa_penjelasan"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 5 Q3",
+    "trap_tags": [
+      "gratifikasi",
+      "melanggar_zona_integritas",
+      "tolak_tanpa_edukasi",
+      "nilai_mati_terima_hadiah"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2023 | 03:14–08:24]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Dosen penguji wajib menjaga integritas dan menolak pemberian yang dapat memengaruhi penilaian. Penolakan disertai penjelasan menegakkan aturan zona integritas sekaligus mendidik mahasiswa.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 1 karena Anda menerima makanan demi tidak mengecewakan mahasiswa. Penerimaan hadiah itu melanggar himbauan rektor tentang zona integritas.",
+        "B": "Opsi ini meraih poin 5 karena Anda menolak makanan dengan baik dan menjelaskan alasannya. Sikap itu menjaga integritas sekaligus memberi pemahaman kepada mahasiswa.",
+        "C": "Opsi ini meraih poin 3 karena Anda mengambil makanan lalu meminta mahasiswa merahasiakannya. Perbuatan itu tetap melanggar aturan meski dilakukan diam-diam.",
+        "D": "Opsi ini meraih poin 2 karena Anda mengajak dosen lain menerima hadiah tanpa sepengetahuan rektor. Kesepakatan itu memperluas pelanggaran integritas di kampus.",
+        "E": "Opsi ini meraih poin 4 karena Anda tidak mengambil makanan dan mengembalikannya kepada mahasiswa. Tindakan itu benar, tetapi belum menjelaskan alasan aturan kepada mahasiswa."
+      },
+      "mnemonic": "Tolak hadiah dengan sopan dan jelaskan aturan zona integritas kepada mahasiswa.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 6 dan Klaster 5 Q3, opsi B meraih Poin 5 karena penolakan disertai penjelasan aturan kepada mahasiswa. Opsi E turun ke Poin 4 karena mengembalikan makanan tanpa memberi pemahaman."
+    },
+    "seed_id": "BA-TKP-PRO-015"
+  },
+  {
+    "id": "TKP-PRO-108",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Penyusunan Laporan Kinerja Digital Akhir Tahun",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda adalah seorang kepala bagian di sebuah instansi pemerintahan. Di era new normal, pemerintah mengubah pelaporan kinerja manual menjadi pelaporan kinerja secara digital yang dilakukan setiap akhir tahun. Bulan ini bulan Desember. Di tengah sibuknya Anda sebagai kepala bagian, yang Anda lakukan terhadap tugas pelaporan kinerja online yang harus segera diunggah tersebut adalah ...",
+    "options": {
+      "A": "Menugaskan anak buah untuk menyusun laporan kinerja online tersebut dan saya yang mengunggahnya.",
+      "B": "Menyempatkan waktu merekapitulasi laporan kinerja bulan-bulan sebelumnya untuk segera diunggah.",
+      "C": "Meminta file laporan kinerja dari rekan kerja yang sudah mengupload dan mengunggah file tersebut.",
+      "D": "Meminta sekretaris bagian untuk membuat laporan kinerja sekaligus mengunggahnya.",
+      "E": "Membentuk tim khusus untuk percepatan pembuatan laporan kinerja dengan saya sebagai koordinator."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "tugaskan_anak_buah_saya_unggah",
+        "B": "rekap_sendiri_jujur_disiplin",
+        "C": "unggah_file_rekan_tanpa_olah",
+        "D": "serahkan_ke_sekretaris",
+        "E": "bentuk_tim_saya_koordinasi"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "delegasi_tanpa_tanggung_jawab",
+      "nilai_mati_unggah_karya_rekan",
+      "salah_gunakan_wewenang",
+      "koordinasi_tanpa_aksi_langsung"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-CV | 11:16–14:30]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Kepala bagian bertanggung jawab atas kejujuran dan ketepatan laporan kinerja digital unitnya. Ia perlu merekapitulasi data sendiri secara disiplin, bukan mengalihkan tugas atau memakai berkas rekan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena Anda menugaskan anak buah menyusun laporan lalu mengunggahnya. Pengalihan tanggung jawab itu mengurangi akuntabilitas sebagai kepala bagian.",
+        "B": "Opsi ini meraih poin 5 karena Anda meluangkan waktu merekapitulasi laporan lalu segera mengunggahnya. Tindakan itu jujur, disiplin, dan bertanggung jawab atas data unit sendiri.",
+        "C": "Opsi ini meraih poin 1 karena Anda mengunggah file laporan kinerja milik rekan kerja. Tindakan itu memalsukan laporan dan melanggar integritas.",
+        "D": "Opsi ini meraih poin 3 karena Anda meminta sekretaris membuat sekaligus mengunggah laporan. Pelepasan tugas ini menyalahgunakan wewenang dan mengurangi tanggung jawab pribadi.",
+        "E": "Opsi ini meraih poin 4 karena Anda membentuk tim percepatan laporan dengan diri sebagai koordinator. Langkah itu positif, tetapi Anda belum mengerjakan rekapitulasi secara langsung."
+      },
+      "mnemonic": "Rekapitulasi laporan kinerja sendiri dengan jujur lalu unggah tepat waktu.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 3 dan Klaster 5 Q4, opsi B meraih Poin 5 karena kepala bagian merekapitulasi laporan sendiri. Opsi E turun ke Poin 4 karena membentuk tim tanpa mengerjakan laporan secara langsung."
+    },
+    "seed_id": "BA-TKP-PRO-016"
+  },
+  {
+    "id": "TKP-PRO-109",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Menulis Esai Beasiswa S-2 dengan Kompeten",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda seorang karyawan baru di sebuah lembaga penelitian kesehatan. Anda mendaftar beasiswa S-2 karena tuntutan lembaga yang ingin para karyawannya mendapatkan ilmu yang berkaitan dengan pengembangan vaksin Corona. Pada salah satu syarat beasiswa, Anda mendapat tugas untuk menulis esai tentang rencana kontribusi setelah lulus dari perkuliahan. Anda sebelumnya tidak mahir menulis, yang Anda lakukan adalah ...",
+    "options": {
+      "A": "Meminta kebijakan kepada lembaga agar diadakan latihan kepenulisan esai khusus beasiswa.",
+      "B": "Meminta tolong teman yang pandai dalam menulis untuk membuatkan esai tersebut dan membayarnya.",
+      "C": "Membatalkan pendaftaran beasiswa karena melihat syarat yang berat dan tidak bisa saya penuhi.",
+      "D": "Menulis esai dengan mencari referensi yang baik dan meminta bimbingan teman yang lolos tahun lalu.",
+      "E": "Meminta file esai rekan yang telah lolos beasiswa tahun sebelumnya untuk digunakan ulang."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "minta_lembaga_adakan_pelatihan",
+        "B": "bayar_teman_buatkan_esai",
+        "C": "batalkan_pendaftaran_menyerah",
+        "D": "tulis_esai_referensi_dan_bimbingan",
+        "E": "pakai_ulang_esai_rekan"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "minta_pelatihan_tanpa_aksi",
+      "jasa_tulis_bayar",
+      "nilai_mati_menyerah",
+      "menyalin_karya_rekan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-CV | 14:43–17:28]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel & Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Karyawan baru perlu mengembangkan kompetensi menulis untuk memenuhi syarat beasiswa. Usaha menulis sendiri dengan referensi dan bimbingan menunjukkan tanggung jawab serta kesungguhan belajar.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda mengusulkan pelatihan kepenulisan esai kepada lembaga. Usulan itu positif, tetapi belum menyelesaikan tugas esai yang harus segera dikumpulkan.",
+        "B": "Opsi ini meraih poin 3 karena Anda meminta teman membuatkan esai lalu membayarnya. Tindakan itu memenuhi syarat administratif, tetapi tidak mengembangkan kompetensi menulis Anda.",
+        "C": "Opsi ini meraih poin 1 karena Anda membatalkan pendaftaran beasiswa karena merasa syarat terlalu berat. Sikap menyerah itu melewatkan kesempatan pengembangan kompetensi.",
+        "D": "Opsi ini meraih poin 5 karena Anda menulis esai dengan referensi dan bimbingan teman yang lolos. Cara itu meningkatkan kemampuan menulis sekaligus menghasilkan esai berkualitas.",
+        "E": "Opsi ini meraih poin 2 karena Anda memakai ulang esai rekan yang lolos beasiswa. Perbuatan itu tidak jujur dan tidak menunjukkan kompetensi menulis sendiri."
+      },
+      "mnemonic": "Tulis esai sendiri dengan referensi dan bimbingan agar kompetensi menulis berkembang.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 1 dan Klaster 5 Q4, opsi D meraih Poin 5 karena Anda langsung menulis esai dengan referensi dan bimbingan. Opsi A turun ke Poin 4 karena hanya mengusulkan pelatihan tanpa mengerjakan tugas esai."
+    },
+    "seed_id": "BA-TKP-PRO-017"
+  }
+]

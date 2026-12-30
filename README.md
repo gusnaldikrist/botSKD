@@ -6,13 +6,15 @@ Tujuannya sederhana: membantu kamu terbiasa membedakan opsi jawaban yang tampak 
 
 ## Apa Saja yang Ada di Dalamnya?
 
-- **559 soal latihan terkurasi**
+- **616 soal latihan terkurasi** (`v2.1`: **484 TWK** + **132 TKP**)
   - **484 soal TWK** dari dua sumber: **75 soal berASN** (`v1.0`) dan **409 soal Dhedi R Ghazali** (`v2.0`). Materinya mencakup Nasionalisme, Integritas, Bela Negara, Bahasa Indonesia termasuk EYD V, dan Pilar Negara.
-  - **75 soal TKP Fandi AP** dengan skor 1–5 (Pelayanan Publik, Jejaring Kerja, Sosial Budaya, TIK, Profesionalisme, dan Anti-Radikalisme).
+  - **132 soal TKP** dengan skor 1–5 dari dua sumber: **75 soal Fandi AP** (`v1.0`) dan **57 soal berASN** (`v2.1`, 40 gradasi penuh + 17 kalibrasi `Parsial Audio` bertanda `HEURISTIK_PEMATERI`). Aspeknya Pelayanan Publik, Jejaring Kerja, Sosial Budaya, TIK, Profesionalisme, dan Anti-Radikalisme.
+  - **3 kanal sumber** yang bisa difilter di web maupun CLI: **berASN** (75 TWK + 57 TKP = 132 soal), **Fandi AP** (75 TKP), dan **Dhedi R Ghazali** (409 TWK).
   - Termasuk **24 pasang soal kembar (48 soal)** untuk melatih kepekaan membedakan dua situasi yang hampir sama.
 - **Materi ringkas dan kartu saku PDF**
   - Catatan materi TWK berASN dan `KARTU_SAKU_TWK_CPNS.pdf` di folder `twk_skd_cpns_berasn/`.
   - Kumpulan soal dan ringkasan pola TWK Dhedi R Ghazali di folder `bank_soal_twk_dhedi_ghazali/`.
+  - Bank soal dan materi TKP berASN (9 file Markdown + log ekstraksi + panduan core values) di folder `bank_soal_dan_materi_tkp_berasn/`.
   - Catatan materi TKP Fandi AP dan `KARTU_SAKU_TKP_CPNS.pdf` di folder `tkp_skd_cpns_fandiap/`.
 - **Pembahasan berbahasa sederhana**
   - Setiap soal dibahas dengan kalimat pendek dan jelas, lengkap dengan alasan mengapa opsi lain kurang tepat dan jembatan keledai untuk mengingatnya.
@@ -23,7 +25,7 @@ Tujuannya sederhana: membantu kamu terbiasa membedakan opsi jawaban yang tampak 
 
 Selain lewat asisten AI, kamu bisa langsung berlatih di web publik gratis tanpa memasang apa pun:
 
-- **Situs live:** [https://botskd.pages.dev](https://botskd.pages.dev)
+- **Situs live:** [https://botskd.pages.dev](https://botskd.pages.dev) — status rilis: **Bank Soal `v2.1`** (`616` soal: 484 TWK + 132 TKP) + **Web PWA `v2.2`** (filter 3 kanal sumber, offline).
 
 Atau jalankan secara lokal di perangkatmu:
 
@@ -35,7 +37,7 @@ python3 -m http.server --directory web
 Lalu buka `http://localhost:8000`. Situs web ini berisi:
 
 - **6 mode latihan** (campuran, TWK, TKP, minimal-pair, simulasi CAT berwaktu, fokus kelemahan).
-- **Filter sumber soal opsional** pada panel filter di Beranda (`Semua sumber`, `berASN & Fandi AP (v1.0)`, atau `Dhedi R Ghazali (TWK)`).
+- **Filter sumber soal opsional** pada panel filter di Beranda (`Semua sumber`, `berASN — TWK & TKP`, `Fandi AP — TKP`, atau `Dhedi R Ghazali — TWK`). Sumber yang tidak punya soal pada mode aktif otomatis dinonaktifkan dengan keterangan `(0 soal)`.
 - **Pembahasan lengkap** dengan analisis semua opsi, beda Poin 5 vs Poin 4 untuk TKP, perbandingan soal kembar, dan jembatan keledai.
 - **Progres tersimpan di browser** lengkap dengan ekspor dan impor berkas JSON.
 - **Dukungan offline** lewat service worker dan tampilan yang nyaman di HP maupun desktop.
@@ -90,8 +92,9 @@ Kamu bisa mengetik perintah ini kapan saja di tengah sesi:
 - `twk_skd_cpns_berasn/` — catatan materi TWK berASN dan kartu saku PDF.
 - `bank_soal_twk_dhedi_ghazali/` — bank soal TWK Dhedi R Ghazali dan ringkasan pola pembeda opsi.
 - `tkp_skd_cpns_fandiap/` — catatan materi TKP Fandi AP dan kartu saku PDF.
-- `bank_soal/` — kumpulan 559 soal latihan TWK dan TKP terkurasi.
-- `web/` — aplikasi web simulasi SKD (HTML, CSS, modul JavaScript, dan berkas PWA).
+- `bank_soal_dan_materi_tkp_berasn/` — bank soal dan materi TKP berASN (9 file Markdown) untuk 57 soal baru `v2.1`.
+- `bank_soal/` — kumpulan 616 soal latihan TWK dan TKP terkurasi (`v2.1`: 484 TWK + 132 TKP).
+- `web/` — aplikasi web simulasi SKD (HTML, CSS, modul JavaScript, dan berkas PWA `v2.2`).
 - `docs/` — dokumentasi proyek, termasuk panduan deploy web.
 - `src/` dan `tests/` — berkas pendukung aplikasi latihan dan pengujian.
 

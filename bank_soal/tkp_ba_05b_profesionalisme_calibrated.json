@@ -1,0 +1,514 @@
+[
+  {
+    "id": "TKP-PRO-110",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Hewan Ternak Pembawa Penyakit Tanpa Surat Kesehatan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Seseorang ingin mengirim hewan ternak melalui pelabuhan, tetapi tidak memiliki surat kesehatan hewan yang dipersyaratkan. Setelah dilakukan pemeriksaan, ternyata hewan tersebut merupakan pembawa penyakit menular dan harus dimusnahkan. Saya akan ....",
+    "options": {
+      "A": "Menginformasikan kepada pemilik ternak bahwa hewannya harus dimusnahkan dan tidak bisa dikirim.",
+      "B": "Meminta pemilik membawa kembali hewannya dengan syarat hewan tersebut harus dimusnahkan.",
+      "C": "Langsung memusnahkan hewan tersebut sesuai prosedur yang berlaku di pelabuhan.",
+      "D": "Langsung memusnahkan hewan tersebut lalu mengupayakan ganti rugi bagi pemiliknya.",
+      "E": "Menginformasikan kepada atasan tentang temuan hewan pembawa penyakit menular tersebut."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "informasi_tanpa_eksekusi",
+        "B": "kembalikan_ke_pemilik_langgar_prosedur",
+        "C": "musnahkan_sesuai_prosedur",
+        "D": "musnahkan_plus_ganti_rugi",
+        "E": "lapor_atasan_tanpa_eksekusi"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "di_luar_prosedur",
+      "negosiasi_klien",
+      "lapor_tanpa_eksekusi"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md"
+      ],
+      "citations": [
+        "[PART #2021-PRO | 00:45–02:54]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Petugas wajib menjalankan prosedur pemusnahan hewan pembawa penyakit menular tanpa bernegosiasi dengan pemilik. Kepatuhan prosedur melindungi masyarakat dari risiko penyebaran penyakit.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda hanya menginformasikan kewajiban pemusnahan kepada pemilik. Informasi itu benar, tetapi prosedur pemusnahan belum dijalankan.",
+        "B": "Opsi ini meraih poin 1 karena Anda mengembalikan hewan kepada pemilik dengan syarat dimusnahkan. Tindakan itu membiarkan prosedur resmi tidak dijalankan.",
+        "C": "Opsi ini meraih poin 5 karena Anda langsung memusnahkan hewan sesuai prosedur pelabuhan. Tindakan ini tegas, akuntabel, dan melindungi kesehatan masyarakat.",
+        "D": "Opsi ini meraih poin 4 karena Anda memusnahkan hewan lalu mengupayakan ganti rugi. Pemusnahan tepat, tetapi janji ganti rugi berada di luar prosedur.",
+        "E": "Opsi ini meraih poin 2 karena Anda hanya melaporkan temuan kepada atasan. Pelaporan itu menunda eksekusi prosedur yang seharusnya segera dijalankan."
+      },
+      "mnemonic": "Patuhi prosedur: musnahkan hewan berpenyakit menular tanpa bernegosiasi dengan pemilik.",
+      "point_5_vs_4_diff": "Mengacu Klaster 5 Q4, opsi C meraih Poin 5 karena memusnahkan hewan tepat sesuai prosedur. Opsi D turun ke Poin 4 karena menambahkan janji ganti rugi di luar prosedur."
+    },
+    "seed_id": "BA-TKP-PRO-007"
+  },
+  {
+    "id": "TKP-PRO-111",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Wedding Organizer dan Permintaan Budaya Asal Klien",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Sebagai sebuah wedding organizer, saya mendapatkan klien yang meminta pernikahan dalam budaya asal mereka yang sepertinya susah untuk didapatkan baju dan alat-alat lainnya karena sangat jauh dari tempat saya tinggal. Saya akan ....",
+    "options": {
+      "A": "Memenuhi semua permintaan budaya asal mereka dengan syarat baju dan alat disiapkan sendiri oleh klien.",
+      "B": "Menghubungi rekan wedding organizer dari daerah asal mereka untuk membantu menyiapkan kebutuhan acara.",
+      "C": "Menyarankan mereka memakai baju adat tempat tinggal saat ini saja karena lebih mudah didapatkan.",
+      "D": "Menyarankan mereka memakai pakaian nasional saat resepsi pernikahan agar lebih praktis.",
+      "E": "Memenuhi semua permintaan budaya asal mereka dalam pernikahan tanpa perhitungan biaya dan tenaga."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "bersyarat_klien_siapkan_sendiri",
+        "B": "hubungi_rekan_daerah_asal",
+        "C": "sarankan_adat_setempat",
+        "D": "nilai_mati_abaikan_permintaan",
+        "E": "penuhi_semua_tanpa_perhitungan"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "mempersulit_klien",
+      "abaikan_permintaan",
+      "tanpa_perhitungan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md"
+      ],
+      "citations": [
+        "[PART #2021-PRO | 02:59–04:50]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Penyedia jasa wajib mencari solusi yang memenuhi permintaan klien tanpa melanggar prosedur kerja. Jaringan mitra di daerah asal membuka jalan yang solutif dan profesional.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena Anda bersedia memenuhi permintaan dengan syarat klien menyiapkan sendiri. Syarat itu mempersulit klien dan mengurangi tanggung jawab jasa.",
+        "B": "Opsi ini meraih poin 5 karena Anda menghubungi rekan wedding organizer di daerah asal klien. Solusi ini memenuhi permintaan klien secara profesional dan tuntas.",
+        "C": "Opsi ini meraih poin 3 karena Anda menyarankan baju adat daerah tempat tinggal saat ini. Saran itu praktis, tetapi kurang solutif bagi keinginan budaya klien.",
+        "D": "Opsi ini meraih poin 1 karena Anda menyarankan pakaian nasional tanpa menghiraukan permintaan klien. Sikap itu mengabaikan kebutuhan dan kepercayaan klien.",
+        "E": "Opsi ini meraih poin 4 karena Anda berusaha memenuhi seluruh permintaan budaya asal klien. Namun, pemenuhan tanpa perhitungan biaya dan tenaga merepotkan semua pihak."
+      },
+      "mnemonic": "Hubungi mitra di daerah asal agar permintaan budaya klien terpenuhi secara profesional.",
+      "point_5_vs_4_diff": "Mengacu Klaster 5 Q4, opsi B meraih Poin 5 karena menghubungi rekan di daerah asal klien. Opsi E turun ke Poin 4 karena memenuhi permintaan tanpa perhitungan biaya dan tenaga."
+    },
+    "seed_id": "BA-TKP-PRO-008"
+  },
+  {
+    "id": "TKP-PRO-112",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Makna Kesanggupan dalam Bekerja",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Menurut saya, kesanggupan dalam melakukan sebuah pekerjaan adalah ....",
+    "options": {
+      "A": "Kewajiban dalam bekerja untuk selalu berusaha melakukan yang terbaik bagi instansi.",
+      "B": "Sebuah peluang untuk bisa menghadapi tantangan dalam pekerjaan yang sedang saya jalani.",
+      "C": "Cara menambah penilaian lebih supaya karier saya dapat berjalan lancar.",
+      "D": "Melakukan sesuatu yang terbaik dalam pekerjaan yang menjadi tanggung jawab saya.",
+      "E": "Suatu kebanggaan pribadi dalam hidup yang membuat saya merasa lebih berarti."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "kewajiban_berbuat_terbaik",
+        "B": "peluang_hadapi_tantangan",
+        "C": "nilai_mati_motif_karier",
+        "D": "lakukan_terbaik_tanpa_kewajiban",
+        "E": "kebanggaan_pribadi"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "motif_karier",
+      "motif_pribadi",
+      "tanpa_kesadaran_kewajiban"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md"
+      ],
+      "citations": [
+        "[PART #2021-PRO | 04:55–06:05]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Kesanggupan bekerja merupakan kewajiban ASN untuk memberi kinerja terbaik bagi instansi. Tanggung jawab ini mengalahkan motivasi pribadi atau pencitraan karier.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena kesanggupan dipahami sebagai kewajiban berbuat terbaik. Pemahaman ini menekankan tanggung jawab, bukan keuntungan pribadi.",
+        "B": "Opsi ini meraih poin 3 karena kesanggupan dipandang sebagai peluang menghadapi tantangan. Pandangan itu positif, tetapi kurang menekankan kewajiban kerja.",
+        "C": "Opsi ini meraih poin 1 karena kesanggupan dipakai untuk melancarkan karier pribadi. Motif pencitraan ini menyimpang dari etika pelayanan publik.",
+        "D": "Opsi ini meraih poin 4 karena Anda bertekad melakukan yang terbaik dalam pekerjaan. Namun, Anda belum menegaskan kesanggupan sebagai kewajiban.",
+        "E": "Opsi ini meraih poin 2 karena kesanggupan dipahami sebagai kebanggaan pribadi. Motivasi pribadi ini lemah dibandingkan tanggung jawab jabatan."
+      },
+      "mnemonic": "Kesanggupan kerja adalah kewajiban untuk selalu memberi hasil terbaik.",
+      "point_5_vs_4_diff": "Mengacu Klaster 5 Q4, opsi A meraih Poin 5 karena menegaskan kesanggupan sebagai kewajiban. Opsi D turun ke Poin 4 karena menyebut berbuat terbaik tanpa kesadaran kewajiban."
+    },
+    "seed_id": "BA-TKP-PRO-009"
+  },
+  {
+    "id": "TKP-PRO-113",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Diminta Atasan Menyanggupi Pekerjaan Tambahan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Hal yang akan Anda lakukan ketika atasan Anda menanyakan kesanggupan Anda atas penyelesaian suatu pekerjaan, biasanya Anda ........",
+    "options": {
+      "A": "Saya akan menyanggupinya sambil tetap menuntaskan kewajiban utama, dan bersedia membantu pekerjaan lain bila diperlukan.",
+      "B": "Saya akan berpura-pura sibuk dengan kegiatan lain agar atasan tidak meminta kesanggupan saya.",
+      "C": "Saya akan menerima pekerjaan yang diminta bila masih relevan dengan kewajiban utama saya.",
+      "D": "Saya akan menyanggupi permintaan pekerjaan baru, lalu untuk sementara meninggalkan kewajiban utama yang membosankan.",
+      "E": "Saya akan menolak pekerjaan tambahan dengan sopan karena tanggung jawab utama masih banyak."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "sanggup_bantu_tanpa_abaikan_utama",
+        "B": "nilai_mati_pura_pura_sibuk",
+        "C": "terima_bila_relevan",
+        "D": "tinggalkan_kewajiban_utama",
+        "E": "tolak_sopan_pekerjaan_tambahan"
+      }
+    },
+    "discriminator_axis": "Sumbu 4 (Kalibrasi Skala & Urgensi)",
+    "decision_tree_node": "Klaster 5 Q3",
+    "trap_tags": [
+      "pura_pura_sibuk",
+      "tinggalkan_kewajiban_utama",
+      "tolak_tambahan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md"
+      ],
+      "citations": [
+        "[PART #2021-PRO | 06:05–07:40]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Pegawai profesional menyanggupi pekerjaan tambahan sambil menjaga tanggung jawab utama. Kesediaan membantu atasan menunjukkan kooperasi dan etos kerja yang kuat.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda menyanggupi pekerjaan sambil menuntaskan kewajiban utama. Sikap ini kooperatif dan tetap bertanggung jawab.",
+        "B": "Opsi ini meraih poin 1 karena Anda berpura-pura sibuk agar tidak diminta menyanggupi pekerjaan. Kebohongan ini melanggar integritas sebagai pegawai.",
+        "C": "Opsi ini meraih poin 4 karena Anda menerima pekerjaan yang relevan dengan kewajiban utama. Sikap ini positif, tetapi membatasi kesediaan membantu atasan.",
+        "D": "Opsi ini meraih poin 2 karena Anda meninggalkan kewajiban utama demi pekerjaan yang membosankan. Sikap ini mengelak dari tanggung jawab pokok.",
+        "E": "Opsi ini meraih poin 3 karena Anda menolak pekerjaan tambahan secara sopan. Penolakan itu rapi, tetapi belum menunjukkan kesediaan membantu."
+      },
+      "mnemonic": "Sanggupi pekerjaan tambahan sambil tetap menjaga tanggung jawab utama.",
+      "point_5_vs_4_diff": "Mengacu Klaster 5 Q3, opsi A meraih Poin 5 karena bersedia membantu tanpa melepas kewajiban utama. Opsi C turun ke Poin 4 karena hanya menerima pekerjaan yang relevan."
+    },
+    "seed_id": "BA-TKP-PRO-010"
+  },
+  {
+    "id": "TKP-PRO-114",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Draft Laporan Ditolak Pimpinan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda baru saja ditugaskan untuk menjalankan sebuah program di kantor Anda. Sudah menjadi kewajiban setiap staf yang ditugaskan untuk menjalankan sebuah program harus membuat laporan kegiatan. Setelah selesai menyusun laporan, draft laporan yang Anda susun ditolak oleh pimpinan karena dinilai kurang visibel. Hal yang akan Anda lakukan adalah ......",
+    "options": {
+      "A": "Memeriksa kembali draft laporan, memperbaiki bagian yang salah, lalu segera menyerahkannya kembali.",
+      "B": "Menerima kembali draft tanpa memeriksa ulang karena penolakan atasan mungkin keliru menilai laporan saya.",
+      "C": "Menanyakan rekan kerja yang ikut menyusun laporan karena kesalahan mungkin berasal dari rekan, bukan dari saya.",
+      "D": "Menerima penolakan dan mencoba memperbaiki laporan, tetapi saya yakin atasan keliru dalam memeriksanya.",
+      "E": "Menjelaskan bahwa waktu pengerjaan sangat singkat sehingga saya kurang fokus menyusun laporan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "terima_koreksi_periksa_perbaiki",
+        "B": "defensif_salahkan_atasan",
+        "C": "nilai_mati_salahkan_rekan",
+        "D": "terima_tapi_ragu_koreksi",
+        "E": "alasan_sibuk_tanpa_perbaikan"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "salahkan_atasan",
+      "salahkan_rekan",
+      "alasan_kesibukan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md"
+      ],
+      "citations": [
+        "[PART #2021-PRO | 07:45–09:15]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Pegawai wajib menerima koreksi pimpinan dan segera memperbaiki laporan yang salah. Introspeksi serta perbaikan tuntas menjaga akuntabilitas dan kualitas kerja.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda memeriksa ulang laporan lalu segera memperbaiki bagian yang salah. Sikap ini menerima koreksi dan bertanggung jawab.",
+        "B": "Opsi ini meraih poin 2 karena Anda menolak memeriksa ulang dan menganggap atasan keliru. Sikap defensif ini menghambat perbaikan laporan.",
+        "C": "Opsi ini meraih poin 1 karena Anda menyalahkan rekan kerja tanpa introspeksi. Sikap ini merusak kerja sama dan tidak memperbaiki laporan.",
+        "D": "Opsi ini meraih poin 4 karena Anda menerima penolakan dan mencoba memperbaiki laporan. Namun, keyakinan bahwa atasan keliru melemahkan tanggung jawab.",
+        "E": "Opsi ini meraih poin 3 karena Anda menjelaskan alasan kesibukan penyusunan laporan. Penjelasan itu tidak langsung memperbaiki laporan yang ditolak."
+      },
+      "mnemonic": "Terima koreksi pimpinan, periksa ulang laporan, lalu perbaiki dan serahkan kembali.",
+      "point_5_vs_4_diff": "Mengacu Klaster 5 Q4, opsi A meraih Poin 5 karena memeriksa ulang dan memperbaiki laporan. Opsi D turun ke Poin 4 karena tetap menganggap atasan yang keliru."
+    },
+    "seed_id": "BA-TKP-PRO-011"
+  },
+  {
+    "id": "TKP-PRO-115",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Tugas Terlambat dari Deadline",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Saat saya tidak dapat mengerjakan tugas tepat waktu biasanya saya akan ....",
+    "options": {
+      "A": "Tidak masuk kerja pada hari deadline agar tidak bertemu atasan dan dimarahi.",
+      "B": "Mencari alasan terbaik supaya terhindar dari kemarahan atasan atas keterlambatan.",
+      "C": "Berpura-pura tidak ingat waktu deadline agar tugas terlambat tidak dipersoalkan.",
+      "D": "Menjelaskan alasan keterlambatan dan meminta maaf kepada atasan dengan jujur.",
+      "E": "Meminta bantuan teman untuk menyelesaikan tugas yang belum saya selesaikan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "nilai_mati_hindari_deadline",
+        "B": "alasan_palsu_tidak_jujur",
+        "C": "pura_pura_lupa_deadline",
+        "D": "jujur_minta_maaf",
+        "E": "minta_bantuan_teman"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 5 Q4",
+    "trap_tags": [
+      "alasan_palsu",
+      "pura_pura_lupa",
+      "hindari_tanggung_jawab"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md"
+      ],
+      "citations": [
+        "[PART #2021-PRO | 09:20–10:10]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Pegawai profesional mengakui keterlambatan dengan jujur dan meminta maaf kepada atasan. Kejujuran itu membuka perbaikan kerja tanpa mencari alasan pembenaran.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 1 karena Anda tidak masuk kerja pada hari deadline. Sikap itu paling tidak bertanggung jawab dan memperburuk keterlambatan.",
+        "B": "Opsi ini meraih poin 2 karena Anda mencari alasan terbaik agar terhindar dari kemarahan atasan. Sikap ini tidak jujur dan mengelak dari tanggung jawab.",
+        "C": "Opsi ini meraih poin 3 karena Anda berpura-pura lupa waktu deadline. Sikap menghindar ini tetap tidak menyelesaikan tugas yang terlambat.",
+        "D": "Opsi ini meraih poin 5 karena Anda menjelaskan keterlambatan dan meminta maaf kepada atasan. Sikap jujur ini bertanggung jawab dan profesional.",
+        "E": "Opsi ini meraih poin 4 karena Anda meminta bantuan teman menyelesaikan tugas. Bantuan itu membantu, tetapi tanggung jawab pribadi tetap belum tuntas."
+      },
+      "mnemonic": "Akui keterlambatan dengan jujur, minta maaf, lalu selesaikan tanggung jawab.",
+      "point_5_vs_4_diff": "Mengacu Klaster 5 Q4, opsi D meraih Poin 5 karena jujur mengakui keterlambatan dan meminta maaf. Opsi E turun ke Poin 4 karena membagi tanggung jawab kepada teman."
+    },
+    "seed_id": "BA-TKP-PRO-012"
+  },
+  {
+    "id": "TKP-PRO-116",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Dipanggil Kerja Saat Cuti dan Berkumpul Keluarga",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Saat sedang cuti dan berkumpul bersama keluarga, atasan menyuruh saya untuk ke kantor dan menyelesaikan pekerjaan yang sangat penting. Sikap saya ....",
+    "options": {
+      "A": "Menolak permintaan atasan karena saya sedang berlibur di luar kota bersama keluarga tercinta.",
+      "B": "Meminta pertimbangan keluarga terlebih dahulu sebelum memutuskan datang ke kantor.",
+      "C": "Siap berangkat ke kantor dan menyelesaikan pekerjaan penting tersebut dengan segera.",
+      "D": "Menolak permintaan atasan karena saya ingin bersantai menikmati masa cuti.",
+      "E": "Menolak permintaan atasan karena saya ingin berkumpul bersama keluarga di rumah."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "tolak_karena_lokasi",
+        "B": "minta_pertimbangan_keluarga",
+        "C": "siap_ke_kantor_tugas_penting",
+        "D": "nilai_mati_tolak_ingin_santai",
+        "E": "tolak_karena_keluarga"
+      }
+    },
+    "discriminator_axis": "Sumbu 4 (Kalibrasi Skala & Urgensi)",
+    "decision_tree_node": "Klaster 5 Q3",
+    "trap_tags": [
+      "tolak_ingin_santai",
+      "tolak_karena_keluarga",
+      "ragu_menunggu_keluarga"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md"
+      ],
+      "citations": [
+        "[PART #2021-PRO | 10:15–11:30]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Akuntabel)"
+    },
+    "rationale": {
+      "key_reason": "Pada kondisi mendesak, pegawai wajib merespons cepat perintah atasan untuk pekerjaan penting. Prioritas tugas negara tetap dapat dijalankan dengan komunikasi yang baik kepada keluarga.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda menolak karena sedang berlibur di luar kota. Alasan lokasi masuk akal, tetapi Anda tidak menawarkan solusi lain.",
+        "B": "Opsi ini meraih poin 4 karena Anda meminta pertimbangan keluarga sebelum memutuskan. Sikap itu bijak, tetapi masih ragu menghadapi tugas mendesak.",
+        "C": "Opsi ini meraih poin 5 karena Anda siap ke kantor dan menyelesaikan pekerjaan penting. Respons cepat ini menunjukkan komitmen profesional.",
+        "D": "Opsi ini meraih poin 1 karena Anda menolak demi bersantai menikmati masa cuti. Sikap itu mengabaikan tugas penting yang diminta atasan.",
+        "E": "Opsi ini meraih poin 2 karena Anda menolak karena ingin berkumpul bersama keluarga. Alasan pribadi itu mengesampingkan kebutuhan dinas mendesak."
+      },
+      "mnemonic": "Saat cuti dan tugas penting mendesak, siap ke kantor lalu jelaskan kepada keluarga.",
+      "point_5_vs_4_diff": "Mengacu Klaster 5 Q3, opsi C meraih Poin 5 karena langsung siap menuntaskan pekerjaan penting. Opsi B turun ke Poin 4 karena masih menunggu pertimbangan keluarga."
+    },
+    "seed_id": "BA-TKP-PRO-013"
+  },
+  {
+    "id": "TKP-PRO-117",
+    "domain": "TKP",
+    "subskill": "TKP-PRO",
+    "topic_tag": "Tim Penanggulangan Penyakit Menular ke Daerah Terpencil",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Sebagai tim penanggulangan penyakit menular yang ditugaskan untuk menghentikan penyebaran penyakit di daerah terpencil, sikap tim Anda adalah ....",
+    "options": {
+      "A": "Menolak tugas lapangan tersebut karena tim sedang memiliki banyak pekerjaan lain.",
+      "B": "Mengutus anggota tim termuda ke daerah terpencil agar ia mendapat pengalaman baru.",
+      "C": "Menyerahkan tugas penanggulangan penyakit tersebut kepada tim lain yang lebih dekat.",
+      "D": "Mengadakan penelitian awal untuk mengetahui penanganan yang paling diperlukan di daerah terpencil tersebut.",
+      "E": "Membawa vaksin yang dibutuhkan langsung ke daerah terpencil untuk menghentikan penyebaran."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "tolak_karena_sibuk",
+        "B": "nilai_mati_utus_anggota_termuda",
+        "C": "serahkan_ke_tim_lain",
+        "D": "penelitian_belum_realisasi",
+        "E": "bawa_vaksin_langsung"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 5 Q3",
+    "trap_tags": [
+      "salah_skala_urgensi",
+      "tidak_adil_anggota_termuda",
+      "lempar_tugas"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/06_PROFESIONALISME.md"
+      ],
+      "citations": [
+        "[PART #2021-PRO | 11:35–13:00]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kompeten)"
+    },
+    "rationale": {
+      "key_reason": "Tim wajib merealisasikan tindakan nyata untuk menghentikan penyebaran penyakit di daerah terpencil. Membawa vaksin langsung menunjukkan kompetensi dan kepedulian pada tugas.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena tim menolak tugas dengan alasan banyak pekerjaan. Sikap defensif itu mengelak dari penugasan yang mendesak.",
+        "B": "Opsi ini meraih poin 1 karena tim mengutus anggota termuda tanpa pertimbangan kompetensi. Tindakan itu tidak adil dan berisiko menggagalkan penanganan.",
+        "C": "Opsi ini meraih poin 3 karena tim menyerahkan tugas kepada tim lain yang lebih dekat. Sikap itu praktis, tetapi hanya memindahkan tanggung jawab.",
+        "D": "Opsi ini meraih poin 4 karena tim mengadakan penelitian untuk menentukan penanganan. Langkah itu tepat, tetapi belum berupa realisasi tindakan nyata.",
+        "E": "Opsi ini meraih poin 5 karena tim membawa vaksin langsung ke daerah terpencil. Tindakan nyata ini cepat, solutif, dan tepat menghentikan penyebaran."
+      },
+      "mnemonic": "Bawa vaksin langsung ke daerah terpencil, jangan hanya meneliti atau melempar tugas.",
+      "point_5_vs_4_diff": "Mengacu Klaster 5 Q3, opsi E meraih Poin 5 karena langsung merealisasikan vaksin ke daerah. Opsi D turun ke Poin 4 karena baru berupa penelitian tanpa tindakan nyata."
+    },
+    "seed_id": "BA-TKP-PRO-014"
+  }
+]

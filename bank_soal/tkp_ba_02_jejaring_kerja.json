@@ -1,0 +1,66 @@
+[
+  {
+    "id": "TKP-JK-101",
+    "domain": "TKP",
+    "subskill": "TKP-JK",
+    "topic_tag": "Kemitraan Perusahaan Masker Ramah Lingkungan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda adalah seorang pimpinan di sebuah perusahaan masker. Sebuah perusahaan dari daerah kecil menawarkan kepada Anda untuk membuat produk masker ramah lingkungan yang terbuat dari bahan alam. Keunggulan yang ditawarkan adalah limbah masker habis pakai dapat dengan mudah terurai oleh mikroorganisme. Anda melihat peluang kerja sama tersebut sebagai ...",
+    "options": {
+      "A": "Tawaran yang dapat memberi nilai tambah produk masker karena bahan alaminya ramah lingkungan.",
+      "B": "Tawaran yang membuat target pasar produk masker menjadi lebih spesifik dan mudah dijangkau.",
+      "C": "Tawaran yang berisiko mengganggu kestabilan penjualan produk masker yang telah ada selama ini.",
+      "D": "Tawaran yang diyakini membuat perusahaan memperoleh keuntungan berkali lipat karena produknya berbasis inovasi.",
+      "E": "Tawaran yang justru membuat perusahaan mengeluarkan biaya lebih besar untuk bahan baku dari alam."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "nilai_tambah_ramah_lingkungan",
+        "B": "target_pasar_menyempit",
+        "C": "tolak_inovasi_takut_persaingan",
+        "D": "fokus_untung_berlipat",
+        "E": "fokus_biaya_bahan_baku"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 2 Q2",
+    "trap_tags": [
+      "orientasi_untung_sesaat",
+      "menolak_inovasi",
+      "pesimis_biaya"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/03_JEJARING_KERJA.md"
+      ],
+      "citations": [
+        "[PART #2021-CV | 27:16–31:05]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Kolaboratif)"
+    },
+    "rationale": {
+      "key_reason": "Pimpinan perlu menilai peluang kemitraan dari nilai tambah bersama dan kontribusi bagi lingkungan. Kerja sama dengan daerah kecil membuka inovasi produk tanpa mengabaikan keberlanjutan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda memandang kemitraan sebagai peluang nilai tambah produk yang ramah lingkungan. Pandangan ini sejalan dengan prinsip kolaboratif dan terbuka pada mitra daerah.",
+        "B": "Opsi ini meraih poin 3 karena Anda hanya melihat tawaran dari sisi penyempitan target pasar. Penilaian ini sempit dan tidak menyentuh nilai tambah kerja sama.",
+        "C": "Opsi ini meraih poin 1 karena Anda menolak inovasi mitra karena takut penjualan terganggu. Sikap ini menutup peluang kolaborasi dan perbaikan produk.",
+        "D": "Opsi ini meraih poin 4 karena Anda melihat peluang keuntungan besar dari inovasi mitra. Namun, fokus pada untung sendiri kurang menonjolkan nilai tambah bersama.",
+        "E": "Opsi ini meraih poin 2 karena Anda hanya berfokus pada tambahan biaya bahan baku dari alam. Pandangan ini mengabaikan peluang nilai tambah dan dampak positifnya."
+      },
+      "mnemonic": "Nilai kemitraan dari nilai tambah bersama dan dampak ramah lingkungan, bukan untung sesaat.",
+      "point_5_vs_4_diff": "Pada Klaster 2 Q2, opsi A meraih poin 5 karena menekankan nilai tambah produk yang ramah lingkungan. Opsi D turun ke poin 4 karena hanya mengejar keuntungan berlipat bagi perusahaan sendiri."
+    },
+    "seed_id": "BA-TKP-JK-001"
+  }
+]

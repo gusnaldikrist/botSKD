@@ -1,0 +1,898 @@
+[
+  {
+    "id": "TKP-SB-101",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Musyawarah Kegiatan Keagamaan di Lingkungan Majemuk",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Jika ternyata di lingkungan tempat tinggal Anda ada usulan bahwa akan diadakan acara pengajian untuk bapak-bapak, dengan tujuan lebih mengakrabkan warga sekaligus bisa mempererat jalinan silaturahmi. Menyikapi hal tersebut, maka Anda selaku ketua RT ....",
+    "options": {
+      "A": "Langsung menyetujui usulan kegiatan tersebut karena disampaikan oleh tokoh penting yang sangat dihormati di lingkungan RT.",
+      "B": "Mengajak seluruh warga berdiskusi melalui forum musyawarah RT agar rencana kegiatan dapat disepakati bersama secara inklusif.",
+      "C": "Menyetujui usulan kegiatan tersebut secara sepihak karena tujuannya baik meskipun Anda belum meminta pendapat warga lain.",
+      "D": "Menolak mentah-mentah usulan kegiatan pengajian tersebut dengan alasan tidak seluruh warga di lingkungan RT beragama Islam.",
+      "E": "Menanyakan pendapat kepada beberapa tokoh atau perwakilan warga tertentu lalu langsung menyetujui rencana kegiatan jika mereka sepakat."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "patuh_tokoh_tanpa_musyawarah",
+        "B": "musyawarah_inklusif_seluruh_warga",
+        "C": "setuju_sepihak_abaikan_warga",
+        "D": "nilai_mati_tolak_keberagaman",
+        "E": "konsultasi_terbatas_beberapa_tokoh"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Inklusi Lintas Golongan dan Musyawarah)",
+    "decision_tree_node": "Klaster 3 Q1",
+    "trap_tags": [
+      "konsultasi_parsial",
+      "keputusan_sepihak",
+      "nilai_mati_intoleransi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #9 | 04:53–07:10]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Pengurus lingkungan wajib mengelola kegiatan warga secara terbuka dan menghargai keberagaman. Musyawarah menyeluruh memastikan semua warga merasa dihormati dan terlibat dalam keputusan bersama.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda sekadar mengikuti pengaruh tokoh tertentu tanpa forum terbuka. Keputusan tersebut mengabaikan suara warga lain.",
+        "B": "Opsi ini meraih poin 5 karena Anda membuka ruang musyawarah bagi seluruh warga RT. Langkah inklusif ini menjaga kerukunan sekaligus menghasilkan kesepakatan sah.",
+        "C": "Opsi ini meraih poin 2 karena Anda mengambil keputusan sepihak meski niat kegiatan baik. Sikap tertutup berisiko memicu kecemburuan di lingkungan majemuk.",
+        "D": "Opsi ini meraih poin 1 karena Anda menolak aspirasi warga atas dasar perbedaan agama. Penolakan mentah merusak toleransi dan semangat persatuan lingkungan.",
+        "E": "Opsi ini meraih poin 4 karena Anda berupaya meminta pertimbangan pihak lain sebelum memutuskan. Namun, konsultasi terbatas pada segelintir tokoh belum mewakili seluruh warga."
+      },
+      "mnemonic": "Ajak semua warga bermusyawarah agar kegiatan lingkungan rukun dan disepakati bersama.",
+      "point_5_vs_4_diff": "Mengacu Klaster 3 Q1, opsi B meraih poin 5 karena melibatkan seluruh warga dalam musyawarah terbuka. Opsi E turun ke poin 4 karena hanya bertanya kepada beberapa tokoh."
+    },
+    "seed_id": "BA-TKP-SB-001"
+  },
+  {
+    "id": "TKP-SB-102",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Jadwal Ronda Malam dan Shift Kerja di IGD",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Ada perwakilan pengurus RT yang datang ke rumah Anda untuk membagikan jadwal ronda malam, ia sekaligus mengingatkan bahwa setiap warga wajib datang demi menjaga keamanan lingkungan. Padahal, Anda berprofesi sebagai perawat jaga di IGD yang jadwal kerjanya juga sistem shift. Tentu tidak mudah mengatur waktu bekerja dan jadwal ronda. Menyikapi hal ini, maka Anda ....",
+    "options": {
+      "A": "Mengatakan bersedia datang ronda malam meskipun Anda tahu kemungkinan tidak hadir sesuai jadwal.",
+      "B": "Mengutarakan kondisi pekerjaan shift Anda kepada pengurus agar ada pemakluman bila tidak hadir ronda.",
+      "C": "Mengatakan bahwa Anda tidak bisa mengikuti agenda ronda malam karena harus bekerja di IGD.",
+      "D": "Menghubungi ketua RT dan menjelaskan kondisi kerja Anda agar jadwal ronda dapat disesuaikan bersama.",
+      "E": "Menghubungi ketua RT dan menyatakan tidak ikut ronda tetapi menggantinya dengan uang keamanan setiap bulan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "janji_palsu_tidak_andal",
+        "B": "minta_pemakluman_tanpa_solusi",
+        "C": "tolak_karena_pekerjaan",
+        "D": "komunikasi_ketua_rt_sesuaikan_jadwal",
+        "E": "ganti_ronda_dengan_uang"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "janji_palsu",
+      "tolak_tanpa_jalan_tengah",
+      "beli_kewajiban_sosial"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #9 | 07:13–11:10]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Benturan jadwal kerja dan kewajiban warga perlu diselesaikan dengan komunikasi yang terbuka. Penyesuaian jadwal menjaga keamanan lingkungan sekaligus kelancaran tugas perawat.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 1 karena Anda berjanji hadir ronda padahal tahu kemungkinan tidak datang. Janji palsu ini merusak keandalan Anda sebagai warga.",
+        "B": "Opsi ini meraih poin 4 karena Anda memohon pemakluman atas kondisi pekerjaan shift. Namun, Anda belum mencari solusi penjadwalan ronda yang jelas.",
+        "C": "Opsi ini meraih poin 2 karena Anda langsung menolak ronda dengan alasan bekerja di IGD. Sikap ini menutup ruang diskusi untuk mencari jalan tengah.",
+        "D": "Opsi ini meraih poin 5 karena Anda menghubungi ketua RT dan meminta penyesuaian jadwal ronda. Komunikasi ini mencari solusi win-win antara kerja dan kewajiban warga.",
+        "E": "Opsi ini meraih poin 3 karena Anda menyatakan tidak ikut ronda dan menawarkan uang keamanan. Penggantian dengan uang mengurangi partisipasi sosial langsung."
+      },
+      "mnemonic": "Benturan jadwal kerja dan ronda selesaikan dengan komunikasi serta penyesuaian jadwal.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q3, opsi D meraih poin 5 karena mengajak ketua RT menyesuaikan jadwal ronda. Opsi B turun ke poin 4 karena hanya meminta pemakluman tanpa solusi penjadwalan."
+    },
+    "seed_id": "BA-TKP-SB-002"
+  },
+  {
+    "id": "TKP-SB-103",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Kegiatan Lintas Budaya Perusahaan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Perusahaan Anda ingin membuat kegiatan yang bertujuan mengakrabkan seluruh pegawai. Hal ini dikarenakan pegawai di perusahaan Anda memiliki berbagai macam kebudayaan yang berbeda. Kegiatan yang dilakukan berkaitan dengan sosial budaya yang ada di Indonesia untuk mewujudkan cinta tanah air. Apa tindakan yang akan Anda berikan bagi perusahaan ....",
+    "options": {
+      "A": "Menggunakan kegiatan tersebut untuk memperkenalkan budaya mayoritas kepada karyawan berlatar belakang berbeda.",
+      "B": "Mengadakan kegiatan secara terpisah untuk karyawan dengan latar belakang budaya yang berbeda-beda.",
+      "C": "Membatalkan kegiatan tersebut untuk menghindari potensi konflik antarbudaya yang mungkin muncul.",
+      "D": "Menyetujui pelaksanaan kegiatan kebudayaan perusahaan tersebut tanpa memeriksa latar belakang budaya karyawan.",
+      "E": "Mencari tahu dan memperhatikan kepercayaan serta latar belakang budaya karyawan sebelum menyusun rencana."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "budaya_mayoritas_dominan",
+        "B": "pisahkan_berdasarkan_budaya",
+        "C": "batalkan_kegiatan_takut_konflik",
+        "D": "setujui_tanpa_analisis_budaya",
+        "E": "petakan_budaya_sebelum_rencana"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "etnosentrisme",
+      "diskriminatif_pisah_kegiatan",
+      "pasif_hindari_konflik"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #9 | 11:20–13:45]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Kegiatan pengakraban karyawan multikultur harus direncanakan dengan memahami latar belakang budaya semua pihak. Perencanaan yang peka budaya mencegah konflik sekaligus merawat persatuan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda memperkenalkan budaya mayoritas sebagai pusat kegiatan. Pendekatan ini kurang menghargai keragaman budaya karyawan lain.",
+        "B": "Opsi ini meraih poin 2 karena Anda memisahkan kegiatan berdasarkan latar belakang budaya karyawan. Pemisahan ini bersifat diskriminatif dan memecah persatuan.",
+        "C": "Opsi ini meraih poin 1 karena Anda membatalkan kegiatan hanya karena takut konflik. Sikap pasif ini menghindari masalah tanpa membangun kebersamaan.",
+        "D": "Opsi ini meraih poin 4 karena Anda menyetujui kegiatan kebudayaan tersebut. Namun, persetujuan tanpa memeriksa latar belakang budaya kurang menyiapkan pelaksanaan.",
+        "E": "Opsi ini meraih poin 5 karena Anda memetakan kepercayaan dan latar belakang budaya karyawan sebelum menyusun rencana. Langkah ini menciptakan kegiatan inklusif dan harmonis."
+      },
+      "mnemonic": "Kenali latar belakang budaya semua karyawan sebelum menyusun rencana kegiatan bersama.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q3, opsi E meraih poin 5 karena memetakan latar belakang budaya sebelum menyusun rencana. Opsi D turun ke poin 4 karena menyetujui kegiatan tanpa memeriksa keberagaman karyawan."
+    },
+    "seed_id": "BA-TKP-SB-003"
+  },
+  {
+    "id": "TKP-SB-104",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Meminjamkan Pemotong Rumput Tetangga yang Lama Tidak Dikembalikan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda baru saja pindah ke sebuah perumahan yang tak jauh dari tempat kerja Anda agar memudahkan Anda dalam bekerja. Suatu hari terdapat salah satu tetangga yang telah lama di perumahan tersebut meminjam pemotong rumput milik Anda. Namun sudah dua minggu tidak dikembalikan, namun Anda juga sungkan untuk memintanya. Sikap yang sebaiknya Anda lakukan adalah ....",
+    "options": {
+      "A": "Menunggu saat berpapasan dengan tetangga tersebut di lingkungan rumah lalu menanyakan pemotong rumput Anda.",
+      "B": "Meminta dengan sopan secara langsung kepada tetangga tersebut agar mengembalikan pemotong rumput Anda.",
+      "C": "Melaporkan kepada pengurus perumahan bahwa tetangga tersebut mencuri pemotong rumput milik Anda.",
+      "D": "Menceritakan keburukan tetangga tersebut kepada tetangga lain agar ia segera mengembalikannya.",
+      "E": "Tidak akan berkomunikasi lagi dengan tetangga tersebut karena kecewa barangnya lama dipinjam."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "tunggu_papasan_tidak_langsung",
+        "B": "minta_sopan_langsung_ke_rumah",
+        "C": "tuduh_mencuri_ke_pengurus",
+        "D": "ceritakan_keburukan_bergosip",
+        "E": "putus_komunikasi_dengan_tetangga"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "tidak_langsung",
+      "menuduh_tanpa_bukti",
+      "bergosip"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #9 | 13:50–15:45]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Hak atas barang pribadi perlu diperjuangkan dengan komunikasi sopan dan langsung kepada tetangga. Menuduh atau bergosip justru merusak kerukunan di lingkungan perumahan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda menunggu kesempatan berpapasan untuk menanyakan pemotong rumput. Niatnya baik, tetapi tidak langsung menyelesaikan masalah.",
+        "B": "Opsi ini meraih poin 5 karena Anda meminta dengan sopan secara langsung agar pemotong rumput dikembalikan. Tindakan ini tegas namun tetap menjaga hubungan bertetangga.",
+        "C": "Opsi ini meraih poin 3 karena Anda melaporkan tetangga sebagai pencuri kepada pengurus perumahan. Tuduhan ini memperbesar masalah padahal belum tentu benar.",
+        "D": "Opsi ini meraih poin 2 karena Anda menceritakan keburukan tetangga kepada warga lain. Gosip ini memperburuk hubungan dan tidak menyelesaikan pengembalian barang.",
+        "E": "Opsi ini meraih poin 1 karena Anda memutus komunikasi dengan tetangga tersebut. Sikap ini merusak kerukunan tanpa memperjuangkan hak secara sehat."
+      },
+      "mnemonic": "Minta kembali pemotong rumput secara sopan dan langsung, jangan menuduh atau bergosip.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q3, opsi B meraih poin 5 karena meminta pemotong rumput secara langsung dan sopan. Opsi A turun ke poin 4 karena menunggu berpapasan sehingga penyelesaian tertunda."
+    },
+    "seed_id": "BA-TKP-SB-004"
+  },
+  {
+    "id": "TKP-SB-105",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Undangan Syukuran Tetangga Saat Baru Pindah",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda warga baru dan baru tiga hari menempati rumah baru. Tiba-tiba ada yang datang ke rumah Anda, ia adalah tetangga beda tiga rumah dari rumah Anda yang akan mengadakan acara syukuran kelahiran anak ketiganya. Ia mengundang Anda untuk datang nanti malam ke rumahnya. Menyikapi hal tersebut maka ....",
+    "options": {
+      "A": "Datang agar kelak ketika Anda mengadakan acara di rumah juga ada tetangga yang mau hadir.",
+      "B": "Meminta maaf tidak bisa datang karena Anda ada lembur di kantor yang tidak bisa ditinggal.",
+      "C": "Menjanjikan datang, namun nanti melihat situasi karena masih canggung sebagai warga baru.",
+      "D": "Berterima kasih atas undangannya dan berencana datang menghadiri acara sebagai bentuk penghargaan kepada tetangga.",
+      "E": "Datang untuk menghargai undangan sekaligus memanfaatkan kesempatan berkenalan dengan warga lain."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "datang_agar_dibalas_budinya",
+        "B": "tolak_dengan_alasan_lembur",
+        "C": "janji_ragu_melihat_situasi",
+        "D": "berterima_kasih_dan_hadir",
+        "E": "hadir_menghargai_dan_berkenalan"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "pamrih",
+      "menolak_undangan",
+      "janji_tanpa_kepastian"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #9 | 15:45–18:05]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Sebagai warga baru, menghadiri undangan tetangga menunjukkan sikap menghargai sekaligus membuka relasi sosial. Kehadiran yang tulus memperkuat kerukunan di lingkungan tempat tinggal.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda datang dengan harapan tetangga akan membalas kunjungan kelak. Motif pamrih ini mengurangi ketulusan dalam membangun hubungan.",
+        "B": "Opsi ini meraih poin 1 karena Anda menolak undangan dengan alasan lembur yang tidak ada dalam soal. Penolakan ini mengabaikan kesempatan menghargai tetangga.",
+        "C": "Opsi ini meraih poin 2 karena Anda berjanji datang sambil ragu melihat situasi. Sikap belum pasti ini kurang proaktif dalam menghadiri undangan.",
+        "D": "Opsi ini meraih poin 4 karena Anda berterima kasih dan berencana datang untuk menghargai tetangga. Niat ini baik tetapi belum memanfaatkan peluang berkenalan.",
+        "E": "Opsi ini meraih poin 5 karena Anda datang untuk menghargai undangan sekaligus berkenalan dengan warga lain. Kehadiran proaktif ini membangun hubungan harmonis di lingkungan baru."
+      },
+      "mnemonic": "Hadiri undangan tetangga untuk menghargai sekaligus membangun relasi baru.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q3, opsi E meraih poin 5 karena hadir untuk menghargai undangan sekaligus berkenalan. Opsi D turun ke poin 4 karena hanya berniat hadir tanpa membuka relasi baru."
+    },
+    "seed_id": "BA-TKP-SB-005"
+  },
+  {
+    "id": "TKP-SB-106",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Hampir Terlambat Kantor dan Teman Kecopetan di Terminal",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Saat Anda dalam perjalanan menuju kantor dan sudah hampir terlambat, tiba-tiba teman Anda menelepon untuk menjemputnya di terminal karena dompetnya baru saja kecopetan. Terminal tersebut berada di arah jalan yang berbeda dan mengharuskan Anda putar balik. Yang sebaiknya Anda lakukan adalah ...",
+    "options": {
+      "A": "Segera menjemput teman tersebut dengan memacu kendaraan Anda sekencang mungkin agar cepat tiba.",
+      "B": "Meminta teman tersebut menunggu sebentar setelah Anda melakukan presensi di kantor.",
+      "C": "Meminta teman tersebut menghubungi teman lain yang baru saja berangkat ke arah terminal.",
+      "D": "Menolak permintaan tolong dengan halus karena Anda akan terlambat masuk kantor.",
+      "E": "Meminta teman tersebut naik ojek online dan mentransfer sejumlah uang ke aplikasi ojeknya."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 1,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "jemput_memacu_berbahaya",
+        "B": "tunda_setelah_presensi",
+        "C": "alihkan_ke_teman_lain",
+        "D": "tolak_halus_karena_terlambat",
+        "E": "ojek_online_dan_transfer_biaya"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "risiko_berbahaya",
+      "pingpong_teman_lain",
+      "menolak_tanpa_solusi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #2021-SB | 04:13–07:35]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Dua kepentingan bentrok antara disiplin kerja dan pertolongan kepada teman yang kesulitan. Solusi praktis yang menolong tanpa melanggar kedisiplinan merupakan pilihan terbaik.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda segera menjemput teman yang kecopetan. Namun, memacu kendaraan membahayakan diri dan berisiko membuat Anda terlambat.",
+        "B": "Opsi ini meraih poin 1 karena Anda menunda pertolongan sampai setelah presensi kantor. Sikap ini mengutamakan formalitas presensi tanpa segera menolong teman.",
+        "C": "Opsi ini meraih poin 3 karena Anda meminta teman menghubungi teman lain yang baru berangkat. Anda melempar tanggung jawab bantuan kepada orang lain.",
+        "D": "Opsi ini meraih poin 2 karena Anda menolak permintaan tolong dengan halus. Penolakan ini tidak menunjukkan semangat menolong saat teman kesulitan.",
+        "E": "Opsi ini meraih poin 5 karena Anda menolong lewat ojek online dan mentransfer biaya perjalanan. Solusi ini menolong teman tanpa mengorbankan kedisiplinan kerja."
+      },
+      "mnemonic": "Tolong teman lewat ojek online dan transfer biaya, tetap profesional tanpa melanggar disiplin.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q3, opsi E meraih poin 5 karena memberi solusi ojek online yang tetap profesional. Opsi A turun ke poin 4 karena menolong dengan memacu kendaraan secara berbahaya."
+    },
+    "seed_id": "BA-TKP-SB-006"
+  },
+  {
+    "id": "TKP-SB-107",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Ronda Malam dan Lembur sebagai Anggota Direksi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Beberapa hari ini, lingkungan tempat tinggal Anda sering disatroni pencuri. Akhirnya, warga di lingkungan Anda sepakat untuk mengadakan ronda malam terjadwal tiap harinya secara bergiliran untuk mencegah peristiwa pencurian terjadi lagi. Di sisi lain, Anda adalah seorang anggota direksi yang setiap harinya sangat sibuk dan terkadang harus lembur sampai malam menyelesaikan tugas yang belum terselesaikan di kantor. Sikap yang paling tepat Anda tunjukkan adalah ...",
+    "options": {
+      "A": "Memilih membayar denda kepada ketua RT karena merasa tidak bisa mengikuti jadwal ronda.",
+      "B": "Meminta seorang tetangga menggantikan jadwal ronda Anda dengan memberinya imbalan uang.",
+      "C": "Menepati jadwal ronda sebisa mungkin dengan mengatur penyelesaian pekerjaan harian Anda di kantor.",
+      "D": "Meminta kepada ketua RT agar diberi jadwal ronda pada hari ketika Anda tidak terlalu sibuk dan tidak lembur.",
+      "E": "Mengikuti ronda pada hari yang Anda bisa meskipun hari itu bukan jadwal ronda Anda."
+    },
+    "scoring": {
+      "scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "bayar_denda_hindari_ronda",
+        "B": "bayar_tetangga_ganti_ronda",
+        "C": "atur_pekerjaan_tepati_ronda",
+        "D": "minta_jadwal_tanpa_lembur",
+        "E": "ronda_hari_lain_di_luar_jadwal"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "beli_jalan_keluar",
+      "kurang_etis",
+      "tidak_menepati_jadwal"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #2021-SB | 08:06–11:18]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Kewajiban sosial sebagai warga tetap perlu ditunaikan meskipun pekerjaan sedang padat. Pengaturan jadwal kerja memungkinkan Anda memenuhi ronda tanpa mengorbankan tanggung jawab kantor.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 1 karena Anda membayar denda agar lepas dari kewajiban ronda. Cara ini menghindari tanggung jawab sosial secara langsung.",
+        "B": "Opsi ini meraih poin 2 karena Anda menyuruh tetangga mengganti ronda dengan imbalan uang. Tindakan ini kurang etis karena mengalihkan kewajiban pribadi.",
+        "C": "Opsi ini meraih poin 5 karena Anda menepati jadwal ronda sambil mengatur penyelesaian pekerjaan harian. Pengaturan ini mewujudkan keseimbangan profesional dan sosial.",
+        "D": "Opsi ini meraih poin 4 karena Anda meminta jadwal ronda yang tidak bertepatan dengan lembur. Permintaan ini masih menghindari sebagian tanggung jawab.",
+        "E": "Opsi ini meraih poin 3 karena Anda memilih ronda pada hari lain di luar jadwal. Tindakan ini tidak menepati amanah jadwal yang telah disepakati warga."
+      },
+      "mnemonic": "Atur jadwal kerja agar kewajiban ronda tetap tertunaikan tanpa membeli jalan keluar.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q3, opsi C meraih poin 5 karena mengatur pekerjaan agar jadwal ronda tetap ditepati. Opsi D turun ke poin 4 karena hanya meminta jadwal yang cocok bagi dirinya."
+    },
+    "seed_id": "BA-TKP-SB-007"
+  },
+  {
+    "id": "TKP-SB-108",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Direksi Perusahaan dan Kebutuhan Ibadah Karyawan Muslim",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda adalah salah seorang jajaran direksi di perusahaan yang bergerak di bidang konveksi. Di perusahaan Anda sendiri terdiri dari karyawan dengan latar belakang suku, agama, dan budaya yang berbeda. Pada suatu saat, banyak karyawan muslim yang mengeluhkan sulitnya beribadah karena ketersediaan tempat atau pada jam beribadah mereka harus tetap bekerja. Sikap Anda sebagai salah satu jajaran direksi adalah ...",
+    "options": {
+      "A": "Mendiskusikan kebutuhan tempat ibadah bersama jajaran pimpinan dan pemilik perusahaan untuk mencari solusi.",
+      "B": "Akan memfasilitasi tempat beribadah bagi karyawan muslim di lingkungan perusahaan.",
+      "C": "Memberikan kebijakan yang bersifat toleran dan menghargai keragaman latar belakang karyawan.",
+      "D": "Bersikap toleran dan berjanji menyediakan semua fasilitas ibadah bagi seluruh karyawan perusahaan.",
+      "E": "Membiarkan aturan yang sudah ada karena perusahaan milik seorang non-muslim sehingga karyawan wajib patuh."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "musyawarah_pimpinan_dan_pemilik",
+        "B": "niat_fasilitasi_sepihak",
+        "C": "kebijakan_toleran_umum",
+        "D": "janji_fasilitas_tanpa_musyawarah",
+        "E": "biarkan_aturan_diskriminatif"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "sepihak_lampaui_kewenangan",
+      "janji_tanpa_proses",
+      "diskriminatif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #2021-SB | 11:33–15:08]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Sebagai salah satu anggota direksi, Anda tidak berwenang memutuskan kebijakan fasilitas secara sepihak. Musyawarah dengan pimpinan dan pemilik memastikan solusi ibadah yang adil dan diterima bersama.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda mengajak pimpinan dan pemilik bermusyawarah tentang kebutuhan ibadah. Jalur ini sesuai kewenangan direksi dan menghasilkan solusi bersama.",
+        "B": "Opsi ini meraih poin 4 karena Anda berniat memfasilitasi tempat ibadah bagi karyawan muslim. Niat baik ini belum melalui musyawarah dengan pemilik perusahaan.",
+        "C": "Opsi ini meraih poin 3 karena Anda memberikan kebijakan toleran secara umum. Kebijakan ini belum konkret dan tidak melewati pembahasan jajaran pimpinan.",
+        "D": "Opsi ini meraih poin 2 karena Anda berjanji menyediakan semua fasilitas ibadah secara sepihak. Janji tanpa musyawarah ini melampaui kewenangan satu direksi.",
+        "E": "Opsi ini meraih poin 1 karena Anda membiarkan aturan yang diskriminatif terhadap karyawan. Sikap ini tidak membangun lingkungan kerja yang kondusif dan adil."
+      },
+      "mnemonic": "Sebagai anggota direksi, musyawarahkan fasilitas ibadah bersama pimpinan dan pemilik perusahaan.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q3, opsi A meraih poin 5 karena memusyawarahkan kebijakan ibadah dengan pimpinan dan pemilik. Opsi B turun ke poin 4 karena berniat memfasilitasi secara sepihak tanpa musyawarah."
+    },
+    "seed_id": "BA-TKP-SB-008"
+  },
+  {
+    "id": "TKP-SB-109",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Gerai Cepat Saji Ramai dan Mengantar Saudara ke Stasiun",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda bekerja di sebuah gerai makanan cepat saji di ibu kota. Hari ini daerah Anda resmi menjadi zona hijau dari Covid-19 dan gerai makanan diperbolehkan makan di tempat, sehingga hari itu sangat ramai dengan pengunjung. Saat sedang ramai-ramainya, tiba-tiba saudara Anda datang meminta tolong kepada Anda untuk mengantarkan ke stasiun karena tidak ada kerabat lain yang bisa mengantarkan. Sikap Anda adalah ...",
+    "options": {
+      "A": "Meminta izin kepada pemilik restoran untuk mengantar saudara ke stasiun karena tidak ada kerabat lain.",
+      "B": "Meminta saudara menunggu karena gerai sedang ramai lalu mengantarnya ke stasiun setelah gerai sepi.",
+      "C": "Meminta tolong teman untuk mengantarkan saudara Anda ke stasiun karena gerai sedang ramai dikunjungi.",
+      "D": "Menyarankan saudara Anda naik angkutan umum atau ojek online ke stasiun karena restoran sedang ramai.",
+      "E": "Meminta izin kepada pemilik restoran untuk mengantar saudara Anda ke stasiun tanpa alasan jelas."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "minta_izin_tinggalkan_gerai",
+        "B": "tunda_antar_sampai_sepi",
+        "C": "alihkan_ke_teman",
+        "D": "solusi_ojek_angkutan_umum",
+        "E": "minta_izin_tanpa_alasan"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "tinggalkan_tugas_saat_ramai",
+      "menunda_bantuan",
+      "alihkan_tanggung_jawab"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #2021-SB | 15:11–18:03]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Saat gerai sedang ramai, karyawan perlu tetap bertanggung jawab melayani pembeli. Membantu saudara dengan solusi transportasi alternatif menjaga profesionalitas sekaligus kepedulian.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena Anda meminta izin pemilik restoran untuk mengantar saudara. Anda tetap meninggalkan gerai pada jam sibuk meski alasannya jelas.",
+        "B": "Opsi ini meraih poin 4 karena Anda menolong saudara setelah gerai mulai sepi. Namun, penundaan ini berisiko membuat saudara kehilangan keberangkatan.",
+        "C": "Opsi ini meraih poin 3 karena Anda meminta teman mengantarkan saudara ke stasiun. Anda mengalihkan tanggung jawab keluarga kepada orang lain.",
+        "D": "Opsi ini meraih poin 5 karena Anda menyarankan angkutan umum atau ojek online kepada saudara. Solusi ini tetap menolong tanpa meninggalkan tugas di gerai yang ramai.",
+        "E": "Opsi ini meraih poin 1 karena Anda meminta izin pulang tanpa alasan yang jelas. Tindakan ini mengabaikan tanggung jawab pekerjaan saat gerai ramai."
+      },
+      "mnemonic": "Saat gerai ramai, bantu saudara dengan solusi transportasi tanpa meninggalkan tanggung jawab kerja.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q3, opsi D meraih poin 5 karena memberi solusi transportasi tanpa meninggalkan tugas. Opsi B turun ke poin 4 karena menunda bantuan sampai gerai sepi."
+    },
+    "seed_id": "BA-TKP-SB-009"
+  },
+  {
+    "id": "TKP-SB-110",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Takziah Saat Pandemi dan Larangan Kerumunan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Kerabat dekat Anda baru saja meninggal dunia karena terpapar virus Covid-19. Sesuai peraturan Satuan Tugas (Satgas) Covid-19 di daerah Anda, tidak disarankan untuk mengadakan acara takziah dan doa di rumah karena dapat mengundang kerumunan dan berpotensi menularkan virus Covid-19. Anda dan keluarga besar sebenarnya ingin sekali mengadakan acara doa bersama di rumah. Yang sebaiknya Anda lakukan adalah ...",
+    "options": {
+      "A": "Mengundang keluarga besar dan semua yang mengenal almarhum untuk doa bersama secara virtual.",
+      "B": "Mengadakan doa bersama di rumah hanya bersama keluarga besar saja tanpa melibatkan tetangga.",
+      "C": "Mengadakan doa bersama di rumah dengan membatasi jumlah hadirin agar tidak menimbulkan kerumunan.",
+      "D": "Mengadakan doa bersama di rumah dengan menerapkan protokol kesehatan yang ketat bagi para hadirin.",
+      "E": "Mengundang keluarga besar dan tetangga sekitar untuk mengikuti doa bersama secara virtual di rumah."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "doa_virtual_keluarga_dan_kenalan",
+        "B": "doa_rumah_keluarga_besar",
+        "C": "batasi_hadirin_tetap_rumah",
+        "D": "prokes_ketat_tetap_rumah",
+        "E": "doa_virtual_keluarga_tetangga"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 3 Q1",
+    "trap_tags": [
+      "kerumunan_di_rumah",
+      "melanggar_anjuran_satgas",
+      "simpati_tanpa_protokol"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #2021-SB | 18:03–21:35]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Aturan Satgas Covid-19 melarang kerumunan untuk melindungi keselamatan bersama. Menghadirkan doa virtual memungkinkan keluarga tetap berinteraksi sosial tanpa risiko penularan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda mengundang keluarga besar dan semua yang mengenal almarhum secara virtual. Doa bersama tetap terlaksana tanpa menimbulkan kerumunan.",
+        "B": "Opsi ini meraih poin 2 karena Anda mengadakan doa bersama di rumah hanya dengan keluarga besar. Pertemuan tatap muka ini tetap berisiko menularkan virus.",
+        "C": "Opsi ini meraih poin 1 karena Anda mengadakan doa bersama di rumah dengan membatasi hadirin. Pembatasan ini tetap melanggar anjuran Satgas tentang kerumunan.",
+        "D": "Opsi ini meraih poin 3 karena Anda mengadakan doa bersama di rumah dengan protokol kesehatan ketat. Kegiatan di rumah tetap mengundang kerumunan yang dilarang.",
+        "E": "Opsi ini meraih poin 4 karena Anda mengundang keluarga dan tetangga sekitar secara virtual. Upaya ini baik, tetapi cakupan orang yang diajak lebih sempit."
+      },
+      "mnemonic": "Saat pandemi, gelar doa bersama secara virtual agar tetap terhubung tanpa kerumunan.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q1, opsi A meraih poin 5 karena mengundang semua yang mengenal almarhum secara virtual. Opsi E turun ke poin 4 karena cakupan undangan virtualnya lebih sempit."
+    },
+    "seed_id": "BA-TKP-SB-010"
+  },
+  {
+    "id": "TKP-SB-111",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Bantu Konsumsi Resepsi dan Mengajar Daring Penuh",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Tetangga sebelah rumah Anda akan menyelenggarakan resepsi pernikahan putranya. Di masa pandemi, ketua RT mengeluarkan aturan bahwa resepsi pernikahan hanya boleh melibatkan tetangga dekat dan dihadiri oleh kerabat dekat. Anda diminta untuk membantu mengurus konsumsi bagi para hadirin. Di saat yang sama, Anda adalah seorang guru yang mendapat jam mengajar full daring dari pagi hingga sore pada hari itu. Sikap yang paling tepat Anda tunjukkan terhadap permintaan bantuan tersebut adalah ...",
+    "options": {
+      "A": "Membantu sepenuh hati dengan mengganti jam mengajar daring hari itu ke hari lain.",
+      "B": "Membantu menyiapkan konsumsi sambil tetap mengajar daring melalui smartphone selama kegiatan.",
+      "C": "Membantu semampunya saat jam istirahat mengajar atau setelah usai mengajar daring.",
+      "D": "Menolak dengan halus sambil mengutarakan alasan bahwa jadwal mengajar Anda penuh sepanjang hari.",
+      "E": "Meminta maaf kepada tetangga karena tidak bisa membantu lantaran harus mengajar daring seharian."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "ganti_jam_mengajar_untuk_membantu",
+        "B": "bantu_sambil_mengajar_smartphone",
+        "C": "bantu_saat_istirahat_atau_usai",
+        "D": "tolak_halus_alasan_jadwal_penuh",
+        "E": "minta_maaf_tanpa_solusi"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "korbankan_tugas_utama",
+      "kualitas_kerja_menurun",
+      "menolak_tanpa_solusi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #2021-SB | 21:41–25:00]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Benturan antara tugas mengajar dan permintaan bantuan tetangga perlu diselesaikan secara proporsional. Pekerjaan utama tetap ditunaikan sambil membantu sebatas kemampuan yang tersedia.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda membantu penuh dengan mengganti jam mengajar. Penggantian jadwal ini mengorbankan kepentingan siswa yang harus dilayani.",
+        "B": "Opsi ini meraih poin 3 karena Anda membantu konsumsi sambil tetap mengajar lewat smartphone. Perhatian Anda terbelah sehingga kualitas mengajar menurun.",
+        "C": "Opsi ini meraih poin 5 karena Anda membantu pada jam istirahat atau setelah selesai mengajar. Solusi ini tetap profesional tanpa mengorbankan siswa maupun tetangga.",
+        "D": "Opsi ini meraih poin 1 karena Anda menolak dengan alasan jadwal mengajar penuh. Penolakan ini kurang solutif dan mengabaikan kesempatan membantu tetangga.",
+        "E": "Opsi ini meraih poin 2 karena Anda meminta maaf dan menyatakan tidak bisa membantu sama sekali. Sikap ini pasif dan tidak menawarkan bantuan alternatif."
+      },
+      "mnemonic": "Tunaikan mengajar penuh, lalu bantu tetangga sebatas kemampuan di sela waktu.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q3, opsi C meraih poin 5 karena membantu di sela jam mengajar tanpa mengorbankan siswa. Opsi A turun ke poin 4 karena mengganti jam mengajar demi membantu tetangga."
+    },
+    "seed_id": "BA-TKP-SB-011"
+  },
+  {
+    "id": "TKP-SB-112",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Tetangga Isolasi Mandiri Kehabisan Pengiriman Makanan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Tetangga sebelah rumah Anda dikabarkan terpapar virus Covid-19 dan menjalani isolasi mandiri di rumah selama 7-14 hari. Keluarga tetangga Anda yang tidak terkena virus sementara tinggal di rumah mertua. Pada hari ke-5, tetangga Anda yang sedang isoman mengabari Anda melalui pesan bahwa keluarganya tidak bisa mengirim makanan. Sikap Anda adalah ...",
+    "options": {
+      "A": "Membelikan makanan lalu memberikannya secara langsung kepada tetangga yang sedang isolasi mandiri.",
+      "B": "Memesankan makanan lewat ojek online agar langsung diantar ke rumah tetangga yang isoman.",
+      "C": "Membuatkan makanan lalu mengabari bahwa makanan sudah ditaruh di pagar rumah tetangga.",
+      "D": "Menunggu tetangga lain memberikan makanan kepada tetangga yang sedang menjalani isolasi mandiri.",
+      "E": "Diam saja dan berpura-pura tidak membaca pesan karena takut tertular virus Covid-19."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "beli_dan_beri_langsung",
+        "B": "pesan_ojek_online",
+        "C": "masak_dan_titip_di_pagar",
+        "D": "tunggu_tetangga_lain",
+        "E": "diam_takut_tertular"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "kontak_langsung_berisiko",
+      "tidak_proaktif",
+      "apatis"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #2021-SB | 25:08–28:10]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Menolong tetangga yang isolasi mandiri harus dilakukan dengan peduli sekaligus menjaga protokol kesehatan. Penitipan makanan di pagar membantu pemenuhan kebutuhan tanpa kontak langsung.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda membelikan makanan dan memberikannya langsung. Bantuan ini baik tetapi kontak fisik meningkatkan risiko penularan.",
+        "B": "Opsi ini meraih poin 3 karena Anda memesan makanan lewat ojek online untuk tetangga. Solusi ini praktis tetapi kurang personal dan membebani biaya tambahan.",
+        "C": "Opsi ini meraih poin 5 karena Anda membuatkan makanan dan menitipkannya di pagar rumah. Tindakan ini peduli tanpa kontak langsung sesuai kondisi isolasi mandiri.",
+        "D": "Opsi ini meraih poin 2 karena Anda menunggu tetangga lain memberikan makanan. Sikap menunggu ini tidak proaktif membantu tetangga yang kehabisan makanan.",
+        "E": "Opsi ini meraih poin 1 karena Anda diam dan berpura-pura tidak membaca pesan. Sikap ini tidak peduli terhadap kesulitan tetangga di masa pandemi."
+      },
+      "mnemonic": "Tolong tetangga isoman dengan menitipkan makanan di pagar tanpa kontak langsung.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q3, opsi C meraih poin 5 karena menitipkan makanan di pagar tanpa kontak langsung. Opsi A turun ke poin 4 karena memberi makanan secara langsung yang berisiko menular."
+    },
+    "seed_id": "BA-TKP-SB-012"
+  },
+  {
+    "id": "TKP-SB-113",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Menjabat Tangan Lawan Setelah Kalah Turnamen Bulu Tangkis",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Saya merupakan seorang pemain bulu tangkis, suatu ketika saya kalah dalam tournament wasit meminta saya dan lawan saya untuk saling bersalaman di akhir pertandingan, bagaimanakah sikap saya?",
+    "options": {
+      "A": "Menjabat tangan lawan dengan penuh amarah karena kecewa kalah dalam pertandingan bulu tangkis.",
+      "B": "Langsung berlari keluar lapangan untuk menemui pelatih seusai pertandingan berakhir.",
+      "C": "Menjabat tangan lawan dengan penuh penerimaan sebagai bentuk menghargai pertandingan dan sportivitas.",
+      "D": "Menyalami lawan dengan sportif lalu memotivasi diri agar bermain lebih baik lagi.",
+      "E": "Berpura-pura tidak mendengar permintaan wasit lalu langsung keluar meninggalkan lapangan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "salaman_penuh_amarah",
+        "B": "lari_ke_pelatih",
+        "C": "salaman_tanpa_evaluasi_diri",
+        "D": "salaman_sportif_dan_motivasi",
+        "E": "pura_pura_tidak_dengar_wasit"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "tidak_mengendalikan_emosi",
+      "hindari_sportivitas",
+      "tidak_sportif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #2023 | 08:24–10:22]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Kekalahan dalam pertandingan perlu diterima dengan sportivitas dan kendali emosi. Menyalami lawan sambil mengevaluasi diri menunjukkan kedewasaan sekaligus semangat tumbuh.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda menjabat tangan lawan dengan penuh amarah. Emosi yang tak terkendali merusak sportivitas meski Anda memenuhi kewajiban bersalaman.",
+        "B": "Opsi ini meraih poin 2 karena Anda berlari keluar lapangan menemui pelatih. Tindakan ini menghindari kewajiban sportivitas bersalaman dengan lawan.",
+        "C": "Opsi ini meraih poin 4 karena Anda menjabat tangan lawan dengan penuh penerimaan. Sikap ini sportif tetapi belum menunjukkan evaluasi diri untuk lebih baik.",
+        "D": "Opsi ini meraih poin 5 karena Anda menyalami lawan secara sportif dan memotivasi diri. Sikap ini menghormati lawan sekaligus mendorong perbaikan diri.",
+        "E": "Opsi ini meraih poin 1 karena Anda berpura-pura tidak mendengar wasit dan keluar lapangan. Perilaku ini tidak sportif dan tidak menghormati pertandingan."
+      },
+      "mnemonic": "Salam lawan dengan sportif, kendalikan emosi, lalu motivasi diri untuk lebih baik.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q3, opsi D meraih poin 5 karena bersalaman sportif sekaligus memotivasi diri. Opsi C turun ke poin 4 karena hanya menerima kekalahan tanpa evaluasi diri."
+    },
+    "seed_id": "BA-TKP-SB-013"
+  },
+  {
+    "id": "TKP-SB-114",
+    "domain": "TKP",
+    "subskill": "TKP-SB",
+    "topic_tag": "Rekan Kerja Abai Memakai Masker Saat WFO",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Bulan ini kantor Anda resmi menerapkan Work From Office (WFO) 100% setelah seluruh pegawai divaksin lengkap. Sebagai bentuk kesiapsiagaan, kantor tetap memberlakukan aturan untuk selalu memakai masker selama beraktivitas di kantor. Setelah satu bulan WFO, rekan satu ruangan Anda terlihat jarang memakai masker. Jikapun memakai, hanya sampai di dagu. Sikap yang sebaiknya Anda tunjukkan kepada rekan tersebut adalah ...",
+    "options": {
+      "A": "Membiarkan saja karena semua pegawai sudah divaksin lengkap sehingga dianggap tidak akan tertular virus lagi.",
+      "B": "Memberikan pengertian secara baik-baik tentang pentingnya tetap memakai masker meskipun sudah divaksin.",
+      "C": "Melaporkan perilaku rekan tersebut kepada atasan agar ia dipindahkan ke ruang kerja lain.",
+      "D": "Mentraktir rekan makan di restoran dengan syarat ia mau memakai masker selama bekerja di kantor.",
+      "E": "Memarahi rekan kerja tersebut lalu meminta tegas agar ia memakai masker selama berada di kantor."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "biarkan_karena_sudah_vaksin",
+        "B": "beri_pengertian_baik_baik",
+        "C": "lapor_atasan_minta_pindah",
+        "D": "traktir_dengan_syarat_masker",
+        "E": "marahi_rekan_di_kantor"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 3 Q3",
+    "trap_tags": [
+      "membiarkan_pelanggaran",
+      "lapor_prematur",
+      "transaksional_manipulatif"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+      ],
+      "citations": [
+        "[PART #2021-CV | 17:30–21:03]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)"
+    },
+    "rationale": {
+      "key_reason": "Pelanggaran protokol kesehatan ringan di kantor perlu ditegur dengan komunikasi yang menghargai rekan. Memberi pengertian baik-baik menjaga kedisiplinan sekaligus hubungan kerja yang kondusif.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena Anda membiarkan rekan melanggar aturan masker. Sikap acuh ini tidak responsif dan berisiko menularkan virus di ruang kerja.",
+        "B": "Opsi ini meraih poin 5 karena Anda memberi pengertian baik-baik tentang pentingnya masker. Pendekatan ini menjaga aturan sekaligus menghormati rekan kerja.",
+        "C": "Opsi ini meraih poin 3 karena Anda melaporkan rekan kepada atasan agar dipindahkan. Eskalasi ini berlebihan untuk pelanggaran ringan yang bisa ditegur internal.",
+        "D": "Opsi ini meraih poin 4 karena Anda mengajak rekan makan dengan syarat memakai masker. Cara ini persuasif tetapi bersifat transaksional dan tidak menyentuh kesadaran.",
+        "E": "Opsi ini meraih poin 1 karena Anda memarahi rekan di depan orang lain. Sikap kasar ini merusak hubungan kerja dan tidak membangun lingkungan kondusif."
+      },
+      "mnemonic": "Tegur rekan yang abai masker dengan pengertian baik-baik, bukan marah atau membiarkan.",
+      "point_5_vs_4_diff": "Pada Klaster 3 Q3, opsi B meraih poin 5 karena menegur dengan pengertian baik-baik. Opsi D turun ke poin 4 karena memakai iming-iming agar rekan mau patuh."
+    },
+    "seed_id": "BA-TKP-SB-014"
+  }
+]

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic SKD (TWK & TKP) Quiz Engine for botSKD v2.0.
+"""Deterministic SKD (TWK & TKP) Quiz Engine for botSKD v2.1.
 
 Python 3.12 standard library only — runs standalone both from ~/dev/botSKD/src/
 and when deployed to ~/.gemini/config/skills/skd-twk-tkp-drill/scripts/.
@@ -36,7 +36,7 @@ CAT_TRIAGE_SEC = 45
 
 CORPUS_FOLDERS: dict[str, tuple[str, ...]] = {
     "twk": ("twk_skd_cpns_berasn", "bank_soal_twk_dhedi_ghazali"),
-    "tkp": ("tkp_skd_cpns_fandiap",),
+    "tkp": ("tkp_skd_cpns_fandiap", "bank_soal_dan_materi_tkp_berasn"),
 }
 
 FORBIDDEN_NEXT_KEYS: frozenset[str] = frozenset(
@@ -439,12 +439,21 @@ def _next_due_after(
 
 
 def _item_source(item: dict[str, Any]) -> str:
-    if str(item.get("seed_id") or "").startswith("DG-"):
+    seed_id = str(item.get("seed_id") or "")
+    source_files = [str(sf) for sf in item.get("grounding", {}).get("source_files", [])]
+    if seed_id.startswith("DG-") or any(
+        sf.startswith("bank_soal_twk_dhedi_ghazali/") for sf in source_files
+    ):
         return "dhedi"
-    source_files = item.get("grounding", {}).get("source_files", [])
-    if any(str(sf).startswith("bank_soal_twk_dhedi_ghazali/") for sf in source_files):
-        return "dhedi"
-    return "berasn"
+    if (
+        seed_id.startswith("BA-")
+        or any(sf.startswith("bank_soal_dan_materi_tkp_berasn/") for sf in source_files)
+        or any(sf.startswith("twk_skd_cpns_berasn/") for sf in source_files)
+    ):
+        return "berasn"
+    if any(sf.startswith("tkp_skd_cpns_fandiap/") for sf in source_files):
+        return "fandiap"
+    return "fandiap" if item.get("domain") == "TKP" else "berasn"
 
 
 def _eligible_items(
@@ -1076,7 +1085,7 @@ def cmd_record(
             status = "near_miss_4"
             review_note = (
                 f"Near-miss Poin 4: ulang cepat 1 hari, reps tetap {new_reps}, "
-                f"near_miss_count={new_near_miss}."
+                f"jumlah nyaris benar={new_near_miss}."
             )
         else:
             new_reps = 0
@@ -1767,14 +1776,14 @@ def _build_parser() -> argparse.ArgumentParser:
         default="mix",
     )
     p_start.add_argument("--domain", choices=["twk", "tkp", "mix"], default="mix")
-    p_start.add_argument("--source", choices=["all", "berasn", "dhedi"], default="all")
+    p_start.add_argument("--source", choices=["all", "berasn", "fandiap", "dhedi"], default="all")
     p_start.add_argument("--target", type=int, default=None)
     p_start.add_argument("--subskill", default=None)
     p_start.add_argument("--full", action="store_true")
 
     p_next = subparsers.add_parser("next", parents=[common_sub], help="Select next question")
     p_next.add_argument("--subskill", default=None)
-    p_next.add_argument("--source", choices=["all", "berasn", "dhedi"], default=None)
+    p_next.add_argument("--source", choices=["all", "berasn", "fandiap", "dhedi"], default=None)
     p_next.add_argument("--seed", type=int, default=None)
 
     p_rec = subparsers.add_parser("record", parents=[common_sub], help="Record user answer")

@@ -1,7 +1,7 @@
 {
   "name": "Simulasi SKD — botSKD",
   "short_name": "botSKD",
-  "description": "Simulasi latihan SKD CPNS: soal TWK dan TKP terkurasi dengan pembahasan, jadwal review, dan proyeksi skor CAT BKN.",
+  "description": "Simulasi latihan SKD CPNS: 616 soal TWK dan TKP terkurasi dengan pembahasan, jadwal review, dan proyeksi skor CAT BKN.",
   "lang": "id",
   "start_url": "./index.html",
   "scope": "./",

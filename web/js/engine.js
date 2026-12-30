@@ -7,7 +7,7 @@ export const TWK_SUBSKILLS = Object.freeze(["TWK-NAS", "TWK-INT", "TWK-BEL", "TW
 export const TKP_SUBSKILLS = Object.freeze(["TKP-PP", "TKP-JK", "TKP-SB", "TKP-TIK", "TKP-PRO", "TKP-AR"]);
 export const ALL_SUBSKILLS = new Set([...TWK_SUBSKILLS, ...TKP_SUBSKILLS]);
 export const OPTION_KEYS = Object.freeze(["A", "B", "C", "D", "E"]);
-export const VALID_SOURCES = Object.freeze(["all", "berasn", "dhedi"]);
+export const VALID_SOURCES = Object.freeze(["all", "berasn", "fandiap", "dhedi"]);
 
 export const TWK_PASSING_GRADE = 65;
 export const TWK_MAX_SCORE = 150;
@@ -139,14 +139,28 @@ export function getQuestionById(bank, id) {
 }
 
 export function getItemSource(item) {
-  if (String(item?.seed_id || "").startsWith("DG-")) return "dhedi";
-  const sourceFiles = item?.grounding?.source_files;
-  if (Array.isArray(sourceFiles)) {
-    if (sourceFiles.some((sf) => String(sf).startsWith("bank_soal_twk_dhedi_ghazali/"))) {
-      return "dhedi";
-    }
+  const seedId = String(item?.seed_id || "");
+  if (seedId.startsWith("DG-")) return "dhedi";
+  const sourceFiles = Array.isArray(item?.grounding?.source_files)
+    ? item.grounding.source_files.map((sf) => String(sf))
+    : [];
+  if (sourceFiles.some((sf) => sf.startsWith("bank_soal_twk_dhedi_ghazali/"))) {
+    return "dhedi";
   }
-  return "berasn";
+  if (seedId.startsWith("BA-")) return "berasn";
+  if (
+    sourceFiles.some(
+      (sf) =>
+        sf.startsWith("bank_soal_dan_materi_tkp_berasn/") ||
+        sf.startsWith("twk_skd_cpns_berasn/"),
+    )
+  ) {
+    return "berasn";
+  }
+  if (sourceFiles.some((sf) => sf.startsWith("tkp_skd_cpns_fandiap/"))) {
+    return "fandiap";
+  }
+  return item?.domain === "TKP" ? "fandiap" : "berasn";
 }
 
 function normalizeSource(rawSource) {
@@ -992,7 +1006,7 @@ export function recordAnswer(state, bank, params = {}, now = new Date()) {
       status = "near_miss_4";
       reviewNote =
         `Near-miss Poin 4: ulang cepat 1 hari, reps tetap ${newReps}, ` +
-        `near_miss_count=${newNearMiss}.`;
+        `jumlah nyaris benar=${newNearMiss}.`;
     } else {
       newReps = 0;
       intervalDays = 0;

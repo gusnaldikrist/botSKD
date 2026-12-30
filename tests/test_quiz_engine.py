@@ -173,7 +173,7 @@ def test_next_autostarts_mix_no_leaks_and_balanced_rotation(tmp_path: Path) -> N
     assert done["progress"] == {"answered": 10, "target": 10}
     assert done["next_due"] is not None
     assert done["session_summary"]["answered"] == 10
-    assert len(all_bank) == 559
+    assert len(all_bank) == 616
 
 
 def test_seed_determinism_and_due_first_ordering(tmp_path: Path) -> None:
@@ -455,7 +455,7 @@ def test_weak_axis_targeting_stats_history_status_and_reset(tmp_path: Path) -> N
 
     # Status & History check
     _, status = run_cli(["status"], state)
-    assert status["bank_counts"]["total"] == 559
+    assert status["bank_counts"]["total"] == 616
     assert status["active_session"]["mode"] == "weak-axis"
     assert status["active_session"]["source"] == "all"
 
@@ -498,6 +498,16 @@ def test_lookup_and_search_corpus_excerpts(tmp_path: Path) -> None:
     assert len(lk_tkp["excerpts"]) >= 1
     assert any(ex["source_file"] == "tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md" for ex in lk_tkp["excerpts"])
 
+    # TKP berASN lookup returns verbatim excerpts from bank_soal_dan_materi_tkp_berasn/
+    _, lk_tkp_ba = run_cli(["lookup", "--id", "TKP-SB-101"], state)
+    assert lk_tkp_ba["point_5_key"] in ("A", "B", "C", "D", "E")
+    assert any(
+        ex["source_file"] == "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+        and ex["match_type"] == "citation"
+        and ex["snippet"]
+        for ex in lk_tkp_ba["excerpts"]
+    )
+
     # Search TWK & TKP
     _, sr_twk = run_cli(["search", "Linggarjati", "--domain", "twk", "--limit", "3"], state)
     assert len(sr_twk["results"]) >= 1
@@ -507,7 +517,16 @@ def test_lookup_and_search_corpus_excerpts(tmp_path: Path) -> None:
 
     _, sr_tkp = run_cli(["search", "verifikasi", "--domain", "tkp", "--limit", "5"], state)
     assert len(sr_tkp["results"]) >= 1
-    assert all(r["doc"].startswith("tkp_skd_cpns_fandiap/") for r in sr_tkp["results"])
+    assert all(
+        r["doc"].startswith(("tkp_skd_cpns_fandiap/", "bank_soal_dan_materi_tkp_berasn/"))
+        for r in sr_tkp["results"]
+    )
+
+    # Search TKP also hits new bank_soal_dan_materi_tkp_berasn/ corpus
+    for query in ("BerAKHLAK", "Employer Branding"):
+        _, sr_ba = run_cli(["search", query, "--domain", "tkp", "--limit", "5"], state)
+        assert len(sr_ba["results"]) >= 1
+        assert any(r["doc"].startswith("bank_soal_dan_materi_tkp_berasn/") for r in sr_ba["results"])
 
 
 def test_question_overrides_merge_skip_and_deployed_layout(tmp_path: Path) -> None:
@@ -530,7 +549,7 @@ def test_question_overrides_merge_skip_and_deployed_layout(tmp_path: Path) -> No
 
     # Missing default references/question_overrides.json silently yields {}
     _, st_no_ov = run_cli(["status"], state, script_path=deployed_engine)
-    assert st_no_ov["bank_counts"]["total"] == 559
+    assert st_no_ov["bank_counts"]["total"] == 616
     assert st_no_ov["bank_counts"]["skipped"] == 0
 
     # Missing explicit --overrides exits non-zero
@@ -567,7 +586,7 @@ def test_question_overrides_merge_skip_and_deployed_layout(tmp_path: Path) -> No
 
     # Skipped item excluded from bank_counts and minimal-pair selection (pair MP-TWK-NAS-01 incomplete)
     _, st_ov = run_cli(["status"], state, script_path=deployed_engine)
-    assert st_ov["bank_counts"]["total"] == 558
+    assert st_ov["bank_counts"]["total"] == 615
     assert st_ov["bank_counts"]["skipped"] == 1
 
     # Record attempt on TWK-NAS-001 before skip shouldn't appear in stats when skipped,
@@ -705,6 +724,23 @@ def test_search_and_lookup_multi_corpus_dhedi_and_nested(tmp_path: Path) -> None
         for ex in dep_lk["excerpts"]
     )
 
+    # Deployed skill layout also resolves data/bank_soal_dan_materi_tkp_berasn/ cleanly
+    shutil.copytree(
+        REPO_ROOT / "bank_soal_dan_materi_tkp_berasn",
+        data_dir / "bank_soal_dan_materi_tkp_berasn",
+    )
+    _, dep_sr_tkp = run_cli(
+        ["search", "Employer Branding", "--domain", "tkp", "--limit", "3"],
+        dep_state,
+        script_path=deployed_engine,
+    )
+    assert any(r["doc"].startswith("bank_soal_dan_materi_tkp_berasn/") for r in dep_sr_tkp["results"])
+    _, dep_lk_tkp = run_cli(["lookup", "--id", "TKP-SB-101"], dep_state, script_path=deployed_engine)
+    assert any(
+        ex["source_file"] == "bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"
+        for ex in dep_lk_tkp["excerpts"]
+    )
+
 
 def test_source_filtering_and_mix_balance(tmp_path: Path) -> None:
     twk_bank, tkp_bank = _load_real_banks()
@@ -727,15 +763,27 @@ def test_source_filtering_and_mix_balance(tmp_path: Path) -> None:
         assert str(item.get("seed_id") or "").startswith("DG-")
         run_cli(["record", "--id", item["id"], "--chosen", item["scoring"]["correct_key"]], state_dhedi)
 
-    # --source berasn counts
+    # --source berasn counts (75 TWK berASN + 57 TKP berASN = 132)
     state_berasn = tmp_path / "berasn.sqlite"
     _, st_b_twk = run_cli(["start", "--mode", "twk", "--source", "berasn"], state_berasn)
     assert st_b_twk["source"] == "berasn"
     assert st_b_twk["eligible_count"] == 75
 
+    _, st_b_tkp = run_cli(["start", "--mode", "tkp", "--source", "berasn"], state_berasn)
+    assert st_b_tkp["source"] == "berasn"
+    assert st_b_tkp["eligible_count"] == 57
+
     _, st_b_mix = run_cli(["start", "--mode", "mix", "--source", "berasn"], state_berasn)
     assert st_b_mix["source"] == "berasn"
-    assert st_b_mix["eligible_count"] == 150
+    assert st_b_mix["eligible_count"] == 132
+
+    # --source fandiap: 75 TKP Fandi AP only
+    _, st_f_tkp = run_cli(["start", "--mode", "tkp", "--source", "fandiap"], state_berasn)
+    assert st_f_tkp["source"] == "fandiap"
+    assert st_f_tkp["eligible_count"] == 75
+
+    _, st_f_twk = run_cli(["start", "--mode", "twk", "--source", "fandiap"], state_berasn)
+    assert st_f_twk["eligible_count"] == 0
 
     # --mode tkp --source dhedi yields 0 eligible items
     _, st_d_tkp = run_cli(["start", "--mode", "tkp", "--source", "dhedi"], state_berasn)
@@ -751,7 +799,35 @@ def test_source_filtering_and_mix_balance(tmp_path: Path) -> None:
     assert FORBIDDEN_NEXT_FIELDS.isdisjoint(nxt_override.keys())
     assert str(twk_bank[nxt_override["question_id"]].get("seed_id") or "").startswith("DG-")
 
-    # mix alternation remains strictly TWK <-> TKP across 484 TWK vs 75 TKP
+    # next --source berasn / fandiap return only items from the matching channel
+    _, st_b_mix2 = run_cli(["start", "--mode", "mix", "--source", "berasn", "--target", "3"], state_berasn)
+    for _ in range(3):
+        _, nx = run_cli(["next"], state_berasn)
+        assert nx["done"] is False
+        assert FORBIDDEN_NEXT_FIELDS.isdisjoint(nx.keys())
+        item = all_bank[nx["question_id"]]
+        seed_id = str(item.get("seed_id") or "")
+        if item["domain"] == "TWK":
+            assert seed_id.startswith("BA-") or "twk_skd_cpns_berasn" in str(item["grounding"]["source_files"])
+        else:
+            assert seed_id.startswith("BA-")
+        run_cli(["record", "--id", item["id"], "--chosen", "A"], state_berasn)
+
+    _, st_f_mix = run_cli(["start", "--mode", "mix", "--source", "fandiap", "--target", "2"], state_berasn)
+    assert st_f_mix["eligible_count"] == 75
+    for _ in range(2):
+        _, nx = run_cli(["next"], state_berasn)
+        assert nx["done"] is False
+        assert nx["domain"] == "TKP"
+        item = all_bank[nx["question_id"]]
+        assert any(
+            sf.startswith("tkp_skd_cpns_fandiap/")
+            for sf in item["grounding"]["source_files"]
+        )
+        assert not str(item.get("seed_id") or "").startswith("BA-")
+        run_cli(["record", "--id", item["id"], "--chosen", "A"], state_berasn)
+
+    # mix alternation remains strictly TWK <-> TKP across 484 TWK vs 132 TKP
     state_mix = tmp_path / "mix_balance.sqlite"
     run_cli(["start", "--mode", "mix", "--target", "14"], state_mix)
     domains: list[str] = []
@@ -797,3 +873,37 @@ def test_legacy_sqlite_session_without_source_compat(tmp_path: Path) -> None:
     assert nxt["question_id"] != "TWK-NAS-001"
 
 
+
+
+def test_item_source_three_channel_classification() -> None:
+    sys.path.insert(0, str(REPO_ROOT / "src"))
+    import quiz_engine as qe
+
+    assert qe._item_source({"seed_id": "DG-TWK-NAS-001", "grounding": {}}) == "dhedi"
+    assert qe._item_source({"grounding": {"source_files": ["bank_soal_twk_dhedi_ghazali/02_BANK_SOAL_NASIONALISME.md"]}}) == "dhedi"
+    assert qe._item_source({"seed_id": "BA-TKP-SB-001", "grounding": {}}) == "berasn"
+    assert qe._item_source({"grounding": {"source_files": ["twk_skd_cpns_berasn/02_NASIONALISME.md"]}}) == "berasn"
+    assert qe._item_source({"grounding": {"source_files": ["bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"]}}) == "berasn"
+    # Mixed berasn + fandiap playbook citation stays classified as berasn (seed BA-)
+    assert qe._item_source({
+        "seed_id": "BA-TKP-TIK-010",
+        "grounding": {"source_files": [
+            "bank_soal_dan_materi_tkp_berasn/05_TIK_TEKNOLOGI_INFORMASI.md",
+            "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md",
+        ]},
+    }) == "berasn"
+    assert qe._item_source({"grounding": {"source_files": ["tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md"]}}) == "fandiap"
+    # Fallback for TKP v1 without source_files -> fandiap
+    assert qe._item_source({"domain": "TKP", "grounding": {}}) == "fandiap"
+    assert qe._item_source({"domain": "TWK", "grounding": {}}) == "berasn"
+
+    # Verify all real bank items classify into expected counts
+    twk_bank, tkp_bank = _load_real_banks()
+    counts = {"berasn": 0, "fandiap": 0, "dhedi": 0}
+    for item in list(twk_bank.values()) + list(tkp_bank.values()):
+        counts[qe._item_source(item)] += 1
+    assert counts == {"berasn": 132, "fandiap": 75, "dhedi": 409}
+    assert qe._item_source(tkp_bank["TKP-PP-101"]) == "berasn"
+    assert qe._item_source(tkp_bank["TKP-PP-001"]) == "fandiap"
+    assert qe._item_source(twk_bank["TWK-NAS-101"]) == "dhedi"
+    assert qe._item_source(twk_bank["TWK-NAS-001"]) == "berasn"

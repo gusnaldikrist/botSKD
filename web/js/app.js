@@ -36,13 +36,23 @@ const MODE_SHORT_LABELS = Object.freeze({
 
 const SOURCE_SHORT_LABELS = Object.freeze({
   all: "Semua sumber",
-  berasn: "berASN & Fandi AP",
+  berasn: "berASN",
+  fandiap: "Fandi AP",
   dhedi: "Dhedi R Ghazali",
 });
 
+const SOURCE_OPTION_LABELS = Object.freeze({
+  all: "Semua sumber",
+  berasn: "berASN — TWK & TKP",
+  fandiap: "Fandi AP — TKP",
+  dhedi: "Dhedi R Ghazali — TWK",
+});
+
 function getSourceBadgeLabel(item) {
-  if (getItemSource(item) === "dhedi") return "Dhedi R Ghazali";
-  return item.domain === "TWK" ? "berASN" : "Fandi AP";
+  const source = getItemSource(item);
+  if (source === "dhedi") return "Dhedi R Ghazali";
+  if (source === "fandiap") return "Fandi AP";
+  return "berASN";
 }
 
 const storageWarnings = [];
@@ -382,7 +392,24 @@ function syncStartFormControls({ modeChanged = false } = {}) {
   const dockMeta = $("home-dock-meta");
   const startBtn = $("start-button");
 
-  const source = sourceSelect ? String(sourceSelect.value || "all") : "all";
+  let source = sourceSelect ? String(sourceSelect.value || "all") : "all";
+  if (sourceSelect) {
+    const sourceCounts = new Map();
+    for (const option of Array.from(sourceSelect.options)) {
+      const key = String(option.value || "all");
+      const baseLabel = SOURCE_OPTION_LABELS[key] || option.dataset.baseLabel || option.textContent || key;
+      option.dataset.baseLabel = baseLabel;
+      const count = getSelectionSummary(app.state, app.bank, { mode, subskill: null, source: key }, now).eligible_count;
+      sourceCounts.set(key, count);
+      option.disabled = count === 0;
+      option.textContent = `${baseLabel} (${count} soal)`;
+    }
+    if (source !== "all" && (sourceCounts.get(source) ?? 0) === 0) {
+      source = "all";
+      sourceSelect.value = "all";
+    }
+  }
+
   const prevSub = subSelect ? String(subSelect.value || "") : "";
   const baseSummary = getSelectionSummary(app.state, app.bank, { mode, subskill: null, source }, now);
   const allowed = baseSummary.allowed_subskills;

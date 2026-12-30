@@ -457,9 +457,9 @@ test("computeStatus, computeStats, dan getHistory konsisten dengan state", () =>
 
   startSession(state, BANK, { mode: "weak-axis", domain: "twk", target: 2 }, T0);
   const status = computeStatus(state, BANK, T0);
-  assert.equal(status.bank_counts.total, 559);
+  assert.equal(status.bank_counts.total, 616);
   assert.equal(status.bank_counts.twk, 484);
-  assert.equal(status.bank_counts.tkp, 75);
+  assert.equal(status.bank_counts.tkp, 132);
   assert.equal(status.active_session.mode, "weak-axis");
   assert.equal(status.active_session.source, "all");
   assert.equal(status.subskill_mastery["TWK-NAS"].mastered_items, 0);
@@ -730,7 +730,7 @@ test("getSelectionSummary menyinkronkan mode, subskill diizinkan, dan jumlah soa
   assert.equal(tkp.source, "all");
   assert.equal(tkp.subskill, null);
   assert.equal(tkp.allowed_subskills.length, 6);
-  assert.equal(tkp.eligible_count, 75);
+  assert.equal(tkp.eligible_count, 132);
 
   const mpAll = getSelectionSummary(state, BANK, { mode: "minimal-pair" }, T0);
   assert.equal(mpAll.pair_count, 24);
@@ -744,9 +744,13 @@ test("getSelectionSummary menyinkronkan mode, subskill diizinkan, dan jumlah soa
   assert.equal(mpBin.default_target, 2);
 });
 
-test("getItemSource, source filtering (all/berasn/dhedi), dan DG-* items (TWK-NAS-101+)", () => {
+test("getItemSource, source filtering (all/berasn/fandiap/dhedi), dan DG-*/BA-* items", () => {
   assert.equal(getItemSource(BY_ID.get("TWK-NAS-001")), "berasn");
-  assert.equal(getItemSource(BY_ID.get("TKP-PP-001")), "berasn");
+  assert.equal(getItemSource(BY_ID.get("TKP-PP-001")), "fandiap");
+  assert.equal(getItemSource(BY_ID.get("TKP-SB-001")), "fandiap");
+  assert.equal(getItemSource(BY_ID.get("TKP-SB-101")), "berasn");
+  assert.equal(getItemSource(BY_ID.get("TKP-PP-101")), "berasn");
+  assert.equal(getItemSource(BY_ID.get("TKP-TIK-102")), "berasn");
   const dgNas = BY_ID.get("TWK-NAS-101");
   assert.ok(dgNas, "TWK-NAS-101 harus ada di bank v2.0");
   assert.ok(String(dgNas.seed_id || "").startsWith("DG-"));
@@ -759,17 +763,55 @@ test("getItemSource, source filtering (all/berasn/dhedi), dan DG-* items (TWK-NA
     }),
     "dhedi",
   );
+  assert.equal(
+    getItemSource({
+      id: "TKP-SYN-998",
+      domain: "TKP",
+      seed_id: "CUSTOM-2",
+      grounding: { source_files: ["bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"] },
+    }),
+    "berasn",
+  );
+  assert.equal(
+    getItemSource({
+      id: "TKP-SYN-997",
+      domain: "TKP",
+      seed_id: "BA-TKP-SYN-001",
+      grounding: { source_files: [] },
+    }),
+    "berasn",
+  );
+  assert.equal(
+    getItemSource({
+      id: "TKP-SYN-996",
+      domain: "TKP",
+      seed_id: "TKP-MAT-999",
+      grounding: { source_files: ["tkp_skd_cpns_fandiap/02_PELAYANAN_PUBLIK.md"] },
+    }),
+    "fandiap",
+  );
+  assert.equal(
+    getItemSource({ id: "TKP-SYN-995", domain: "TKP", seed_id: "TKP-MAT-998", grounding: {} }),
+    "fandiap",
+  );
 
   const state = createEmptyState();
   // source = "all"
-  assert.equal(getSelectionSummary(state, BANK, { mode: "mix", source: "all" }, T0).eligible_count, 559);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "mix", source: "all" }, T0).eligible_count, 616);
   assert.equal(getSelectionSummary(state, BANK, { mode: "twk", source: "all" }, T0).eligible_count, 484);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "tkp", source: "all" }, T0).eligible_count, 132);
 
-  // source = "berasn" -> 150 total, 75 TWK, 75 TKP, 24 minimal-pair
-  assert.equal(getSelectionSummary(state, BANK, { mode: "mix", source: "berasn" }, T0).eligible_count, 150);
+  // source = "berasn" -> 132 total (75 TWK berASN v1.0 + 57 TKP berASN v2.1), 12 TWK minimal-pair
+  assert.equal(getSelectionSummary(state, BANK, { mode: "mix", source: "berasn" }, T0).eligible_count, 132);
   assert.equal(getSelectionSummary(state, BANK, { mode: "twk", source: "berasn" }, T0).eligible_count, 75);
-  assert.equal(getSelectionSummary(state, BANK, { mode: "tkp", source: "berasn" }, T0).eligible_count, 75);
-  assert.equal(getSelectionSummary(state, BANK, { mode: "minimal-pair", source: "berasn" }, T0).eligible_count, 48);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "tkp", source: "berasn" }, T0).eligible_count, 57);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "minimal-pair", source: "berasn" }, T0).eligible_count, 24);
+
+  // source = "fandiap" -> 75 TKP, 0 TWK, 12 TKP minimal-pair
+  assert.equal(getSelectionSummary(state, BANK, { mode: "mix", source: "fandiap" }, T0).eligible_count, 75);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "twk", source: "fandiap" }, T0).eligible_count, 0);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "tkp", source: "fandiap" }, T0).eligible_count, 75);
+  assert.equal(getSelectionSummary(state, BANK, { mode: "minimal-pair", source: "fandiap" }, T0).eligible_count, 24);
 
   // source = "dhedi" -> 409 TWK, 0 TKP, 0 minimal-pair
   assert.equal(getSelectionSummary(state, BANK, { mode: "mix", source: "dhedi" }, T0).eligible_count, 409);
@@ -781,6 +823,27 @@ test("getItemSource, source filtering (all/berasn/dhedi), dan DG-* items (TWK-NA
   assert.throws(() => getSelectionSummary(state, BANK, { mode: "twk", source: "invalid" }, T0), EngineError);
   assert.throws(() => startSession(state, BANK, { mode: "twk", source: "bkn" }, T0), EngineError);
   assert.throws(() => selectNextQuestion(state, BANK, { source: "nope" }, T0), EngineError);
+
+  // Select BA-* item in TKP berasn mode without leaking forbidden keys
+  const stBerasn = startSession(state, BANK, { mode: "tkp", source: "berasn", target: 3 }, T0);
+  assert.equal(stBerasn.source, "berasn");
+  assert.equal(stBerasn.eligible_count, 57);
+  const qBerasn = selectNextQuestion(state, BANK, {}, T0);
+  assert.equal(qBerasn.done, false);
+  assert.equal(qBerasn.domain, "TKP");
+  assert.equal(getItemSource(BY_ID.get(qBerasn.question_id)), "berasn");
+  for (const forbidden of FORBIDDEN_NEXT_FIELDS) {
+    assert.equal(Object.hasOwn(qBerasn, forbidden), false, `bocor: ${forbidden}`);
+  }
+
+  // Select fandiap item in TKP fandiap mode
+  const stFandiap = startSession(state, BANK, { mode: "tkp", source: "fandiap", target: 3 }, T0);
+  assert.equal(stFandiap.source, "fandiap");
+  assert.equal(stFandiap.eligible_count, 75);
+  const qFandiap = selectNextQuestion(state, BANK, {}, T0);
+  assert.equal(qFandiap.done, false);
+  assert.equal(qFandiap.domain, "TKP");
+  assert.equal(getItemSource(BY_ID.get(qFandiap.question_id)), "fandiap");
 
   // Select DG-* item in dhedi mode without leaking forbidden keys
   const stDhedi = startSession(state, BANK, { mode: "twk", source: "dhedi", target: 3 }, T0);
@@ -804,6 +867,32 @@ test("getItemSource, source filtering (all/berasn/dhedi), dan DG-* items (TWK-NA
   startSession(emptyState, BANK, { mode: "tkp", source: "dhedi", target: 5 }, T0);
   const doneEmpty = selectNextQuestion(emptyState, BANK, {}, T0);
   assert.equal(doneEmpty.done, true);
+});
+
+test("parity getItemSource Python↔JS untuk seluruh 616 soal", () => {
+  const script = `
+import json, sys
+from pathlib import Path
+repo = Path(${JSON.stringify(REPO)})
+sys.path.insert(0, str(repo / "src"))
+import quiz_engine as qe
+bank_dir = repo / "bank_soal"
+items = []
+for name in ("bank_twk_v1.json", "bank_tkp_v1.json"):
+    items.extend(json.loads((bank_dir / name).read_text(encoding="utf-8")))
+print(json.dumps({item["id"]: qe._item_source(item) for item in items}))
+`;
+  const proc = spawnSync("python3", ["-c", script], { encoding: "utf8" });
+  assert.equal(proc.status, 0, `Python gagal: ${proc.stderr}`);
+  const pySources = JSON.parse(proc.stdout);
+  assert.equal(Object.keys(pySources).length, 616);
+  for (const item of BANK) {
+    assert.equal(
+      getItemSource(item),
+      pySources[item.id],
+      `sumber beda untuk ${item.id}: js=${getItemSource(item)} py=${pySources[item.id]}`,
+    );
+  }
 });
 
 test("storage & engine: kompatibilitas mundur state v1.0 (activeSession tanpa .source)", () => {
@@ -896,7 +985,7 @@ test("storage & engine: kompatibilitas mundur state v1.0 (activeSession tanpa .s
   assert.equal(Object.hasOwn(loaded.activeSession, "source"), false);
 
   const status = computeStatus(loaded, BANK, T0);
-  assert.equal(status.bank_counts.total, 559);
+  assert.equal(status.bank_counts.total, 616);
   assert.equal(status.active_session.source, "all");
   assert.equal(status.active_session.answered, 1);
 
@@ -1008,4 +1097,131 @@ test("golden parity v2.0: --source dhedi, DG-* items, status, record, & stats (0
   } finally {
     rmSync(tmp, { recursive: true, force: true });
   }
+});
+
+test("golden parity v2.1: --source berasn (mix TWK+TKP, BA-*) & --source fandiap (TKP) 0 selisih", () => {
+  const compareFields = [
+    "question_id",
+    "status",
+    "srs_outcome",
+    "chosen",
+    "score",
+    "is_correct",
+    "used_probe",
+    "was_review",
+    "reps",
+    "lapses",
+    "near_miss_count",
+    "interval_days",
+    "due_at",
+    "explanation_mode",
+    "over_triage",
+    "session_progress",
+    "session_complete",
+  ];
+
+  const runScenario = ({ label, mode, source, target, turns }) => {
+    const tmp = mkdtempSync(join(tmpdir(), `botskd-parity-v21-${label}-`));
+    const statePath = join(tmp, "state.sqlite");
+    const py = (args, now) => {
+      const proc = spawnSync(
+        "python3",
+        [ENGINE_PY, "--state", statePath, "--now", now, "--data-dir", BANK_DIR, ...args],
+        { encoding: "utf8" },
+      );
+      assert.equal(proc.status, 0, `Python gagal (${label}): ${proc.stderr}`);
+      return JSON.parse(proc.stdout);
+    };
+    try {
+      const jsState = createEmptyState();
+      const t0 = T0;
+      const pyStart = py(["start", "--mode", mode, "--source", source, "--target", String(target)], t0);
+      const jsStart = startSession(jsState, BANK, { mode, source, target }, t0);
+      assert.equal(jsStart.session_id, pyStart.session_id);
+      assert.equal(jsStart.source, source);
+      assert.equal(pyStart.source, source);
+      assert.equal(jsStart.eligible_count, pyStart.eligible_count, `eligible_count beda (${label})`);
+
+      const seen = [];
+      for (let turn = 0; turn < turns; turn += 1) {
+        const now = addMinutesIso(t0, turn * 4);
+        const pyNext = py(["next"], now);
+        const jsNext = selectNextQuestion(jsState, BANK, {}, now);
+        assert.equal(jsNext.question_id, pyNext.question_id, `qid beda (${label}) turn ${turn}`);
+        assert.equal(jsNext.is_review, pyNext.is_review);
+        assert.deepEqual(jsNext.session_progress, pyNext.session_progress);
+
+        const item = BY_ID.get(pyNext.question_id);
+        assert.equal(getItemSource(item), source, `sumber beda untuk ${item.id} (${label})`);
+        seen.push(item);
+
+        let chosen;
+        let usedProbe = false;
+        if (item.domain === "TWK") {
+          chosen = turn === 0 ? wrongTwkKey(item) : item.scoring.correct_key;
+        } else {
+          if (turn === 0) chosen = keyForScore(item, 4);
+          else if (turn === 1) chosen = keyForScore(item, 2);
+          else chosen = keyForScore(item, 5);
+          if (turn === 1) usedProbe = true;
+        }
+        const latency = 11 + turn * 2.5;
+        const pyArgs = ["record", "--id", item.id, "--chosen", chosen, "--latency-sec", String(latency)];
+        if (usedProbe) pyArgs.push("--used-probe");
+        const pyRec = py(pyArgs, now);
+        const jsRec = recordAnswer(
+          jsState,
+          BANK,
+          { questionId: item.id, chosen, usedProbe, latencySec: latency },
+          now,
+        );
+        for (const field of compareFields) {
+          assert.deepEqual(
+            jsRec[field],
+            pyRec[field],
+            `field ${field} beda (${label}) turn ${turn}: js=${JSON.stringify(jsRec[field])} py=${JSON.stringify(pyRec[field])}`,
+          );
+        }
+      }
+
+      const endNow = addMinutesIso(t0, 40);
+      assert.deepEqual(computeStatus(jsState, BANK, endNow), py(["status"], endNow), `status beda (${label})`);
+      assert.deepEqual(computeStats(jsState, BANK), py(["stats"], endNow), `stats beda (${label})`);
+      assert.deepEqual(
+        getHistory(jsState, 20),
+        py(["history", "--limit", "20"], endNow),
+        `history beda (${label})`,
+      );
+      return seen;
+    } finally {
+      rmSync(tmp, { recursive: true, force: true });
+    }
+  };
+
+  // berasn: mix 75 TWK + 57 TKP; pastikan item TKP berblok 101+ & seed BA-* muncul.
+  const berasnSeen = runScenario({
+    label: "berasn",
+    mode: "mix",
+    source: "berasn",
+    target: 6,
+    turns: 6,
+  });
+  assert.ok(berasnSeen.some((item) => item.domain === "TWK"), "skenario berasn harus memuat TWK");
+  const berasnTkp = berasnSeen.filter((item) => item.domain === "TKP");
+  assert.ok(berasnTkp.length > 0, "skenario berasn harus memuat TKP");
+  for (const item of berasnTkp) {
+    assert.ok(Number(item.id.split("-")[2]) >= 101, `TKP berasn harus 101+: ${item.id}`);
+    assert.ok(String(item.seed_id || "").startsWith("BA-"), `seed_id berasn harus BA-*: ${item.id}`);
+  }
+
+  // fandiap: khusus TKP 75 soal Fandi AP.
+  const fandiapSeen = runScenario({
+    label: "fandiap",
+    mode: "tkp",
+    source: "fandiap",
+    target: 4,
+    turns: 4,
+  });
+  assert.ok(fandiapSeen.every((item) => item.domain === "TKP"));
+  assert.ok(fandiapSeen.every((item) => Number(item.id.split("-")[2]) <= 14));
 });

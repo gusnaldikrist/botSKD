@@ -1,0 +1,794 @@
+[
+  {
+    "id": "TKP-AR-101",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Rekan CPNS Tidak Hormat Bendera saat Upacara",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda memiliki rekan kerja satu angkatan penerimaan CPNS yang sudah sangat akrab. Ternyata, saat upacara peringatan kemerdekaan tanggal 17 Agustus, Anda melihat rekan Anda tersebut tidak melakukan hormat bendera saat momen penghormatan kepada bendera merah putih. Sikap Anda adalah ...",
+    "options": {
+      "A": "Langsung menelepon pihak berwajib tanpa memberi tahu atasan terlebih dahulu.",
+      "B": "Melaporkan kepada atasan dan direktur agar rekan kerja tersebut segera dipanggil untuk diperiksa.",
+      "C": "Melaporkan kepada atasan serta mengusulkan pembinaan ideologi Pancasila bagi rekan tersebut.",
+      "D": "Mendukung tindakan rekan kerja tersebut karena menghormati bendera dianggap thogut.",
+      "E": "Mendiamkan saja karena menganggap tindakan tersebut sebagai kebebasan berekspresi."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "telepon_berwajib_tanpa_koordinasi",
+        "B": "lapor_atasan_direktur_agar_dipanggil",
+        "C": "lapor_dan_usulkan_pembinaan_pancasila",
+        "D": "nilai_mati_dukung_tidak_hormat",
+        "E": "diam_anggap_kebebasan_ekspresi"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 6 Q1",
+    "trap_tags": [
+      "lapor_berlebihan",
+      "lapor_tanpa_pembinaan",
+      "nilai_mati_mendukung_pelanggaran",
+      "pembiaran_pelanggaran"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-AR1 | 01:24–03:35]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Rekan yang tidak menghormati bendera saat upacara menunjukkan gejala radikalisme yang perlu ditangani. ASN wajib melaporkan pelanggaran itu sekaligus mengusulkan pembinaan ideologi Pancasila.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda langsung menelepon pihak berwajib tanpa berkoordinasi dengan atasan. Langkah itu berlebihan untuk pelanggaran yang belum berupa ancaman kekerasan.",
+        "B": "Opsi ini meraih poin 4 karena Anda melaporkan rekan kepada atasan dan direktur agar dipanggil. Laporan itu benar, tetapi belum menawarkan solusi pembinaan yang konkret.",
+        "C": "Opsi ini meraih poin 5 karena Anda melaporkan pelanggaran dan mengusulkan pembinaan ideologi Pancasila. Solusi itu menindak pelanggaran sekaligus membentengi rekan dari paham radikal.",
+        "D": "Opsi ini meraih poin 1 karena Anda mendukung tindakan rekan yang tidak menghormati bendera. Dukungan itu bertentangan dengan nilai Pancasila dan kesetiaan pada NKRI.",
+        "E": "Opsi ini meraih poin 2 karena Anda mendiamkan pelanggaran dengan dalih kebebasan berekspresi. Pembiaran itu membiarkan paham radikal tumbuh di lingkungan kerja."
+      },
+      "mnemonic": "Laporkan pelanggaran ideologi rekan disertai usulan pembinaan Pancasila yang konkret.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 2 dan Klaster 6 Q1, opsi C meraih Poin 5 karena laporan disertai usulan pembinaan ideologi Pancasila. Opsi B turun ke Poin 4 karena hanya melaporkan agar rekan dipanggil."
+    },
+    "seed_id": "BA-TKP-AR-001"
+  },
+  {
+    "id": "TKP-AR-102",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Kenduri Rutin untuk Menangkal Radikalisme",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda adalah ASN baru di sebuah kantor pelayanan. Anda sementara tinggal di sebuah kontrakan yang tidak jauh dari kantor. Di lingkungan tempat Anda tinggal, kepala desa mengusulkan bahwa akan diadakan kenduri rutin tiap Kamis malam yang bertujuan untuk menangkal paham-paham radikalisme dan mempererat rasa kebersamaan antar masyarakat di lingkungan tersebut. Sikap Anda terhadap rencana kegiatan kenduri rutin adalah ...",
+    "options": {
+      "A": "Menyetujui usulan tersebut dan bersedia mengikuti kenduri rutin karena pentingnya mencegah paham radikalisme.",
+      "B": "Menolak usulan tersebut dan dengan segera meninggalkan ruang rapat karena menurut saya acara itu tidak penting.",
+      "C": "Diam saja dan tidak memperdulikan usulan kepala desa tersebut karena tidak berdampak pada kehidupan saya.",
+      "D": "Menyetujui usulan tersebut meskipun dengan berat hati karena tidak sesuai dengan kebiasaan saya sebelumnya.",
+      "E": "Menyetujui usulan tersebut dan bersedia mengikuti kenduri rutin karena mengharapkan adanya makanan seusai kenduri."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "setuju_ikut_cegah_radikalisme",
+        "B": "tolak_dan_tinggalkan_rapat",
+        "C": "diam_apatis_tidak_peduli",
+        "D": "setuju_berat_hati_kurang_tulus",
+        "E": "setuju_ikut_karena_makanan"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 6 Q4",
+    "trap_tags": [
+      "motif_makanan",
+      "kurang_tulus",
+      "apatis",
+      "menolak_musyawarah"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-AR1 | 03:47–06:10]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Kenduri rutin warga merupakan kearifan lokal yang membantu menangkal paham radikalisme. ASN baru perlu mendukung dan mengikutinya atas kesadaran menjaga kerukunan, bukan karena keuntungan pribadi.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda menyetujui usulan dan mengikuti kenduri untuk mencegah radikalisme. Sikap itu menghargai kearifan lokal sekaligus merawat kebersamaan warga.",
+        "B": "Opsi ini meraih poin 1 karena Anda menolak usulan dan langsung meninggalkan ruang rapat. Tindakan itu tidak menghargai musyawarah warga dan memutus komunikasi sosial.",
+        "C": "Opsi ini meraih poin 2 karena Anda diam dan tidak peduli terhadap usulan kepala desa. Sikap apatis itu melewatkan peran ASN dalam menjaga lingkungan dari radikalisme.",
+        "D": "Opsi ini meraih poin 3 karena Anda menyetujui usulan dengan berat hati karena berbeda kebiasaan. Persetujuan setengah hati itu kurang menunjukkan kesadaran sosial.",
+        "E": "Opsi ini meraih poin 4 karena Anda bersedia mengikuti kenduri karena mengharapkan makanan. Keikutsertaan itu positif, tetapi motifnya bukan pencegahan radikalisme."
+      },
+      "mnemonic": "Dukung kenduri warga untuk menangkal radikalisme dengan niat tulus menjaga kebersamaan.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 6 dan Klaster 6 Q4, opsi A meraih Poin 5 karena dukungan didasari kesadaran mencegah radikalisme. Opsi E turun ke Poin 4 karena mengikuti kenduri demi mengharapkan makanan."
+    },
+    "seed_id": "BA-TKP-AR-002"
+  },
+  {
+    "id": "TKP-AR-103",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Rekan Loket Melayani Warga Beda Aliran dengan Tidak Ramah",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Anda beserta 3 rekan lain adalah pegawai baru di sebuah kantor pelayanan. Di kantor Anda, terdapat loket pelayanan sebanyak 3 loket. Anda sebagai pegawai baru ditugaskan pada loket 1 urusan administrasi surat menyurat, sedangkan rekan kerja baru Anda ditugaskan pada loket 2 urusan pembayaran. Pada suatu siang, ada seseorang meminta pelayanan pada loket 2 yang dijaga rekan Anda. Anda mendapati pelayanan rekan Anda terhadap orang tersebut secara tidak ramah dan cenderung malas-malasan. Padahal, pelayanan rekan Anda sebelum seseorang tersebut datang tampak ramah dan melayani. Anda segera menanyakan kepada rekan Anda mengapa pelayanannya berubah hanya pada seseorang tersebut. Rekan Anda menjawab bahwa seseorang tersebut tidak sealiran dengan dia. Sikap Anda melihat peristiwa tersebut adalah ...",
+    "options": {
+      "A": "Mengambil alih pelayanan di loket 2 dan melayani orang tersebut dengan ramah serta sepenuh hati.",
+      "B": "Mendiamkan saja kondisi tersebut seakan tidak terjadi apa-apa dalam loket pelayanan.",
+      "C": "Memanggil seseorang tersebut dan menginstruksikan untuk pindah ke loket 1 untuk Anda berikan pelayanan.",
+      "D": "Membiarkan kondisi tersebut karena Anda juga tidak sealiran dengan seseorang yang meminta pelayanan tadi.",
+      "E": "Mengambil alih pelayanan pada loket 2 yang dijaga rekan Anda dan melayani orang tersebut meskipun dengan terpaksa."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "ambil_alih_layani_ramah_sepenuh_hati",
+        "B": "diam_biarkan_pelanggaran",
+        "C": "pindahkan_ke_loket_sendiri",
+        "D": "nilai_mati_biarkan_diskriminasi",
+        "E": "ambil_alih_layani_terpaksa"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 6 Q1",
+    "trap_tags": [
+      "diskriminasi_layanan",
+      "solusi_sementara",
+      "melayani_terpaksa",
+      "pembiaran_diskriminasi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-AR1 | 06:00–09:00]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Pegawai layanan wajib melayani semua warga tanpa memandang aliran keyakinan. Rekan yang berdiskriminasi perlu segera diambil alih layanannya dengan ramah dan sepenuh hati.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda mengambil alih layanan loket 2 dengan ramah dan sepenuh hati. Tindakan itu memutus diskriminasi dan memulihkan hak layanan warga.",
+        "B": "Opsi ini meraih poin 2 karena Anda mendiamkan kondisi itu seakan tidak terjadi apa-apa. Pembiaran itu membiarkan praktik diskriminasi berlanjut di kantor layanan.",
+        "C": "Opsi ini meraih poin 4 karena Anda memindahkan warga ke loket 1 agar dilayani. Solusi itu menolong warga, tetapi tidak menangani diskriminasi rekan di loket 2.",
+        "D": "Opsi ini meraih poin 1 karena Anda membiarkan diskriminasi karena juga tidak sealiran. Sikap itu melanggar prinsip pelayanan publik yang adil dan non diskriminatif.",
+        "E": "Opsi ini meraih poin 3 karena Anda mengambil alih layanan tetapi melayani dengan terpaksa. Bantuan itu tetap diskriminatif karena tidak diberikan sepenuh hati."
+      },
+      "mnemonic": "Ambil alih layanan warga yang didiskriminasi dan layani dengan ramah sepenuh hati.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 2 dan Klaster 6 Q1, opsi A meraih Poin 5 karena warga dilayani langsung dengan ramah dan sepenuh hati. Opsi C turun ke Poin 4 karena hanya memindahkan warga tanpa menangani diskriminasi rekan."
+    },
+    "seed_id": "BA-TKP-AR-003"
+  },
+  {
+    "id": "TKP-AR-104",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Membentengi Anak dari Radikalisme Sejak Dini",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda adalah seorang orang tua baru dengan seorang anak yang masih belia. Di tengah perkembangan zaman dimana aliran informasi menyebar dengan cepat melalui platform-platform media sosial, upaya Anda untuk membentengi anak dari paham-paham radikalisme sejak dini adalah ...",
+    "options": {
+      "A": "Selektif dalam memilihkan teman bermain kepada anak Anda.",
+      "B": "Memberikan pemahaman agama yang baik dan benar secara moderat dan damai.",
+      "C": "Membatasi fitur smartphone anak Anda agar tidak mengakses konten radikalisme.",
+      "D": "Tidak membelikan smartphone hingga anak Anda berusia 18 tahun.",
+      "E": "Menanamkan semangat kebangsaan dan sikap toleran kepada anak sejak usia dini."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "selektif_pilih_teman_bermain",
+        "B": "paham_agama_moderat_damai",
+        "C": "batasi_fitur_smartphone",
+        "D": "nilai_mati_hindari_smartphone",
+        "E": "kebangsaan_dan_toleransi"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 6 Q4",
+    "trap_tags": [
+      "batasi_lingkungan",
+      "kontrol_teknis_tanpa_nilai",
+      "hindari_teknologi",
+      "parsial_kebangsaan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-AR1 | 09:00–10:30]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Orang tua perlu membentengi anak dari paham radikal sejak dini melalui internalisasi nilai. Pemahaman agama yang moderat dan damai membentuk daya tangkal dari dalam diri anak.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena Anda hanya selektif memilihkan teman bermain anak. Pembatasan lingkungan itu tidak membangun pemahaman nilai pada diri anak.",
+        "B": "Opsi ini meraih poin 5 karena Anda memberikan pemahaman agama yang moderat dan damai. Pembekalan nilai itu membentengi anak dari paham radikal sejak dini.",
+        "C": "Opsi ini meraih poin 3 karena Anda membatasi fitur smartphone agar anak tidak mengakses konten radikal. Kontrol teknis itu tidak menginternalisasi nilai moderasi dalam diri anak.",
+        "D": "Opsi ini meraih poin 1 karena Anda tidak membelikan smartphone hingga anak berusia 18 tahun. Sikap menghindari teknologi itu tidak menyiapkan anak menghadapi era digital.",
+        "E": "Opsi ini meraih poin 4 karena Anda menanamkan semangat kebangsaan dan sikap toleran sejak dini. Bekal itu baik, tetapi belum menyentuh pemahaman agama yang moderat."
+      },
+      "mnemonic": "Bentengi anak dengan pemahaman agama moderat, damai, kebangsaan, dan toleransi sejak dini.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 2 dan Klaster 6 Q4, opsi B meraih Poin 5 karena memberikan pemahaman agama moderat dan damai. Opsi E turun ke Poin 4 karena hanya menanamkan kebangsaan dan toleransi tanpa pemahaman agama."
+    },
+    "seed_id": "BA-TKP-AR-004"
+  },
+  {
+    "id": "TKP-AR-105",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Merangkul Rekan Mantan Terpapar Organisasi Terlarang",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Anda mempunyai rekan satu divisi yang baru dibentuk oleh kantor. Anda sudah sangat akrab dengan rekan kerja tersebut meskipun baru beberapa hari kenal. Pada suatu ketika, rekan Anda bercerita bahwa ia pernah terlibat dalam organisasi terlarang yang berupaya merongrong Pancasila. Namun, ia sekarang sudah tidak terlibat lagi karena menyadari berbahayanya organisasi tersebut. Sikap Anda adalah ...",
+    "options": {
+      "A": "Melaporkan kepada atasan agar sesegera mungkin memecat rekan kerja tersebut.",
+      "B": "Mendengarkan dengan baik ceritanya dan tidak menceritakan ke rekan kerja lain karena itu merupakan aib.",
+      "C": "Seketika menjauhi rekan kerja tersebut karena dianggap masih punya paham radikal.",
+      "D": "Mengajak diskusi Pancasila dan merangkul rekan agar tidak kembali ke organisasi terlarang.",
+      "E": "Memaki rekan kerja tersebut bahwa ia sudah mempunyai catatan hitam pernah terlibat radikalisme."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "lapor_atasan_agar_dipecat",
+        "B": "dengar_dan_jaga_rahasia",
+        "C": "jauhi_rekan_dianggap_radikal",
+        "D": "diskusi_pancasila_dan_rangkul",
+        "E": "nilai_mati_maki_rekan"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 6 Q3",
+    "trap_tags": [
+      "lapor_reaktif_tanpa_pembinaan",
+      "empati_tanpa_pembinaan",
+      "menjauhi_rekan",
+      "nilai_mati_memaki"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-AR1 | 11:40–13:30]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Rekan yang sudah keluar dari organisasi terlarang karena sadar bahayanya perlu dirangkul. Dialog Pancasila yang membina mencegahnya kembali terjerumus tanpa mengucilkannya.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda melaporkan rekan agar segera dipecat. Laporan itu reaktif dan menutup ruang pembinaan bagi rekan yang sudah sadar.",
+        "B": "Opsi ini meraih poin 4 karena Anda mendengarkan cerita rekan dan menjaga rahasianya. Sikap empatik itu baik, tetapi belum membina agar rekan tidak kembali terjerumus.",
+        "C": "Opsi ini meraih poin 2 karena Anda seketika menjauhi rekan karena dianggap masih radikal. Sikap menjauh itu mengucilkan rekan yang sudah menyadari kesalahannya.",
+        "D": "Opsi ini meraih poin 5 karena Anda mengajak diskusi Pancasila dan merangkul rekan tersebut. Pendekatan itu membina sekaligus mencegah rekan kembali ke organisasi terlarang.",
+        "E": "Opsi ini meraih poin 1 karena Anda memaki rekan dengan menyebut catatan hitamnya. Sikap kasar itu tidak mengendalikan diri dan menutup peluang perbaikan."
+      },
+      "mnemonic": "Rangkul rekan yang sudah tobat dan ajak diskusi Pancasila agar tidak kembali radikal.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 6 dan Klaster 6 Q3, opsi D meraih Poin 5 karena rekan dirangkul dan diajak diskusi Pancasila. Opsi B turun ke Poin 4 karena hanya mendengarkan tanpa membina."
+    },
+    "seed_id": "BA-TKP-AR-005"
+  },
+  {
+    "id": "TKP-AR-106",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Konten Kreator ASN dan Instruksi Kampanye Anti-Radikalisme",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda adalah pegawai dan juga seorang konten kreator yang sangat aktif di sosial media (sosmed), bahkan mempunyai follower berjumlah ratusan ribu. Anda rutin mengunggah postingan tentang pendidikan dan follower Anda selalu antusias setiap Anda mengunggah postingan. Mengetahui Anda memiliki follower yang banyak, pimpinan Anda menginstruksikan Anda untuk rutin membuat postingan anti radikalisme dan pengamalan ideologi Pancasila sebagai upaya untuk menebarkan pesan pencegahan masuknya paham radikalisme di kantor Anda maupun kepada masyarakat secara luas. Anda telah menerima instruksi tersebut, namun di sisi lain Anda belum pernah sekalipun membuat postingan yang diinstruksikan oleh pimpinan. Sikap Anda ...",
+    "options": {
+      "A": "Menolak dengan halus instruksi pimpinan karena takut kehilangan follower yang sudah berjumlah ratusan ribu.",
+      "B": "Menerima instruksi pimpinan, tetapi menyampaikan belum bisa cepat memposting konten anti radikalisme karena perlu waktu mempelajari materinya.",
+      "C": "Melaksanakan instruksi pimpinan dengan syarat membuat akun sosial media baru khusus untuk konten anti radikalisme.",
+      "D": "Menerima instruksi pimpinan sembari mengajukan proposal untuk meminta tambahan kuota internet.",
+      "E": "Melaksanakan instruksi pimpinan dengan segera belajar membuat konten anti radikalisme dan mengintegrasikannya dengan konten pendidikan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "tolak_demi_follower",
+        "B": "terima_tapi_tunda_belajar",
+        "C": "buat_akun_baru_terpisah",
+        "D": "minta_kuota_tidak_relevan",
+        "E": "belajar_segera_dan_integrasikan"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 6 Q4",
+    "trap_tags": [
+      "takut_kehilangan_follower",
+      "pisahkan_audiens",
+      "menunda_karena_belajar",
+      "alasan_tidak_relevan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-AR2 | 00:19–02:35]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Pimpinan menugaskan ASN konten kreator menyebarkan pesan anti-radikalisme kepada audiens luas. Ia perlu segera belajar dan mengintegrasikan pesan itu dengan konten pendidikan yang sudah diminati follower.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 1 karena Anda menolak instruksi pimpinan demi menjaga jumlah follower. Penolakan itu tidak loyal dan mengabaikan tanggung jawab mencegah radikalisme.",
+        "B": "Opsi ini meraih poin 3 karena Anda menerima instruksi tetapi menunda karena perlu mempelajari konten. Sikap menunda itu tidak segera menjalankan perintah pimpinan.",
+        "C": "Opsi ini meraih poin 4 karena Anda menjalankan instruksi dengan membuat akun baru khusus konten anti radikalisme. Langkah itu memenuhi perintah, tetapi memisahkan pesan dari audiens pendidikan yang besar.",
+        "D": "Opsi ini meraih poin 2 karena Anda menerima instruksi sambil meminta tambahan kuota internet. Permintaan itu tidak menyentuh substansi pembuatan konten anti radikalisme.",
+        "E": "Opsi ini meraih poin 5 karena Anda segera belajar membuat konten anti radikalisme dan mengintegrasikannya dengan konten pendidikan. Cara itu solutif dan memanfaatkan jangkauan media sosial secara efektif."
+      },
+      "mnemonic": "Segera pelajari konten anti-radikalisme dan integrasikan dengan konten pendidikan yang sudah diminati.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 2 dan Klaster 6 Q4, opsi E meraih Poin 5 karena pesan anti-radikalisme diintegrasikan dengan konten pendidikan yang sudah ada. Opsi C turun ke Poin 4 karena membuat akun baru yang terpisah dari audiens pendidikan."
+    },
+    "seed_id": "BA-TKP-AR-006"
+  },
+  {
+    "id": "TKP-AR-107",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Penceramah Moderat di Tempat Ibadah",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pengurus tempat ibadah di lingkungan tempat Anda tinggal akan memperingati acara peringatan hari besar keagamaan. Saat rapat dengan pengurus tempat ibadah, hasil rapat memutuskan untuk mengundang salah satu penceramah agama yang dikenal sangat moderat pemahaman agamanya. Sikap Anda terhadap rencana undangan kepada penceramah tersebut adalah ...",
+    "options": {
+      "A": "Menolak penceramah tersebut dengan alasan tidak sealiran dengan saya.",
+      "B": "Mendukung karena pentingnya pemahaman moderasi dalam beragama di lingkungan masyarakat.",
+      "C": "Mendukung hasil rapat terhadap penceramah supaya terlihat satu suara di dalam rapat.",
+      "D": "Mendukung karena penceramah tersebut sudah saya kenal dan sealiran dengan saya.",
+      "E": "Tidak mempedulikan siapapun yang mengisi ceramah karena tidak berpengaruh pada kehidupan saya."
+    },
+    "scoring": {
+      "scores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "nilai_mati_tolak_karena_beda_aliran",
+        "B": "dukung_karena_pentingnya_moderasi",
+        "C": "dukung_agar_terlihat_kompak",
+        "D": "dukung_karena_kenal_sealiran",
+        "E": "tidak_peduli_ceramah"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 6 Q4",
+    "trap_tags": [
+      "motif_kompak",
+      "motif_subjektif",
+      "apatis",
+      "nilai_mati_intoleran"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-AR2 | 02:39–04:00]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Undangan penceramah moderat sejalan dengan upaya menangkal paham radikal di lingkungan warga. Dukungan perlu diberikan karena nilai moderasi beragama, bukan karena kedekatan pribadi atau tekanan rapat.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 1 karena Anda menolak penceramah karena tidak sealiran. Penolakan itu mencerminkan sikap intoleran terhadap perbedaan pemahaman agama.",
+        "B": "Opsi ini meraih poin 5 karena Anda mendukung penceramah demi pentingnya moderasi beragama. Alasan itu tepat sasaran dan menguatkan kerukunan masyarakat.",
+        "C": "Opsi ini meraih poin 4 karena Anda mendukung penceramah agar terlihat kompak dalam rapat. Dukungan itu positif, tetapi motifnya solidaritas rapat bukan nilai moderasi.",
+        "D": "Opsi ini meraih poin 3 karena Anda mendukung penceramah karena sudah kenal dan sealiran. Dukungan itu bersifat subjektif dan tidak berdasar nilai moderasi.",
+        "E": "Opsi ini meraih poin 2 karena Anda tidak memedulikan siapa penceramah yang diundang. Sikap apatis itu melewatkan peran menjaga lingkungan dari paham radikal."
+      },
+      "mnemonic": "Dukung penceramah moderat karena nilai moderasi beragama, bukan karena kedekatan pribadi.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 6 dan Klaster 6 Q4, opsi B meraih Poin 5 karena dukungan berdasar pentingnya moderasi beragama. Opsi C turun ke Poin 4 karena mendukung hanya agar terlihat kompak dalam rapat."
+    },
+    "seed_id": "BA-TKP-AR-007"
+  },
+  {
+    "id": "TKP-AR-108",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Netralitas ASN Menghadapi Investor Berbeda Keyakinan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda adalah seorang karyawan pada sebuah perusahaan milik negara. Perusahaan Anda mengalami profit yang cukup besar sepanjang tahun ini. Oleh karenanya, datang investor untuk investasi pada perusahaan Anda dalam rangka pengembangan produk. Atasan Anda melihat bahwa ini adalah peluang perusahaan untuk berkembang lebih luas dan harus segera diputuskan dengan cepat. Atasan menunjuk Anda untuk melakukan negosiasi dengan investor. Setelah mempelajari Curriculum Vitae investor dan rekam jejaknya, Anda mendapati bahwa investor tersebut memiliki rekam jejak yang baik tetapi memiliki perbedaan keyakinan dengan Anda. Anda adalah seseorang yang taat dalam beragama. Menanggapi hal ini, keputusan yang sebaiknya Anda ambil adalah ...",
+    "options": {
+      "A": "Menyetujui tawaran investor dengan syarat produk yang dikembangkan tersebut hanya dikhususkan pada segmen agama tertentu.",
+      "B": "Menimbang kembali tawaran investor dan segera melaporkan kepada atasan untuk mendapat saran lebih lanjut.",
+      "C": "Menyetujui tawaran investor bahwa produk dikembangkan untuk kemajuan perusahaan dan menyumbang kontribusi untuk negara.",
+      "D": "Menolak tawaran investor karena dianggap memiliki misi dalam bidang agama terhadap produk yang akan dikembangkan.",
+      "E": "Menyarankan kepada investor untuk mencari perusahaan lain yang memiliki pegawai dengan keyakinan yang sama."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "setuju_syarat_segmen_agama",
+        "B": "timbang_ulang_dan_lapor_atasan",
+        "C": "setuju_untuk_kemajuan_perusahaan",
+        "D": "nilai_mati_tolak_prasangka_agama",
+        "E": "sarankan_investor_pindah"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 6 Q4",
+    "trap_tags": [
+      "diskriminasi_agama",
+      "prasangka",
+      "kurang_tegas",
+      "menolak_karena_keyakinan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-AR2 | 04:00–06:15]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "ASN wajib bersikap netral dan profesional dalam bermitra meski berbeda keyakinan. Keputusan bisnis harus berpijak pada rekam jejak dan kepentingan perusahaan serta negara.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda menyetujui tawaran dengan syarat produk khusus segmen agama tertentu. Syarat itu diskriminatif dan bertentangan dengan prinsip netralitas.",
+        "B": "Opsi ini meraih poin 4 karena Anda menimbang ulang tawaran dan melapor kepada atasan. Sikap prosedural itu baik, tetapi belum mengambil keputusan profesional yang ditugaskan.",
+        "C": "Opsi ini meraih poin 5 karena Anda menyetujui tawaran untuk kemajuan perusahaan dan kontribusi negara. Keputusan itu profesional, netral, dan bebas dari pertimbangan SARA.",
+        "D": "Opsi ini meraih poin 1 karena Anda menolak investor karena mencurigai misi agama. Penolakan itu lahir dari prasangka dan melanggar netralitas ASN.",
+        "E": "Opsi ini meraih poin 2 karena Anda menyarankan investor mencari perusahaan dengan pegawai sekeyakinan. Saran itu menolak kerja sama hanya karena perbedaan keyakinan."
+      },
+      "mnemonic": "Putuskan kerja sama atas dasar profesionalitas dan kepentingan negara, bukan keyakinan pribadi.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 1 dan Klaster 6 Q4, opsi C meraih Poin 5 karena keputusan diambil secara profesional demi perusahaan dan negara. Opsi B turun ke Poin 4 karena masih menimbang dan menunggu saran atasan."
+    },
+    "seed_id": "BA-TKP-AR-008"
+  },
+  {
+    "id": "TKP-AR-109",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Mengendalikan Emosi dalam Diskusi Politik dan Agama",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda merencanakan reuni dengan teman akrab Anda semasa di SMA. Anda dan teman-teman akrab Anda semasa SMA bertemu di sebuah kafe. Anda dan rekan-rekan Anda mengobrol tentang pekerjaan sembari nostalgia bercerita masa-masa menyenangkan saat SMA. Pada saat tema obrolan adalah seputar politik dan keagamaan, tiba-tiba salah satu teman Anda mengalami perubahan sikap yang cukup emosional. Sikap Anda adalah ...",
+    "options": {
+      "A": "Ikut terpengaruh teman Anda tersebut dan menjadi emosional saat mengobrol tema tersebut.",
+      "B": "Meneruskan obrolan seputar politik dan keagamaan agar teman Anda semakin emosi.",
+      "C": "Menenangkan teman tersebut dan dengan segera mengalihkan topik obrolan tersebut dengan topik olahraga.",
+      "D": "Menenangkan teman tersebut sambil mengajak diskusi tentang agama moderat dan politik beradab.",
+      "E": "Menenangkan teman yang sedang emosi tersebut dan lekas meninggalkan kafe untuk bergegas pulang ke rumah."
+    },
+    "scoring": {
+      "scores": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "ikut_emosional_terpengaruh",
+        "B": "provokasi_agar_makin_emosi",
+        "C": "tenangkan_dan_alihkan_topik",
+        "D": "tenangkan_dan_ajak_diskusi_moderat",
+        "E": "tenangkan_lalu_pulang"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 6 Q4",
+    "trap_tags": [
+      "alihkan_tanpa_edukasi",
+      "menghindar",
+      "memprovokasi",
+      "ikut_emosional"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-AR2 | 06:00–08:00]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Diskusi politik dan agama yang memanas menuntut kendali diri dan ajakan berpikir moderat. Menenangkan teman sambil mengajak dialog beradab meredakan emosi sekaligus memperkuat moderasi.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 1 karena Anda ikut terpengaruh dan menjadi emosional. Sikap itu menunjukkan kendali diri yang buruk dalam perbincangan sensitif.",
+        "B": "Opsi ini meraih poin 2 karena Anda meneruskan obrolan agar teman semakin emosi. Tindakan itu provokatif dan memperkeruh suasana pertemuan.",
+        "C": "Opsi ini meraih poin 4 karena Anda menenangkan teman dan mengalihkan topik ke olahraga. Cara itu meredakan emosi, tetapi menghindari dialog moderat yang diperlukan.",
+        "D": "Opsi ini meraih poin 5 karena Anda menenangkan teman sambil mengajak diskusi agama moderat dan politik beradab. Pendekatan itu mengendalikan emosi sekaligus memberi pemahaman.",
+        "E": "Opsi ini meraih poin 3 karena Anda menenangkan teman lalu meninggalkan kafe. Sikap menghindar itu meredakan suasana sesaat tanpa menyelesaikan akar masalah."
+      },
+      "mnemonic": "Tenangkan teman yang emosional lalu ajak diskusi agama moderat dan politik beradab.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 2 dan Klaster 6 Q4, opsi D meraih Poin 5 karena teman diajak berdialog moderat setelah ditenangkan. Opsi C turun ke Poin 4 karena hanya mengalihkan topik ke olahraga."
+    },
+    "seed_id": "BA-TKP-AR-009"
+  },
+  {
+    "id": "TKP-AR-110",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Program Pencegahan Radikalisme Berbasis Literasi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Di daerah tempat Anda bekerja sedang marak aksi-aksi radikalisme. Atasan Anda berencana untuk membuat program pencegahan masuknya paham-paham radikalisme masuk ke dalam kantor. Seluruh pegawai diharapkan membuat sebuah ide program pencegahan paham radikalisme. Program yang dibuat diharuskan berbasis data dan fakta lapangan sehingga diharapkan menjadi solusi nyata dan efektif dalam menangkal masuknya paham radikalisme di kantor. Ide yang Anda usulkan adalah ...",
+    "options": {
+      "A": "Mengusulkan kegiatan sosialisasi anti radikalisme kepada seluruh pegawai kantor.",
+      "B": "Mengadakan makan bersama seluruh pegawai kantor satu bulan sekali.",
+      "C": "Membentuk tim siber khusus untuk mengawasi postingan dan komentar para pegawai di sosial media.",
+      "D": "Merancang aplikasi pelaporan online bagi pegawai yang melakukan dugaan radikalisme.",
+      "E": "Merancang program giat literasi dengan membangun sudut baca di salah satu ruangan kantor."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 1,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "sosialisasi_umum_anti_radikalisme",
+        "B": "makan_bersama_tidak_relevan",
+        "C": "tim_siber_awasi_media_sosial",
+        "D": "aplikasi_lapor_reaktif",
+        "E": "giat_literasi_dan_sudut_baca"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 6 Q4",
+    "trap_tags": [
+      "sosialisasi_umum",
+      "pengawasan_privasi",
+      "pelaporan_reaktif",
+      "kegiatan_tidak_relevan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-AR2 | 09:20–10:20]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Program pencegahan radikalisme perlu berbasis data dan membangun daya tangkal jangka panjang. Giat literasi dengan sudut baca menumbuhkan pengetahuan kritis pegawai secara berkelanjutan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda mengusulkan sosialisasi anti radikalisme bagi pegawai. Kegiatan itu baik, tetapi lebih umum dan belum membangun daya tangkal berkelanjutan.",
+        "B": "Opsi ini meraih poin 1 karena Anda mengusulkan makan bersama sebulan sekali. Kegiatan itu tidak relevan dengan pencegahan masuknya paham radikalisme.",
+        "C": "Opsi ini meraih poin 3 karena Anda membentuk tim siber pengawas media sosial pegawai. Pengawasan itu berpotensi melanggar privasi dan tidak menumbuhkan literasi.",
+        "D": "Opsi ini meraih poin 2 karena Anda merancang aplikasi pelaporan dugaan radikalisme. Aplikasi itu reaktif dan berpotensi memicu saling mencurigai antarpegawai.",
+        "E": "Opsi ini meraih poin 5 karena Anda merancang giat literasi dengan sudut baca di kantor. Program itu berbasis pengetahuan, efektif, dan berkelanjutan membangun daya tangkal."
+      },
+      "mnemonic": "Bangun giat literasi dan sudut baca agar daya tangkal pegawai terhadap radikalisme tumbuh.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 5 dan Klaster 6 Q4, opsi E meraih Poin 5 karena literasi berkelanjutan membangun daya tangkal jangka panjang. Opsi A turun ke Poin 4 karena sosialisasi bersifat umum dan sesaat."
+    },
+    "seed_id": "BA-TKP-AR-010"
+  },
+  {
+    "id": "TKP-AR-111",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Berita Viral Kalideres dan Penahanan Spekulasi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "hard",
+    "stem": "Suatu ketika terdapat berita viral yang terjadi di Kalideres dan melibatkan satu keluarga meninggal dunia. Penyebab dari kasus tersebut belum diketahui secara pasti dan masih dalam tahap penyelidikan, namun banyak yang berspekulasi bahwa kejadian tersebut diduga karena mereka adalah penganut sekte tertentu. Sebagai orang awam, bagaimanakah sikap Anda?",
+    "options": {
+      "A": "Mengikuti perkembangan penyelidikan kasus hingga selesai tanpa ikut berspekulasi.",
+      "B": "Mempercayai dugaan sekte karena banyak barang bukti yang mengarah ke sana.",
+      "C": "Bersikap bijak dan tidak berspekulasi sebelum ada konfirmasi resmi dari pihak kepolisian.",
+      "D": "Tidak berbuat apa-apa karena takut menyinggung perasaan kerabat keluarga yang lain.",
+      "E": "Membuat konten di sosial media tentang dugaan yang belum pasti dan membuat masyarakat berasumsi."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "ikuti_penyelidikan_tanpa_spekulasi",
+        "B": "percayai_dugaan_tanpa_konfirmasi",
+        "C": "bijak_tunggu_konfirmasi_kepolisian",
+        "D": "diam_takut_menyinggung",
+        "E": "buat_konten_spekulatif"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 6 Q4",
+    "trap_tags": [
+      "spekulasi_tanpa_konfirmasi",
+      "sebar_asumsi",
+      "menghindar_takut",
+      "percaya_dugaan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2023 | 10:22–12:55]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Berita viral yang belum pasti menuntut literasi digital dan verifikasi informasi. Warga perlu menahan spekulasi sampai pihak kepolisian memberi konfirmasi resmi.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda mengikuti penyelidikan hingga selesai tanpa berspekulasi. Sikap itu baik, tetapi belum menegaskan pentingnya menahan spekulasi di ruang publik.",
+        "B": "Opsi ini meraih poin 1 karena Anda langsung mempercayai dugaan sekte tanpa konfirmasi. Sikap itu tidak bijak dan berpotensi menyebarkan fitnah.",
+        "C": "Opsi ini meraih poin 5 karena Anda bijak menahan spekulasi sebelum ada konfirmasi kepolisian. Tindakan itu mencegah penyebaran asumsi liar di masyarakat.",
+        "D": "Opsi ini meraih poin 4 karena Anda tidak berbuat apa-apa karena takut menyinggung kerabat. Diam itu menghindari konflik, tetapi bukan karena kesadaran literasi digital.",
+        "E": "Opsi ini meraih poin 2 karena Anda membuat konten spekulatif tentang dugaan yang belum pasti. Konten itu memicu masyarakat berasumsi dan berpotensi menyebarkan hoaks."
+      },
+      "mnemonic": "Tahan spekulasi berita viral dan tunggu konfirmasi resmi kepolisian sebelum percaya.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 5 dan Klaster 6 Q4, opsi C meraih Poin 5 karena spekulasi ditahan sampai ada konfirmasi kepolisian. Opsi D turun ke Poin 4 karena hanya diam akibat takut menyinggung kerabat."
+    },
+    "seed_id": "BA-TKP-AR-011"
+  },
+  {
+    "id": "TKP-AR-112",
+    "domain": "TKP",
+    "subskill": "TKP-AR",
+    "topic_tag": "Menolak Tawaran Kerja Perusahaan Ilegal",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda sudah 10 tahun bekerja di sebuah perusahaan. Di tengah upaya perusahaan bangkit dari hantaman pandemi, Anda mendapatkan email tentang lowongan pekerjaan dari perusahaan lain dengan gaji berkali lipat dari gaji di perusahaan Anda sekarang. Perusahaan tersebut menawarkan proyek pembangunan wisata megah dengan mengubah paksa tanah adat milik sebuah suku di daerah tersebut. Setelah Anda mencari informasi, ternyata perusahaan tersebut juga ilegal. Keputusan yang Anda ambil adalah ...",
+    "options": {
+      "A": "Mengambil tawaran tersebut karena merasa perusahaan saya akan kolaps.",
+      "B": "Membiarkan email tawaran pekerjaan tersebut dan jika perlu lapor kepada pihak berwajib.",
+      "C": "Membiarkan dulu email tawaran, lalu menerima tawaran jika sedang butuh uang yang mendesak.",
+      "D": "Menimbang terlebih dahulu baik buruknya, kemudian memutuskan diambil atau tidak.",
+      "E": "Meminta pendapat orang terdekat terlebih dahulu terkait gaji yang ditawarkan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "terima_karena_perusahaan_kolaps",
+        "B": "abaikan_email_dan_lapor_berwajib",
+        "C": "tunda_lalu_terima_saat_butuh_uang",
+        "D": "timbang_baik_buruk_tawaran",
+        "E": "minta_pendapat_orang_terdekat"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 6 Q1",
+    "trap_tags": [
+      "masih_menimbang_tawaran",
+      "tanya_pendapat_tanpa_prinsip",
+      "terima_karena_butuh_uang",
+      "nilai_mati_terima_ilegal"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/07_ANTI_RADIKALISME.md",
+        "tkp_skd_cpns_fandiap/09_PLAYBOOK_DISKRIMINATOR_OPSI_TKP.md"
+      ],
+      "citations": [
+        "[PART #2021-CV | 21:43–24:16]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Loyal)"
+    },
+    "rationale": {
+      "key_reason": "Tawaran kerja dari perusahaan ilegal yang mengubah paksa tanah adat bertentangan dengan hukum dan Pancasila. ASN wajib menolak tawaran itu dan melaporkannya kepada pihak berwajib bila perlu.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 1 karena Anda mengambil tawaran karena merasa perusahaan akan kolaps. Keputusan itu mengabaikan pelanggaran hukum dan hak masyarakat adat.",
+        "B": "Opsi ini meraih poin 5 karena Anda mengabaikan tawaran dan melapor kepada pihak berwajib bila perlu. Sikap itu menjaga loyalitas pada Pancasila dan integritas pribadi.",
+        "C": "Opsi ini meraih poin 2 karena Anda menunda lalu menerima tawaran saat butuh uang. Sikap bersyarat itu melanggar prinsip demi kepentingan pribadi.",
+        "D": "Opsi ini meraih poin 4 karena Anda masih menimbang baik buruknya sebelum memutuskan. Pertimbangan itu wajar, tetapi belum tegas menolak perusahaan ilegal.",
+        "E": "Opsi ini meraih poin 3 karena Anda meminta pendapat orang terdekat soal gaji. Sikap itu ragu dan tidak tegas menolak tawaran yang melanggar hukum."
+      },
+      "mnemonic": "Tolak tawaran perusahaan ilegal dan laporkan ke pihak berwajib bila perlu.",
+      "point_5_vs_4_diff": "Mengacu Sumbu 2 dan Klaster 6 Q1, opsi B meraih Poin 5 karena tawaran ilegal ditolak tegas dan dilaporkan. Opsi D turun ke Poin 4 karena masih menimbang tawaran yang jelas melanggar hukum."
+    },
+    "seed_id": "BA-TKP-AR-012"
+  }
+]

@@ -829,3 +829,133 @@ def test_twk_bin_case_sensitive_option_uniqueness(tmp_path: Path) -> None:
     nas_dup["options"]["D"] = nas_dup["options"]["A"].lower()
     res_nas_dup = vb.validate_banks([_write_json(tmp_path, "nas_dup.json", [nas_dup])])
     assert "OPTION_DUPLICATE" in _error_codes(res_nas_dup)
+
+
+# ---------------------------------------------------------------------------
+# 11. TKP berASN Multi-Source Citations & Placeholder Rejection
+# ---------------------------------------------------------------------------
+
+def test_tkp_berasn_citations_format_and_markdown_extraction(tmp_path: Path) -> None:
+    schema = json.loads((REPO_ROOT / "schema" / "question_tkp.schema.json").read_text(encoding="utf-8"))
+    schema_pat = re.compile(
+        schema["properties"]["grounding"]["properties"]["citations"]["items"]["pattern"]
+    )
+
+    valid_cits = [
+        "[V003 | 2026 | 21:03]",
+        "[PART #9 | 04:53–07:10]",
+        "[PART #2021-CV | 17:30–21:03]",
+        "[PART #2021-AR1 | 01:24–03:35]",
+        "[PART #9 | 04:53-07:10]",
+    ]
+    for ok_cit in valid_cits:
+        assert schema_pat.fullmatch(ok_cit) is not None, f"TKP schema pattern failed on {ok_cit!r}"
+        assert vb.TKP_CITATION_RE.fullmatch(ok_cit) is not None, f"TKP_CITATION_RE failed on {ok_cit!r}"
+
+    # Backticked "- **Sumber:**" lines and inline citations in berASN Markdown
+    fake_repo = tmp_path / "repo"
+    md_dir = fake_repo / "bank_soal_dan_materi_tkp_berasn"
+    md_dir.mkdir(parents=True)
+    md_file = md_dir / "04_SOSIAL_BUDAYA.md"
+    md_file.write_text(
+        "## Pedoman Aspek\n"
+        "Tanggap terhadap keberagaman warga. [PART #9 | 00:45–02:00]\n"
+        "Prinsip win-win solution. [PART #9 | 02:20–02:55] [PART #2021-SB | 04:13–04:55]\n"
+        "\n"
+        "### [TKP-SB-001] — Usulan kegiatan warga\n"
+        "- **Sumber:** `[PART #2021-CV | 17:30-21:03]`\n",
+        encoding="utf-8",
+    )
+
+    extracted = vb.extract_md_citations(md_file)
+    assert "[PART #9 | 00:45–02:00]" in extracted
+    assert "[PART #9 | 02:20–02:55]" in extracted
+    assert "[PART #2021-SB | 04:13–04:55]" in extracted
+    assert "[PART #2021-CV | 17:30-21:03]" in extracted
+
+    berasn_item = make_tkp(101, id="TKP-SB-101", subskill="TKP-SB", seed_id="BA-TKP-SB-001")
+    berasn_item["grounding"] = {
+        "source_files": ["bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"],
+        "citations": [
+            "[PART #9 | 00:45–02:00]",
+            "[PART #9 | 02:20–02:55]",
+            "[PART #2021-SB | 04:13–04:55]",
+            "[PART #2021-CV | 17:30-21:03]",
+        ],
+        "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)",
+    }
+    json_path = _write_json(tmp_path, "berasn_tkp.json", [berasn_item])
+    assert vb.validate_banks([json_path], repo_root=fake_repo).errors == []
+
+    # Real berASN corpus files expose both backticked and inline citations
+    real_md = REPO_ROOT / "bank_soal_dan_materi_tkp_berasn" / "04_SOSIAL_BUDAYA.md"
+    real_extracted = vb.extract_md_citations(real_md)
+    assert "[PART #9 | 04:53–07:10]" in real_extracted
+    assert "[PART #2021-SB | 04:13–04:55]" in real_extracted
+
+    real_item = make_tkp(102, id="TKP-SB-102", subskill="TKP-SB", seed_id="BA-TKP-SB-002")
+    real_item["grounding"] = {
+        "source_files": ["bank_soal_dan_materi_tkp_berasn/04_SOSIAL_BUDAYA.md"],
+        "citations": ["[PART #9 | 04:53–07:10]", "[PART #2021-SB | 04:13–04:55]"],
+        "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Harmonis)",
+    }
+    real_json = _write_json(tmp_path, "real_berasn_tkp.json", [real_item])
+    assert vb.validate_banks([real_json], repo_root=REPO_ROOT).errors == []
+
+    # Invalid TKP citation formats
+    invalid_cits = [
+        "[PART # | 04:53–07:10]",
+        "[PART #9 | 04:53]",
+        "[PART #9 | 4:53–07:10]",
+        "[PART #9 | 04:53–07:10",
+        "[PART #9 \\| 04:53–07:10]",
+        "[part #9 | 04:53–07:10]",
+        "[PART #9 | 04:53—07:10]",
+        "[PART #9 | 04:53–07:10:00]",
+    ]
+    for bad_cit in invalid_cits:
+        assert schema_pat.fullmatch(bad_cit) is None, f"Schema unexpectedly matched {bad_cit!r}"
+        assert vb.TKP_CITATION_RE.fullmatch(bad_cit) is None, f"TKP_CITATION_RE matched {bad_cit!r}"
+        bad_item = make_tkp(103)
+        bad_item["grounding"]["citations"] = [bad_cit]
+        res = vb.validate_banks([_write_json(tmp_path, "bad_berasn_cit.json", [bad_item])])
+        assert "CITATION_FORMAT" in _error_codes(res), f"Expected CITATION_FORMAT for {bad_cit!r}"
+
+
+@pytest.mark.parametrize(
+    "bad_phrase",
+    [
+        "Status opsi ini Tidak terverifikasi pada video.",
+        "Pemateri tidak menyebutkan skor 4 secara eksplisit.",
+        "PEMATERI TIDAK MENYEBUTKAN SKOR untuk opsi ini.",
+    ],
+)
+def test_tkp_placeholder_phrase_rejected(tmp_path: Path, bad_phrase: str) -> None:
+    for field_setter in (
+        lambda it: it.__setitem__("stem", it["stem"] + " " + bad_phrase),
+        lambda it: it["options"].__setitem__("A", bad_phrase + " Option teks."),
+        lambda it: it["rationale"]["option_analysis"].__setitem__("D", bad_phrase),
+        lambda it: it["rationale"].__setitem__("key_reason", bad_phrase),
+    ):
+        item = make_tkp(101, id="TKP-SB-101", subskill="TKP-SB", seed_id="BA-TKP-SB-001")
+        field_setter(item)
+        res = vb.validate_banks([_write_json(tmp_path, "tkp_placeholder.json", [item])])
+        assert "TKP_PLACEHOLDER" in _error_codes(res), f"Failed to reject placeholder {bad_phrase!r}"
+
+
+@pytest.mark.parametrize(
+    "placeholder_tag",
+    ["", "   ", "placeholder", "TODO", "tbd", "n/a", "-", "kosong"],
+)
+def test_tkp_score_tags_empty_or_placeholder_rejected(tmp_path: Path, placeholder_tag: str) -> None:
+    item = make_tkp(101, id="TKP-SB-101", subskill="TKP-SB", seed_id="BA-TKP-SB-001")
+    item["scoring"]["score_tags"]["A"] = placeholder_tag
+    res = vb.validate_banks([_write_json(tmp_path, "bad_score_tag.json", [item])])
+    assert "TKP_PLACEHOLDER" in _error_codes(res), f"Failed to reject score_tags value {placeholder_tag!r}"
+
+
+def test_tkp_score_tags_missing_key_rejected(tmp_path: Path) -> None:
+    item = make_tkp(101, id="TKP-SB-101", subskill="TKP-SB", seed_id="BA-TKP-SB-001")
+    del item["scoring"]["score_tags"]["E"]
+    res = vb.validate_banks([_write_json(tmp_path, "missing_score_tag.json", [item])])
+    assert "TKP_PLACEHOLDER" in _error_codes(res)

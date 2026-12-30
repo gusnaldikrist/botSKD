@@ -56,7 +56,9 @@ TKP_PAIR_ID_RE = re.compile(r"\AMP-TKP-(PP|JK|SB|TIK|PRO|AR)-\d{2}\Z")
 TWK_CITATION_RE = re.compile(
     r"\A(?:\[Part #\d+ \| \d{2}:\d{2}\]|\[[^\[\]|]+ \| \d{2,3}:\d{2}[–-]\d{2,3}:\d{2}\])\Z"
 )
-TKP_CITATION_RE = re.compile(r"\A\[V\d{3} \| \d{4} \| \d{2}:\d{2}\]\Z")
+TKP_CITATION_RE = re.compile(
+    r"\A(?:\[V\d{3} \| \d{4} \| \d{2}:\d{2}\]|\[PART #[A-Za-z0-9-]+ \| \d{2}:\d{2}[–-]\d{2}:\d{2}\])\Z"
+)
 
 EYD_PREFIX = "EYD-V/KBBI-VI"
 
@@ -94,6 +96,19 @@ RATIONALE_PLACEHOLDER_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("dalam transkrip/oleh pemateri", re.compile(r"dalam transkrip|oleh pemateri", re.IGNORECASE)),
     ("kata kunci pembahasan di atas", re.compile(r"kata kunci pembahasan di atas", re.IGNORECASE)),
     ("kita lanjut/next soal", re.compile(r"\bkita lanjut\b|\bnext soal\b", re.IGNORECASE)),
+)
+
+TKP_PLACEHOLDER_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("Tidak terverifikasi", re.compile(r"tidak\s+terverifikasi", re.IGNORECASE)),
+    (
+        "Pemateri tidak menyebutkan skor",
+        re.compile(r"pemateri\s+tidak\s+menyebutkan\s+skor", re.IGNORECASE),
+    ),
+)
+
+SCORE_TAG_PLACEHOLDER_RE = re.compile(
+    r"\A(?:placeholder|todo|tbd|n/?a|-+|kosong|tidak\s+terverifikasi|pemateri\s+tidak\s+menyebutkan\s+skor)\Z",
+    re.IGNORECASE,
 )
 
 
@@ -184,7 +199,11 @@ def count_words(sentence: str) -> int:
 
 
 def extract_md_citations(md_path: Path) -> set[str]:
-    """Extract canonical citation tokens from a corpus Markdown file."""
+    """Extract canonical citation tokens from a corpus Markdown file.
+
+    Captures citations inside inline text, backticked ``- **Sumber:** `[...]` ``
+    lines, and semicolon-separated multi-citation brackets.
+    """
     raw = md_path.read_text(encoding="utf-8")
     normalized = raw.replace("\\|", "|")
     found: set[str] = set()
@@ -194,6 +213,18 @@ def extract_md_citations(md_path: Path) -> set[str]:
             if cleaned:
                 found.add(f"[{cleaned}]")
     return found
+
+
+def _iter_string_fields(node: Any, prefix: str = ""):
+    if isinstance(node, str):
+        yield prefix, node
+    elif isinstance(node, dict):
+        for key, value in node.items():
+            child = f"{prefix}.{key}" if prefix else str(key)
+            yield from _iter_string_fields(value, child)
+    elif isinstance(node, list):
+        for idx, value in enumerate(node):
+            yield from _iter_string_fields(value, f"{prefix}[{idx}]")
 
 
 def _check_exact_keys(
@@ -701,6 +732,46 @@ def _validate_plain_language(
                 )
 
 
+def _validate_tkp_placeholders(
+    item: dict[str, Any],
+    file_label: str,
+    item_id: str,
+    result: ValidationResult,
+) -> None:
+    if item.get("domain") != "TKP":
+        return
+
+    for field_path, text in _iter_string_fields(item):
+        for label, pat in TKP_PLACEHOLDER_PATTERNS:
+            if pat.search(text):
+                result.add_error(
+                    "TKP_PLACEHOLDER",
+                    file_label,
+                    item_id,
+                    f"{field_path} contains forbidden TKP placeholder phrase '{label}'",
+                )
+
+    scoring = item.get("scoring")
+    score_tags = scoring.get("score_tags") if isinstance(scoring, dict) else None
+    if isinstance(score_tags, dict):
+        for k in OPTION_KEYS:
+            val = score_tags.get(k)
+            if not isinstance(val, str) or not val.strip():
+                result.add_error(
+                    "TKP_PLACEHOLDER",
+                    file_label,
+                    item_id,
+                    f"scoring.score_tags.{k} is empty or missing; placeholder score_tags are not allowed",
+                )
+            elif SCORE_TAG_PLACEHOLDER_RE.fullmatch(val.strip()):
+                result.add_error(
+                    "TKP_PLACEHOLDER",
+                    file_label,
+                    item_id,
+                    f"scoring.score_tags.{k} contains placeholder value {val!r}",
+                )
+
+
 def _check_item_length_ratio(
     item: dict[str, Any],
     file_label: str,
@@ -884,6 +955,7 @@ def validate_banks(paths: list[str | Path], repo_root: Path = REPO_ROOT) -> Vali
 
             _validate_grounding_on_disk(item, file_label, item_id, repo_root, md_citation_cache, result)
             _validate_plain_language(item, file_label, item_id, result)
+            _validate_tkp_placeholders(item, file_label, item_id, result)
             is_longest = _check_item_length_ratio(item, file_label, item_id, result)
 
             best_key = get_best_key(item)

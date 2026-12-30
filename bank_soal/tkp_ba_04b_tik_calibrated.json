@@ -1,0 +1,578 @@
+[
+  {
+    "id": "TKP-TIK-102",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Mencari Referensi Skripsi Terbaru",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Saya merupakan seorang mahasiswa tingkat akhir yang sedang menyusun skripsi. Berdasarkan arahan pembimbing akademik, saya diminta untuk mencari referensi terbaru maksimal 5 tahun terakhir. Ketika mencari referensi di kampus, kebanyakan referensi berasal dari tahun 1999-2000. Bagaimanakah sikap saya?",
+    "options": {
+      "A": "Pergi ke perpustakaan kampus lain untuk mencari referensi yang lebih baru dan relevan.",
+      "B": "Mencoba mencari referensi terbaru melalui perpustakaan online dan situs web yang kredibel.",
+      "C": "Tetap mengambil referensi lama yang tersedia di perpustakaan kampus sebanyak mungkin.",
+      "D": "Berdiskusi dengan dosen pembimbing tentang kesulitan menemukan referensi yang sesuai.",
+      "E": "Mengambil referensi lama dari perpustakaan lalu merekayasa tahun terbitnya agar terlihat baru."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "score_tags": {
+        "A": "cari_manual_kampus_lain",
+        "B": "manfaatkan_perpustakaan_online",
+        "C": "pakai_referensi_lama_saja",
+        "D": "konsultasi_dosen_tanpa_inisiatif",
+        "E": "rekayasa_tahun_referensi"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 4 Q2",
+    "trap_tags": [
+      "upaya_manual_tanpa_teknologi",
+      "konsultasi_pasif",
+      "rekayasa_integritas"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/05_TIK_TEKNOLOGI_INFORMASI.md"
+      ],
+      "citations": [
+        "[PART #2023 | 12:55–15:00]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Mahasiswa wajib memanfaatkan teknologi untuk mencari referensi yang sesuai arahan pembimbing. Pencarian daring membuka akses pustaka terbaru secara cepat dan efisien.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda berupaya mencari referensi baru ke kampus lain. Namun, upaya manual itu belum memanfaatkan teknologi informasi secara optimal.",
+        "B": "Opsi ini meraih poin 5 karena Anda memanfaatkan perpustakaan online dan situs web kredibel. Langkah ini solutif, adaptif, dan menjawab kebutuhan referensi terbaru.",
+        "C": "Opsi ini meraih poin 2 karena Anda tetap memakai referensi lama meski tidak sesuai arahan. Sikap ini mengabaikan tuntutan pembimbing dan peluang teknologi.",
+        "D": "Opsi ini meraih poin 3 karena Anda berkonsultasi kepada dosen tentang kendala referensi. Namun, Anda belum menunjukkan inisiatif memanfaatkan teknologi informasi.",
+        "E": "Opsi ini meraih poin 1 karena Anda merekayasa tahun terbit referensi agar tampak baru. Tindakan itu melanggar integritas akademik dan merusak kejujuran ilmiah."
+      },
+      "mnemonic": "Cari referensi terbaru lewat perpustakaan online, jangan merekayasa tahun terbitnya.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q2, opsi B meraih Poin 5 karena memanfaatkan perpustakaan online dan situs web. Opsi A turun ke Poin 4 karena hanya menempuh upaya manual ke kampus lain."
+    },
+    "seed_id": "BA-TKP-TIK-001"
+  },
+  {
+    "id": "TKP-TIK-103",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Menghadapi Perubahan Teknologi yang Cepat",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Dengan perubahan teknologi yang sangat cepat, saya dikenal sebagai orang yang ...",
+    "options": {
+      "A": "Cenderung kurang mampu menyesuaikan diri dengan keadaan dan perubahan di sekitar saya.",
+      "B": "Mampu menyesuaikan diri dengan perubahan teknologi meskipun membutuhkan waktu yang cukup lama.",
+      "C": "Tidak menyukai perubahan dan tetap bekerja dengan pola lama yang sudah terbiasa.",
+      "D": "Cepat menyesuaikan diri dengan teknologi baru jika ada orang lain yang mendorong saya.",
+      "E": "Mudah menyesuaikan diri dengan keadaan dan cepat mempelajari teknologi baru yang muncul."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "pasif_kurang_mampu_adaptasi",
+        "B": "mampu_adaptasi_butuh_waktu",
+        "C": "nilai_mati_tolak_perubahan",
+        "D": "adaptasi_bersyarat_didorong",
+        "E": "adaptif_cepat_pelajari_teknologi"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 4 Q2",
+    "trap_tags": [
+      "adaptasi_bersyarat",
+      "tolak_perubahan",
+      "pasif_menunggu_dorongan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/05_TIK_TEKNOLOGI_INFORMASI.md"
+      ],
+      "citations": [
+        "[PART #2021-TIK | 00:20–02:28]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "ASN dituntut cepat beradaptasi dan proaktif menghadapi perubahan teknologi. Kesediaan belajar mandiri membuat pegawai tetap produktif di era digital.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda mengakui kurang mampu menyesuaikan diri dengan perubahan. Sikap pasif ini membuat Anda tertinggal dari tuntutan kerja.",
+        "B": "Opsi ini meraih poin 4 karena Anda bersedia menyesuaikan diri meski membutuhkan waktu lama. Kesediaan itu positif, tetapi belum menunjukkan kecepatan adaptasi.",
+        "C": "Opsi ini meraih poin 1 karena Anda menolak perubahan dan bertahan pada pola kerja lama. Sikap ini menghambat transformasi digital di lingkungan kerja.",
+        "D": "Opsi ini meraih poin 2 karena Anda baru menyesuaikan diri setelah didorong orang lain. Adaptasi bersyarat ini menunjukkan inisiatif yang lemah.",
+        "E": "Opsi ini meraih poin 5 karena Anda mudah menyesuaikan diri dan cepat mempelajari teknologi baru. Sikap adaptif ini sejalan dengan tuntutan kinerja digital."
+      },
+      "mnemonic": "Adaptasi cepat dan pelajari teknologi baru tanpa menunggu dorongan orang lain.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q2, opsi E meraih Poin 5 karena adaptasi dilakukan cepat atas inisiatif sendiri. Opsi B turun ke Poin 4 karena masih membutuhkan waktu lama untuk menyesuaikan diri."
+    },
+    "seed_id": "BA-TKP-TIK-002"
+  },
+  {
+    "id": "TKP-TIK-104",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Kemampuan Mengoperasikan Gadget untuk Mitra Kerja",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pekerjaan saya menuntut kemampuan mengoperasikan gadget yang baik untuk berhubungan dengan mitra kerja. Untuk itu, saya akan ...",
+    "options": {
+      "A": "Saya lebih suka berkomunikasi dengan cara bertemu langsung saat berhubungan dengan mitra kerja.",
+      "B": "Setiap orang memiliki cara masing-masing untuk berkomunikasi sehingga saya tidak perlu berubah.",
+      "C": "Mencoba untuk mempelajari perkembangan teknologi komunikasi yang saat ini dibutuhkan pekerjaan.",
+      "D": "Mencari pekerjaan lain yang sesuai dengan kemampuan saya tanpa harus memakai gadget.",
+      "E": "Meminta bantuan orang lain saat berhubungan dengan mitra kerja melalui perangkat digital."
+    },
+    "scoring": {
+      "scores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "pilih_komunikasi_tatap_muka",
+        "B": "mengelak_tanpa_perubahan",
+        "C": "pelajari_teknologi_komunikasi",
+        "D": "nilai_mati_lari_tuntutan",
+        "E": "minta_bantuan_orang_lain"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 4 Q2",
+    "trap_tags": [
+      "tanpa_teknologi",
+      "mengelak_tanggung_jawab",
+      "ketergantungan_bantuan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/05_TIK_TEKNOLOGI_INFORMASI.md"
+      ],
+      "citations": [
+        "[PART #2021-TIK | 02:28–03:38]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Pegawai wajib mengembangkan kemampuan digital agar komunikasi dengan mitra kerja berjalan efektif. Kemauan mempelajari teknologi menunjukkan sikap adaptif dan proaktif.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 3 karena Anda memilih komunikasi tatap muka dengan mitra kerja. Pilihan itu sah, tetapi belum menjawab tuntutan penguasaan gadget.",
+        "B": "Opsi ini meraih poin 2 karena Anda menganggap semua cara komunikasi sama. Sikap mengelak ini membuat Anda tidak responsif terhadap kebutuhan pekerjaan.",
+        "C": "Opsi ini meraih poin 5 karena Anda mau mempelajari teknologi komunikasi yang dibutuhkan pekerjaan. Langkah ini adaptif, proaktif, dan meningkatkan kinerja.",
+        "D": "Opsi ini meraih poin 1 karena Anda memilih mencari pekerjaan lain daripada belajar teknologi. Sikap itu lari dari tuntutan jabatan yang sah.",
+        "E": "Opsi ini meraih poin 4 karena Anda tetap menjalin hubungan dengan mitra melalui bantuan orang lain. Namun, Anda belum mengembangkan kemampuan sendiri."
+      },
+      "mnemonic": "Pelajari teknologi komunikasi agar mampu berhubungan dengan mitra secara mandiri.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q2, opsi C meraih Poin 5 karena Anda mau mempelajari teknologi komunikasi. Opsi E turun ke Poin 4 karena masih bergantung pada bantuan orang lain."
+    },
+    "seed_id": "BA-TKP-TIK-003"
+  },
+  {
+    "id": "TKP-TIK-105",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Asisten Ahli Membangun Sistem Baru di Perusahaan",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Kamu seorang asisten ahli dari sebuah perusahaan yang tidak paham teknologi, dan kemudian kemajuan IT menuntut Anda untuk membuat sistem baru dalam perusahaan Anda. Sikap Anda?",
+    "options": {
+      "A": "Ikut mengembangkan teknologi tersebut dan meminta ahli IT perusahaan untuk mengajari saya.",
+      "B": "Menerima teknologi baru dengan menyerahkan pengembangannya kepada ahli IT tanpa peran jelas.",
+      "C": "Ikut mengembangkan teknologi bersama ahli IT perusahaan dan membantu menggerakkan anggota lain, tetapi tidak meminta diajari cara membangunnya.",
+      "D": "Menerima teknologi baru tersebut lalu mengkolaborasikannya dengan ide yang saya miliki.",
+      "E": "Menerima teknologi baru tersebut dan meminta tolong ahli perusahaan untuk mengajari saya."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "kembangkan_sistem_dan_belajar_ahli",
+        "B": "serahkan_tugas_peran_tidak_jelas",
+        "C": "kembangkan_bersama_gerakkan_anggota",
+        "D": "kolaborasi_ide_tanpa_belajar",
+        "E": "menerima_dan_minta_diajari"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 4 Q2",
+    "trap_tags": [
+      "kolaborasi_tanpa_belajar",
+      "minta_diajari_pasif",
+      "lepas_tanggung_jawab"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/05_TIK_TEKNOLOGI_INFORMASI.md"
+      ],
+      "citations": [
+        "[PART #2021-TIK | 03:43–06:05]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Pegawai wajib ikut mengembangkan sistem baru sambil belajar langsung dari ahli IT. Keterlibatan aktif dan kemauan belajar mempercepat adopsi teknologi di perusahaan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda ikut mengembangkan sistem sekaligus belajar dari ahli IT. Langkah ini memenuhi kemauan belajar dan tanggung jawab kerja.",
+        "B": "Opsi ini meraih poin 1 karena Anda menyerahkan pengembangan kepada ahli IT tanpa peran jelas. Sikap ini melepas tanggung jawab dan tidak menunjukkan kemauan belajar.",
+        "C": "Opsi ini meraih poin 4 karena Anda ikut mengembangkan sistem dan menggerakkan anggota lain. Namun, peran belajar langsung dari ahli IT belum tampak jelas.",
+        "D": "Opsi ini meraih poin 3 karena Anda menerima teknologi baru dan mengkolaborasikan ide. Kontribusi itu positif, tetapi Anda belum mempelajari dan mengembangkan sistem.",
+        "E": "Opsi ini meraih poin 2 karena Anda hanya menerima teknologi lalu meminta diajari ahli. Sikap pasif ini kurang menunjukkan keterlibatan dalam pengembangan."
+      },
+      "mnemonic": "Ikut kembangkan sistem baru sambil belajar langsung dari ahli IT perusahaan.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q2, opsi A meraih Poin 5 karena ikut mengembangkan sistem sambil belajar dari ahli. Opsi C turun ke Poin 4 karena peran belajar dari ahli belum jelas."
+    },
+    "seed_id": "BA-TKP-TIK-004"
+  },
+  {
+    "id": "TKP-TIK-106",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Senior Masih Memakai Sarana Non-IT",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Saya adalah salah satu junior di sebuah perusahaan. Pada era saya, perusahaan mengharuskan mengubah sistem kerja menggunakan IT mulai dari pengiriman surat, komunikasi dengan pihak lain untuk bekerja sama, dan segala macam hal lain. Senior di tempat saya masih tetap menggunakan sarana non IT. Apa yang saya lakukan?",
+    "options": {
+      "A": "Membiarkan senior tersebut bekerja dengan cara lama sampai ia sendiri merasa IT diperlukan.",
+      "B": "Karena IT diharuskan, seharusnya senior tersebut mawas diri dan menyesuaikan sendiri.",
+      "C": "Memberikan penjelasan kepada senior tentang pentingnya penggunaan sistem IT di kantor.",
+      "D": "Memberikan penjelasan kepada senior tersebut dan mengajarkan cara menggunakan IT.",
+      "E": "Membantu senior menyelesaikan pekerjaannya yang mengharuskan penggunaan sistem IT."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      },
+      "score_tags": {
+        "A": "biarkan_senior_tanpa_bantuan",
+        "B": "salahkan_senior_tanpa_solusi",
+        "C": "jelaskan_tanpa_ajarkan",
+        "D": "jelaskan_dan_ajarkan_it",
+        "E": "kerjakan_tugas_senior"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 4 Q3",
+    "trap_tags": [
+      "biarkan_senior_kesulitan",
+      "salahkan_tanpa_solusi",
+      "ambil_alih_pekerjaan"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/05_TIK_TEKNOLOGI_INFORMASI.md"
+      ],
+      "citations": [
+        "[PART #2021-TIK | 06:06–07:25]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Pegawai muda sebaiknya membantu senior beradaptasi dengan sistem IT yang diwajibkan kantor. Menjelaskan manfaat dan mengajarkan cara pakai membangun kemandirian rekan kerja.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena Anda membiarkan senior bekerja dengan cara lama. Sikap pasif ini menghambat penerapan sistem IT di kantor.",
+        "B": "Opsi ini meraih poin 1 karena Anda menyalahkan senior agar mawas diri sendiri. Sikap ini kontraproduktif dan tidak memberikan solusi nyata.",
+        "C": "Opsi ini meraih poin 4 karena Anda menjelaskan pentingnya penggunaan sistem IT. Namun, Anda belum mengajarkan cara memakai sistem tersebut.",
+        "D": "Opsi ini meraih poin 5 karena Anda menjelaskan pentingnya IT lalu mengajarkan cara memakainya. Senior menjadi mampu bekerja mandiri dengan sistem baru.",
+        "E": "Opsi ini meraih poin 3 karena Anda membantu senior menyelesaikan pekerjaannya. Bantuan ini meringankan tugas, tetapi senior tidak belajar memakai IT."
+      },
+      "mnemonic": "Jelaskan pentingnya IT lalu ajari senior memakainya agar mandiri.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q3, opsi D meraih Poin 5 karena menjelaskan sekaligus mengajarkan cara memakai IT. Opsi C turun ke Poin 4 karena hanya menjelaskan tanpa mengajarkan praktiknya."
+    },
+    "seed_id": "BA-TKP-TIK-005"
+  },
+  {
+    "id": "TKP-TIK-107",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Perangkat IT Baru di Kantor",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Di perusahaan Anda baru saja memperbarui salah satu perangkat IT guna mempermudah karyawan menyelesaikan tugasnya. Sikap Anda adalah ....",
+    "options": {
+      "A": "Mengajak rekan-rekan mencari informasi tentang pengoperasian perangkat baru tersebut sepulang jam kantor.",
+      "B": "Mengajak rekan-rekan mencari informasi cara mengoperasikan perangkat tersebut di waktu kosong.",
+      "C": "Mencari informasi mengenai cara mengoperasikan perangkat tersebut bersama rekan-rekan kerja.",
+      "D": "Meminta orang lain mengajari saya dan rekan-rekan cara mengoperasikan perangkat tersebut.",
+      "E": "Mencari informasi di internet lalu mempelajari cara mengoperasikan perangkat itu bersama rekan."
+    },
+    "scoring": {
+      "scores": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 3,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "belajar_setelah_jam_kantor",
+        "B": "cari_info_waktu_kosong",
+        "C": "cari_info_bersama_tanpa_pelajari",
+        "D": "minta_orang_lain_mengajar",
+        "E": "cari_info_internet_pelajari_bersama"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 4 Q2",
+    "trap_tags": [
+      "menunda_belajar",
+      "minta_diajari_pasif",
+      "belajar_tanpa_praktik"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/05_TIK_TEKNOLOGI_INFORMASI.md"
+      ],
+      "citations": [
+        "[PART #2021-TIK | 07:28–08:55]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Pegawai wajib segera menguasai perangkat IT baru agar pekerjaan berjalan efektif. Mencari informasi lalu mempelajarinya bersama rekan mempercepat penguasaan alat kerja.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 1 karena Anda menunda belajar sampai sepulang jam kantor. Penundaan ini membuat perangkat baru tidak segera dimanfaatkan.",
+        "B": "Opsi ini meraih poin 2 karena Anda mencari informasi hanya saat waktu kosong. Sikap bersyarat ini menunda penguasaan perangkat baru di kantor.",
+        "C": "Opsi ini meraih poin 4 karena Anda mencari informasi bersama rekan-rekan kerja. Namun, Anda belum menekankan langkah mempelajari cara mengoperasikannya.",
+        "D": "Opsi ini meraih poin 3 karena Anda meminta orang lain mengajari cara memakai perangkat. Sikap ini pasif dan kurang menunjukkan inisiatif belajar.",
+        "E": "Opsi ini meraih poin 5 karena Anda mencari informasi di internet lalu mempelajarinya bersama rekan. Langkah ini inisiatif, kolaboratif, dan langsung menguasai alat."
+      },
+      "mnemonic": "Cari informasi di internet dan pelajari perangkat IT baru bersama rekan kerja.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q2, opsi E meraih Poin 5 karena mencari informasi lalu mempelajarinya bersama rekan. Opsi C turun ke Poin 4 karena hanya mencari informasi tanpa menekankan proses belajar."
+    },
+    "seed_id": "BA-TKP-TIK-006"
+  },
+  {
+    "id": "TKP-TIK-108",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Program Komputer Baru yang Belum Pernah Dipakai",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Di tempat Anda bekerja diinstruksikan untuk menggunakan program komputer terbaru yang dapat mempercepat dalam menyelesaikan pekerjaan. Padahal Anda belum pernah menggunakan program tersebut. Sikap Anda adalah ....",
+    "options": {
+      "A": "Saya semangat memakai program baru, tetapi menerapkannya bertahap sambil belajar secara otodidak.",
+      "B": "Saya senang dan semangat memakai program baru, lalu mengajak rekan kerja mempelajarinya bersama-sama.",
+      "C": "Menurut saya program baru bagus, tetapi saya belum memakainya untuk sementara waktu.",
+      "D": "Saya akan mengusulkan pembatalan penggunaan program baru karena hampir semua karyawan belum bisa memakainya.",
+      "E": "Saya terbuka menerima program baru, tetapi tidak akan memakainya sebelum saya mahir mengoperasikannya."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "semangat_belajar_otodidak",
+        "B": "semangat_belajar_bersama_rekan",
+        "C": "terima_tapi_tunda_pemakaian",
+        "D": "nilai_mati_tolak_program_baru",
+        "E": "terima_setelah_mahir"
+      }
+    },
+    "discriminator_axis": "Sumbu 6 (Kesadaran Nilai & Memberdayakan)",
+    "decision_tree_node": "Klaster 4 Q2",
+    "trap_tags": [
+      "belajar_sendiri_tanpa_rekan",
+      "tunda_sampai_mahir",
+      "tolak_program_baru"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/05_TIK_TEKNOLOGI_INFORMASI.md"
+      ],
+      "citations": [
+        "[PART #2021-TIK | 08:55–10:10]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Pegawai wajib menyambut program kerja baru yang mempercepat penyelesaian tugas. Semangat belajar bersama rekan membuat adopsi teknologi berjalan cepat dan kolaboratif.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda semangat memakai program baru sambil belajar otodidak. Namun, Anda belum melibatkan rekan kerja dalam proses belajar.",
+        "B": "Opsi ini meraih poin 5 karena Anda semangat memakai program baru dan mengajak rekan belajar bersama. Sikap ini adaptif sekaligus membangun kebersamaan tim.",
+        "C": "Opsi ini meraih poin 3 karena Anda menilai program baru bagus tetapi menunda pemakaiannya. Sikap pasif ini memperlambat pemanfaatan teknologi.",
+        "D": "Opsi ini meraih poin 1 karena Anda mengusulkan pembatalan program baru. Usulan itu menolak kemajuan dan mengabaikan instruksi kantor.",
+        "E": "Opsi ini meraih poin 2 karena Anda menerima program baru tetapi memakainya setelah mahir. Syarat itu menunda penerapan program di pekerjaan."
+      },
+      "mnemonic": "Sambut program baru dan ajak rekan belajar bersama agar cepat mahir.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q2, opsi B meraih Poin 5 karena belajar program baru bersama rekan kerja. Opsi A turun ke Poin 4 karena belajar sendiri secara otodidak tanpa kebersamaan tim."
+    },
+    "seed_id": "BA-TKP-TIK-007"
+  },
+  {
+    "id": "TKP-TIK-109",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Komputer Rusak dan Notebook Baru untuk Laporan Cepat",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda harus melaporkan suatu pekerjaan dengan cepat dan komputer yang biasa Anda gunakan untuk membuat laporan rusak. Perangkat komputer yang tersedia saat itu hanya satu unit notebook dengan sistem operasi dan software pengolah teks terbaru yang penggunaannya belum Anda kuasai. Sikap Anda adalah .....",
+    "options": {
+      "A": "Membuat laporan secara manual lalu meminta orang yang bisa memakai notebook baru untuk mengetiknya.",
+      "B": "Segera membawa komputer yang rusak ke jasa service agar dapat menyusun laporan pekerjaan.",
+      "C": "Meminta orang lain yang mahir memakai notebook baru untuk membuatkan laporan pekerjaan saya.",
+      "D": "Mengerjakan laporan dengan notebook baru sambil belajar dari literatur internet cara memakainya.",
+      "E": "Menunda pembuatan laporan sampai komputer saya selesai diperbaiki oleh kantor."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 2
+      },
+      "score_tags": {
+        "A": "laporan_manual_minta_ketik",
+        "B": "service_komputer_tunda_laporan",
+        "C": "nilai_mati_lempar_laporan",
+        "D": "pakai_notebook_belajar_internet",
+        "E": "tunda_sampai_komputer_diperbaiki"
+      }
+    },
+    "discriminator_axis": "Sumbu 1 (Aksi Nyata vs Niat atau Rencana)",
+    "decision_tree_node": "Klaster 4 Q2",
+    "trap_tags": [
+      "tunda_laporan",
+      "lempar_tugas_orang_lain",
+      "tanpa_belajar_teknologi"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/05_TIK_TEKNOLOGI_INFORMASI.md"
+      ],
+      "citations": [
+        "[PART #2021-TIK | 10:10–11:30]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "Pegawai wajib menyelesaikan laporan cepat meski perangkat utama rusak. Menggunakan notebook baru sambil belajar mandiri menjaga tenggat sekaligus meningkatkan kompetensi digital.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda tetap menyiapkan laporan manual dengan bantuan orang lain. Namun, Anda belum belajar memakai teknologi notebook baru.",
+        "B": "Opsi ini meraih poin 3 karena Anda berupaya memperbaiki komputer melalui jasa service. Upaya itu wajar, tetapi laporan mendesak menjadi tertunda.",
+        "C": "Opsi ini meraih poin 1 karena Anda menyerahkan pembuatan laporan kepada orang lain. Sikap itu lari dari tanggung jawab dan tidak menyelesaikan tugas sendiri.",
+        "D": "Opsi ini meraih poin 5 karena Anda mengerjakan laporan dengan notebook baru sambil belajar dari internet. Langkah ini solutif, cepat, dan adaptif.",
+        "E": "Opsi ini meraih poin 2 karena Anda menunda laporan sampai komputer selesai diperbaiki. Penundaan itu mengabaikan tenggat pelaporan yang mendesak."
+      },
+      "mnemonic": "Saat komputer rusak, pakai notebook baru sambil belajar cara memakainya.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q2, opsi D meraih Poin 5 karena langsung memakai notebook baru sambil belajar mandiri. Opsi A turun ke Poin 4 karena memilih cara manual tanpa belajar teknologi."
+    },
+    "seed_id": "BA-TKP-TIK-008"
+  },
+  {
+    "id": "TKP-TIK-110",
+    "domain": "TKP",
+    "subskill": "TKP-TIK",
+    "topic_tag": "Menyikapi Efek Negatif Media Sosial",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Guna menghalau efek negatif dari media sosial, apa yang Anda lakukan ....",
+    "options": {
+      "A": "Hanya menggunakan media sosial tertentu saja agar terhindar dari konten yang negatif.",
+      "B": "Tidak menggubris apabila ada orang yang berkata kasar kepada saya di media sosial.",
+      "C": "Mempunyai dua akun media sosial untuk memisahkan akun pribadi dan akun pekerjaan.",
+      "D": "Membuat media sosial dengan nama samaran agar tidak mudah dikenali orang lain.",
+      "E": "Menggunakan media sosial untuk melihat informasi pekerjaan dan menjaga silaturahmi."
+    },
+    "scoring": {
+      "scores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "score_tags": {
+        "A": "batasi_platform_tertentu",
+        "B": "abaikan_komentar_kasar",
+        "C": "dua_akun_tanpa_akar_masalah",
+        "D": "nilai_mati_nama_samaran",
+        "E": "medsos_untuk_pekerjaan_silaturahmi"
+      }
+    },
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 4 Q4",
+    "trap_tags": [
+      "pembatasan_tanpa_kebijaksanaan",
+      "pasif_abaikan_konten",
+      "identitas_samaran"
+    ],
+    "rule_confidence": "HEURISTIK_PEMATERI",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/05_TIK_TEKNOLOGI_INFORMASI.md"
+      ],
+      "citations": [
+        "[PART #2021-TIK | 11:35–13:00]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Adaptif)"
+    },
+    "rationale": {
+      "key_reason": "ASN wajib memanfaatkan media sosial secara bijak untuk pekerjaan dan silaturahmi. Penggunaan produktif menghalau dampak negatif tanpa melanggar etika digital.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 4 karena Anda membatasi penggunaan media sosial pada platform tertentu. Pembatasan itu positif, tetapi belum menunjukkan sikap bijak bermedia sosial.",
+        "B": "Opsi ini meraih poin 3 karena Anda memilih tidak menggubris komentar kasar. Sikap diam itu pasif dan tidak membangun literasi digital yang sehat.",
+        "C": "Opsi ini meraih poin 2 karena Anda memisahkan akun pribadi dan akun pekerjaan. Langkah itu tidak menyelesaikan akar masalah dampak negatif media sosial.",
+        "D": "Opsi ini meraih poin 1 karena Anda memakai nama samaran di media sosial. Sikap itu tidak bertanggung jawab dan berisiko menyalahgunakan identitas.",
+        "E": "Opsi ini meraih poin 5 karena Anda memakai media sosial untuk pekerjaan dan silaturahmi. Penggunaan produktif ini bijak, positif, dan sesuai etika digital."
+      },
+      "mnemonic": "Gunakan media sosial untuk pekerjaan dan silaturahmi secara bijak dan bertanggung jawab.",
+      "point_5_vs_4_diff": "Mengacu Klaster 4 Q4, opsi E meraih Poin 5 karena media sosial dipakai untuk pekerjaan dan silaturahmi. Opsi A turun ke Poin 4 karena hanya membatasi platform tanpa sikap bijak."
+    },
+    "seed_id": "BA-TKP-TIK-009"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "TKP-PP-101",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Satpam Bank Saat Layar Antrean Rusak",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Pak Samuel merupakan seorang satpam yang telah mengabdi lama di salah satu bank yang ada di kota Jakarta. Suatu hari, layar pemanggil antrean mengalami kerusakan dan membuat antrean antar nasabah menjadi sangat panjang. Beberapa nasabah tampak saling berdesak-desakan dan beberapa kali saling bertengkar. Bagaimanakah sikap Pak Samuel?",
+    "options": {
+      "A": "Menghubungi teknisi layar antrean lalu membantu memanggil nomor antrean secara manual agar nasabah tetap terlayani.",
+      "B": "Bersikap tegas kepada nasabah yang bersikap anarkis dan tidak tertib saat menunggu antrean di bank.",
+      "C": "Menghampiri teller bank dan meminta solusi atas permasalahan antrean yang sedang dihadapi kantor.",
+      "D": "Melaporkan kerusakan layar kepada atasan dan meminta tambahan petugas keamanan untuk menertibkan nasabah.",
+      "E": "Memberikan imbauan yang ramah kepada para nasabah agar bersabar menunggu proses perbaikan layar monitor terlebih dahulu hingga selesai."
+    },
+    "scoring": {
+      "scores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "pulihkan_layanan_dan_antrean_manual",
+        "B": "keras_tanpa_solusi",
+        "C": "alihkan_ke_teller",
+        "D": "eskalasi_ke_atasan",
+        "E": "imbau_sabar_tanpa_solusi"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 1 Q4",
+    "trap_tags": [
+      "tanpa_tindakan_langsung",
+      "eskalasi_tanpa_solusi",
+      "kasar_tanpa_solusi"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/02_PELAYANAN_PUBLIK.md"
+      ],
+      "citations": [
+        "[PART #2023 | 00:52–03:14]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan)"
+    },
+    "rationale": {
+      "key_reason": "Satpam bank bertugas menjaga ketertiban sekaligus memastikan layanan kepada nasabah tetap berjalan. Tindakan solutif yang memulihkan antrean lebih bernilai daripada sekadar imbauan atau eskalasi.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 5 karena Anda menghubungi teknisi sekaligus memanggil antrean secara manual. Tindakan ini memulihkan layanan dan menertibkan nasabah secara langsung.",
+        "B": "Opsi ini meraih poin 1 karena Anda hanya bersikap tegas tanpa menyelesaikan penyebab antrean kacau. Sikap tersebut berpotensi memperkeruh suasana di lobi bank.",
+        "C": "Opsi ini meraih poin 2 karena Anda melempar masalah antrean kepada teller tanpa mengambil tindakan sendiri. Antrean panjang tetap belum tertangani.",
+        "D": "Opsi ini meraih poin 3 karena Anda melaporkan gangguan kepada atasan dan meminta tambahan petugas keamanan. Eskalasi ini belum memulihkan layanan antrean secara langsung.",
+        "E": "Opsi ini meraih poin 4 karena Anda mengimbau nasabah bersabar menunggu perbaikan layar. Imbauan ramah belum menyelesaikan masalah antrean yang sedang terjadi."
+      },
+      "mnemonic": "Saat layar antrean rusak, hubungi teknisi sekaligus panggil nomor secara manual.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q4, opsi A meraih poin 5 karena memulihkan layanan lewat pemanggilan antrean manual. Opsi E turun ke poin 4 karena hanya mengimbau sabar tanpa solusi nyata."
+    },
+    "seed_id": "BA-TKP-PP-001"
+  },
+  {
+    "id": "TKP-PP-102",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Petugas Loket Membantu Warga Gagal Mendaftar Aplikasi",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda adalah anggota divisi pengembangan aplikasi pelayanan masyarakat berbasis digital yang dikembangkan selama pandemi dan terus disempurnakan di era new normal. Selain dalam bentuk aplikasi, pelayanan ini juga dilakukan secara tatap muka di kantor untuk mengantisipasi jika ada kesulitan penggunaan aplikasi oleh masyarakat. Saat Anda bertugas di loket pelayanan, seseorang dengan membawa HP-nya mengadu bahwa tidak berhasil mendaftar di aplikasi. Setelah Anda periksa, ternyata orang tersebut belum memasukkan kode yang dikirim via email. Yang Anda lakukan saat di loket pelayanan adalah ...",
+    "options": {
+      "A": "Tidak melayani orang tersebut karena menganggap masalah pendaftaran aplikasi tergolong remeh dan mudah.",
+      "B": "Mengarahkan orang tersebut kepada warga lain yang sedang antre agar diajari memasukkan kode ke email.",
+      "C": "Melayani orang tersebut dengan cepat tanpa memberitahukan langkah-langkah pendaftaran aplikasi kepadanya.",
+      "D": "Melayani orang tersebut dengan ramah sambil mengajari langkah-langkah pendaftaran aplikasi sampai tuntas.",
+      "E": "Melayani orang tersebut dengan memberikan tautan tentang tutorial pembuatan akun aplikasi pelayanan publik."
+    },
+    "scoring": {
+      "scores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "tolak_dan_remehkan_warga",
+        "B": "alihkan_ke_warga_lain",
+        "C": "cepat_tanpa_mengajari",
+        "D": "ramah_ajarkan_sampai_tuntas",
+        "E": "beri_tautan_tutorial_saja"
+      }
+    },
+    "discriminator_axis": "Sumbu 2 (Tepat Sasaran Hambatan & Ketuntasan)",
+    "decision_tree_node": "Klaster 1 Q4",
+    "trap_tags": [
+      "meremehkan_warga",
+      "pingpong_ke_warga_lain",
+      "simpati_tanpa_pendampingan"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/02_PELAYANAN_PUBLIK.md"
+      ],
+      "citations": [
+        "[PART #2021-CV | 06:06–11:08]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan)"
+    },
+    "rationale": {
+      "key_reason": "Petugas loket wajib membantu warga yang kesulitan memakai layanan digital dengan ramah dan tuntas. Mengajari langkah pendaftaran langsung membuat warga mandiri di kemudian hari.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 1 karena Anda menolak melayani warga dan meremehkan kesulitannya. Sikap tersebut melanggar prinsip pelayanan yang ramah dan tanpa diskriminasi.",
+        "B": "Opsi ini meraih poin 2 karena Anda mengalihkan warga kepada orang lain yang sedang antre. Warga lain tidak memiliki tanggung jawab melayani di loket.",
+        "C": "Opsi ini meraih poin 3 karena Anda melayani dengan cepat tetapi tidak menjelaskan langkah pendaftaran. Kebutuhan warga untuk memahami proses tetap belum tuntas.",
+        "D": "Opsi ini meraih poin 5 karena Anda melayani dengan ramah sekaligus mengajari langkah pendaftaran. Bantuan langsung ini menyelesaikan masalah warga di tempat.",
+        "E": "Opsi ini meraih poin 4 karena Anda membantu dengan memberikan tautan tutorial pembuatan akun. Namun, warga tetap harus mempelajari sendiri tanpa pendampingan langsung."
+      },
+      "mnemonic": "Layani ramah, ajari langsung langkah pendaftaran, agar warga tuntas dan mandiri.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q4, opsi D meraih poin 5 karena mengajari langkah pendaftaran langsung di loket. Opsi E turun ke poin 4 karena hanya memberi tautan tutorial tanpa pendampingan."
+    },
+    "seed_id": "BA-TKP-PP-002"
+  },
+  {
+    "id": "TKP-PP-103",
+    "domain": "TKP",
+    "subskill": "TKP-PP",
+    "topic_tag": "Employer Branding ASN di Desa Terpencil Saat Kasus Covid-19 Pertama",
+    "item_type": "cat_5opt",
+    "pair_id": null,
+    "pair_variable": null,
+    "difficulty": "medium",
+    "stem": "Anda adalah ASN yang ditugaskan dan tinggal di sebuah desa yang jauh dari kota. Pekan lalu, terjadi kasus pertama positif Covid-19 di desa Anda dan sedang menjalani isolasi mandiri. Desa Anda belum mendapat jatah vaksin karena akses yang jauh dari kota. Sebagai ASN yang cukup berpengaruh di lingkungan tempat tinggal Anda, upaya yang dapat Anda lakukan adalah ...",
+    "options": {
+      "A": "Mengumpulkan warga di aula desa untuk mengikuti sosialisasi tentang pentingnya vaksinasi Covid-19.",
+      "B": "Mengajak seluruh warga desa beramai-ramai ke rumah sakit di kota agar segera mendapat vaksin.",
+      "C": "Mengajak kepala desa melapor ke rumah sakit di kota agar desa segera mendapat jadwal vaksinasi.",
+      "D": "Membiarkan saja karena warga desa jarang bepergian ke kota sehingga risiko kasus baru dianggap kecil.",
+      "E": "Bersikap waspada seraya menunggu kepala desa mengumumkan jadwal vaksinasi di desa."
+    },
+    "scoring": {
+      "scores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "score_tags": {
+        "A": "sosialisasi_aula_berisiko_kerumunan",
+        "B": "ajak_warga_ramai_ke_kota",
+        "C": "gerakkan_kepala_desa_lapor_rs",
+        "D": "biarkan_dan_remehkan_risiko",
+        "E": "waspada_menunggu_pasif"
+      }
+    },
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi)",
+    "decision_tree_node": "Klaster 1 Q4",
+    "trap_tags": [
+      "menunggu_pasif",
+      "kerumunan_tanpa_protokol",
+      "mengabaikan_risiko"
+    ],
+    "rule_confidence": "HARD_RULE",
+    "grounding": {
+      "source_files": [
+        "bank_soal_dan_materi_tkp_berasn/02_PELAYANAN_PUBLIK.md"
+      ],
+      "citations": [
+        "[PART #2021-CV | 31:16–34:30]"
+      ],
+      "primary_ref": "UU ASN No. 20 Tahun 2023; BerAKHLAK (Berorientasi Pelayanan)"
+    },
+    "rationale": {
+      "key_reason": "ASN sebagai agen employer branding wajib mempelopori dan menggerakkan masyarakat bersama pihak berwenang. Koordinasi dengan kepala desa membuka akses vaksin tanpa menimbulkan kerumunan.",
+      "option_analysis": {
+        "A": "Opsi ini meraih poin 2 karena Anda mengumpulkan warga di aula untuk sosialisasi vaksinasi. Kerumunan di ruang tertutup berisiko menular dan tidak membuka akses vaksin.",
+        "B": "Opsi ini meraih poin 3 karena Anda mengajak seluruh warga beramai-ramai ke rumah sakit kota. Perjalanan berbondong-bondong berpotensi menimbulkan kerumunan baru.",
+        "C": "Opsi ini meraih poin 5 karena Anda menggerakkan kepala desa yang berwenang untuk melapor ke rumah sakit. Langkah ini membuka jadwal vaksin bagi desa tanpa kerumunan.",
+        "D": "Opsi ini meraih poin 1 karena Anda membiarkan warga tanpa upaya perlindungan dan meremehkan risiko penularan. Sikap pasif ini bertentangan dengan peran ASN melayani masyarakat.",
+        "E": "Opsi ini meraih poin 4 karena Anda bersikap waspada tetapi hanya menunggu pengumuman kepala desa. Sikap menunggu ini tidak menunjukkan inisiatif menggerakkan pihak berwenang."
+      },
+      "mnemonic": "Sebagai agen employer branding, gerakkan kepala desa agar akses vaksin desa terbuka.",
+      "point_5_vs_4_diff": "Pada Klaster 1 Q4, opsi C meraih poin 5 karena menggerakkan kepala desa melapor ke rumah sakit kota. Opsi E turun ke poin 4 karena hanya bersikap waspada dan menunggu jadwal diumumkan."
+    },
+    "seed_id": "BA-TKP-PP-003"
+  }
+]

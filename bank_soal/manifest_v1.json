@@ -1,18 +1,20 @@
 {
-  "version": "2.0",
-  "created_at": "2026-12-30T05:58:48+00:00",
+  "version": "2.1",
+  "created_at": "2026-12-30T11:26:23+00:00",
   "sha256": {
     "bank_twk_v1.json": "7b4b5bcbe0e0d7409b72247d49da724b8aaef5caaaec63f810e389f5dd0dea06",
-    "bank_tkp_v1.json": "ffe16d0d3ffdcf8c011517dbe250249e308a436e4ba183dff7e6284b83dfb4fc"
+    "bank_tkp_v1.json": "48746e5c5b41034912c5a38e47416720422e3a592b26ff52e3261f0a4c94b1c3"
   },
-  "total_items": 559,
+  "total_items": 616,
   "domain_counts": {
     "TWK": 484,
-    "TKP": 75
+    "TKP": 132
   },
   "source_counts": {
     "berasn_v1": 75,
-    "dhedi_ghazali_v2": 409
+    "dhedi_ghazali_v2": 409,
+    "fandiap_v1": 75,
+    "berasn_tkp_v21": 57
   },
   "subskill_counts": {
     "TWK-NAS": 84,
@@ -20,12 +22,12 @@
     "TWK-BEL": 65,
     "TWK-BIN": 43,
     "TWK-PIL": 242,
-    "TKP-PP": 14,
-    "TKP-JK": 12,
-    "TKP-SB": 12,
-    "TKP-TIK": 11,
-    "TKP-PRO": 14,
-    "TKP-AR": 12
+    "TKP-PP": 17,
+    "TKP-JK": 13,
+    "TKP-SB": 26,
+    "TKP-TIK": 21,
+    "TKP-PRO": 31,
+    "TKP-AR": 24
   },
   "key_distribution": {
     "TWK": {
@@ -46,18 +48,18 @@
     },
     "TKP": {
       "counts": {
-        "A": 15,
-        "B": 15,
-        "C": 15,
-        "D": 15,
-        "E": 15
+        "A": 29,
+        "B": 26,
+        "C": 25,
+        "D": 27,
+        "E": 25
       },
       "percentages": {
-        "A": 20.0,
-        "B": 20.0,
-        "C": 20.0,
-        "D": 20.0,
-        "E": 20.0
+        "A": 21.97,
+        "B": 19.7,
+        "C": 18.94,
+        "D": 20.45,
+        "E": 18.94
       }
     }
   },
@@ -67,12 +69,12 @@
       "longest_correct_pct": 22.73
     },
     "TKP": {
-      "longest_correct_count": 11,
-      "longest_correct_pct": 14.67
+      "longest_correct_count": 16,
+      "longest_correct_pct": 12.12
     },
     "overall": {
-      "longest_correct_count": 121,
-      "longest_correct_pct": 21.65
+      "longest_correct_count": 126,
+      "longest_correct_pct": 20.45
     }
   },
   "minimal_pair_count": 24,
@@ -126,53 +128,27 @@
     "TWK-BIN-130",
     "TWK-BIN-131"
   ],
-  "spot_check_sample_path": "data/spot_check_sample_v2.md",
-  "spot_check_count": 41,
+  "spot_check_sample_path": "data/spot_check_sample_tkp_v21.md",
+  "spot_check_count": 15,
   "spot_check_ids": [
-    "TWK-NAS-108",
-    "TWK-NAS-116",
-    "TWK-NAS-138",
-    "TWK-NAS-149",
-    "TWK-NAS-150",
-    "TWK-NAS-154",
-    "TWK-NAS-159",
-    "TWK-NAS-163",
-    "TWK-NAS-168",
-    "TWK-NAS-169",
-    "TWK-NAS-170",
-    "TWK-INT-103",
-    "TWK-INT-118",
-    "TWK-INT-120",
-    "TWK-INT-126",
-    "TWK-INT-127",
-    "TWK-BEL-117",
-    "TWK-BEL-122",
-    "TWK-BEL-123",
-    "TWK-BEL-127",
-    "TWK-BEL-134",
-    "TWK-BEL-143",
-    "TWK-BEL-146",
-    "TWK-BEL-147",
-    "TWK-BIN-109",
-    "TWK-BIN-124",
-    "TWK-PIL-111",
-    "TWK-PIL-112",
-    "TWK-PIL-124",
-    "TWK-PIL-162",
-    "TWK-PIL-201",
-    "TWK-PIL-210",
-    "TWK-PIL-217",
-    "TWK-PIL-234",
-    "TWK-PIL-254",
-    "TWK-PIL-259",
-    "TWK-PIL-267",
-    "TWK-PIL-271",
-    "TWK-PIL-272",
-    "TWK-PIL-313",
-    "TWK-PIL-314"
+    "TKP-PP-103",
+    "TKP-SB-103",
+    "TKP-SB-104",
+    "TKP-TIK-102",
+    "TKP-TIK-103",
+    "TKP-TIK-104",
+    "TKP-TIK-105",
+    "TKP-TIK-106",
+    "TKP-TIK-107",
+    "TKP-TIK-108",
+    "TKP-TIK-110",
+    "TKP-PRO-110",
+    "TKP-PRO-111",
+    "TKP-PRO-112",
+    "TKP-PRO-113"
   ],
   "spot_check_status": "pending_user_review",
-  "qa_report_path": "data/qa_blind_solver_dhedi_report.md",
+  "qa_report_path": "data/qa_blind_solver_tkp_berasn_report.md",
   "validation": {
     "batch_errors": 0,
     "batch_warnings": 0,
