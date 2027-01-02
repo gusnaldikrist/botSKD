@@ -1,0 +1,443 @@
+{
+  "schema_version": "3.6",
+  "episode_id": "TKP-PP-001",
+  "domain": "TKP",
+  "subskill": "TKP-PP",
+  "sub_theme_name": "Pelayanan Publik",
+  "subskill_label": "TKP • Pelayanan Publik",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_sec": 104,
+    "platform_targets": [
+      "tiktok",
+      "youtube_shorts",
+      "instagram_reels"
+    ],
+    "layout": "portrait_equal_width_stacked_study_board",
+    "safe_zones_px": {
+      "top_margin": 154,
+      "bottom_margin": 298,
+      "left_padding": 48,
+      "right_padding_board": 48,
+      "right_padding_lower_panel": 48,
+      "inner_right_safe_px": 56
+    },
+    "zones_pct": {
+      "persistent_board_top": [
+        8.0,
+        50.5
+      ],
+      "analysis_panel_bottom": [
+        52.0,
+        84.5
+      ]
+    },
+    "equal_card_width": true
+  },
+  "pacing": {
+    "speech_rate_wpm": 150,
+    "announce_sub_theme": true,
+    "read_stem_verbatim": true,
+    "read_options_aloud": false,
+    "think_pause_sec": 4.0,
+    "stage_gap_sec": 0.4
+  },
+  "motion_policy": {
+    "mode": "minimal_explanatory_only",
+    "allowed_tools": [
+      "SOFT_HIGHLIGHT",
+      "DIM_AND_TAG",
+      "FOCUS_OUTLINE",
+      "CROSSFADE_PANEL"
+    ],
+    "transition_duration_sec": 0.3,
+    "disable_decorative_effects": true
+  },
+  "branding": {
+    "channel_name": "Langit Terang",
+    "watermark_text": "@langittterang",
+    "watermark_position": "top_right_board_header",
+    "watermark_opacity": 0.78,
+    "always_visible": true
+  },
+  "theme": {
+    "preset": "langit_terang",
+    "brand_sky": "#58B8F7",
+    "brand_sun": "#FBD878",
+    "canvas_bg": "#EAF6FE",
+    "surface_card": "#FCFCF4",
+    "border_subtle": "#CBE7FB",
+    "ink_primary": "#383732",
+    "ink_muted": "#5C6670",
+    "highlight_soft": "#FDE591",
+    "accent_context": "#0F6CBD",
+    "accent_win": "#059669",
+    "accent_near_miss": "#D97706",
+    "accent_dim_tag": "#C83E3B"
+  },
+  "typography_portrait_px": {
+    "badge_sub_theme": 22,
+    "stem_text": 29,
+    "option_text": 24,
+    "panel_heading": 28,
+    "panel_body": 25
+  },
+  "audio": {
+    "vo_file": "audio/TKP-PP-001_portrait_vo.wav",
+    "word_timestamps_file": "audio/TKP-PP-001_words.json",
+    "bgm_track": null,
+    "sfx_policy": "silent_or_soft_countdown_tick_only",
+    "voice_profile": {
+      "persona": "Tutor Bahasa Indonesia hangat, artikulatif, dan berenergi segar (~150 wpm, tidak monoton)",
+      "edge_tts_voice": "id-ID-ArdiNeural",
+      "edge_tts_rate": "+17%",
+      "edge_tts_pitch": "+0Hz",
+      "loudness_lufs": -16.0
+    }
+  },
+  "grounding": {
+    "theme_compass": "Ramah, ikut aturan dan batas tugas, cek data dulu, lalu layani sampai tuntas sekarang.",
+    "dominant_value": "Berorientasi Pelayanan",
+    "discriminator_axis": "Sumbu 3 (Batas Peran, Kewenangan & Jalur Resmi) & Sumbu 4 (Urgensi)",
+    "decision_tree_node": "Klaster 1 Q4",
+    "confidence_badge": "Aturan Baku",
+    "primary_ref": "UU ASN No. 20 Tahun 2023 • BerAKHLAK (Berorientasi Pelayanan)",
+    "citations": [
+      "[V025 | 2023 | 03:32]",
+      "[V025 | 2023 | 04:33]"
+    ]
+  },
+  "persistent_board": {
+    "always_visible_from_scene": "S2",
+    "sub_theme_badge": "TKP • Sub Tema: Pelayanan Publik",
+    "stem": "Anda bertugas sebagai petugas loket pelayanan terpadu yang sedang merekap laporan harian yang tenggatnya masih akhir pekan. Tiba-tiba seorang warga datang ke meja Anda dengan wajah kecewa karena berkas permohonannya tertunda sejak pagi. Bagaimana sikap Anda menghadapi situasi tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghentikan sejenak rekapitulasi laporan harian, menyapa warga dengan ramah, dan langsung melayani keluhan berkasnya sampai tuntas.",
+        "score": 5
+      },
+      {
+        "key": "B",
+        "text": "Meminta bantuan rekan loket sebelah yang sama-sama sibuk agar mau menangani keluhan warga tersebut sementara waktu.",
+        "score": 3
+      },
+      {
+        "key": "C",
+        "text": "Menyelesaikan rekapitulasi laporan harian terlebih dahulu supaya seluruh pekerjaan administrasi meja loket beres sebelum menerima aduan.",
+        "score": 4
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan warga untuk menunggu di ruang tunggu sambil mengisi buku tamu karena petugas loket sedang fokus menyusun laporan.",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan dengan nada datar bahwa seluruh antrean aduan baru dibuka kembali setelah jam istirahat siang selesai.",
+        "score": 1
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "phase": "soal_dan_opsi",
+      "type": "read_stem",
+      "start_sec": 0.0,
+      "end_sec": 19.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Soal TKP, sub tema Pelayanan Publik. Anda bertugas sebagai petugas loket pelayanan terpadu yang sedang merekap laporan harian yang tenggatnya masih akhir pekan. Tiba-tiba seorang warga datang ke meja Anda dengan wajah kecewa karena berkas permohonannya tertunda sejak pagi. Bagaimana sikap Anda menghadapi situasi tersebut?",
+      "board_state": {
+        "show_stem": true,
+        "show_options": false,
+        "stem_highlights": [],
+        "option_states": {}
+      },
+      "analysis_panel": {
+        "heading": "TKP • Pelayanan Publik",
+        "body": "Simak kasus soal secara utuh terlebih dahulu."
+      }
+    },
+    {
+      "id": "S2",
+      "phase": "soal_dan_opsi",
+      "type": "show_options_pause",
+      "start_sec": 19.0,
+      "end_sec": 31.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Baca pilihan A sampai E di layar. Jeda video bila butuh waktu, lalu kunci pilihanmu dalam empat detik.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": {
+            "status": "neutral"
+          },
+          "B": {
+            "status": "neutral"
+          },
+          "C": {
+            "status": "neutral"
+          },
+          "D": {
+            "status": "neutral"
+          },
+          "E": {
+            "status": "neutral"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Pilih Jawabanmu (A–E)",
+        "body": "Jeda video bila perlu waktu membaca lebih lama.",
+        "countdown_sec": 4,
+        "countdown_start_sec": 27.0
+      }
+    },
+    {
+      "id": "S3",
+      "phase": "eksekusi_framework",
+      "type": "stage1_compass",
+      "start_sec": 31.0,
+      "end_sec": 46.0,
+      "tool": "SOFT_HIGHLIGHT",
+      "vo_text": "Kunci Pelayanan Publik selalu sama: ramah, ikut batas tugas, dan layani tuntas sekarang. Di soal ini, peranmu petugas loket, laporan masih akhir pekan, sementara warga sudah menunggu. Targetmu jelas: layani keluhan warga langsung sekarang tanpa menunda.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          {
+            "phrase": "petugas loket pelayanan terpadu",
+            "trigger_word": "petugas"
+          },
+          {
+            "phrase": "tenggatnya masih akhir pekan",
+            "trigger_word": "akhir"
+          },
+          {
+            "phrase": "berkas permohonannya tertunda sejak pagi",
+            "trigger_word": "menunggu"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "neutral"
+          },
+          "B": {
+            "status": "neutral"
+          },
+          "C": {
+            "status": "neutral"
+          },
+          "D": {
+            "status": "neutral"
+          },
+          "E": {
+            "status": "neutral"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 1 • Kompas Pelayanan Publik",
+        "theme_compass": "Kunci arah: ramah, ikut batas tugas, cek data dulu, layani sampai tuntas sekarang.",
+        "question_signals": [
+          {
+            "label": "Peran",
+            "value": "Petugas loket — layani langsung sendiri"
+          },
+          {
+            "label": "Waktu",
+            "value": "Warga sekarang lebih mendesak daripada rekap akhir pekan"
+          }
+        ],
+        "action_target": "Target: layani keluhan warga langsung sekarang tanpa menunda."
+      }
+    },
+    {
+      "id": "S4",
+      "phase": "eksekusi_framework",
+      "type": "stage2_single_pass_triage",
+      "start_sec": 46.0,
+      "end_sec": 69.0,
+      "tool": "DIM_AND_TAG",
+      "vo_text": "Sekarang sapu berurutan dari A sampai E satu kali jalan dengan Tiga Saringan: Aturan, Solusi, dan Ketuntasan. Opsi A langsung melayani tuntas—simpan dulu. Opsi B melempar ke rekan yang sama sibuk—gagal solusi, coret. Opsi C berniat melayani setelah rekap beres—simpan sebagai pembanding. Opsi D hanya menyuruh menunggu tanpa kepastian—pasif, coret. Opsi E menolak dengan nada datar di jam kerja—gagal aturan layanan, coret.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "scan_order": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "stem_highlights": [
+          {
+            "phrase": "petugas loket pelayanan terpadu"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "keep_candidate",
+            "tag": "Simpan • Kandidat",
+            "trigger_word": "Opsi A"
+          },
+          "B": {
+            "status": "dimmed",
+            "tag": "Coret • Lempar tugas",
+            "trigger_word": "Opsi B"
+          },
+          "C": {
+            "status": "keep_candidate",
+            "tag": "Simpan • Pembanding",
+            "trigger_word": "Opsi C"
+          },
+          "D": {
+            "status": "dimmed",
+            "tag": "Coret • Pasif menunda",
+            "trigger_word": "Opsi D"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Coret • Tolak layanan",
+            "trigger_word": "Opsi E"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 2 • Sapu Sekali Jalan (A → E)",
+        "lens": "Lensa: Aturan • Solusi • Ketuntasan",
+        "triage_log": [
+          {
+            "key": "A",
+            "decision": "SIMPAN",
+            "note": "Langsung layani tuntas"
+          },
+          {
+            "key": "B",
+            "decision": "CORET",
+            "note": "Lempar tugas ke rekan sibuk"
+          },
+          {
+            "key": "C",
+            "decision": "SIMPAN",
+            "note": "Berniat layani, cek urutan"
+          },
+          {
+            "key": "D",
+            "decision": "CORET",
+            "note": "Menunggu tanpa kepastian"
+          },
+          {
+            "key": "E",
+            "decision": "CORET",
+            "note": "Menolak di jam kerja aktif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S5",
+      "phase": "eksekusi_framework",
+      "type": "stage3_duel_finalists",
+      "start_sec": 69.0,
+      "end_sec": 93.0,
+      "tool": "FOCUS_OUTLINE",
+      "vo_text": "Satu sapuan menyisakan A dan C. Keduanya sama-sama berniat membantu warga, tetapi C menunda sampai rekap beres, sedangkan A langsung melayani sekarang. Lihat kata kunci di soal: tugasmu petugas loket, rekap masih akhir pekan, sementara berkas warga tertunda sejak pagi. Dalam Pelayanan Publik, kebutuhan warga di depan meja mengalahkan pekerjaan yang tenggatnya masih longgar. Menunda warga membuat C turun ke Poin 4, sedangkan A langsung menuntaskan keluhan: Poin 5.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          {
+            "phrase": "tenggatnya masih akhir pekan",
+            "trigger_word": "akhir"
+          },
+          {
+            "phrase": "berkas permohonannya tertunda sejak pagi",
+            "trigger_word": "tertunda"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "focus_win",
+            "tag": "Poin 5 • Optimal",
+            "trigger_word": "Poin 5"
+          },
+          "B": {
+            "status": "dimmed",
+            "tag": "Coret"
+          },
+          "C": {
+            "status": "focus_near_miss",
+            "tag": "Poin 4 • Urutan keliru",
+            "trigger_word": "Poin 4"
+          },
+          "D": {
+            "status": "dimmed",
+            "tag": "Coret"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Coret"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 3 • Bandingkan A dan C",
+        "focus_badge": "Kunci: prioritas mendesak",
+        "option_contrast": "Beda inti: C membereskan rekap dulu — A langsung melayani warga sekarang.",
+        "stem_keyword_anchor": "Kata kunci soal: \"tenggatnya masih akhir pekan\" dan \"tertunda sejak pagi\"",
+        "trap_validation": "C terasa tertib, tetapi menunda warga yang sudah menunggu sejak pagi demi rekap longgar.",
+        "winner_diff": "A sesuai peran petugas loket: dahulukan kebutuhan warga yang mendesak sekarang."
+      }
+    },
+    {
+      "id": "S6",
+      "phase": "eksekusi_framework",
+      "type": "transfer_pattern_summary",
+      "start_sec": 93.0,
+      "end_sec": 104.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Bawa kompas Pelayanan Publik ini ke soal lain: jaga batas tugas dan dahulukan yang mendesak. Sebagai petugas loket, tunda kerja longgar dan layani warga sekarang.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": {
+            "status": "focus_win",
+            "tag": "Poin 5 • Kunci"
+          },
+          "B": {
+            "status": "dimmed",
+            "tag": "Poin 3"
+          },
+          "C": {
+            "status": "focus_near_miss",
+            "tag": "Poin 4"
+          },
+          "D": {
+            "status": "dimmed",
+            "tag": "Poin 2"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Poin 1"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 4 • Pola Pelayanan Publik",
+        "winner": "Kunci: Opsi A (Poin 5)",
+        "mnemonic": "Sebagai petugas loket, tunda kerja longgar dan layani warga sekarang.",
+        "confidence_badge": "Aturan Baku",
+        "primary_ref": "UU ASN No. 20/2023 • BerAKHLAK (Berorientasi Pelayanan)"
+      }
+    }
+  ]
+}

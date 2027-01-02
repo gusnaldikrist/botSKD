@@ -1,0 +1,298 @@
+{
+  "schema_version": "3.3",
+  "episode_id": "TWK-INT-101",
+  "domain": "TWK",
+  "subskill": "TWK-INT",
+  "sub_theme_name": "Integritas",
+  "subskill_label": "TWK • Integritas",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_sec": 104,
+    "platform_targets": ["tiktok", "youtube_shorts", "instagram_reels"],
+    "layout": "portrait_stacked_persistent_study_board",
+    "safe_zones_px": {
+      "top_margin": 170,
+      "bottom_margin": 325,
+      "left_padding": 48,
+      "right_padding_board": 48,
+      "right_padding_lower_panel": 140
+    },
+    "zones_pct": {
+      "persistent_board_top": [9, 57],
+      "analysis_panel_bottom": [58, 83]
+    }
+  },
+  "pacing": {
+    "speech_rate_wpm": 150,
+    "announce_sub_theme": true,
+    "read_stem_verbatim": true,
+    "read_options_aloud": false,
+    "think_pause_sec": 4.0,
+    "stage_gap_sec": 0.4
+  },
+  "motion_policy": {
+    "mode": "minimal_explanatory_only",
+    "allowed_tools": [
+      "SOFT_HIGHLIGHT",
+      "DIM_AND_TAG",
+      "FOCUS_OUTLINE",
+      "CROSSFADE_PANEL"
+    ],
+    "transition_duration_sec": 0.3,
+    "disable_decorative_effects": true
+  },
+  "branding": {
+    "channel_name": "Langit Terang",
+    "watermark_text": "@langittterang",
+    "watermark_position": "top_right_board_header",
+    "watermark_opacity": 0.78,
+    "always_visible": true
+  },
+  "theme": {
+    "preset": "langit_terang",
+    "brand_sky": "#58B8F7",
+    "brand_sun": "#FBD878",
+    "canvas_bg": "#EAF6FE",
+    "surface_card": "#FCFCF4",
+    "border_subtle": "#CBE7FB",
+    "ink_primary": "#383732",
+    "ink_muted": "#5C6670",
+    "highlight_soft": "#FDE591",
+    "accent_context": "#0F6CBD",
+    "accent_win": "#059669",
+    "accent_near_miss": "#D97706",
+    "accent_dim_tag": "#C83E3B"
+  },
+  "typography_portrait_px": {
+    "badge_sub_theme": 22,
+    "stem_text": 29,
+    "option_text": 24,
+    "panel_heading": 28,
+    "panel_body": 25
+  },
+  "audio": {
+    "vo_file": "audio/TWK-INT-101_portrait_vo.wav",
+    "word_timestamps_file": "audio/TWK-INT-101_words.json",
+    "bgm_track": null,
+    "sfx_policy": "silent_or_soft_countdown_tick_only"
+  },
+  "grounding": {
+    "theme_compass": "Uji syarat mutlak 9 nilai (Adil menuntut pemenuhan proporsional sesuai sasaran) dan ikuti ide pokok, bukan latar cerita.",
+    "dominant_value": "Sembilan Nilai Integritas (Nilai Adil & Keadilan Sosial)",
+    "discriminator_axis": "Klaster 4 Q4 (Keadilan Sosial dan Kebutuhan Dasar Kelompok Rentan)",
+    "decision_tree_node": "Klaster 4 Q4",
+    "confidence_badge": "Tips Cepat",
+    "primary_ref": "Tap MPR No. I/MPR/2003 (Butir Sila ke-5); UUD NRI Tahun 1945 Pasal 34",
+    "citations": ["[FOKUS TWK #52 | 33:57–37:50]"]
+  },
+  "persistent_board": {
+    "always_visible_from_scene": "S2",
+    "sub_theme_badge": "TWK • Sub Tema: Integritas",
+    "stem": "Pemerintah secara resmi menginisiasi program Makan Bergizi Gratis (MBG) yang ditargetkan bagi anak-anak sekolah, balita, dan ibu hamil di seluruh pelosok Indonesia. Program ini bertujuan untuk mengatasi masalah stunting dan meningkatkan kecerdasan bangsa. Program Makan Bergizi Gratis (MBG) merupakan implementasi nilai keadilan di Pancasila karena...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memastikan pemerataan pembangunan di seluruh wilayah Indonesia",
+        "is_correct": false
+      },
+      {
+        "key": "B",
+        "text": "Memberikan jaminan kebutuhan dasar bagi kelompok rentan",
+        "is_correct": true
+      },
+      {
+        "key": "C",
+        "text": "Memberikan jaminan sosial secara adil dan merata bagi masyarakat kurang mampu",
+        "is_correct": false
+      },
+      {
+        "key": "D",
+        "text": "Memberikan jaminan atas hak asasi manusia bagi kelompok rentan",
+        "is_correct": false
+      },
+      {
+        "key": "E",
+        "text": "Mengatasi masalah stunting bagi anak sekolah, balita, dan ibu hamil",
+        "is_correct": false
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "phase": "soal_dan_opsi",
+      "type": "read_stem",
+      "start_sec": 0.0,
+      "end_sec": 21.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Soal TWK, sub tema Integritas. Pemerintah secara resmi menginisiasi program Makan Bergizi Gratis (MBG) yang ditargetkan bagi anak-anak sekolah, balita, dan ibu hamil di seluruh pelosok Indonesia. Program ini bertujuan untuk mengatasi masalah stunting dan meningkatkan kecerdasan bangsa. Program Makan Bergizi Gratis (MBG) merupakan implementasi nilai keadilan di Pancasila karena...",
+      "board_state": {
+        "show_stem": true,
+        "show_options": false,
+        "stem_highlights": [],
+        "option_states": {}
+      },
+      "analysis_panel": {
+        "heading": "TWK • Integritas",
+        "body": "Simak konteks soal secara utuh terlebih dahulu."
+      }
+    },
+    {
+      "id": "S2",
+      "phase": "soal_dan_opsi",
+      "type": "show_options_pause",
+      "start_sec": 21.0,
+      "end_sec": 32.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Baca pilihan A sampai E di layar. Jeda video bila butuh waktu, lalu kunci pilihanmu dalam empat detik.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": { "status": "neutral" },
+          "B": { "status": "neutral" },
+          "C": { "status": "neutral" },
+          "D": { "status": "neutral" },
+          "E": { "status": "neutral" }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Pilih Jawabanmu (A–E)",
+        "body": "Jeda video bila perlu waktu membaca lebih lama.",
+        "countdown_sec": 4,
+        "countdown_start_sec": 28.0
+      }
+    },
+    {
+      "id": "S3",
+      "phase": "eksekusi_framework",
+      "type": "stage1_compass",
+      "start_sec": 32.0,
+      "end_sec": 47.0,
+      "tool": "SOFT_HIGHLIGHT",
+      "vo_text": "Kunci arah Integritas selalu menguji syarat nilai dan ide pokok pertanyaan, bukan sekadar latar cerita. Di soal ini, sasarannya anak sekolah, balita, dan ibu hamil. Pertanyaannya menuntut alasan nilai keadilan Pancasila. Jadi target kita jelas: cari dasar pemenuhan kebutuhan pokok yang tepat sasaran.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          { "phrase": "anak-anak sekolah, balita, dan ibu hamil", "trigger_word": "balita" },
+          { "phrase": "implementasi nilai keadilan di Pancasila", "trigger_word": "keadilan" }
+        ],
+        "option_states": {
+          "A": { "status": "neutral" },
+          "B": { "status": "neutral" },
+          "C": { "status": "neutral" },
+          "D": { "status": "neutral" },
+          "E": { "status": "neutral" }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 1 • Kompas Integritas",
+        "theme_compass": "Kunci Arah: Uji syarat mutlak 9 nilai (Adil proporsional sesuai sasaran) dan ikuti ide pokok soal.",
+        "question_signals": [
+          { "label": "Sasaran", "value": "Anak sekolah, balita, dan ibu hamil" },
+          { "label": "Fokus Soal", "value": "Landasan nilai keadilan Pancasila" }
+        ],
+        "action_target": "Target: Pemenuhan kebutuhan dasar gizi yang pas untuk kelompok sasaran."
+      }
+    },
+    {
+      "id": "S4",
+      "phase": "eksekusi_framework",
+      "type": "stage2_single_pass_triage",
+      "start_sec": 47.0,
+      "end_sec": 71.0,
+      "tool": "DIM_AND_TAG",
+      "vo_text": "Sekarang sapu berurutan dari A sampai E satu kali jalan untuk membuang opsi melenceng. Opsi A membahas pemerataan pembangunan fisik—melebar dari gizi, coret. Opsi B menjamin kebutuhan dasar kelompok rentan—cocok sasaran, simpan. Opsi C menyebut jaminan sosial bagi warga kurang mampu—dekat keadilan, simpan sebagai pembanding. Opsi D masuk ke hak asasi manusia Sila kedua—beda nilai, coret. Opsi E hanya mengulang tujuan stunting di teks—bukan landasan nilai, coret.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "scan_order": ["A", "B", "C", "D", "E"],
+        "stem_highlights": [
+          { "phrase": "implementasi nilai keadilan di Pancasila" }
+        ],
+        "option_states": {
+          "A": { "status": "dimmed", "tag": "Coret • Melebar fisik", "trigger_word": "Opsi A" },
+          "B": { "status": "keep_candidate", "tag": "Simpan • Kebutuhan dasar", "trigger_word": "Opsi B" },
+          "C": { "status": "keep_candidate", "tag": "Simpan • Pembanding", "trigger_word": "Opsi C" },
+          "D": { "status": "dimmed", "tag": "Coret • Ranah Sila 2", "trigger_word": "Opsi D" },
+          "E": { "status": "dimmed", "tag": "Coret • Ulang teks soal", "trigger_word": "Opsi E" }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 2 • Sapu Sekali Jalan (A → E)",
+        "lens": "Lensa: Kesesuaian Nilai • Sasaran • Anti-Ulang Teks",
+        "triage_log": [
+          { "key": "A", "decision": "CORET", "note": "Melebar ke pembangunan fisik" },
+          { "key": "B", "decision": "SIMPAN", "note": "Kebutuhan dasar kelompok rentan" },
+          { "key": "C", "decision": "SIMPAN", "note": "Nuansa adil, cek sasarannya" },
+          { "key": "D", "decision": "CORET", "note": "Melenceng ke HAM Sila 2" },
+          { "key": "E", "decision": "CORET", "note": "Hanya mengulang tujuan teknis" }
+        ]
+      }
+    },
+    {
+      "id": "S5",
+      "phase": "eksekusi_framework",
+      "type": "stage3_duel_finalists",
+      "start_sec": 71.0,
+      "end_sec": 92.0,
+      "tool": "FOCUS_OUTLINE",
+      "vo_text": "Dari satu sapuan, tersisa B dan C. Banyak peserta memilih C karena kata adil, merata, dan jaminan sosial terasa sangat meyakinkan. Uji dengan Klaster Empat Q4: apakah program ini hanya menyasar warga miskin, atau kebutuhan gizi kelompok rentan? Soal menyasar seluruh anak sekolah, balita, dan ibu hamil. Jaminan kebutuhan dasar kelompok rentan di Opsi B jauh lebih presisi.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          { "phrase": "anak-anak sekolah, balita, dan ibu hamil" }
+        ],
+        "option_states": {
+          "A": { "status": "dimmed", "tag": "Coret" },
+          "B": { "status": "focus_win", "tag": "Kunci • Kebutuhan dasar", "trigger_word": "Opsi B" },
+          "C": { "status": "focus_runner_up", "tag": "Gugur • Terlalu sempit", "trigger_word": "Opsi C" },
+          "D": { "status": "dimmed", "tag": "Coret" },
+          "E": { "status": "dimmed", "tag": "Coret" }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 3 • Adu 2 Finalis (B & C)",
+        "node_code": "Klaster 4 Q4",
+        "question": "Bantuan kemiskinan atau kebutuhan dasar kelompok rentan?",
+        "selected_branch": "KEBUTUHAN DASAR → Menyasar pelajar, balita, dan ibu hamil",
+        "trap_validation": "C memikat lewat kata adil dan merata, tetapi menyempitkan sasaran ke warga kurang mampu saja.",
+        "winner_diff": "B tepat menjamin kebutuhan dasar gizi bagi seluruh kelompok rentan di narasi soal."
+      }
+    },
+    {
+      "id": "S6",
+      "phase": "eksekusi_framework",
+      "type": "transfer_pattern_summary",
+      "start_sec": 92.0,
+      "end_sec": 104.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Catat tips cepat ini untuk soal Integritas serupa: cocokkan sasaran persis di narasi soal dan hindari opsi pengulang teks. Keadilan program gizi menyasar pemenuhan kebutuhan dasar kelompok rentan, bukan sekadar jaminan sosial.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": { "status": "dimmed", "tag": "Gugur" },
+          "B": { "status": "focus_win", "tag": "Kunci Jawaban" },
+          "C": { "status": "focus_runner_up", "tag": "Pengecoh Kuat" },
+          "D": { "status": "dimmed", "tag": "Gugur" },
+          "E": { "status": "dimmed", "tag": "Gugur" }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 4 • Pola Integritas",
+        "winner": "Kunci: Opsi B",
+        "mnemonic": "Keadilan program gizi menyasar pemenuhan kebutuhan dasar kelompok rentan, bukan sekadar jaminan sosial.",
+        "confidence_badge": "Tips Cepat",
+        "primary_ref": "Tap MPR No. I/MPR/2003 (Sila ke-5) • UUD NRI 1945 Pasal 34"
+      }
+    }
+  ]
+}

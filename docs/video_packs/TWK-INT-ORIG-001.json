@@ -1,0 +1,446 @@
+{
+  "schema_version": "3.6",
+  "episode_id": "TWK-INT-ORIG-001",
+  "domain": "TWK",
+  "subskill": "TWK-INT",
+  "sub_theme_name": "Integritas",
+  "subskill_label": "TWK • Integritas",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_sec": 118,
+    "platform_targets": [
+      "tiktok",
+      "youtube_shorts",
+      "instagram_reels"
+    ],
+    "layout": "portrait_equal_width_stacked_study_board",
+    "safe_zones_px": {
+      "top_margin": 154,
+      "bottom_margin": 298,
+      "left_padding": 48,
+      "right_padding_board": 48,
+      "right_padding_lower_panel": 48,
+      "inner_right_safe_px": 56
+    },
+    "zones_pct": {
+      "persistent_board_top": [
+        8.0,
+        50.5
+      ],
+      "analysis_panel_bottom": [
+        52.0,
+        84.5
+      ]
+    },
+    "equal_card_width": true
+  },
+  "pacing": {
+    "speech_rate_wpm": 150,
+    "announce_sub_theme": true,
+    "read_stem_verbatim": true,
+    "read_options_aloud": false,
+    "think_pause_sec": 4.0,
+    "stage_gap_sec": 0.4
+  },
+  "motion_policy": {
+    "mode": "minimal_explanatory_only",
+    "allowed_tools": [
+      "SOFT_HIGHLIGHT",
+      "DIM_AND_TAG",
+      "FOCUS_OUTLINE",
+      "CROSSFADE_PANEL"
+    ],
+    "transition_duration_sec": 0.3,
+    "disable_decorative_effects": true
+  },
+  "branding": {
+    "channel_name": "Langit Terang",
+    "watermark_text": "@langittterang",
+    "watermark_position": "top_right_board_header",
+    "watermark_opacity": 0.78,
+    "always_visible": true
+  },
+  "theme": {
+    "preset": "langit_terang",
+    "brand_sky": "#58B8F7",
+    "brand_sun": "#FBD878",
+    "canvas_bg": "#EAF6FE",
+    "surface_card": "#FCFCF4",
+    "border_subtle": "#CBE7FB",
+    "ink_primary": "#383732",
+    "ink_muted": "#5C6670",
+    "highlight_soft": "#FDE591",
+    "accent_context": "#0F6CBD",
+    "accent_win": "#059669",
+    "accent_near_miss": "#D97706",
+    "accent_dim_tag": "#C83E3B"
+  },
+  "typography_portrait_px": {
+    "badge_sub_theme": 22,
+    "stem_text": 29,
+    "option_text": 24,
+    "panel_heading": 28,
+    "panel_body": 25
+  },
+  "audio": {
+    "vo_file": "audio/TWK-INT-ORIG-001_portrait_vo.wav",
+    "word_timestamps_file": "audio/TWK-INT-ORIG-001_words.json",
+    "bgm_track": null,
+    "sfx_policy": "silent_or_soft_countdown_tick_only",
+    "voice_profile": {
+      "persona": "Tutor Bahasa Indonesia hangat, artikulatif, dan berenergi segar (~150 wpm, tidak monoton)",
+      "edge_tts_voice": "id-ID-ArdiNeural",
+      "edge_tts_rate": "+17%",
+      "edge_tts_pitch": "+0Hz",
+      "loudness_lufs": -16.0
+    }
+  },
+  "grounding": {
+    "theme_compass": "Uji syarat mutlak 9 nilai (Berani butuh bahaya; Adil butuh wewenang memutus; Sederhana butuh pembanding biaya; Disiplin taat aturan; Jujur keterbukaan fakta) dan ikuti ide pokok.",
+    "dominant_value": "Sembilan Nilai Integritas (Nilai Etos Kerja: Sederhana)",
+    "discriminator_axis": "Klaster 2 Q4 & Sumbu 6 (Gerbang Syarat Perlu 9 Nilai Integritas + Ide Pokok)",
+    "decision_tree_node": "Klaster 2 Q4",
+    "confidence_badge": "Aturan Baku",
+    "primary_ref": "Sembilan Nilai Integritas KPK (Disiplin, Jujur, Tanggung Jawab, Mandiri, Kerja Keras, Sederhana, Berani, Adil, Peduli)",
+    "source_question_id": "TWK-INT-002",
+    "distractor_design": {
+      "A": "Terkecoh latar awal — Disiplin taat jadwal rapat benar sebagai latar, bukan ide pokok pilihan hemat",
+      "B": "Nilai positif tanpa syarat mutlak — Berani menuntut ancaman atau bahaya nyata",
+      "C": "Kunci — Sederhana memenuhi syarat pembanding biaya (berhak bisnis, memilih ekonomi)",
+      "D": "Nilai positif tanpa syarat mutlak — Adil menuntut wewenang memutus perkara antarpihak",
+      "E": "Salah fokus nilai — Jujur menguji keterbukaan fakta atau tolak suap, bukan pilihan hidup hemat"
+    },
+    "citations": [
+      "Soal Orisinal Langit Terang (pola Klaster 2 Q4 & 08_PLAYBOOK_DISKRIMINATOR_OPSI_TWK.md)"
+    ]
+  },
+  "persistent_board": {
+    "always_visible_from_scene": "S2",
+    "sub_theme_badge": "TWK • Sub Tema: Integritas",
+    "stem": "Saat bertugas menghadiri rapat koordinasi nasional, Bu Rina berhak memakai tiket pesawat kelas bisnis dan hotel bintang lima sesuai pagu perjalanan kantor. Meski demikian, ia memilih tiket kelas ekonomi serta penginapan berbiaya jauh lebih rendah agar dana publik tetap hemat sambil menuntaskan agenda rapat. Sikap integritas apa yang paling jelas tampak dari keputusan Bu Rina?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Disiplin sebab ia hadir penuh mengikuti rangkaian rapat kerja tepat sesuai aturan jadwal dinas.",
+        "is_correct": false
+      },
+      {
+        "key": "B",
+        "text": "Berani karena ia mengambil keputusan yang berbeda dari kebiasaan perjalanan dinas pejabat lain.",
+        "is_correct": false
+      },
+      {
+        "key": "C",
+        "text": "Sederhana sebab ia rela turun ke kelas ekonomi demi berhemat walau pagu kelas bisnis tersedia.",
+        "is_correct": true
+      },
+      {
+        "key": "D",
+        "text": "Adil sebab ia menyamakan fasilitas perjalanannya dengan standar pegawai biasa agar tidak istimewa.",
+        "is_correct": false
+      },
+      {
+        "key": "E",
+        "text": "Jujur sebab ia tidak mengambil keuntungan pribadi dari selisih harga tiket bisnis dan ekonomi.",
+        "is_correct": false
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "phase": "soal_dan_opsi",
+      "type": "read_stem",
+      "start_sec": 0.0,
+      "end_sec": 22.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Soal TWK, sub tema Integritas. Saat bertugas menghadiri rapat koordinasi nasional, Bu Rina berhak memakai tiket pesawat kelas bisnis dan hotel bintang lima sesuai pagu perjalanan kantor. Meski demikian, ia memilih tiket kelas ekonomi serta penginapan berbiaya jauh lebih rendah agar dana publik tetap hemat sambil menuntaskan agenda rapat. Sikap integritas apa yang paling jelas tampak dari keputusan Bu Rina?",
+      "board_state": {
+        "show_stem": true,
+        "show_options": false,
+        "stem_highlights": [],
+        "option_states": {}
+      },
+      "analysis_panel": {
+        "heading": "TWK • Integritas",
+        "body": "Simak konteks soal secara utuh terlebih dahulu."
+      }
+    },
+    {
+      "id": "S2",
+      "phase": "soal_dan_opsi",
+      "type": "show_options_pause",
+      "start_sec": 22.0,
+      "end_sec": 33.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Baca pilihan A sampai E di layar. Jeda video bila butuh waktu, lalu kunci pilihanmu dalam empat detik.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": {
+            "status": "neutral"
+          },
+          "B": {
+            "status": "neutral"
+          },
+          "C": {
+            "status": "neutral"
+          },
+          "D": {
+            "status": "neutral"
+          },
+          "E": {
+            "status": "neutral"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Pilih Jawabanmu (A–E)",
+        "body": "Jeda video bila perlu waktu membaca lebih lama.",
+        "countdown_sec": 4,
+        "countdown_start_sec": 29.0
+      }
+    },
+    {
+      "id": "S3",
+      "phase": "eksekusi_framework",
+      "type": "stage1_compass",
+      "start_sec": 33.0,
+      "end_sec": 53.0,
+      "tool": "SOFT_HIGHLIGHT",
+      "vo_text": "Kunci arah Integritas memakai Gerbang Syarat Mutlak sembilan nilai: Berani butuh bahaya, Adil butuh wewenang memutus, Sederhana butuh pembanding biaya, Disiplin berarti taat aturan. Di soal ini, ada hak kelas bisnis dan hotel bintang lima dibandingkan pilihan kelas ekonomi yang lebih murah. Target kita: cari nilai yang syarat mutlaknya terpenuhi di ide pokok.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          {
+            "phrase": "kelas bisnis dan hotel bintang lima",
+            "trigger_word": "bisnis"
+          },
+          {
+            "phrase": "kelas ekonomi serta penginapan berbiaya jauh lebih rendah",
+            "trigger_word": "murah"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "neutral"
+          },
+          "B": {
+            "status": "neutral"
+          },
+          "C": {
+            "status": "neutral"
+          },
+          "D": {
+            "status": "neutral"
+          },
+          "E": {
+            "status": "neutral"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 1 • Kompas 9 Nilai Integritas",
+        "theme_compass": "Syarat Mutlak: Berani (bahaya) • Adil (putus perkara) • Sederhana (banding biaya) • Disiplin (taat aturan) • Jujur (buka fakta).",
+        "question_signals": [
+          {
+            "label": "Pembanding Biaya",
+            "value": "Hak kelas bisnis dibandingkan pilih kelas ekonomi"
+          },
+          {
+            "label": "Ide Pokok",
+            "value": "Memilih lebih murah agar anggaran hemat"
+          }
+        ],
+        "action_target": "Target: Pilih nilai integritas yang syarat mutlaknya hadir nyata di ide pokok."
+      }
+    },
+    {
+      "id": "S4",
+      "phase": "eksekusi_framework",
+      "type": "stage2_single_pass_triage",
+      "start_sec": 53.0,
+      "end_sec": 83.0,
+      "tool": "DIM_AND_TAG",
+      "vo_text": "Sekarang cek berurutan dari A sampai E memakai ciri wajib tiap nilai. Opsi A disiplin berarti taat aturan jadwal — simpan dulu sebagai pembanding. Opsi B berani menuntut adanya ancaman atau bahaya — tidak ada bahaya di soal, coret. Opsi C sederhana menuntut pembanding biaya lebih murah — syarat terpenuhi penuh, simpan sebagai kandidat kuat. Opsi D adil menuntut wewenang memutus hak antarpihak — bukan tentang menyamakan tiket sendiri, coret. Opsi E jujur menguji buka fakta atau tolak suap — cerita fokus pada memilih hidup hemat, coret.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "scan_order": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "stem_highlights": [
+          {
+            "phrase": "kelas ekonomi serta penginapan berbiaya jauh lebih rendah"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "keep_candidate",
+            "tag": "Simpan • Taat aturan",
+            "trigger_word": "Opsi A"
+          },
+          "B": {
+            "status": "dimmed",
+            "tag": "Coret • Tanpa bahaya",
+            "trigger_word": "Opsi B"
+          },
+          "C": {
+            "status": "keep_candidate",
+            "tag": "Simpan • Banding biaya",
+            "trigger_word": "Opsi C"
+          },
+          "D": {
+            "status": "dimmed",
+            "tag": "Coret • Tanpa putusan",
+            "trigger_word": "Opsi D"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Coret • Bukan uji fakta",
+            "trigger_word": "Opsi E"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 2 • Uji Syarat Mutlak (A → E)",
+        "lens": "Lensa: Gerbang Syarat Perlu 9 Nilai Integritas",
+        "triage_log": [
+          {
+            "key": "A",
+            "decision": "SIMPAN",
+            "note": "Disiplin = taat aturan, cek ide pokok"
+          },
+          {
+            "key": "B",
+            "decision": "CORET",
+            "note": "Berani butuh bahaya atau ancaman"
+          },
+          {
+            "key": "C",
+            "decision": "SIMPAN",
+            "note": "Sederhana butuh pembanding biaya"
+          },
+          {
+            "key": "D",
+            "decision": "CORET",
+            "note": "Adil butuh wewenang memutus pihak"
+          },
+          {
+            "key": "E",
+            "decision": "CORET",
+            "note": "Jujur fokus buka fakta atau tolak suap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S5",
+      "phase": "eksekusi_framework",
+      "type": "stage3_duel_finalists",
+      "start_sec": 83.0,
+      "end_sec": 106.0,
+      "tool": "FOCUS_OUTLINE",
+      "vo_text": "Sekarang bandingkan beda inti A dan C. Disiplin berarti taat aturan jadwal, sedangkan Sederhana mewajibkan adanya pembanding biaya atau gaya hidup. Lihat kata kunci utama di soal: berhak kelas bisnis dan hotel bintang lima, namun memilih kelas ekonomi berbiaya jauh lebih rendah. Memakai fasilitas mahal pun sebenarnya masih sesuai aturan dinas, jadi Disiplin hanya latar. Pilihan hidup bersahaja mengunci jawaban pada Opsi C, Sederhana.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          {
+            "phrase": "kelas bisnis dan hotel bintang lima",
+            "trigger_word": "bisnis"
+          },
+          {
+            "phrase": "kelas ekonomi serta penginapan berbiaya jauh lebih rendah",
+            "trigger_word": "ekonomi"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "focus_runner_up",
+            "tag": "Gugur • Hanya latar",
+            "trigger_word": "Disiplin"
+          },
+          "B": {
+            "status": "dimmed",
+            "tag": "Coret"
+          },
+          "C": {
+            "status": "focus_win",
+            "tag": "Kunci • Sederhana",
+            "trigger_word": "Opsi C"
+          },
+          "D": {
+            "status": "dimmed",
+            "tag": "Coret"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Coret"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 3 • Bandingkan C dan A",
+        "focus_badge": "Kunci: pembanding biaya",
+        "option_contrast": "Beda inti: A sekadar taat jadwal — C sadar memilih fasilitas jauh lebih murah.",
+        "stem_keyword_anchor": "Kata kunci soal: \"kelas bisnis dan hotel bintang lima\" dibandingkan \"kelas ekonomi berbiaya rendah\"",
+        "trap_validation": "Disiplin (A) terasa benar, tetapi memilih fasilitas mahal pun sebenarnya masih sesuai aturan dinas.",
+        "winner_diff": "Sederhana (C) cocok dengan kata kunci pembanding biaya: berhak mahal, sadar memilih bersahaja."
+      }
+    },
+    {
+      "id": "S6",
+      "phase": "eksekusi_framework",
+      "type": "transfer_pattern_summary",
+      "start_sec": 106.0,
+      "end_sec": 118.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Bawa aturan baku Integritas ini ke soal lain: cek syarat mutlak nilainya dulu. Ada pembanding biaya masuk Sederhana, taat aturan tanpa pembanding masuk Disiplin, ada bahaya masuk Berani.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": {
+            "status": "focus_runner_up",
+            "tag": "Pengecoh Kuat"
+          },
+          "B": {
+            "status": "dimmed",
+            "tag": "Gugur"
+          },
+          "C": {
+            "status": "focus_win",
+            "tag": "Kunci Jawaban"
+          },
+          "D": {
+            "status": "dimmed",
+            "tag": "Gugur"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Gugur"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 4 • Pola 9 Nilai Integritas",
+        "winner": "Kunci: Opsi C (Sederhana)",
+        "mnemonic": "Ada pembanding biaya masuk sederhana. Taat aturan tanpa pembanding masuk disiplin. Ada ancaman masuk berani.",
+        "confidence_badge": "Aturan Baku",
+        "primary_ref": "9 Nilai Integritas KPK • Syarat Mutlak Nilai"
+      }
+    }
+  ]
+}

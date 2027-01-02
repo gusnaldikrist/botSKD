@@ -1,0 +1,458 @@
+{
+  "schema_version": "3.6",
+  "episode_id": "TWK-NAS-ORIG-002",
+  "domain": "TWK",
+  "subskill": "TWK-NAS",
+  "sub_theme_name": "Nasionalisme",
+  "subskill_label": "TWK • Nasionalisme",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_sec": 127,
+    "platform_targets": [
+      "tiktok",
+      "youtube_shorts",
+      "instagram_reels"
+    ],
+    "layout": "portrait_equal_width_stacked_study_board",
+    "equal_card_width": true,
+    "safe_zones_px": {
+      "top_margin": 154,
+      "bottom_margin": 298,
+      "left_padding": 48,
+      "right_padding_board": 48,
+      "right_padding_lower_panel": 48,
+      "inner_right_safe_px": 56
+    },
+    "zones_pct": {
+      "persistent_board_top": [
+        8.0,
+        50.5
+      ],
+      "analysis_panel_bottom": [
+        52.0,
+        84.5
+      ]
+    }
+  },
+  "pacing": {
+    "speech_rate_wpm": 150,
+    "announce_sub_theme": true,
+    "read_stem_verbatim": true,
+    "read_options_aloud": false,
+    "think_pause_sec": 4.0,
+    "stage_gap_sec": 0.4
+  },
+  "motion_policy": {
+    "mode": "minimal_explanatory_only",
+    "allowed_tools": [
+      "SOFT_HIGHLIGHT",
+      "DIM_AND_TAG",
+      "FOCUS_OUTLINE",
+      "CROSSFADE_PANEL"
+    ],
+    "transition_duration_sec": 0.3,
+    "disable_decorative_effects": true
+  },
+  "branding": {
+    "channel_name": "Langit Terang",
+    "watermark_text": "@langittterang",
+    "watermark_position": "top_right_board_header",
+    "watermark_opacity": 0.78,
+    "always_visible": true
+  },
+  "theme": {
+    "preset": "langit_terang",
+    "brand_sky": "#58B8F7",
+    "brand_sun": "#FBD878",
+    "canvas_bg": "#EAF6FE",
+    "surface_card": "#FCFCF4",
+    "border_subtle": "#CBE7FB",
+    "ink_primary": "#383732",
+    "ink_muted": "#5C6670",
+    "highlight_soft": "#FDE591",
+    "accent_context": "#0F6CBD",
+    "accent_win": "#059669",
+    "accent_near_miss": "#D97706",
+    "accent_dim_tag": "#C83E3B"
+  },
+  "typography_portrait_px": {
+    "badge_sub_theme": 22,
+    "stem_text": 29,
+    "option_text": 24,
+    "panel_heading": 28,
+    "panel_body": 25
+  },
+  "audio": {
+    "vo_file": "audio/TWK-NAS-ORIG-002_portrait_vo.wav",
+    "word_timestamps_file": "audio/TWK-NAS-ORIG-002_words.json",
+    "bgm_track": null,
+    "sfx_policy": "silent_or_soft_countdown_tick_only",
+    "voice_profile": {
+      "persona": "Tutor Bahasa Indonesia hangat, artikulatif, dan berenergi segar (~150 wpm, tidak monoton)",
+      "edge_tts_voice": "id-ID-ArdiNeural",
+      "edge_tts_rate": "+17%",
+      "edge_tts_pitch": "+0Hz",
+      "loudness_lufs": -16.0
+    }
+  },
+  "grounding": {
+    "theme_compass": "Cek empat urutan sikap dari yang paling tinggi: berkorban melebihi tugas (patriotisme), tugas profesi (bela negara), simbol resmi negara (nasionalisme), lalu produk lokal atau jaga wilayah (cinta tanah air).",
+    "dominant_value": "Patriotisme dalam Urutan Empat Sikap Kebangsaan",
+    "discriminator_axis": "Klaster 1 Q1 (Pengorbanan Harta dan Waktu Pribadi Melampaui Batas Kewajiban Profesi)",
+    "decision_tree_node": "Klaster 1 Q1",
+    "confidence_badge": "Tips Cepat",
+    "primary_ref": "Urutan Empat Sikap Kebangsaan (Patriotisme dan Bela Negara) • Modul Nasionalisme botSKD",
+    "source_question_id": "TWK-NAS-010",
+    "distractor_design": {
+      "A": "Terkecoh latar awal cerita — mengambil profesi perawat puskesmas pada hari kerja, padahal aksi puncaknya berlangsung di luar jam tugas resmi",
+      "B": "Salah kamar konsep kembar — memilih cinta tanah air di urutan paling dasar untuk kepedulian wilayah, belum menangkap pengorbanan pribadi",
+      "C": "Kunci — memenuhi syarat puncak patriotisme karena merelakan uang tabungan dan hari libur melampaui batas tugas resminya",
+      "D": "Salah kamar konsep kembar — berhenti pada unsur bahasa Indonesia sebagai simbol negara tanpa menangkap pengorbanan biaya dan waktu pribadi",
+      "E": "Nilai positif tanpa syarat mutlak — menganggap pengorbanan sukarela di hari libur sekadar kewajiban rutin warga negara"
+    },
+    "citations": [
+      "[Part #12 | 08:18]",
+      "[Part #12 | 10:26]",
+      "[Part #12 | 12:54]",
+      "[Part #35 | 02:42]",
+      "Soal Orisinal Langit Terang (modifikasi pola HOTS TWK-NAS-010)"
+    ]
+  },
+  "persistent_board": {
+    "always_visible_from_scene": "S2",
+    "sub_theme_badge": "TWK • Sub tema: Nasionalisme",
+    "stem": "Salma bekerja sebagai perawat puskesmas di sebuah pulau kecil pada hari kerja. Setiap hari Minggu, di luar jam tugas resminya, ia menyewa perahu memakai uang tabungan sendiri untuk mendampingi anak-anak pesisir belajar membaca bahasa Indonesia. Berdasarkan urutan sikap kebangsaan, tindakan Salma tersebut paling tepat mencerminkan...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bela negara karena Salma bekerja sebagai perawat puskesmas yang mengabdi bagi warga di pulau kecil.",
+        "is_correct": false
+      },
+      {
+        "key": "B",
+        "text": "Cinta tanah air karena Salma menaruh perhatian besar terhadap kemajuan anak-anak di wilayah pesisir.",
+        "is_correct": false
+      },
+      {
+        "key": "C",
+        "text": "Patriotisme karena Salma merelakan uang tabungan dan hari liburnya melampaui batas tugas resminya.",
+        "is_correct": true
+      },
+      {
+        "key": "D",
+        "text": "Nasionalisme karena Salma membimbing anak-anak pesisir agar terampil membaca dalam bahasa Indonesia.",
+        "is_correct": false
+      },
+      {
+        "key": "E",
+        "text": "Kesadaran berbangsa karena Salma menunaikan kewajiban rutin sebagai warga negara di pulau kecil tersebut.",
+        "is_correct": false
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "phase": "soal_dan_opsi",
+      "type": "read_stem",
+      "start_sec": 0.0,
+      "end_sec": 22.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Soal TWK, sub tema Nasionalisme. Salma bekerja sebagai perawat puskesmas di sebuah pulau kecil pada hari kerja. Setiap hari Minggu, di luar jam tugas resminya, ia menyewa perahu memakai uang tabungan sendiri untuk mendampingi anak-anak pesisir belajar membaca bahasa Indonesia. Berdasarkan urutan sikap kebangsaan, tindakan Salma tersebut paling tepat mencerminkan...",
+      "board_state": {
+        "show_stem": true,
+        "show_options": false,
+        "stem_highlights": [],
+        "option_states": {}
+      },
+      "analysis_panel": {
+        "heading": "TWK • Nasionalisme",
+        "body": "Simak cerita soal ini sampai selesai."
+      }
+    },
+    {
+      "id": "S2",
+      "phase": "soal_dan_opsi",
+      "type": "show_options_pause",
+      "start_sec": 22.0,
+      "end_sec": 36.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Baca pilihan A sampai E di layar. Jika butuh waktu lebih lama, kamu bisa menjeda videonya dulu. Kalau sudah siap, pilih jawabanmu dalam empat detik.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": {
+            "status": "neutral"
+          },
+          "B": {
+            "status": "neutral"
+          },
+          "C": {
+            "status": "neutral"
+          },
+          "D": {
+            "status": "neutral"
+          },
+          "E": {
+            "status": "neutral"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Pilih jawabanmu (A sampai E)",
+        "body": "Ambil waktu kalau perlu — kamu bisa menjeda videonya dulu.",
+        "countdown_sec": 4,
+        "countdown_start_sec": 32.0
+      }
+    },
+    {
+      "id": "S3",
+      "phase": "eksekusi_framework",
+      "type": "stage1_compass",
+      "start_sec": 36.0,
+      "end_sec": 61.0,
+      "tool": "SOFT_HIGHLIGHT",
+      "vo_text": "Uji empat urutan sikap Nasionalisme dari yang paling tinggi. Pertama, patriotisme berupa pengorbanan melebihi tugas. Kedua, bela negara sesuai profesi. Ketiga, nasionalisme lewat simbol negara seperti bahasa. Terakhir, cinta tanah air lewat produk lokal atau wilayah. Salma memang perawat puskesmas pada hari kerja. Namun tiap Minggu di luar tugas resmi, ia memakai uang tabungan sendiri. Jadi, cari sikap tertinggi yang memuat pengorbanan pribadi.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          {
+            "phrase": "perawat puskesmas di sebuah pulau kecil pada hari kerja",
+            "trigger_word": "perawat"
+          },
+          {
+            "phrase": "di luar jam tugas resminya",
+            "trigger_word": "di luar"
+          },
+          {
+            "phrase": "memakai uang tabungan sendiri",
+            "trigger_word": "tabungan"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "neutral"
+          },
+          "B": {
+            "status": "neutral"
+          },
+          "C": {
+            "status": "neutral"
+          },
+          "D": {
+            "status": "neutral"
+          },
+          "E": {
+            "status": "neutral"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 1 • Kompas Nasionalisme",
+        "theme_compass": "Urutan sikap: patriotisme (berkorban melebihi tugas), bela negara (profesi), nasionalisme (simbol negara), lalu cinta tanah air (produk lokal atau wilayah).",
+        "question_signals": [
+          {
+            "label": "Latar profesi",
+            "value": "Perawat puskesmas pada hari kerja"
+          },
+          {
+            "label": "Aksi puncak",
+            "value": "Sewa perahu tiap Minggu di luar jam tugas resmi"
+          },
+          {
+            "label": "Pengorbanan",
+            "value": "Memakai uang tabungan sendiri dan hari libur"
+          }
+        ],
+        "action_target": "Target: pilih sikap paling tinggi yang memuat pengorbanan melampaui tugas resmi."
+      }
+    },
+    {
+      "id": "S4",
+      "phase": "eksekusi_framework",
+      "type": "stage2_single_pass_triage",
+      "start_sec": 61.0,
+      "end_sec": 91.0,
+      "tool": "DIM_AND_TAG",
+      "vo_text": "Sekarang cek berurutan dari A sampai E memakai empat urutan sikap tadi. Opsi A menyebut profesi perawat puskesmas, simpan dulu sebagai pembanding. Opsi B memilih cinta tanah air di urutan dasar tanpa menangkap pengorbanan pribadi, coret. Opsi C menyebut pengorbanan uang tabungan dan hari libur di luar tugas, simpan sebagai kandidat kuat. Opsi D berhenti pada unsur bahasa Indonesia saja, coret. Opsi E menyebut kewajiban rutin warga, padahal kegiatan ini sukarela di hari libur, coret.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "scan_order": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "stem_highlights": [
+          {
+            "phrase": "di luar jam tugas resminya"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "keep_candidate",
+            "tag": "Simpan • Cek latar profesi",
+            "trigger_word": "Opsi A"
+          },
+          "B": {
+            "status": "dimmed",
+            "tag": "Coret • Urutan terlalu dasar",
+            "trigger_word": "Opsi B"
+          },
+          "C": {
+            "status": "keep_candidate",
+            "tag": "Simpan • Berkorban di luar tugas",
+            "trigger_word": "Opsi C"
+          },
+          "D": {
+            "status": "dimmed",
+            "tag": "Coret • Berhenti di simbol bahasa",
+            "trigger_word": "Opsi D"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Coret • Bukan kewajiban rutin",
+            "trigger_word": "Opsi E"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 2 • Cek berurutan (A sampai E)",
+        "lens": "Saringan: uji empat urutan sikap dan cek pengorbanan melebihi tugas",
+        "triage_log": [
+          {
+            "key": "A",
+            "decision": "SIMPAN",
+            "note": "Menyebut profesi perawat, cek batas waktunya"
+          },
+          {
+            "key": "B",
+            "decision": "CORET",
+            "note": "Cinta tanah air ada di urutan paling dasar"
+          },
+          {
+            "key": "C",
+            "decision": "SIMPAN",
+            "note": "Berkorban uang pribadi di luar jam tugas resmi"
+          },
+          {
+            "key": "D",
+            "decision": "CORET",
+            "note": "Hanya menyorot unsur bahasa, lewatkan pengorbanan"
+          },
+          {
+            "key": "E",
+            "decision": "CORET",
+            "note": "Kegiatan sukarela hari Minggu bukan kewajiban rutin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S5",
+      "phase": "eksekusi_framework",
+      "type": "stage3_duel_finalists",
+      "start_sec": 91.0,
+      "end_sec": 116.0,
+      "tool": "FOCUS_OUTLINE",
+      "vo_text": "Sekarang bandingkan A dan C. Keduanya sama-sama melihat pengabdian nyata Salma untuk warga pulau kecil. Bedanya, A berhenti pada tugas profesinya, sedangkan C menangkap pengorbanan melampaui tugas resmi. Lihat kata kunci di soal: di luar jam tugas resminya dan memakai uang tabungan sendiri. Profesi perawat di awal cerita hanya latar kerja hari biasa. Pengorbanan uang pribadi di hari libur menaikkan sikapnya ke puncak patriotisme. Jadi A gugur. Jawabannya Opsi C.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          {
+            "phrase": "di luar jam tugas resminya",
+            "trigger_word": "di luar"
+          },
+          {
+            "phrase": "memakai uang tabungan sendiri",
+            "trigger_word": "tabungan"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "focus_runner_up",
+            "tag": "Gugur • Hanya latar profesi",
+            "trigger_word": "A gugur"
+          },
+          "B": {
+            "status": "dimmed",
+            "tag": "Coret"
+          },
+          "C": {
+            "status": "focus_win",
+            "tag": "Kunci • Berkorban melebihi tugas",
+            "trigger_word": "Opsi C"
+          },
+          "D": {
+            "status": "dimmed",
+            "tag": "Coret"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Coret"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 3 • Bandingkan A dan C",
+        "focus_badge": "Kunci: pengorbanan melampaui tugas",
+        "option_contrast": "Beda inti: A berhenti pada peran profesi — C menangkap pengorbanan uang dan hari libur di luar tugas.",
+        "stem_keyword_anchor": "Kata kunci soal: \"di luar jam tugas resminya\" dan \"memakai uang tabungan sendiri\"",
+        "trap_validation": "A terasa meyakinkan karena Salma perawat puskesmas, tetapi profesi di hari kerja hanya latar awal cerita.",
+        "winner_diff": "C sesuai puncak urutan sikap: berkorban harta dan waktu pribadi melampaui tugas resmi adalah patriotisme."
+      }
+    },
+    {
+      "id": "S6",
+      "phase": "eksekusi_framework",
+      "type": "transfer_pattern_summary",
+      "start_sec": 116.0,
+      "end_sec": 127.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Ingat pola Nasionalisme ini untuk soal lain. Jangan terkecoh profesi di awal cerita. Jika pelaku mengorbankan uang atau waktu pribadi di luar tugas resmi, pilih patriotisme.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": {
+            "status": "focus_runner_up",
+            "tag": "Pengecoh kuat"
+          },
+          "B": {
+            "status": "dimmed",
+            "tag": "Gugur"
+          },
+          "C": {
+            "status": "focus_win",
+            "tag": "Kunci jawaban"
+          },
+          "D": {
+            "status": "dimmed",
+            "tag": "Gugur"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Gugur"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 4 • Pola Nasionalisme",
+        "winner": "Kunci: Opsi C",
+        "mnemonic": "Jangan terkecoh profesi di awal cerita. Pengorbanan uang atau waktu pribadi di luar tugas resmi selalu naik ke patriotisme.",
+        "confidence_badge": "Tips Cepat",
+        "primary_ref": "Urutan Empat Sikap Kebangsaan (Patriotisme dan Bela Negara) • Modul Nasionalisme botSKD"
+      }
+    }
+  ]
+}

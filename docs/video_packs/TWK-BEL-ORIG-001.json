@@ -1,0 +1,316 @@
+{
+  "schema_version": "3.6",
+  "episode_id": "TWK-BEL-ORIG-001",
+  "domain": "TWK",
+  "subskill": "TWK-BEL",
+  "sub_theme_name": "Bela Negara",
+  "subskill_label": "TWK • Bela Negara",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_sec": 125,
+    "platform_targets": ["tiktok", "youtube_shorts", "instagram_reels"],
+    "layout": "portrait_equal_width_stacked_study_board",
+    "equal_card_width": true,
+    "safe_zones_px": {
+      "top_margin": 154,
+      "bottom_margin": 298,
+      "left_padding": 48,
+      "right_padding_board": 48,
+      "right_padding_lower_panel": 48,
+      "inner_right_safe_px": 56
+    },
+    "zones_pct": {
+      "persistent_board_top": [8.0, 50.5],
+      "analysis_panel_bottom": [52.0, 84.5]
+    }
+  },
+  "pacing": {
+    "speech_rate_wpm": 150,
+    "announce_sub_theme": true,
+    "read_stem_verbatim": true,
+    "read_options_aloud": false,
+    "think_pause_sec": 4.0,
+    "stage_gap_sec": 0.4
+  },
+  "motion_policy": {
+    "mode": "minimal_explanatory_only",
+    "allowed_tools": [
+      "SOFT_HIGHLIGHT",
+      "DIM_AND_TAG",
+      "FOCUS_OUTLINE",
+      "CROSSFADE_PANEL"
+    ],
+    "transition_duration_sec": 0.3,
+    "disable_decorative_effects": true
+  },
+  "branding": {
+    "channel_name": "Langit Terang",
+    "watermark_text": "@langittterang",
+    "watermark_position": "top_right_board_header",
+    "watermark_opacity": 0.78,
+    "always_visible": true
+  },
+  "theme": {
+    "preset": "langit_terang",
+    "brand_sky": "#58B8F7",
+    "brand_sun": "#FBD878",
+    "canvas_bg": "#EAF6FE",
+    "surface_card": "#FCFCF4",
+    "border_subtle": "#CBE7FB",
+    "ink_primary": "#383732",
+    "ink_muted": "#5C6670",
+    "highlight_soft": "#FDE591",
+    "accent_context": "#0F6CBD",
+    "accent_win": "#059669",
+    "accent_near_miss": "#D97706",
+    "accent_dim_tag": "#C83E3B"
+  },
+  "typography_portrait_px": {
+    "badge_sub_theme": 22,
+    "stem_text": 29,
+    "option_text": 24,
+    "panel_heading": 28,
+    "panel_body": 25
+  },
+  "audio": {
+    "vo_file": "audio/TWK-BEL-ORIG-001_portrait_vo.wav",
+    "word_timestamps_file": "audio/TWK-BEL-ORIG-001_words.json",
+    "bgm_track": null,
+    "sfx_policy": "silent_or_soft_countdown_tick_only",
+    "voice_profile": {
+      "persona": "Tutor Bahasa Indonesia hangat, artikulatif, dan berenergi segar (~150 wpm, tidak monoton)",
+      "edge_tts_voice": "id-ID-ArdiNeural",
+      "edge_tts_rate": "+17%",
+      "edge_tts_pitch": "+0Hz",
+      "loudness_lufs": -16.0
+    }
+  },
+  "grounding": {
+    "theme_compass": "Cek urutan lima nilai dasar dari yang paling tinggi: korban harta atau waktu (rela berkorban), bela ideologi (setia pada Pancasila), fisik atau keahlian (kemampuan awal), wilayah atau produk lokal (cinta tanah air), lalu kewajiban normal (kesadaran berbangsa).",
+    "dominant_value": "Lima Nilai Dasar Bela Negara (Rela Berkorban untuk Bangsa dan Negara)",
+    "discriminator_axis": "Klaster 3 Q1 (Pengorbanan Nyata Pribadi dibandingkan Kewajiban Warga Normal)",
+    "decision_tree_node": "Klaster 3 Q1",
+    "confidence_badge": "Aturan Baku",
+    "primary_ref": "UU Nomor 3 Tahun 2002 jo. UU Nomor 23 Tahun 2019 (Lima Nilai Dasar Bela Negara)",
+    "source_question_id": "TWK-BEL-002",
+    "distractor_design": {
+      "A": "Salah kamar nilai — Cinta tanah air fokus pada pelestarian wilayah atau produk dalam negeri",
+      "B": "Salah level nilai (Pengecoh kuat) — Kesadaran berbangsa hanya memotret tanggung jawab sosial normal tanpa pengorbanan pribadi",
+      "C": "Nilai positif tanpa syarat mutlak — Setia pada Pancasila fokus membela ideologi, bukan sekadar bantuan bencana umum",
+      "D": "Efek samping / sarana — Kemampuan awal fokus melatih fisik dan keahlian, sedangkan keahlian medis di cerita cuma sarana",
+      "E": "Kunci — Rela berkorban tepat memotret pelepasan liburan berbayar dan pengeluaran dana pribadi"
+    },
+    "citations": ["Soal Orisinal Langit Terang (modifikasi pola TWK-BEL-002 / Klaster 3 Q1)"]
+  },
+  "persistent_board": {
+    "always_visible_from_scene": "S2",
+    "sub_theme_badge": "TWK • Sub Tema: Bela Negara",
+    "stem": "Saat banjir bandang memutus akses jalan menuju desa tetangga, dokter Dimas membatalkan liburan keluarga yang sudah dibayar jauh hari dan mengeluarkan dana pribadinya untuk membeli obat darurat guna melayani pengungsi selama tiga hari penuh. Prinsip bela negara apa yang paling kuat ditunjukkan dokter Dimas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cinta tanah air sebab ia menjaga keselamatan wilayah permukiman warga yang dilanda banjir bandang.",
+        "is_correct": false
+      },
+      {
+        "key": "B",
+        "text": "Kesadaran berbangsa dan bernegara sebab ia ikut membantu warga terdampak bencana sebagai tanggung jawab sosial.",
+        "is_correct": false
+      },
+      {
+        "key": "C",
+        "text": "Setia pada Pancasila sebab ia mengamalkan nilai kemanusiaan menolong pengungsi banjir bandang.",
+        "is_correct": false
+      },
+      {
+        "key": "D",
+        "text": "Kemampuan awal bela negara sebab ia memanfaatkan keahlian profesi medis dan stamina fisik di lokasi bencana.",
+        "is_correct": false
+      },
+      {
+        "key": "E",
+        "text": "Rela berkorban dengan melepas agenda liburan berbayar sekaligus memakai tabungan pribadi membeli obat warga.",
+        "is_correct": true
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "phase": "soal_dan_opsi",
+      "type": "read_stem",
+      "start_sec": 0.0,
+      "end_sec": 21.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Soal TWK, sub tema Bela Negara. Saat banjir bandang memutus akses jalan menuju desa tetangga, dokter Dimas membatalkan liburan keluarga yang sudah dibayar jauh hari dan mengeluarkan dana pribadinya untuk membeli obat darurat guna melayani pengungsi selama tiga hari penuh. Prinsip bela negara apa yang paling kuat ditunjukkan dokter Dimas?",
+      "board_state": {
+        "show_stem": true,
+        "show_options": false,
+        "stem_highlights": [],
+        "option_states": {}
+      },
+      "analysis_panel": {
+        "heading": "TWK • Bela Negara",
+        "body": "Simak konteks soal secara utuh terlebih dahulu."
+      }
+    },
+    {
+      "id": "S2",
+      "phase": "soal_dan_opsi",
+      "type": "show_options_pause",
+      "start_sec": 21.0,
+      "end_sec": 32.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Baca pilihan A sampai E di layar. Jeda video bila butuh waktu, lalu kunci pilihanmu dalam empat detik.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": { "status": "neutral" },
+          "B": { "status": "neutral" },
+          "C": { "status": "neutral" },
+          "D": { "status": "neutral" },
+          "E": { "status": "neutral" }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Pilih Jawabanmu (A–E)",
+        "body": "Jeda video bila perlu waktu membaca lebih lama.",
+        "countdown_sec": 4,
+        "countdown_start_sec": 28.0
+      }
+    },
+    {
+      "id": "S3",
+      "phase": "eksekusi_framework",
+      "type": "stage1_compass",
+      "start_sec": 32.0,
+      "end_sec": 55.0,
+      "tool": "SOFT_HIGHLIGHT",
+      "vo_text": "Kunci arah Bela Negara menguji Gerbang Lima Nilai Dasar dari puncak. Korban harta atau waktu masuk Rela Berkorban, sedangkan bela ideologi masuk Setia Pancasila. Olah fisik atau kompetensi masuk Kemampuan Awal, sementara wilayah dan produk lokal masuk Cinta Tanah Air. Di soal ini, dokter Dimas membatalkan liburan berbayar dan mengeluarkan dana pribadi. Target kita jelas: pilih nilai yang memotret pengorbanan pribadi nyata.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          { "phrase": "membatalkan liburan keluarga yang sudah dibayar", "trigger_word": "liburan" },
+          { "phrase": "mengeluarkan dana pribadinya", "trigger_word": "dana" }
+        ],
+        "option_states": {
+          "A": { "status": "neutral" },
+          "B": { "status": "neutral" },
+          "C": { "status": "neutral" },
+          "D": { "status": "neutral" },
+          "E": { "status": "neutral" }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 1 • Kompas 5 Nilai Bela Negara",
+        "theme_compass": "Urutan nilai dasar: rela berkorban (korban harta atau waktu), setia Pancasila (bela ideologi), kemampuan awal (fisik atau keahlian), cinta tanah air (wilayah atau produk), lalu kesadaran berbangsa (kewajiban normal).",
+        "question_signals": [
+          { "label": "Korban Waktu", "value": "Membatalkan liburan keluarga berbayar" },
+          { "label": "Korban Harta", "value": "Mengeluarkan dana pribadi beli obat" }
+        ],
+        "action_target": "Target: Pilih nilai bela negara yang tepat memotret pengorbanan pribadi nyata."
+      }
+    },
+    {
+      "id": "S4",
+      "phase": "eksekusi_framework",
+      "type": "stage2_single_pass_triage",
+      "start_sec": 55.0,
+      "end_sec": 89.0,
+      "tool": "DIM_AND_TAG",
+      "vo_text": "Sekarang cek berurutan dari A sampai E memakai ciri tiap nilai dasar. Opsi A cinta tanah air fokus pada wilayah atau produk dalam negeri — bukan inti cerita, coret. Opsi B kesadaran berbangsa mencakup tanggung jawab sosial warga — simpan dulu sebagai pembanding. Opsi C setia pada Pancasila fokus membela ideologi dari ancaman paham lain — cerita tidak membahas konflik ideologi, coret. Opsi D kemampuan awal fokus melatih fisik atau keahlian diri — keahlian medis cuma sarana, coret. Opsi E rela berkorban menuntut pengorbanan waktu atau dana pribadi — syarat terpenuhi penuh, simpan sebagai kandidat kuat.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "scan_order": ["A", "B", "C", "D", "E"],
+        "stem_highlights": [
+          { "phrase": "mengeluarkan dana pribadinya" }
+        ],
+        "option_states": {
+          "A": { "status": "dimmed", "tag": "Coret • Bukan wilayah/produk", "trigger_word": "Opsi A" },
+          "B": { "status": "keep_candidate", "tag": "Simpan • Pembanding", "trigger_word": "Opsi B" },
+          "C": { "status": "dimmed", "tag": "Coret • Tanpa konflik ideologi", "trigger_word": "Opsi C" },
+          "D": { "status": "dimmed", "tag": "Coret • Medis hanya sarana", "trigger_word": "Opsi D" },
+          "E": { "status": "keep_candidate", "tag": "Simpan • Korban nyata", "trigger_word": "Opsi E" }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 2 • Uji 5 Nilai Dasar (A → E)",
+        "lens": "Lensa: Syarat Mutlak 5 Nilai Dasar Bela Negara",
+        "triage_log": [
+          { "key": "A", "decision": "CORET", "note": "Cinta Tanah Air fokus wilayah/produk lokal" },
+          { "key": "B", "decision": "SIMPAN", "note": "Kesadaran Berbangsa = tanggung jawab normal" },
+          { "key": "C", "decision": "CORET", "note": "Setia Pancasila butuh isu bela ideologi" },
+          { "key": "D", "decision": "CORET", "note": "Kemampuan Awal fokus latih fisik/kompetensi" },
+          { "key": "E", "decision": "SIMPAN", "note": "Rela berkorban mencakup waktu dan dana pribadi" }
+        ]
+      }
+    },
+    {
+      "id": "S5",
+      "phase": "eksekusi_framework",
+      "type": "stage3_duel_finalists",
+      "start_sec": 89.0,
+      "end_sec": 113.0,
+      "tool": "FOCUS_OUTLINE",
+      "vo_text": "Sekarang bandingkan beda inti B dan E. Kesadaran Berbangsa memotret tanggung jawab sosial biasa, sedangkan Rela Berkorban menuntut pengorbanan pribadi yang nyata. Lihat kata kunci di soal: membatalkan liburan keluarga yang sudah dibayar dan mengeluarkan dana pribadinya. Kedua bukti itu menunjukkan korban waktu dan biaya melebihi kewajiban warga normal. Karena syarat pengorbanan pribadi terpenuhi penuh, jawabannya naik kelas ke Opsi E, Rela Berkorban.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          { "phrase": "membatalkan liburan keluarga yang sudah dibayar", "trigger_word": "liburan" },
+          { "phrase": "mengeluarkan dana pribadinya", "trigger_word": "dana" }
+        ],
+        "option_states": {
+          "A": { "status": "dimmed", "tag": "Coret" },
+          "B": { "status": "focus_runner_up", "tag": "Gugur • Kewajiban normal", "trigger_word": "Kesadaran" },
+          "C": { "status": "dimmed", "tag": "Coret" },
+          "D": { "status": "dimmed", "tag": "Coret" },
+          "E": { "status": "focus_win", "tag": "Kunci • Rela Berkorban", "trigger_word": "Opsi E" }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 3 • Bandingkan E dan B",
+        "focus_badge": "Kunci: pengorbanan nyata",
+        "option_contrast": "Beda inti: B tanggung jawab sosial biasa — E korbankan waktu dan dana pribadi.",
+        "stem_keyword_anchor": "Kata kunci soal: \"membatalkan liburan berbayar\" dan \"mengeluarkan dana pribadinya\"",
+        "trap_validation": "Kesadaran berbangsa (B) terasa cocok, tetapi hanya memotret bantuan umum tanpa menghitung korban pribadi.",
+        "winner_diff": "Rela berkorban (E) tepat karena melepas liburan berbayar dan dana pribadi demi pengungsi."
+      }
+    },
+    {
+      "id": "S6",
+      "phase": "eksekusi_framework",
+      "type": "transfer_pattern_summary",
+      "start_sec": 113.0,
+      "end_sec": 125.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Bawa aturan baku Bela Negara ini ke soal lain: cek dulu pengorbanan pribadi dari puncak gerbang. Bila ada dana atau waktu pribadi dikorbankan bagi bangsa, pilih Rela Berkorban, bukan sekadar Kesadaran Berbangsa.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": { "status": "dimmed", "tag": "Gugur" },
+          "B": { "status": "focus_runner_up", "tag": "Pengecoh Kuat" },
+          "C": { "status": "dimmed", "tag": "Gugur" },
+          "D": { "status": "dimmed", "tag": "Gugur" },
+          "E": { "status": "focus_win", "tag": "Kunci Jawaban" }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 4 • Pola 5 Nilai Bela Negara",
+        "winner": "Kunci: Opsi E (Rela Berkorban)",
+        "mnemonic": "Ada dana atau waktu pribadi dikorbankan demi sesama warga langsung naik kelas ke Rela Berkorban.",
+        "confidence_badge": "Aturan Baku",
+        "primary_ref": "UU No. 3/2002 jo. UU No. 23/2019 • 5 Nilai Dasar Bela Negara"
+      }
+    }
+  ]
+}

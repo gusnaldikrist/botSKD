@@ -10,7 +10,7 @@ Proyek `botSKD` memakai context layer multi-agent: kode di `~/dev/botSKD`, loggi
 ## 1. Struktur
 
 - `src/` — source code; `tests/` — unit test.
-- `.agents/rules/` — `vault-logging.md` (format kanonik), `git-convention.md`, `code-style.md`.
+- `.agents/rules/` — `vault-logging.md` (format kanonik), `git-convention.md`, `code-style.md`, `skd-content-quality.md`.
 - `.agents/workflows/` — `new-feature.md`.
 - `docs/` (opsional) — spesifikasi/arsitektur; ringkas dan on-demand, jangan cache seluruh codebase.
 
@@ -22,12 +22,17 @@ Proyek `botSKD` memakai context layer multi-agent: kode di `~/dev/botSKD`, loggi
 4. **Git:** Conventional Commits, branch `feat/x`/`fix/x`, atomic, jangan force push ke `main`. **Tanpa persetujuan eksplisit user, JANGAN commit/push.**
 5. **Data Tier 3** (data/, artifacts/, .venv/, file >5 MB) di-ignore git & search; jangan dibaca utuh; jangan `rg -uuu`. Rahasia (`.env`, `*.session`) tidak pernah dibaca/dicetak.
 6. **Simplicity:** minimum code; tanpa abstraksi spekulatif; perubahan surgical.
+7. **Kualitas Konten SKD (Wajib Aktif):** setiap pembuatan, modifikasi, atau audit soal/pembahasan TWK & TKP wajib merujuk playbook `botSKD` + `docs/SCHEMA_AND_RUBRIC.md`, memakai pengecoh HOTS berbasis fakta cerita, menjaga isolasi `*-ORIG-*` di `docs/video_packs/`, dan menulis pembahasan dengan `bahasa-indonesia-plain` + RASA (nol jargon internal di layar/VO).
+
+@[skd-content-quality](.agents/rules/skd-content-quality.md)
 
 ## 3. Perintah
 
 ```bash
-# sesuaikan dengan stack proyek
-pytest -q            # atau perintah tes lain
+# Validasi bank soal & web engine lokal
+python3 src/validate_bank.py bank_soal/bank_twk_v1.json bank_soal/bank_tkp_v1.json --strict
+node --test tests/test_web_engine.mjs
+cd ~/.gemini/config/skills/skd-explainer-video && python3 -m unittest discover -s tests -v
 ```
 
 ## 4. Rujukan

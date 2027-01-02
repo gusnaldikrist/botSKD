@@ -1,0 +1,457 @@
+{
+  "schema_version": "3.6",
+  "episode_id": "TWK-NAS-ORIG-001",
+  "domain": "TWK",
+  "subskill": "TWK-NAS",
+  "sub_theme_name": "Nasionalisme",
+  "subskill_label": "TWK • Nasionalisme",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_sec": 130,
+    "platform_targets": [
+      "tiktok",
+      "youtube_shorts",
+      "instagram_reels"
+    ],
+    "layout": "portrait_equal_width_stacked_study_board",
+    "equal_card_width": true,
+    "safe_zones_px": {
+      "top_margin": 154,
+      "bottom_margin": 298,
+      "left_padding": 48,
+      "right_padding_board": 48,
+      "right_padding_lower_panel": 48,
+      "inner_right_safe_px": 56
+    },
+    "zones_pct": {
+      "persistent_board_top": [
+        8.0,
+        50.5
+      ],
+      "analysis_panel_bottom": [
+        52.0,
+        84.5
+      ]
+    }
+  },
+  "pacing": {
+    "speech_rate_wpm": 150,
+    "announce_sub_theme": true,
+    "read_stem_verbatim": true,
+    "read_options_aloud": false,
+    "think_pause_sec": 4.0,
+    "stage_gap_sec": 0.4
+  },
+  "motion_policy": {
+    "mode": "minimal_explanatory_only",
+    "allowed_tools": [
+      "SOFT_HIGHLIGHT",
+      "DIM_AND_TAG",
+      "FOCUS_OUTLINE",
+      "CROSSFADE_PANEL"
+    ],
+    "transition_duration_sec": 0.3,
+    "disable_decorative_effects": true
+  },
+  "branding": {
+    "channel_name": "Langit Terang",
+    "watermark_text": "@langittterang",
+    "watermark_position": "top_right_board_header",
+    "watermark_opacity": 0.78,
+    "always_visible": true
+  },
+  "theme": {
+    "preset": "langit_terang",
+    "brand_sky": "#58B8F7",
+    "brand_sun": "#FBD878",
+    "canvas_bg": "#EAF6FE",
+    "surface_card": "#FCFCF4",
+    "border_subtle": "#CBE7FB",
+    "ink_primary": "#383732",
+    "ink_muted": "#5C6670",
+    "highlight_soft": "#FDE591",
+    "accent_context": "#0F6CBD",
+    "accent_win": "#059669",
+    "accent_near_miss": "#D97706",
+    "accent_dim_tag": "#C83E3B"
+  },
+  "typography_portrait_px": {
+    "badge_sub_theme": 22,
+    "stem_text": 29,
+    "option_text": 24,
+    "panel_heading": 28,
+    "panel_body": 25
+  },
+  "audio": {
+    "vo_file": "audio/TWK-NAS-ORIG-001_portrait_vo.wav",
+    "word_timestamps_file": "audio/TWK-NAS-ORIG-001_words.json",
+    "bgm_track": null,
+    "sfx_policy": "silent_or_soft_countdown_tick_only",
+    "voice_profile": {
+      "persona": "Tutor Bahasa Indonesia hangat, artikulatif, dan berenergi segar (~150 wpm, tidak monoton)",
+      "edge_tts_voice": "id-ID-ArdiNeural",
+      "edge_tts_rate": "+17%",
+      "edge_tts_pitch": "+0Hz",
+      "loudness_lufs": -16.0
+    }
+  },
+  "grounding": {
+    "theme_compass": "Jaga bahasa Indonesia sebagai identitas utama dan alat pemersatu, saring unsur asing tanpa bersikap ekstrem, dan baca opsi sampai akhir.",
+    "dominant_value": "Identitas Nasional dan Bahasa Persatuan di Era Globalisasi",
+    "discriminator_axis": "Sumbu 4 (Keutuhan Klausa & Moderasi) + Sumbu 1 (Hilirisasi Identitas Bahasa)",
+    "decision_tree_node": "Klaster 1 Q3",
+    "confidence_badge": "Aturan Baku",
+    "primary_ref": "UU Nomor 24 Tahun 2009 • Identitas Bahasa Indonesia sebagai Pemersatu Bangsa",
+    "source_question_id": "TWK-NAS-007",
+    "distractor_design": {
+      "A": "Racun klausa akhir — memakai bahasa Indonesia di brosur tetapi membiarkan menu aplikasi tetap asing",
+      "B": "Sikap ekstrem mutlak — melarang seluruh istilah asing meski menyulitkan tamu mancanegara",
+      "C": "Tunduk globalisasi — menyeragamkan ke bahasa internasional dengan mengorbankan warga lokal",
+      "D": "Kunci — mengutamakan bahasa Indonesia di papan dan aplikasi dengan bahasa asing sebagai pendamping (UU No. 24/2009)",
+      "E": "Kedaerahan sempit — mengganti seluruhnya ke bahasa daerah sehingga melemahkan fungsi bahasa persatuan"
+    },
+    "citations": [
+      "[Part #1 | 03:18]",
+      "[Part #1 | 04:04]",
+      "[Part #12 | 20:57]",
+      "Soal Orisinal Langit Terang (modifikasi pola HOTS TWK-NAS-007)"
+    ]
+  },
+  "persistent_board": {
+    "always_visible_from_scene": "S2",
+    "sub_theme_badge": "TWK • Sub tema: Nasionalisme",
+    "stem": "Banyak papan petunjuk di kawasan wisata dan aplikasi layanan pemerintah daerah masih dipenuhi istilah asing tanpa padanan bahasa Indonesia. Akibatnya, sebagian warga lokal kesulitan memahami petunjuk keselamatan dan alur layanan yang tersedia. Demi menjaga identitas bahasa persatuan di era globalisasi, langkah apa yang sebaiknya diambil pemerintah daerah?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyediakan terjemahan Indonesia pada brosur pintu masuk wisata, tetapi mempertahankan seluruh menu aplikasi dalam istilah luar negeri.",
+        "is_correct": false
+      },
+      {
+        "key": "B",
+        "text": "Melarang seluruh pemakaian istilah asing di kawasan wisata meski tamu mancanegara belum memahami penunjuk arah tanpa terjemahan.",
+        "is_correct": false
+      },
+      {
+        "key": "C",
+        "text": "Menyeragamkan papan petunjuk dan aplikasi memakai bahasa internasional agar kawasan wisata terasa lebih ramah bagi turis asing.",
+        "is_correct": false
+      },
+      {
+        "key": "D",
+        "text": "Mengutamakan bahasa Indonesia yang jelas pada papan petunjuk dan aplikasi layanan, dengan bahasa asing sebagai pendamping.",
+        "is_correct": true
+      },
+      {
+        "key": "E",
+        "text": "Mengganti seluruh petunjuk layanan dan aplikasi pemerintah daerah memakai bahasa daerah setempat agar dekat dengan budaya lokal.",
+        "is_correct": false
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "phase": "soal_dan_opsi",
+      "type": "read_stem",
+      "start_sec": 0.0,
+      "end_sec": 24.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Soal TWK, sub tema Nasionalisme. Banyak papan petunjuk di kawasan wisata dan aplikasi layanan pemerintah daerah masih dipenuhi istilah asing tanpa padanan bahasa Indonesia. Akibatnya, sebagian warga lokal kesulitan memahami petunjuk keselamatan dan alur layanan yang tersedia. Demi menjaga identitas bahasa persatuan di era globalisasi, langkah apa yang sebaiknya diambil pemerintah daerah?",
+      "board_state": {
+        "show_stem": true,
+        "show_options": false,
+        "stem_highlights": [],
+        "option_states": {}
+      },
+      "analysis_panel": {
+        "heading": "TWK • Nasionalisme",
+        "body": "Simak cerita soal ini sampai selesai."
+      }
+    },
+    {
+      "id": "S2",
+      "phase": "soal_dan_opsi",
+      "type": "show_options_pause",
+      "start_sec": 24.0,
+      "end_sec": 38.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Baca pilihan A sampai E di layar. Jika butuh waktu lebih lama, kamu bisa menjeda videonya dulu. Kalau sudah siap, pilih jawabanmu dalam empat detik.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": {
+            "status": "neutral"
+          },
+          "B": {
+            "status": "neutral"
+          },
+          "C": {
+            "status": "neutral"
+          },
+          "D": {
+            "status": "neutral"
+          },
+          "E": {
+            "status": "neutral"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Pilih jawabanmu (A sampai E)",
+        "body": "Ambil waktu kalau perlu — kamu bisa menjeda videonya dulu.",
+        "countdown_sec": 4,
+        "countdown_start_sec": 34.0
+      }
+    },
+    {
+      "id": "S3",
+      "phase": "eksekusi_framework",
+      "type": "stage1_compass",
+      "start_sec": 38.0,
+      "end_sec": 60.0,
+      "tool": "SOFT_HIGHLIGHT",
+      "vo_text": "Dalam Nasionalisme, bahasa Indonesia adalah identitas utama sekaligus alat pemersatu bangsa. Di era globalisasi, sikap yang tepat bukan menolak total unsur asing, melainkan mengutamakan identitas nasional secara proporsional. Di soal ini, papan wisata dan aplikasi layanan pemerintah masih penuh istilah asing sehingga warga lokal kesulitan. Targetmu jelas: cari kebijakan yang mengutamakan bahasa Indonesia di keduanya tanpa bersikap ekstrem.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          {
+            "phrase": "papan petunjuk di kawasan wisata dan aplikasi layanan pemerintah daerah",
+            "trigger_word": "papan"
+          },
+          {
+            "phrase": "warga lokal kesulitan memahami petunjuk keselamatan dan alur layanan",
+            "trigger_word": "kesulitan"
+          },
+          {
+            "phrase": "identitas bahasa persatuan di era globalisasi",
+            "trigger_word": "globalisasi"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "neutral"
+          },
+          "B": {
+            "status": "neutral"
+          },
+          "C": {
+            "status": "neutral"
+          },
+          "D": {
+            "status": "neutral"
+          },
+          "E": {
+            "status": "neutral"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 1 • Kompas Nasionalisme",
+        "theme_compass": "Kunci arah: utamakan bahasa Indonesia sebagai identitas pemersatu, dan saring unsur asing tanpa sikap ekstrem.",
+        "question_signals": [
+          {
+            "label": "Lokasi masalah",
+            "value": "Papan wisata dan aplikasi layanan penuh istilah asing"
+          },
+          {
+            "label": "Dampak warga",
+            "value": "Warga lokal kesulitan memahami keselamatan dan alur layanan"
+          },
+          {
+            "label": "Prinsip utama",
+            "value": "Utamakan bahasa Indonesia tanpa menolak tamu asing"
+          }
+        ],
+        "action_target": "Target: kebijakan yang mengutamakan bahasa Indonesia di papan dan aplikasi secara seimbang."
+      }
+    },
+    {
+      "id": "S4",
+      "phase": "eksekusi_framework",
+      "type": "stage2_single_pass_triage",
+      "start_sec": 60.0,
+      "end_sec": 94.0,
+      "tool": "DIM_AND_TAG",
+      "vo_text": "Sekarang cek berurutan dari A sampai E memakai ciri nasionalisme yang utuh. Opsi A memberi terjemahan di brosur, tetapi mempertahankan menu aplikasi tetap asing — simpan dulu sebagai pembanding. Opsi B melarang seluruh istilah asing tanpa terjemahan — sikap ekstrem ini menyulitkan tamu, coret. Opsi C menyeragamkan semuanya ke bahasa internasional — ini mengorbankan warga lokal dan identitas bangsa, coret. Opsi D mengutamakan bahasa Indonesia di keduanya dengan pendamping bahasa asing — simpan sebagai kandidat kuat. Opsi E mengganti semuanya ke bahasa daerah — ini melemahkan fungsi bahasa Indonesia bagi warga luar daerah, coret.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "scan_order": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "stem_highlights": [
+          {
+            "phrase": "identitas bahasa persatuan di era globalisasi"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "keep_candidate",
+            "tag": "Simpan • Cek bagian akhir",
+            "trigger_word": "Opsi A"
+          },
+          "B": {
+            "status": "dimmed",
+            "tag": "Coret • Sikap ekstrem",
+            "trigger_word": "Opsi B"
+          },
+          "C": {
+            "status": "dimmed",
+            "tag": "Coret • Korbankan identitas",
+            "trigger_word": "Opsi C"
+          },
+          "D": {
+            "status": "keep_candidate",
+            "tag": "Simpan • Seimbang",
+            "trigger_word": "Opsi D"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Coret • Sempit kedaerahan",
+            "trigger_word": "Opsi E"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 2 • Cek berurutan (A sampai E)",
+        "lens": "Saringan: identitas bahasa utama, anti-ekstrem, dan keutuhan kalimat",
+        "triage_log": [
+          {
+            "key": "A",
+            "decision": "SIMPAN",
+            "note": "Pakai bahasa Indonesia, cek klausa akhirnya"
+          },
+          {
+            "key": "B",
+            "decision": "CORET",
+            "note": "Larangan total bersikap ekstrem bagi tamu"
+          },
+          {
+            "key": "C",
+            "decision": "CORET",
+            "note": "Menyerah pada asing, korbankan warga lokal"
+          },
+          {
+            "key": "D",
+            "decision": "SIMPAN",
+            "note": "Utamakan bahasa Indonesia, asing pendamping"
+          },
+          {
+            "key": "E",
+            "decision": "CORET",
+            "note": "Melemahkan fungsi bahasa persatuan lintas daerah"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S5",
+      "phase": "eksekusi_framework",
+      "type": "stage3_duel_finalists",
+      "start_sec": 94.0,
+      "end_sec": 120.0,
+      "tool": "FOCUS_OUTLINE",
+      "vo_text": "Sekarang bandingkan A dan D. Keduanya sama-sama menyebut bahasa Indonesia. Bedanya, A membiarkan menu aplikasi tetap asing, sedangkan D mengutamakan bahasa Indonesia di papan dan aplikasi. Lihat kata kunci di soal: papan wisata dan aplikasi layanan, lalu warga lokal kesulitan memahami alur layanan. Di Opsi A, bagian akhirnya membiarkan kesulitan warga di aplikasi tetap terjadi. Opsi D menjaga identitas bahasa nasional di keduanya tanpa bersikap ekstrem kepada tamu asing. Jadi A gugur. Jawabannya Opsi D.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          {
+            "phrase": "papan petunjuk di kawasan wisata dan aplikasi layanan pemerintah daerah",
+            "trigger_word": "papan"
+          },
+          {
+            "phrase": "warga lokal kesulitan memahami petunjuk keselamatan dan alur layanan",
+            "trigger_word": "kesulitan"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "focus_runner_up",
+            "tag": "Gugur • Klausa akhir kontradiktif",
+            "trigger_word": "A gugur"
+          },
+          "B": {
+            "status": "dimmed",
+            "tag": "Coret"
+          },
+          "C": {
+            "status": "dimmed",
+            "tag": "Coret"
+          },
+          "D": {
+            "status": "focus_win",
+            "tag": "Kunci • Identitas utama",
+            "trigger_word": "Opsi D"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Coret"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 3 • Bandingkan A dan D",
+        "focus_badge": "Kunci: utuh dan proporsional",
+        "option_contrast": "Beda inti: A biarkan menu aplikasi tetap asing — D utamakan bahasa Indonesia di papan dan aplikasi.",
+        "stem_keyword_anchor": "Kata kunci soal: \"papan petunjuk dan aplikasi layanan\" serta \"warga lokal kesulitan memahami alur layanan\"",
+        "trap_validation": "A terasa benar di awal, tetapi bagian akhirnya membiarkan masalah utama di aplikasi tetap terjadi.",
+        "winner_diff": "D menempatkan bahasa Indonesia sebagai bahasa utama di keduanya dengan bahasa asing sebagai pendamping."
+      }
+    },
+    {
+      "id": "S6",
+      "phase": "eksekusi_framework",
+      "type": "transfer_pattern_summary",
+      "start_sec": 120.0,
+      "end_sec": 130.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Ingat pola Nasionalisme ini untuk soal lain. Utamakan bahasa Indonesia sebagai identitas pemersatu tanpa bersikap ekstrem menolak bahasa asing. Selalu baca opsi sampai kalimat akhir agar tidak terkecoh.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": {
+            "status": "focus_runner_up",
+            "tag": "Pengecoh kuat"
+          },
+          "B": {
+            "status": "dimmed",
+            "tag": "Gugur"
+          },
+          "C": {
+            "status": "dimmed",
+            "tag": "Gugur"
+          },
+          "D": {
+            "status": "focus_win",
+            "tag": "Kunci jawaban"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Gugur"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 4 • Pola Nasionalisme",
+        "winner": "Kunci: Opsi D",
+        "mnemonic": "Utamakan bahasa Indonesia tanpa bersikap ekstrem menolak asing. Baca opsi sampai akhir untuk menangkap kalimat pengkhianat.",
+        "confidence_badge": "Aturan Baku",
+        "primary_ref": "UU Nomor 24 Tahun 2009 • Identitas Bahasa Indonesia sebagai Pemersatu Bangsa"
+      }
+    }
+  ]
+}

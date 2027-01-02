@@ -1,0 +1,434 @@
+{
+  "schema_version": "3.6",
+  "episode_id": "TWK-NAS-131",
+  "domain": "TWK",
+  "subskill": "TWK-NAS",
+  "sub_theme_name": "Nasionalisme",
+  "subskill_label": "TWK • Nasionalisme",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_sec": 98,
+    "platform_targets": [
+      "tiktok",
+      "youtube_shorts",
+      "instagram_reels"
+    ],
+    "layout": "portrait_equal_width_stacked_study_board",
+    "safe_zones_px": {
+      "top_margin": 154,
+      "bottom_margin": 298,
+      "left_padding": 48,
+      "right_padding_board": 48,
+      "right_padding_lower_panel": 48,
+      "inner_right_safe_px": 56
+    },
+    "zones_pct": {
+      "persistent_board_top": [
+        8.0,
+        50.5
+      ],
+      "analysis_panel_bottom": [
+        52.0,
+        84.5
+      ]
+    },
+    "equal_card_width": true
+  },
+  "pacing": {
+    "speech_rate_wpm": 150,
+    "announce_sub_theme": true,
+    "read_stem_verbatim": true,
+    "read_options_aloud": false,
+    "think_pause_sec": 4.0,
+    "stage_gap_sec": 0.4
+  },
+  "motion_policy": {
+    "mode": "minimal_explanatory_only",
+    "allowed_tools": [
+      "SOFT_HIGHLIGHT",
+      "DIM_AND_TAG",
+      "FOCUS_OUTLINE",
+      "CROSSFADE_PANEL"
+    ],
+    "transition_duration_sec": 0.3,
+    "disable_decorative_effects": true
+  },
+  "branding": {
+    "channel_name": "Langit Terang",
+    "watermark_text": "@langittterang",
+    "watermark_position": "top_right_board_header",
+    "watermark_opacity": 0.78,
+    "always_visible": true
+  },
+  "theme": {
+    "preset": "langit_terang",
+    "brand_sky": "#58B8F7",
+    "brand_sun": "#FBD878",
+    "canvas_bg": "#EAF6FE",
+    "surface_card": "#FCFCF4",
+    "border_subtle": "#CBE7FB",
+    "ink_primary": "#383732",
+    "ink_muted": "#5C6670",
+    "highlight_soft": "#FDE591",
+    "accent_context": "#0F6CBD",
+    "accent_win": "#059669",
+    "accent_near_miss": "#D97706",
+    "accent_dim_tag": "#C83E3B"
+  },
+  "typography_portrait_px": {
+    "badge_sub_theme": 22,
+    "stem_text": 29,
+    "option_text": 24,
+    "panel_heading": 28,
+    "panel_body": 25
+  },
+  "audio": {
+    "vo_file": "audio/TWK-NAS-131_portrait_vo.wav",
+    "word_timestamps_file": "audio/TWK-NAS-131_words.json",
+    "bgm_track": null,
+    "sfx_policy": "silent_or_soft_countdown_tick_only",
+    "voice_profile": {
+      "persona": "Tutor Bahasa Indonesia hangat, artikulatif, dan berenergi segar (~150 wpm, tidak monoton)",
+      "edge_tts_voice": "id-ID-ArdiNeural",
+      "edge_tts_rate": "+17%",
+      "edge_tts_pitch": "+0Hz",
+      "loudness_lufs": -16.0
+    }
+  },
+  "grounding": {
+    "theme_compass": "Nasionalisme mengukur sikap kebangsaan lewat empat urutan sikap dan politik luar negeri bebas aktif yang damai.",
+    "dominant_value": "Identitas Nasional dan Politik Luar Negeri Bebas Aktif",
+    "discriminator_axis": "Sumbu 4 (Moderasi / Anti-Absolutisme) & Sumbu 5 (Tujuan Penyelesaian Konflik dibandingkan Bantuan Darurat)",
+    "decision_tree_node": "Sumbu 5",
+    "confidence_badge": "Aturan Baku",
+    "primary_ref": "Pembukaan UUD NRI Tahun 1945 Alinea ke-4; Politik Luar Negeri Bebas Aktif",
+    "citations": [
+      "[FOKUS TWK #23 | 31:03–35:22]"
+    ]
+  },
+  "persistent_board": {
+    "always_visible_from_scene": "S2",
+    "sub_theme_badge": "TWK • Sub Tema: Nasionalisme",
+    "stem": "Dalam konteks nasionalisme dan politik luar negeri, Indonesia memiliki peran penting dalam menyikapi konflik Israel–Palestina. Apa peran tepat yang dapat dilakukan Indonesia untuk mendorong penyelesaian konflik tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendorong PBB agar lebih aktif dalam menangani konflik Israel–Palestina",
+        "is_correct": true
+      },
+      {
+        "key": "B",
+        "text": "Mengirimkan bantuan kemanusiaan seperti bantuan medis dan tenaga kesehatan",
+        "is_correct": false
+      },
+      {
+        "key": "C",
+        "text": "Mendukung kemerdekaan Palestina dengan mengirim bantuan militer",
+        "is_correct": false
+      },
+      {
+        "key": "D",
+        "text": "Memboikot seluruh produk buatan Israel di pasar perdagangan nasional",
+        "is_correct": false
+      },
+      {
+        "key": "E",
+        "text": "Menghentikan semua hubungan diplomatik dengan Israel dan negara-negara yang mendukung Israel",
+        "is_correct": false
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "phase": "soal_dan_opsi",
+      "type": "read_stem",
+      "start_sec": 0.0,
+      "end_sec": 15.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Soal TWK, sub tema Nasionalisme. Dalam konteks nasionalisme dan politik luar negeri, Indonesia memiliki peran penting dalam menyikapi konflik Israel–Palestina. Apa peran tepat yang dapat dilakukan Indonesia untuk mendorong penyelesaian konflik tersebut?",
+      "board_state": {
+        "show_stem": true,
+        "show_options": false,
+        "stem_highlights": [],
+        "option_states": {}
+      },
+      "analysis_panel": {
+        "heading": "TWK • Nasionalisme",
+        "body": "Simak konteks soal secara utuh terlebih dahulu."
+      }
+    },
+    {
+      "id": "S2",
+      "phase": "soal_dan_opsi",
+      "type": "show_options_pause",
+      "start_sec": 15.0,
+      "end_sec": 26.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Baca pilihan A sampai E di layar. Jeda video bila butuh waktu, lalu kunci pilihanmu dalam empat detik.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": {
+            "status": "neutral"
+          },
+          "B": {
+            "status": "neutral"
+          },
+          "C": {
+            "status": "neutral"
+          },
+          "D": {
+            "status": "neutral"
+          },
+          "E": {
+            "status": "neutral"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Pilih Jawabanmu (A–E)",
+        "body": "Jeda video bila perlu waktu membaca lebih lama.",
+        "countdown_sec": 4,
+        "countdown_start_sec": 22.0
+      }
+    },
+    {
+      "id": "S3",
+      "phase": "eksekusi_framework",
+      "type": "stage1_compass",
+      "start_sec": 26.0,
+      "end_sec": 41.0,
+      "tool": "SOFT_HIGHLIGHT",
+      "vo_text": "Kunci arah Nasionalisme selalu menjaga identitas bangsa dan politik luar negeri bebas aktif yang damai. Di soal ini, kuncinya ada pada frasa politik luar negeri dan mendorong penyelesaian konflik. Jadi target kita jelas: cari jalur diplomasi damai yang menyentuh akar penyelesaian konflik.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          {
+            "phrase": "politik luar negeri",
+            "trigger_word": "politik"
+          },
+          {
+            "phrase": "mendorong penyelesaian konflik",
+            "trigger_word": "penyelesaian"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "neutral"
+          },
+          "B": {
+            "status": "neutral"
+          },
+          "C": {
+            "status": "neutral"
+          },
+          "D": {
+            "status": "neutral"
+          },
+          "E": {
+            "status": "neutral"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 1 • Kompas Nasionalisme",
+        "theme_compass": "Kunci arah: jaga empat urutan sikap kebangsaan dan politik bebas aktif yang damai.",
+        "question_signals": [
+          {
+            "label": "Konteks",
+            "value": "Politik luar negeri bebas aktif"
+          },
+          {
+            "label": "Fokus Soal",
+            "value": "Mendorong penyelesaian konflik"
+          }
+        ],
+        "action_target": "Target: Jalur diplomasi resmi yang damai untuk menyelesaikan konflik."
+      }
+    },
+    {
+      "id": "S4",
+      "phase": "eksekusi_framework",
+      "type": "stage2_single_pass_triage",
+      "start_sec": 41.0,
+      "end_sec": 65.0,
+      "tool": "DIM_AND_TAG",
+      "vo_text": "Sekarang sapu urut dari A sampai E satu kali jalan untuk membuang jebakan ekstrem dan aksi non-damai. Opsi A mendorong PBB aktif berdiplomasi—simpan dulu. Opsi B mengirim bantuan medis kemanusiaan—positif, simpan sebagai pembanding. Opsi C mengirim bantuan militer—melanggar prinsip damai bebas aktif, coret. Opsi D memakai kata seluruh produk secara sepihak—bukan jalur penyelesaian konflik, coret. Opsi E memakai kata semua hubungan diplomatik—absolutisme yang menutup diplomasi, coret.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "scan_order": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "stem_highlights": [
+          {
+            "phrase": "mendorong penyelesaian konflik"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "keep_candidate",
+            "tag": "Simpan • Diplomasi PBB",
+            "trigger_word": "Opsi A"
+          },
+          "B": {
+            "status": "keep_candidate",
+            "tag": "Simpan • Pembanding",
+            "trigger_word": "Opsi B"
+          },
+          "C": {
+            "status": "dimmed",
+            "tag": "Coret • Aksi militer",
+            "trigger_word": "Opsi C"
+          },
+          "D": {
+            "status": "dimmed",
+            "tag": "Coret • Kata absolut",
+            "trigger_word": "Opsi D"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Coret • Menutup diplomasi",
+            "trigger_word": "Opsi E"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 2 • Sapu Sekali Jalan (A → E)",
+        "lens": "Lensa: Anti-Absolutisme • Bebas Aktif • Tujuan Konflik",
+        "triage_log": [
+          {
+            "key": "A",
+            "decision": "SIMPAN",
+            "note": "Jalur diplomasi resmi di PBB"
+          },
+          {
+            "key": "B",
+            "decision": "SIMPAN",
+            "note": "Positif, uji tujuan utamanya"
+          },
+          {
+            "key": "C",
+            "decision": "CORET",
+            "note": "Bantuan militer melanggar damai"
+          },
+          {
+            "key": "D",
+            "decision": "CORET",
+            "note": "Kata seluruh, aksi sepihak"
+          },
+          {
+            "key": "E",
+            "decision": "CORET",
+            "note": "Kata semua, menutup diplomasi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S5",
+      "phase": "eksekusi_framework",
+      "type": "stage3_duel_finalists",
+      "start_sec": 65.0,
+      "end_sec": 87.0,
+      "tool": "FOCUS_OUTLINE",
+      "vo_text": "Satu sapuan menyisakan A dan B. Keduanya sama-sama mulia, tetapi B fokus mengirim bantuan medis darurat, sedangkan A mendorong PBB aktif berdiplomasi. Lihat lagi kata kunci di soal: mendorong penyelesaian konflik. Bantuan medis meringankan derita korban, tetapi belum menghentikan pertikaian. Karena soal meminta peran penyelesaian konflik sesuai politik bebas aktif, jalur diplomasi di PBB pada Opsi A adalah kuncinya.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          {
+            "phrase": "mendorong penyelesaian konflik",
+            "trigger_word": "penyelesaian"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "focus_win",
+            "tag": "Kunci • Diplomasi sah",
+            "trigger_word": "Opsi A"
+          },
+          "B": {
+            "status": "focus_runner_up",
+            "tag": "Gugur • Bantuan darurat",
+            "trigger_word": "Bantuan medis"
+          },
+          "C": {
+            "status": "dimmed",
+            "tag": "Coret"
+          },
+          "D": {
+            "status": "dimmed",
+            "tag": "Coret"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Coret"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 3 • Bandingkan A dan B",
+        "focus_badge": "Kunci: Tujuan Pertanyaan",
+        "option_contrast": "Beda inti: B kirim bantuan medis korban — A dorong diplomasi PBB.",
+        "stem_keyword_anchor": "Bukti di soal: \"mendorong penyelesaian konflik\"",
+        "trap_validation": "B memang mulia dan manusiawi, tetapi fokusnya meringankan korban, bukan menghentikan konflik.",
+        "winner_diff": "A cocok dengan kata kunci soal: jalur diplomasi resmi di PBB untuk menyelesaikan konflik."
+      }
+    },
+    {
+      "id": "S6",
+      "phase": "eksekusi_framework",
+      "type": "transfer_pattern_summary",
+      "start_sec": 87.0,
+      "end_sec": 98.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Bawa pola ini ke soal TWK lain: coret kata absolut seperti seluruh atau semua, lalu kunci arah tujuan soal. Penyelesaian konflik global sesuai bebas aktif ditempuh lewat diplomasi aktif di PBB.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": {
+            "status": "focus_win",
+            "tag": "Kunci Jawaban"
+          },
+          "B": {
+            "status": "focus_runner_up",
+            "tag": "Pengecoh Kuat"
+          },
+          "C": {
+            "status": "dimmed",
+            "tag": "Gugur"
+          },
+          "D": {
+            "status": "dimmed",
+            "tag": "Gugur"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Gugur"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 4 • Pola Nasionalisme",
+        "winner": "Kunci: Opsi A",
+        "mnemonic": "Penyelesaian konflik global sesuai bebas aktif ditempuh lewat diplomasi aktif di PBB.",
+        "confidence_badge": "Aturan Baku",
+        "primary_ref": "Pembukaan UUD NRI 1945 Alinea ke-4 • Bebas Aktif"
+      }
+    }
+  ]
+}

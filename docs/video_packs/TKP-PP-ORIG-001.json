@@ -1,0 +1,455 @@
+{
+  "schema_version": "3.6",
+  "episode_id": "TKP-PP-ORIG-001",
+  "domain": "TKP",
+  "subskill": "TKP-PP",
+  "sub_theme_name": "Pelayanan Publik",
+  "subskill_label": "TKP • Pelayanan Publik",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_sec": 126,
+    "platform_targets": [
+      "tiktok",
+      "youtube_shorts",
+      "instagram_reels"
+    ],
+    "layout": "portrait_equal_width_stacked_study_board",
+    "equal_card_width": true,
+    "safe_zones_px": {
+      "top_margin": 154,
+      "bottom_margin": 298,
+      "left_padding": 48,
+      "right_padding_board": 48,
+      "right_padding_lower_panel": 48,
+      "inner_right_safe_px": 56
+    },
+    "zones_pct": {
+      "persistent_board_top": [
+        8.0,
+        50.5
+      ],
+      "analysis_panel_bottom": [
+        52.0,
+        84.5
+      ]
+    }
+  },
+  "pacing": {
+    "speech_rate_wpm": 150,
+    "announce_sub_theme": true,
+    "read_stem_verbatim": true,
+    "read_options_aloud": false,
+    "think_pause_sec": 4.0,
+    "stage_gap_sec": 0.4
+  },
+  "motion_policy": {
+    "mode": "minimal_explanatory_only",
+    "allowed_tools": [
+      "SOFT_HIGHLIGHT",
+      "DIM_AND_TAG",
+      "FOCUS_OUTLINE",
+      "CROSSFADE_PANEL"
+    ],
+    "transition_duration_sec": 0.3,
+    "disable_decorative_effects": true
+  },
+  "branding": {
+    "channel_name": "Langit Terang",
+    "watermark_text": "@langittterang",
+    "watermark_position": "top_right_board_header",
+    "watermark_opacity": 0.78,
+    "always_visible": true
+  },
+  "theme": {
+    "preset": "langit_terang",
+    "brand_sky": "#58B8F7",
+    "brand_sun": "#FBD878",
+    "canvas_bg": "#EAF6FE",
+    "surface_card": "#FCFCF4",
+    "border_subtle": "#CBE7FB",
+    "ink_primary": "#383732",
+    "ink_muted": "#5C6670",
+    "highlight_soft": "#FDE591",
+    "accent_context": "#0F6CBD",
+    "accent_win": "#059669",
+    "accent_near_miss": "#D97706",
+    "accent_dim_tag": "#C83E3B"
+  },
+  "typography_portrait_px": {
+    "badge_sub_theme": 22,
+    "stem_text": 29,
+    "option_text": 24,
+    "panel_heading": 28,
+    "panel_body": 25
+  },
+  "audio": {
+    "vo_file": "audio/TKP-PP-ORIG-001_portrait_vo.wav",
+    "word_timestamps_file": "audio/TKP-PP-ORIG-001_words.json",
+    "bgm_track": null,
+    "sfx_policy": "silent_or_soft_countdown_tick_only",
+    "voice_profile": {
+      "persona": "Tutor Bahasa Indonesia hangat, artikulatif, dan berenergi segar (~150 wpm, tidak monoton)",
+      "edge_tts_voice": "id-ID-ArdiNeural",
+      "edge_tts_rate": "+17%",
+      "edge_tts_pitch": "+0Hz",
+      "loudness_lufs": -16.0
+    }
+  },
+  "grounding": {
+    "theme_compass": "Ramah, ikut aturan dan batas tugas, cek data dulu, lalu layani sampai tuntas.",
+    "dominant_value": "Berorientasi Pelayanan",
+    "discriminator_axis": "Sumbu 5 (Win-Win, Verifikasi & Pencegahan)",
+    "decision_tree_node": "Klaster 1 Q2",
+    "confidence_badge": "Aturan Baku",
+    "primary_ref": "UU ASN Nomor 20 Tahun 2023 • BerAKHLAK (Berorientasi Pelayanan dan Akuntabel)",
+    "source_question_id": "TKP-PP-003",
+    "distractor_design": {
+      "A": "Poin 2 (Lemah/defensif) — menyalahkan kelalaian pemilik warung tanpa memberi solusi",
+      "B": "Poin 4 (Baik tetapi kurang 1 unsur) — cepat mencetak ulang dari ucapan lisan tanpa cek data resmi",
+      "C": "Poin 3 (Netral/kaku) — menolak perbaikan secara kaku dan menyuruh daftar antrean besok",
+      "D": "Poin 5 (Optimal/Kunci) — ramah meminta maaf, cek catatan berkas kantor dulu, lalu betulkan sesuai data sah",
+      "E": "Poin 1 (Kontraproduktif) — mengelak menyalahkan aplikasi kantor dan menunda hingga bulan depan"
+    },
+    "citations": [
+      "[V003 | 2026 | 21:03]",
+      "[V003 | 2026 | 22:06]"
+    ]
+  },
+  "persistent_board": {
+    "always_visible_from_scene": "S2",
+    "sub_theme_badge": "TKP • Sub tema: Pelayanan Publik",
+    "stem": "Sebagai staf layanan izin usaha mikro di kantor dinas daerah, Anda menerima pemilik warung yang tampak kesal. Pengajuan kreditnya di bank ditolak sebab alamat tempat usahanya salah cetak pada lembar izin. Tanpa membawa bukti apa pun, ia mendesak Anda segera mengganti alamat itu sesuai penuturan lisannya. Bagaimana sikap Anda?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan dengan tenang bahwa salah cetak alamat pasti berasal dari kelalaian pemilik warung saat mengisi formulir pendaftaran.",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Meminta maaf atas kendala ini lalu segera mencetak ulang lembar izin memakai alamat lisan agar pengajuan kreditnya berjalan lancar.",
+        "score": 4
+      },
+      {
+        "key": "C",
+        "text": "Menolak perbaikan secara sopan karena layanan revisi izin mewajibkan pemohon mendaftar antrean daring baru pada hari kerja berikutnya.",
+        "score": 3
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan permintaan maaf, mengecek catatan berkas usaha milik kantor dulu, lalu membetulkan lembar izin bila datanya sesuai.",
+        "score": 5
+      },
+      {
+        "key": "E",
+        "text": "Menyebut bahwa aplikasi cetak dinas sedang bermasalah sehingga pemilik warung diminta menunggu arahan kepala bidang bulan depan.",
+        "score": 1
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "phase": "soal_dan_opsi",
+      "type": "read_stem",
+      "start_sec": 0.0,
+      "end_sec": 22.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Soal TKP, sub tema Pelayanan Publik. Sebagai staf layanan izin usaha mikro di kantor dinas daerah, Anda menerima pemilik warung yang tampak kesal. Pengajuan kreditnya di bank ditolak sebab alamat tempat usahanya salah cetak pada lembar izin. Tanpa membawa bukti apa pun, ia mendesak Anda segera mengganti alamat itu sesuai penuturan lisannya. Bagaimana sikap Anda?",
+      "board_state": {
+        "show_stem": true,
+        "show_options": false,
+        "stem_highlights": [],
+        "option_states": {}
+      },
+      "analysis_panel": {
+        "heading": "TKP • Pelayanan Publik",
+        "body": "Simak kasus soal ini secara utuh lebih dulu."
+      }
+    },
+    {
+      "id": "S2",
+      "phase": "soal_dan_opsi",
+      "type": "show_options_pause",
+      "start_sec": 22.0,
+      "end_sec": 35.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Baca pilihan A sampai E di layar. Jeda video jika butuh waktu lebih lama, lalu pilih jawabanmu dalam empat detik.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": {
+            "status": "neutral"
+          },
+          "B": {
+            "status": "neutral"
+          },
+          "C": {
+            "status": "neutral"
+          },
+          "D": {
+            "status": "neutral"
+          },
+          "E": {
+            "status": "neutral"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Pilih jawabanmu (A sampai E)",
+        "body": "Jeda video jika kamu butuh waktu membaca lebih lama.",
+        "countdown_sec": 4,
+        "countdown_start_sec": 31.0
+      }
+    },
+    {
+      "id": "S3",
+      "phase": "eksekusi_framework",
+      "type": "stage1_compass",
+      "start_sec": 35.0,
+      "end_sec": 55.0,
+      "tool": "SOFT_HIGHLIGHT",
+      "vo_text": "Kunci Pelayanan Publik sederhana: ramah, ikut aturan dan batas tugas, cek data dulu, lalu layani sampai tuntas. Layanan cepat tetap harus menjaga kebenaran data resmi. Di soal ini, alamat izin salah cetak. Pemohon tidak membawa bukti, lalu mendesak ganti alamat dari ucapannya saja. Targetmu jelas: cek data pendaftaran dulu sebelum memperbaiki izin.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          {
+            "phrase": "salah cetak pada lembar izin",
+            "trigger_word": "salah"
+          },
+          {
+            "phrase": "Tanpa membawa bukti apa pun",
+            "trigger_word": "bukti"
+          },
+          {
+            "phrase": "sesuai penuturan lisannya",
+            "trigger_word": "ucapannya"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "neutral"
+          },
+          "B": {
+            "status": "neutral"
+          },
+          "C": {
+            "status": "neutral"
+          },
+          "D": {
+            "status": "neutral"
+          },
+          "E": {
+            "status": "neutral"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 1 • Kompas Pelayanan Publik",
+        "theme_compass": "Kunci arah: ramah, ikut aturan dan batas tugas, cek data dulu, layani sampai tuntas.",
+        "question_signals": [
+          {
+            "label": "Masalah",
+            "value": "Alamat izin salah cetak tanpa berkas bukti"
+          },
+          {
+            "label": "Desakan",
+            "value": "Minta ganti alamat dari ucapan lisan"
+          },
+          {
+            "label": "Aturan utama",
+            "value": "Tetap ramah dan cek data resmi lebih dulu"
+          }
+        ],
+        "action_target": "Target: tenangkan pemohon, cek data pendaftaran resmi, lalu perbaiki izinnya."
+      }
+    },
+    {
+      "id": "S4",
+      "phase": "eksekusi_framework",
+      "type": "stage2_single_pass_triage",
+      "start_sec": 55.0,
+      "end_sec": 85.0,
+      "tool": "DIM_AND_TAG",
+      "vo_text": "Sekarang cek berurutan dari A sampai E memakai tiga saringan: aturan, solusi, dan ketuntasan. Opsi A menyalahkan pemilik warung tanpa memberi jalan keluar — coret. Opsi B langsung mencetak ulang dari ucapan lisan agar cepat — simpan dulu sebagai pembanding. Opsi C kaku menunda sampai besok tanpa membantu — warga tetap buntu, coret. Opsi D meminta maaf, mengecek catatan berkas kantor dulu, lalu membetulkan izin jika sesuai — simpan kandidat kuat. Opsi E menyalahkan aplikasi dan menunda bulan depan — lepas tangan, coret.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "scan_order": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "stem_highlights": [
+          {
+            "phrase": "Tanpa membawa bukti apa pun"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "dimmed",
+            "tag": "Coret • Menyalahkan warga",
+            "trigger_word": "Opsi A"
+          },
+          "B": {
+            "status": "keep_candidate",
+            "tag": "Simpan • Pembanding",
+            "trigger_word": "Opsi B"
+          },
+          "C": {
+            "status": "dimmed",
+            "tag": "Coret • Kaku menunda",
+            "trigger_word": "Opsi C"
+          },
+          "D": {
+            "status": "keep_candidate",
+            "tag": "Simpan • Kandidat kuat",
+            "trigger_word": "Opsi D"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Coret • Lepas tangan",
+            "trigger_word": "Opsi E"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 2 • Cek berurutan (A sampai E)",
+        "lens": "Saringan: aturan, solusi, dan ketuntasan",
+        "triage_log": [
+          {
+            "key": "A",
+            "decision": "CORET",
+            "note": "Menyalahkan pemilik warung tanpa solusi"
+          },
+          {
+            "key": "B",
+            "decision": "SIMPAN",
+            "note": "Cepat membantu, cek kebenaran data"
+          },
+          {
+            "key": "C",
+            "decision": "CORET",
+            "note": "Kaku menunda antrean sampai besok"
+          },
+          {
+            "key": "D",
+            "decision": "SIMPAN",
+            "note": "Ramah dan mengecek data resmi dulu"
+          },
+          {
+            "key": "E",
+            "decision": "CORET",
+            "note": "Lepas tangan tanpa kepastian waktu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S5",
+      "phase": "eksekusi_framework",
+      "type": "stage3_duel_finalists",
+      "start_sec": 85.0,
+      "end_sec": 115.0,
+      "tool": "FOCUS_OUTLINE",
+      "vo_text": "Sekarang bandingkan B dan D. Keduanya sama-sama ramah dan mau membantu. Bedanya, B langsung mencetak izin dari ucapan lisan, sedangkan D mengecek catatan berkas kantor dulu. Lihat kata kunci di soal: tanpa membawa bukti apa pun dan sesuai penuturan lisannya. Dalam Pelayanan Publik, layanan cepat tetap tidak boleh melanggar kebenaran dokumen resmi. Mengubah alamat hanya dari lisan berisiko salah catat, jadi B turun ke Poin 4. Opsi D tetap ramah sekaligus memastikan kebenaran data resmi sebelum membetulkan izin, jadi D meraih Poin 5.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [
+          {
+            "phrase": "Tanpa membawa bukti apa pun",
+            "trigger_word": "bukti"
+          },
+          {
+            "phrase": "sesuai penuturan lisannya",
+            "trigger_word": "lisannya"
+          }
+        ],
+        "option_states": {
+          "A": {
+            "status": "dimmed",
+            "tag": "Coret"
+          },
+          "B": {
+            "status": "focus_near_miss",
+            "tag": "Poin 4 • Tanpa cek data",
+            "trigger_word": "Poin 4"
+          },
+          "C": {
+            "status": "dimmed",
+            "tag": "Coret"
+          },
+          "D": {
+            "status": "focus_win",
+            "tag": "Poin 5 • Cek data dulu",
+            "trigger_word": "Poin 5"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Coret"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 3 • Bandingkan B dan D",
+        "focus_badge": "Kunci: cek data sumber",
+        "option_contrast": "Beda inti: B langsung cetak dari lisan — D cek data pendaftaran dulu.",
+        "stem_keyword_anchor": "Kata kunci soal: \"Tanpa membawa bukti apa pun\" dan \"sesuai penuturan lisannya\"",
+        "trap_validation": "B terasa ramah dan cepat, tetapi mengubah dokumen resmi hanya dari lisan berisiko salah data.",
+        "winner_diff": "D tetap ramah sekaligus memastikan kebenaran data pendaftaran resmi sebelum memperbaiki izin."
+      }
+    },
+    {
+      "id": "S6",
+      "phase": "eksekusi_framework",
+      "type": "transfer_pattern_summary",
+      "start_sec": 115.0,
+      "end_sec": 126.0,
+      "tool": "CROSSFADE_PANEL",
+      "vo_text": "Ingat pola Pelayanan Publik ini untuk soal lain. Layanan cepat tetap harus menjaga kebenaran data resmi. Jika ada klaim salah cetak tanpa bukti, cek data pendaftaran dulu sebelum memperbaiki.",
+      "board_state": {
+        "show_stem": true,
+        "show_options": true,
+        "stem_highlights": [],
+        "option_states": {
+          "A": {
+            "status": "dimmed",
+            "tag": "Poin 2"
+          },
+          "B": {
+            "status": "focus_near_miss",
+            "tag": "Poin 4"
+          },
+          "C": {
+            "status": "dimmed",
+            "tag": "Poin 3"
+          },
+          "D": {
+            "status": "focus_win",
+            "tag": "Poin 5 • Kunci"
+          },
+          "E": {
+            "status": "dimmed",
+            "tag": "Poin 1"
+          }
+        }
+      },
+      "analysis_panel": {
+        "heading": "Tahap 4 • Pola Pelayanan Publik",
+        "winner": "Kunci: Opsi D (Poin 5)",
+        "mnemonic": "Ada klaim salah cetak tanpa bukti? Cek data pendaftaran dulu sebelum memperbaiki.",
+        "confidence_badge": "Aturan Baku",
+        "primary_ref": "UU ASN Nomor 20 Tahun 2023 • BerAKHLAK (Berorientasi Pelayanan dan Akuntabel)"
+      }
+    }
+  ]
+}
